@@ -1,30 +1,36 @@
 {
- "genere_le": "2026-11-28T10:54+00:00",
+ "genere_le": "2026-11-29T11:00+00:00",
  "stats": {
-  "questions": 59,
-  "binaires": 21,
-  "ouvertes": 42,
-  "a_relever": 14,
-  "resolues": 3,
-  "resolues_binaires": 1,
-  "taux_reussite": 0.0,
-  "brier_moyen": 0.49,
-  "score_reference_moyen": -73.7,
+  "questions": 64,
+  "binaires": 22,
+  "ouvertes": 43,
+  "a_relever": 1,
+  "resolues": 20,
+  "resolues_binaires": 8,
+  "taux_reussite": 0.625,
+  "brier_moyen": 0.237,
+  "score_reference_moyen": 4.225,
   "avec_brique": 2,
-  "prochaine_echeance": "2026-11-28",
+  "prochaine_echeance": "2026-11-29",
   "calibration": [
    {
     "tranche": "20-40 %",
-    "n": 1,
-    "prevision_moyenne": 0.3,
-    "part_oui": 1.0
+    "n": 6,
+    "prevision_moyenne": 0.275,
+    "part_oui": 0.333
+   },
+   {
+    "tranche": "60-80 %",
+    "n": 2,
+    "prevision_moyenne": 0.75,
+    "part_oui": 0.5
    }
   ],
   "par_brique": {
    "sans brique (prévision du bot)": {
-    "n": 1,
-    "taux_reussite": 0.0,
-    "score_reference_moyen": -73.7
+    "n": 8,
+    "taux_reussite": 0.625,
+    "score_reference_moyen": 4.225
    }
   }
  },
@@ -39,7 +45,8 @@
    "echeance": "2026-11-26",
    "prevision_texte": "médiane ≈ 2.7",
    "date_prevision": "2026-11-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "2.9"
   },
   {
    "id": "46821",
@@ -56,7 +63,11 @@
    "echeance": "2026-11-27",
    "prevision": 0.75,
    "date_prevision": "2026-11-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": false,
+   "brier": 0.5625,
+   "score_reference": -100.0
   },
   {
    "id": "46831",
@@ -68,7 +79,8 @@
    "echeance": "2026-11-27",
    "prevision_texte": "Nvidia (NVDA) (50%)",
    "date_prevision": "2026-11-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "Nvidia (NVDA)"
   },
   {
    "id": "46833",
@@ -106,7 +118,11 @@
    "echeance": "2026-11-27",
    "prevision": 0.35,
    "date_prevision": "2026-11-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.1225,
+   "score_reference": 37.9
   },
   {
    "id": "46836",
@@ -118,7 +134,8 @@
    "echeance": "2026-11-27",
    "prevision_texte": "médiane ≈ 25 800",
    "date_prevision": "2026-11-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "24130.0"
   },
   {
    "id": "46849",
@@ -135,7 +152,11 @@
    "echeance": "2026-11-27",
    "prevision": 0.75,
    "date_prevision": "2026-11-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": true,
+   "brier": 0.0625,
+   "score_reference": 58.5
   },
   {
    "id": "46850",
@@ -147,7 +168,8 @@
    "echeance": "2026-11-27",
    "prevision_texte": "médiane ≈ 40",
    "date_prevision": "2026-11-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "41.0"
   },
   {
    "id": "46851",
@@ -177,7 +199,11 @@
    "echeance": "2026-11-27",
    "prevision": 0.3,
    "date_prevision": "2026-11-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.49,
+   "score_reference": -73.7
   },
   {
    "id": "46854",
@@ -189,7 +215,8 @@
    "echeance": "2026-11-27",
    "prevision_texte": "médiane ≈ 6.5",
    "date_prevision": "2026-11-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "7.29"
   },
   {
    "id": "46862",
@@ -201,7 +228,8 @@
    "echeance": "2026-11-27",
    "prevision_texte": "médiane ≈ 170",
    "date_prevision": "2026-11-17",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "150.5"
   },
   {
    "id": "46867",
@@ -213,7 +241,8 @@
    "echeance": "2026-11-27",
    "prevision_texte": "médiane ≈ 92",
    "date_prevision": "2026-11-17",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "91.9"
   },
   {
    "id": "46869",
@@ -225,7 +254,8 @@
    "echeance": "2026-11-27",
    "prevision_texte": "médiane ≈ 6 000",
    "date_prevision": "2026-11-17",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "6039.0"
   },
   {
    "id": "46873",
@@ -250,7 +280,8 @@
    "echeance": "2026-11-27",
    "prevision_texte": "November 25, 2026 or earlier (no further extension) (40%)",
    "date_prevision": "2026-11-17",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "November 25, 2026 or earlier (no further extension)"
   },
   {
    "id": "46875",
@@ -262,7 +293,8 @@
    "echeance": "2026-11-27",
    "prevision_texte": "médiane ≈ 70",
    "date_prevision": "2026-11-17",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "70.0"
   },
   {
    "id": "46834",
@@ -279,7 +311,11 @@
    "echeance": "2026-11-28",
    "prevision": 0.2,
    "date_prevision": "2026-11-16",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.04,
+   "score_reference": 67.8
   },
   {
    "id": "46853",
@@ -291,7 +327,7 @@
    "echeance": "2026-11-28",
    "prevision_texte": "médiane ≈ 12.8",
    "date_prevision": "2026-11-16",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46861",
@@ -308,7 +344,11 @@
    "echeance": "2026-11-28",
    "prevision": 0.25,
    "date_prevision": "2026-11-17",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0625,
+   "score_reference": 58.5
   },
   {
    "id": "46868",
@@ -325,7 +365,11 @@
    "echeance": "2026-11-28",
    "prevision": 0.25,
    "date_prevision": "2026-11-17",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0625,
+   "score_reference": 58.5
   },
   {
    "id": "46880",
@@ -389,6 +433,50 @@
    "prevision_texte": "médiane ≈ 1.9",
    "date_prevision": "2026-11-20",
    "statut": "ouverte"
+  },
+  {
+   "id": "47027",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
+   "url": "https://www.metaculus.com/questions/46770",
+   "echeance": "2026-12-03",
+   "prevision_texte": "Chuck Schumer (64%)",
+   "date_prevision": "2026-11-28",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-11-25",
+     "titre": "Retour de Jensen Huang chez Nvidia et tensions persistantes sur les exportations de puces",
+     "url": "https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/"
+    },
+    {
+     "jour": "2026-11-26",
+     "titre": "Cyril Ramaphosa wins court bid to overturn impeachment report",
+     "url": "https://www.thehindu.com/news/international/cyril-ramaphosa-wins-court-bid-to-overturn-impeachment-report/article71745568.ece"
+    },
+    {
+     "jour": "2026-11-26",
+     "titre": "Israël : les partis d'Eisenkot et de Netanyahu vont reprendre leurs discussions",
+     "url": "https://fr.hespress.com/497494-israel-les-partis-deisenkot-et-de-netanyahu-vont-reprendre-leurs-discussions.html"
+    },
+    {
+     "jour": "2026-11-27",
+     "titre": "White House sets limits on contractors' contacts with Congress",
+     "url": "https://www.defenseone.com/policy/2026/11/trump-exec-order-pushes-white-house-gatekeeper-between-contractors-and-congress/417411/"
+    },
+    {
+     "jour": "2026-11-28",
+     "titre": "‘No reports, no strikes’: Russia’s pro‑war bloggers slam proposed prison sentences for sharing photos and videos of Ukrainian attacks",
+     "url": "https://meduza.io/en/feature/2026/11/27/no-reports-no-strikes-russia-s-pro-war-bloggers-slam-proposed-prison-sentences-for-sharing-photos-and-videos-of-ukrainian-attacks"
+    }
+   ],
+   "briefs_compartiments": [
+    "politique-americaine:congres",
+    "politique-interieure:partis",
+    "politique-interieure:procedures"
+   ]
   },
   {
    "id": "47009",
@@ -525,6 +613,16 @@
      "jour": "2026-11-28",
      "titre": "Conquérir par le bas : à Taïwan, la Chine plane sur les élections locales",
      "url": "https://legrandcontinent.eu/fr/2026/11/28/conquerir-par-le-bas-a-taiwan-la-chine-plane-sur-les-elections-locales/"
+    },
+    {
+     "jour": "2026-11-29",
+     "titre": "Spain votes in snap election dominated by housing and immigration issues",
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss"
+    },
+    {
+     "jour": "2026-11-29",
+     "titre": "El peligro para la democracia no es una exageración",
+     "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html"
     }
    ],
    "briefs_compartiments": [
@@ -598,6 +696,18 @@
    "echeance": "2026-12-29",
    "prevision_texte": "Microsoft (49%)",
    "date_prevision": "2026-11-27",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47016",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the Paraguay River level at Asunción on December 31, 2026?",
+   "url": "https://www.metaculus.com/questions/46759",
+   "echeance": "2026-12-31",
+   "prevision_texte": "médiane ≈ 2.8",
+   "date_prevision": "2026-11-28",
    "statut": "ouverte"
   },
   {
@@ -982,6 +1092,57 @@
    ]
   },
   {
+   "id": "47017",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-11-29",
+     0.55
+    ]
+   ],
+   "titre": "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
+   "url": "https://www.metaculus.com/questions/46760",
+   "echeance": "2027-01-01",
+   "prevision": 0.55,
+   "date_prevision": "2026-11-29",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47018",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the lowest temperature at Summit, Greenland during December 2026?",
+   "url": "https://www.metaculus.com/questions/46761",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ -53",
+   "date_prevision": "2026-11-29",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-11-27",
+     "titre": "What is known about failure of EU summit",
+     "url": "https://tass.com/world/2225755"
+    }
+   ],
+   "briefs_compartiments": [
+    "dirigeants-elus:diplomatie_personnelle"
+   ]
+  },
+  {
+   "id": "47019",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?",
+   "url": "https://www.metaculus.com/questions/46762",
+   "echeance": "2027-01-01",
+   "prevision_texte": "Lucas Pinheiro Braathen (49%)",
+   "date_prevision": "2026-11-29",
+   "statut": "ouverte"
+  },
+  {
    "id": "46897",
    "type": "choix multiple",
    "mises_a_jour": 1,
@@ -1129,6 +1290,11 @@
      "jour": "2026-11-28",
      "titre": "How medical neglect killed Alfredo Díaz in a Venezuelan cell",
      "url": "https://globalvoices.org/2026/11/13/how-medical-neglect-killed-alfredo-diaz-in-a-venezuelan-cell/"
+    },
+    {
+     "jour": "2026-11-29",
+     "titre": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
+     "url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies"
     }
    ],
    "briefs_compartiments": [
@@ -1166,6 +1332,11 @@
      "jour": "2026-11-28",
      "titre": "How medical neglect killed Alfredo Díaz in a Venezuelan cell",
      "url": "https://globalvoices.org/2026/11/13/how-medical-neglect-killed-alfredo-diaz-in-a-venezuelan-cell/"
+    },
+    {
+     "jour": "2026-11-29",
+     "titre": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
+     "url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies"
     }
    ],
    "briefs_compartiments": [

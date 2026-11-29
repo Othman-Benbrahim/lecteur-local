@@ -1,19 +1,1050 @@
 {
- "genere_le": "2026-11-28T10:54:00+00:00",
+ "genere_le": "2026-11-29T11:00:37+00:00",
  "mois": "2026-11",
  "resume": {
-  "briefs": 58,
-  "jours": 4,
-  "dernier": "2026-11-28",
+  "briefs": 74,
+  "jours": 5,
+  "dernier": "2026-11-29",
   "faits": {
-   "relayé": 76,
-   "vérifié dans la source": 35,
-   "chiffre non retrouvé dans la source": 5,
-   "affirmé par le média": 29,
-   "affirmé par un média d'État": 9
+   "relayé": 99,
+   "vérifié dans la source": 43,
+   "affirmé par le média": 33,
+   "chiffre non retrouvé dans la source": 9,
+   "affirmé par un média d'État": 11
   }
  },
  "briefs": [
+  {
+   "jour": "2026-11-29",
+   "url": "https://www.eff.org/deeplinks/2026/11/voters-reject-alprs-and-surveillance-tech-ballot-box",
+   "media": "eff.org",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Voters Reject ALPRs and Surveillance Tech at the Ballot Box",
+   "faits": [
+    {
+     "fait": "À York, dans le Maine, près de trois quarts des électeurs ont voté en faveur d’une interdiction des caméras ALPR.",
+     "chiffre": "trois quarts",
+     "origine": "Electronic Frontier Foundation",
+     "statut": "relayé (attribué à Electronic Frontier Foundation)"
+    },
+    {
+     "fait": "À League City, Texas, les électeurs ont rejeté le maintien des caméras ALPR le 17 novembre, déclenchant une période de 72 heures pour les couvrir.",
+     "chiffre": "17 novembre",
+     "origine": "Electronic Frontier Foundation",
+     "statut": "relayé (attribué à Electronic Frontier Foundation)"
+    },
+    {
+     "fait": "À Pflugerville, Texas, la Proposition B a été adoptée, obligeant la ville à inclure des protections sur les données, la reconnaissance faciale et un cadre d’intelligence artificielle dans sa charte.",
+     "chiffre": "",
+     "origine": "Electronic Frontier Foundation",
+     "statut": "relayé (attribué à Electronic Frontier Foundation)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que plusieurs municipalités américaines ont utilisé le vote local pour bloquer ou encadrer l’usage de technologies de surveillance, montrant que les communautés peuvent influencer directement les politiques de collecte de données.",
+   "compartiments": [
+    "surveillance-espionnage:biometrie",
+    "sciences-techniques:regulation"
+   ],
+   "limites": [
+    "Le document ne fournit pas de données chiffrées sur l’impact national de ces votes.",
+    "Il ne précise pas si les mesures adoptées sont juridiquement contraignantes ou simplement symboliques."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://www.eff.org/deeplinks/2026/11/voters-reject-alprs-and-surveillance-tech-ballot-box",
+    "compartiments": [
+     {
+      "compartiment": "surveillance-espionnage:biometrie",
+      "series": [],
+      "attention": [
+       {
+        "adaptateur": "rss_matiere:biometrie",
+        "source": "articles qui nomment la reconnaissance faciale ou la biométrie, par jour ; flux suivis : Citizen Lab, EFF, The Record, Google TAG, CISA, CERT-FR, Intelligence O",
+        "date": "2026-11-28",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0
+       }
+      ]
+     },
+     {
+      "compartiment": "sciences-techniques:regulation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "17 novembre",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://globalvoices.org/2026/10/22/venezuela-faces-a-deepening-energy-crisis-as-protests-grow/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Venezuela faces a deepening energy crisis as protests grow",
+   "faits": [
+    {
+     "fait": "L'Observatorio Venezolano de Conflictividad Social a enregistré plus de 4 000 manifestations entre janvier et août 2026, soit trois fois plus que précédemment.",
+     "chiffre": "4 000",
+     "origine": "Observatorio Venezolano de Conflictividad Social (OVCS)",
+     "statut": "relayé (attribué à Observatorio Venezolano de Conflictividad Social (OVCS))"
+    },
+    {
+     "fait": "Selon la Chambre nationale du commerce, 38 % des entreprises ont fermé durant l'année en raison de la crise énergétique et de la conjoncture économique.",
+     "chiffre": "38 %",
+     "origine": "Chambre nationale du commerce",
+     "statut": "relayé (attribué à Chambre nationale du commerce)"
+    },
+    {
+     "fait": "Le pays possède une capacité installée d’environ 30 000 MW mais ne produit actuellement que moins de la moitié de cette puissance.",
+     "chiffre": "",
+     "origine": "Document de Global Voices",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte montre que la pénurie d'électricité alimente une vague de protestations et affecte l'économie, la santé et l'éducation, tout en soulignant les projets d'investissement annoncés par le gouvernement.",
+   "compartiments": [
+    "politique-interieure:contestation"
+   ],
+   "limites": [
+    "Le document ne fournit pas de données précises sur la durée exacte des coupures dans chaque région.",
+    "Il ne prouve pas l’efficacité des investissements futurs sur la résolution immédiate de la crise."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://globalvoices.org/2026/10/22/venezuela-faces-a-deepening-energy-crisis-as-protests-grow/",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "4 000",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "38 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://legrandcontinent.eu/fr/2026/11/27/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux-dirigeants-de-gauche-au-conseil-europeen/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Une défaite de Sánchez en Espagne laisserait seulement deux dirigeants de gauche au Conseil européen",
+   "faits": [
+    {
+     "fait": "Une défaite de Sánchez réduirait à deux le nombre de dirigeants de gauche présents au Conseil européen.",
+     "chiffre": "",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le Parti populaire et Vox pourraient obtenir suffisamment de sièges pour former une majorité au Parlement européen.",
+     "chiffre": "",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que la perte de Sánchez limiterait la représentation de la gauche au Conseil européen à deux dirigeants et que la droite, via le PP et Vox, pourrait atteindre la majorité des sièges, modifiant ainsi l’équilibre politique au sein de l’institution.",
+   "compartiments": [
+    "politique-interieure:partis"
+   ],
+   "limites": [
+    "Le document ne précise pas le nombre exact de sièges concernés.",
+    "Il ne fournit aucune date ou échéance précise pour ces changements."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://legrandcontinent.eu/fr/2026/11/27/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux-dirigeants-de-gauche-au-conseil-europeen/",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:partis",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Ukrainian intelligence says North Korea has stopped sending troops and missiles to Russia",
+   "faits": [
+    {
+     "fait": "L'intelligence du ministère de la Défense ukrainien affirme que la Corée du Nord a suspendu l'envoi de troupes et de missiles à la Russie.",
+     "chiffre": "",
+     "origine": "Ukrainian Defense Ministry intelligence directorate (HUR)",
+     "statut": "relayé (attribué à Ukrainian Defense Ministry intelligence directorate (HUR))"
+    },
+    {
+     "fait": "Selon le même service, la Corée du Nord a interdit aux avions de transport militaires russes d'emprunter son espace aérien et a arrêté les livraisons de missiles balistiques et de munitions d'artillerie.",
+     "chiffre": "",
+     "origine": "Ukrainian Defense Ministry intelligence directorate (HUR)",
+     "statut": "relayé (attribué à Ukrainian Defense Ministry intelligence directorate (HUR))"
+    },
+    {
+     "fait": "Le HUR indique également que la Corée du Nord a retardé l'envoi du contingent supplémentaire de troupes que Moscou avait sollicité.",
+     "chiffre": "",
+     "origine": "Ukrainian Defense Ministry intelligence directorate (HUR)",
+     "statut": "relayé (attribué à Ukrainian Defense Ministry intelligence directorate (HUR))"
+    }
+   ],
+   "ce_que_ca_change": "Le texte signale une rupture de la coopération militaire entre la Russie et la Corée du Nord, avec la suspension de livraisons d'armes et de personnel, ce qui pourrait affecter les capacités de la Russie dans le conflit ukrainien selon les informations ukrainiennes.",
+   "compartiments": [
+    "militaire:forces",
+    "militaire:technologies"
+   ],
+   "limites": [
+    "Le document ne fournit aucune confirmation indépendante de la part de la Russie ou de la Corée du Nord.",
+    "Aucune donnée chiffrée sur le nombre de troupes ou de missiles concernés n'est présentée."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:technologies",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://fr.allafrica.com/stories/202611280207.html",
+   "media": "allafrica.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Sénégal: Koussanar - Bassirou Diomaye Faye lance un projet d'accès à l'eau potable en milieu rural d'un montant de 10 milliards de francs",
+   "faits": [
+    {
+     "fait": "Le projet PURSDEP, financé à hauteur de 10 milliards de francs CFA par l'État, doit être réalisé en 12 mois à compter d’octobre 2026.",
+     "chiffre": "10 milliards",
+     "origine": "Agence de Presse Sénégalaise",
+     "statut": "relayé (attribué à Agence de Presse Sénégalaise)"
+    },
+    {
+     "fait": "Il comprend 60 forages, 5 unités de potabilisation, 51 forages à mettre en service, 15 châteaux d'eau, 3 000 kits de branchements et 67 km de réseaux.",
+     "chiffre": "60, 5, 51, 15, 3 000, 67 km",
+     "origine": "Agence de Presse Sénégalaise",
+     "statut": "chiffre non retrouvé dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que le lancement du projet vise à renouveler les infrastructures d'eau potable rurales, à étendre la couverture du service et à améliorer l'accès à l'eau pour plusieurs centaines de milliers de personnes dans 13 régions du Sénégal.",
+   "compartiments": [
+    "eau-douce-potable:acces"
+   ],
+   "limites": [
+    "Le document ne précise pas les modalités de suivi ou d’évaluation de l’impact du projet.",
+    "Aucun détail n’est fourni sur le financement détaillé ou les partenaires techniques impliqués."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://fr.allafrica.com/stories/202611280207.html",
+    "compartiments": [
+     {
+      "compartiment": "eau-douce-potable:acces",
+      "series": [
+       {
+        "adaptateur": "owid:proportion-using-safely-managed-drinking-water:World",
+        "source": "part de la population disposant d'eau potable gérée en toute sécurité, monde (OMS/UNICEF, via Our World in Data)",
+        "date": "2024-07-01",
+        "valeur": 73.735176,
+        "age_jours": 881,
+        "variation": 1.6786960000000022,
+        "z": 11.52,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "10 milliards",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "60, 5, 51, 15, 3 000, 67 km",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Spain votes in snap election dominated by housing and immigration issues",
+   "faits": [
+    {
+     "fait": "Les bureaux de vote ont ouvert à 9 h et fermeront à 20 h le dimanche, avec les premiers résultats provisoires attendus avant minuit.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les sondages préélectoraux indiquent que le Parti Populaire aurait besoin du parti d’extrême droite Vox pour atteindre les 176 sièges nécessaires à la majorité absolue.",
+     "chiffre": "176",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Certaines enquêtes d’opinion projettent un taux de participation pouvant atteindre 74 %, un niveau rarement atteint depuis des décennies.",
+     "chiffre": "74 %",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte décrit le contexte électoral espagnol, soulignant l’importance du logement et de l’immigration dans le débat, ainsi que les enjeux de coalition entre le PP et Vox.",
+   "compartiments": [
+    "politique-interieure:elections",
+    "economie-entreprises:immobilier_consommation"
+   ],
+   "limites": [
+    "Le document ne fournit pas les résultats définitifs du scrutin.",
+    "Il ne précise pas les chiffres exacts de votes ou de sièges obtenus par chaque parti."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:elections",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "economie-entreprises:immobilier_consommation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "176",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "74 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
+   "faits": [
+    {
+     "fait": "Selon Rosstat, l'armée russe aurait perdu plus de 450 000 soldats depuis le début de l'invasion à grande échelle.",
+     "chiffre": "450 000",
+     "origine": "Rosstat (agence statistique d'État russe)",
+     "statut": "relayé (attribué à Rosstat (agence statistique d'État russe))"
+    },
+    {
+     "fait": "Le Kremlin recrute désormais principalement des minorités ethniques, des prisonniers et des volontaires payés, afin d'éviter les réactions publiques aux pertes.",
+     "chiffre": "",
+     "origine": "Analyse du texte de l'Atlantic Council",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "En 2026, le nombre de candidats potentiels à l'enrôlement aurait baissé d'environ 10 % et le Kremlin perdrait six 000 soldats par mois plus qu'il n'en recrute.",
+     "chiffre": "10 % ; 6 000",
+     "origine": "Officiels occidentaux cités dans l'article",
+     "statut": "chiffre non retrouvé dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que, malgré des pertes massives et des difficultés de recrutement, le président russe ne montre aucun signe de rechercher la négociation, maintenant ainsi la dynamique du conflit.",
+   "compartiments": [
+    "russie-ukraine:negociations",
+    "militaire:forces"
+   ],
+   "limites": [
+    "L'article ne fournit pas de données indépendantes vérifiant les chiffres de pertes.",
+    "Il ne précise pas comment les recrutements de minorités ou de prisonniers affectent la capacité opérationnelle de l'armée."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-10-26",
+        "valeur": 82.0,
+        "age_jours": 34,
+        "variation": -2.0,
+        "z": -0.08,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-11-01",
+        "valeur": 8636.0,
+        "age_jours": 28,
+        "variation": -3723.0,
+        "z": -0.95,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "450 000",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "10 % ; 6 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Police officer set on fire during Albania protests",
+   "faits": [
+    {
+     "fait": "Des manifestants anti-gouvernementaux ont lancé des pierres et des cocktails Molotov à Tirana lors des manifestations du jour de l’indépendance.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les forces de l’ordre ont répondu avec des grenades lacrymogènes et des canons à eau, et un policier a été incendié.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte décrit une escalade violente des protestations étudiantes en Albanie, soulignant l’usage d’armes improvisées par les manifestants et de moyens de dispersion par la police, dont un incident d’incendie d’un agent.",
+   "compartiments": [
+    "politique-interieure:contestation",
+    "humain:passage_acte"
+   ],
+   "limites": [
+    "Le document ne précise pas le nombre de blessés ou de morts.",
+    "Il n’indique pas les raisons précises des protestations ni les réactions politiques ultérieures."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "humain:passage_acte",
+      "series": [
+       {
+        "adaptateur": "manifestations:US",
+        "source": "manifestations aux États-Unis (GDELT)",
+        "date": "2026-11-27",
+        "valeur": 63.0,
+        "age_jours": 2,
+        "variation": -21.0,
+        "z": -0.32,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations en Israël (GDELT)",
+        "date": "2026-11-27",
+        "valeur": 33.0,
+        "age_jours": 2,
+        "variation": -11.0,
+        "z": -0.41,
+        "anormal": false
+       },
+       {
+        "adaptateur": "hostilites:UA",
+        "source": "hostilités en Ukraine (GDELT)",
+        "date": "2026-11-27",
+        "valeur": 42.0,
+        "age_jours": 2,
+        "variation": -10.0,
+        "z": -0.35,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Myanmar nationalists protest UN court's genocide ruling",
+   "faits": [
+    {
+     "fait": "La Cour internationale de Justice a conclu que le Myanmar a commis un génocide contre les Rohingyas lors de la répression de 2017.",
+     "chiffre": "",
+     "origine": "Cour internationale de Justice",
+     "statut": "relayé (attribué à Cour internationale de Justice)"
+    },
+    {
+     "fait": "Des nationalistes birmans ont organisé des manifestations pour contester cette décision judiciaire.",
+     "chiffre": "",
+     "origine": "Nationalistes birmans",
+     "statut": "relayé (attribué à Nationalistes birmans)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que la décision de la CIJ suscite des protestations internes, montrant un désaccord entre la communauté internationale et certains groupes nationaux au Myanmar.",
+   "compartiments": [
+    "humain:passage_acte",
+    "organisations-internationales:justice_internationale"
+   ],
+   "limites": [
+    "Le document ne précise pas l'ampleur ni le nombre de manifestants.",
+    "Il ne détaille pas les conséquences juridiques ou politiques de la décision."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece",
+    "compartiments": [
+     {
+      "compartiment": "humain:passage_acte",
+      "series": [
+       {
+        "adaptateur": "manifestations:US",
+        "source": "manifestations aux États-Unis (GDELT)",
+        "date": "2026-11-27",
+        "valeur": 63.0,
+        "age_jours": 2,
+        "variation": -21.0,
+        "z": -0.32,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations en Israël (GDELT)",
+        "date": "2026-11-27",
+        "valeur": 33.0,
+        "age_jours": 2,
+        "variation": -11.0,
+        "z": -0.41,
+        "anormal": false
+       },
+       {
+        "adaptateur": "hostilites:UA",
+        "source": "hostilités en Ukraine (GDELT)",
+        "date": "2026-11-27",
+        "valeur": 42.0,
+        "age_jours": 2,
+        "variation": -10.0,
+        "z": -0.35,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "organisations-internationales:justice_internationale",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "media": "restofworld.org",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "How Jensen Huang’s exit from Nvidia impacts China’s AI supply chain",
+   "faits": [
+    {
+     "fait": "Jensen Huang a démissionné de son poste de PDG de Nvidia, le CFO Colette Kress assurera l’intérim jusqu’à la nomination d’un successeur permanent.",
+     "chiffre": "",
+     "origine": "Rest of World staff",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Nvidia a expédié 678 000 accélérateurs IA en Chine au premier semestre 2026, soit une baisse de 44 % et 34 % du marché local.",
+     "chiffre": "678 000, 44 %, 34 %",
+     "origine": "Reuters (citant IDC)",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Le fabricant chinois Huawei a livré 572 000 accélérateurs IA, représentant 28 % du marché chinois au même période.",
+     "chiffre": "572 000, 28 %",
+     "origine": "Reuters",
+     "statut": "chiffre non retrouvé dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que la démission de Huang pourrait entraîner un durcissement des contrôles américains sur les puces, poussant les laboratoires d’IA chinois à sécuriser davantage leurs approvisionnements et à stocker les puces restreintes.",
+   "compartiments": [
+    "economie-entreprises:entreprises",
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Le document ne précise pas les mesures concrètes que le gouvernement américain prendra suite à la démission.",
+    "Il ne fournit pas d’estimations sur la capacité future des fournisseurs chinois à remplacer les puces Nvidia."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "compartiments": [
+     {
+      "compartiment": "economie-entreprises:entreprises",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 28,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "678 000, 44 %, 34 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "572 000, 28 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376165/hong-kong-launch-citywide-checks-after-cigarettes-found-tuen-mun-fire-site",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Hong Kong to launch citywide checks after cigarettes found at Tuen Mun fire site",
+   "faits": [
+    {
+     "fait": "Des mégots de cigarettes ont été découverts sur les lieux d’un incendie dans un bâtiment industriel de Tuen Mun.",
+     "chiffre": "",
+     "origine": "Secrétaire au Travail et au Bien‑être Chris Sun Yuk‑han",
+     "statut": "relayé (attribué à Secrétaire au Travail et au Bien‑être Chris Sun Yuk‑han)"
+    },
+    {
+     "fait": "Un interdit de fumer sur les chantiers a été instauré en juillet à la suite d’un incendie mortel à Wang Fuk Court.",
+     "chiffre": "",
+     "origine": "Secrétaire au Travail et au Bien‑être Chris Sun Yuk‑han",
+     "statut": "relayé (attribué à Secrétaire au Travail et au Bien‑être Chris Sun Yuk‑han)"
+    },
+    {
+     "fait": "Le Département du Travail lancera lundi une inspection spéciale ciblant les sites de rénovation avec de grands échafaudages dans toute la ville.",
+     "chiffre": "",
+     "origine": "Secrétaire au Travail et au Bien‑être Chris Sun Yuk‑han",
+     "statut": "relayé (attribué à Secrétaire au Travail et au Bien‑être Chris Sun Yuk‑han)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que les autorités de Hong Kong vont intensifier les contrôles sur les chantiers afin de vérifier le respect de l’interdiction de fumer, suite à la découverte de mégots sur un site incendié.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne précise pas le nombre de sites qui seront inspectés.",
+    "Il ne fournit aucune preuve que les cigarettes ont réellement déclenché l’incendie."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376165/hong-kong-launch-citywide-checks-after-cigarettes-found-tuen-mun-fire-site",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html",
+   "media": "elpais.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "El peligro para la democracia no es una exageración",
+   "faits": [
+    {
+     "fait": "La toxicité de Trump persiste après les élections américaines.",
+     "chiffre": "",
+     "origine": "elpais.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Trump sera désormais soumis au contrôle parlementaire tout en conservant le droit de veto présidentiel.",
+     "chiffre": "",
+     "origine": "elpais.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que, malgré le contrôle du Parlement, le président américain conserve la capacité d’utiliser le veto à sa discrétion, ce qui pourrait influencer le processus législatif.",
+   "compartiments": [
+    "politique-americaine:executif",
+    "politique-interieure:elections"
+   ],
+   "limites": [
+    "Le document ne fournit aucune donnée chiffrée ou source indépendante.",
+    "Il ne précise pas les conséquences concrètes du veto sur les décisions parlementaires."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-11-29",
+        "valeur": 3.0,
+        "age_jours": 0,
+        "variation": -11.667,
+        "z": -0.17,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-11-29",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-11-27",
+        "valeur": 140.0,
+        "age_jours": 2,
+        "variation": 140.0,
+        "z": 1.03,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:elections",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
+   "faits": [
+    {
+     "fait": "Le nombre de victimes décédées a atteint seize après que les équipes de secours ont retrouvé trois corps supplémentaires dans les décombres.",
+     "chiffre": "16",
+     "origine": "Rescue 1122",
+     "statut": "relayé (attribué à Rescue 1122)"
+    },
+    {
+     "fait": "Un rapport de police (FIR) a été déposé, invoquant plusieurs articles du Code pénal pakistanais, dont le meurtre intentionnel et la négligence.",
+     "chiffre": "",
+     "origine": "FIR enregistré à la police de Tipu Sultan",
+     "statut": "relayé (attribué à FIR enregistré à la police de Tipu Sultan)"
+    },
+    {
+     "fait": "Quatre personnes, dont un propriétaire et trois entrepreneurs, ont été arrêtées et présentées devant le magistrat judiciaire.",
+     "chiffre": "4",
+     "origine": "Police de Karachi",
+     "statut": "relayé (attribué à Police de Karachi)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que la tragédie a entraîné un nombre élevé de décès, déclenché une enquête judiciaire et conduit à l'arrestation de plusieurs responsables présumés, soulignant les problèmes de construction illégale.",
+   "compartiments": [
+    "securite-publique:alertes",
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Le texte ne fournit pas d'information sur les causes techniques précises de l'effondrement.",
+    "Il ne mentionne pas les mesures de prévention futures ou les réponses des autorités au niveau national."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies",
+    "compartiments": [
+     {
+      "compartiment": "securite-publique:alertes",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "16",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "4",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://www.occrp.org/en/news/citing-trafficking-risks-georgia-plans-total-ban-on-surrogacy",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Citing Trafficking Risks, Georgia Plans Total Ban on Surrogacy",
+   "faits": [
+    {
+     "fait": "Le parti au pouvoir, Georgian Dream, propose d’interdire totalement la gestation pour autrui afin de réduire les risques de traite et d’exploitation.",
+     "chiffre": "",
+     "origine": "Parti Georgian Dream",
+     "statut": "relayé (attribué à Parti Georgian Dream)"
+    },
+    {
+     "fait": "Des dirigeants de l’opposition et des spécialistes de la fertilité accusent le gouvernement de céder aux pressions de l’Église orthodoxe et de priver les couples infertiles d’une solution parentale.",
+     "chiffre": "",
+     "origine": "Opposition et spécialistes de la fertilité",
+     "statut": "relayé (attribué à Opposition et spécialistes de la fertilité)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que le gouvernement géorgien envisage une interdiction complète de la maternité de substitution, justifiant cette mesure par la lutte contre la traite d’êtres humains, tandis que les critiques soulignent un possible biais religieux et un impact sur les couples sans enfant.",
+   "compartiments": [
+    "crime-organise:traite",
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Le document ne fournit aucune donnée chiffrée sur la traite liée à la gestation pour autrui.",
+    "Il ne précise pas le calendrier ou les modalités législatives de l’interdiction."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://www.occrp.org/en/news/citing-trafficking-risks-georgia-plans-total-ban-on-surrogacy",
+    "compartiments": [
+     {
+      "compartiment": "crime-organise:traite",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://www.defenseone.com/policy/2026/11/canada-joins-nato-innovation-fund-promises-business-usual-us/417391/",
+   "media": "defenseone.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Canada rejoint le fonds d'innovation de l'OTAN et assure la continuité de la coopération avec les États‑Unis",
+   "faits": [
+    {
+     "fait": "Le Canada prévoit d’investir cent millions de dollars canadiens dans le fonds d’innovation de l’OTAN.",
+     "chiffre": "100 million Canadian dollars",
+     "origine": "Gouvernement canadien, ministre de la Défense David McGuinty",
+     "statut": "relayé (attribué à Gouvernement canadien, ministre de la Défense David McGuinty)"
+    },
+    {
+     "fait": "Après cet engagement, les engagements totaux au fonds dépassent 1,1 milliard d’euros.",
+     "chiffre": "1.1 billion euros",
+     "origine": "NATO",
+     "statut": "relayé (attribué à NATO)"
+    },
+    {
+     "fait": "Le fonds d’innovation a examiné « des milliers » de projets et a financé environ dix entreprises.",
+     "chiffre": "about 10",
+     "origine": "Président du NIF Ari Kristinn Jónsson",
+     "statut": "relayé (attribué à Président du NIF Ari Kristinn Jónsson)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que le Canada rejoint le fonds d’innovation de l’OTAN, offrant à ses startups un accès à des capitaux et à un réseau de capital‑risque, tout en affirmant que la coopération militaire avec les États‑Unis reste inchangée malgré les tensions politiques.",
+   "compartiments": [
+    "militaire:alliances",
+    "securite-europeenne:otan_ue"
+   ],
+   "limites": [
+    "Le document ne prouve pas que les fonds investis reviendront aux entreprises canadiennes.",
+    "Il ne fournit aucune donnée sur l’impact concret de ces investissements sur les capacités de défense."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://www.defenseone.com/policy/2026/11/canada-joins-nato-innovation-fund-promises-business-usual-us/417391/",
+    "compartiments": [
+     {
+      "compartiment": "militaire:alliances",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-europeenne:otan_ue",
+      "series": [],
+      "attention": [
+       {
+        "adaptateur": "rss:RU:conseil_ue",
+        "source": "communiqués du Conseil de l'UE qui nomment la Russie, par jour (RSS)",
+        "date": "2026-11-25",
+        "valeur": 1.0,
+        "age_jours": 4,
+        "variation": 0.0
+       }
+      ]
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "100 million Canadian dollars",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "1.1 billion euros",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "about 10",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-29",
+   "url": "https://tass.com/emergencies/2226465",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "At least 19 injured in protests on Albania’s Independence Day — agency",
+   "faits": [
+    {
+     "fait": "Au moins 19 personnes ont été blessées lors des affrontements entre police albanaise et manifestants anti-gouvernementaux à Tirana.",
+     "chiffre": "19",
+     "origine": "ATA news agency, citée par le ministère de la santé",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Les blessés comprennent six policiers, quatre journalistes et neuf manifestants qui ont demandé la démission du Premier ministre Edi Rama.",
+     "chiffre": "",
+     "origine": "ATA news agency, citée par le ministère de la santé",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que les manifestations, qui coïncident avec la fête de l’Indépendance, ont entraîné des blessures parmi les forces de l’ordre, les médias et les manifestants, soulignant la tension autour de la demande de démission du Premier ministre et de l’opposition à un projet",
+   "compartiments": [
+    "politique-interieure:contestation"
+   ],
+   "limites": [
+    "Le document ne précise pas la gravité des blessures ni les suites médicales.",
+    "Il ne fournit pas de déclaration officielle du gouvernement albanais ou d’autres parties prenantes."
+   ],
+   "recoupement": {
+    "jour": "2026-11-29",
+    "url": "https://tass.com/emergencies/2226465",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "19",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
   {
    "jour": "2026-11-28",
    "url": "https://meduza.io/en/feature/2026/11/27/no-reports-no-strikes-russia-s-pro-war-bloggers-slam-proposed-prison-sentences-for-sharing-photos-and-videos-of-ukrainian-attacks",
@@ -231,10 +1262,10 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-11-28",
-        "valeur": 2.0,
+        "valeur": 14.667,
         "age_jours": 0,
-        "variation": -4.333,
-        "z": 0.48,
+        "variation": 8.334,
+        "z": 1.0,
         "anormal": false
        },
        {
@@ -321,10 +1352,10 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-11-28",
-        "valeur": 2.0,
+        "valeur": 14.667,
         "age_jours": 0,
-        "variation": -4.333,
-        "z": 0.48,
+        "variation": 8.334,
+        "z": 1.0,
         "anormal": false
        },
        {
@@ -406,10 +1437,10 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-11-28",
-        "valeur": 2.0,
+        "valeur": 14.667,
         "age_jours": 0,
-        "variation": -4.333,
-        "z": 0.48,
+        "variation": 8.334,
+        "z": 1.0,
         "anormal": false
        },
        {
@@ -1412,10 +2443,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-11-01",
-        "valeur": 8351.0,
+        "valeur": 8636.0,
         "age_jours": 26,
-        "variation": -4008.0,
-        "z": -1.02,
+        "variation": -3723.0,
+        "z": -0.95,
         "anormal": false
        }
       ],
@@ -2674,10 +3705,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-11-01",
-        "valeur": 8351.0,
+        "valeur": 8636.0,
         "age_jours": 25,
-        "variation": -4008.0,
-        "z": -1.02,
+        "variation": -3723.0,
+        "z": -0.95,
         "anormal": false
        }
       ],
