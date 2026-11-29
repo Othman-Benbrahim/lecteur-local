@@ -142,7 +142,7 @@ function dessiner(page = 1) {
   paginer(L.length, page, "pages-liste", dessiner);
   document.getElementById("liste").innerHTML = P.length ? P.map(b => `<article class="brief">
     <h3>${esc(b.titre || "Sans titre")}</h3>
-    <div class="src">${esc(b.jour)} · ${esc(b.media)} (${esc(b.classe)}) · <a href="${esc(b.url)}" target="_blank" rel="noopener">source</a>${b.page_lue ? "" : " · page non lue, résumé du flux seulement"}</div>
+    <div class="src">${datesBrief(b)} · ${esc(b.media)} (${esc(b.classe)}) · <a href="${esc(b.url)}" target="_blank" rel="noopener">source</a>${b.page_lue ? "" : " · page non lue, résumé du flux seulement"}</div>
     <ul>${(b.faits || []).map(f => `<li>${esc(f.fait)}${f.chiffre ? " — <b>" + esc(f.chiffre) + "</b>" : ""}<span class="etiq ${cls(f.statut)}">${esc(f.statut)}</span></li>`).join("") || "<li>aucun fait retenu</li>"}</ul>
     ${recoup(b)}
     <div class="titre-bloc">Ce que ça change</div><div>${esc(b.ce_que_ca_change || "—")}</div>
@@ -152,6 +152,13 @@ function dessiner(page = 1) {
     : `<div class="vide">${D.briefs.length ? "aucun brief pour ces filtres" : "aucun brief publié pour l'instant : le premier passage a lieu chaque nuit"}</div>`;
 }
 // 2026-11-25 : recoupement chiffré (bot : recoupement_briefs.py). Séries lues à la date du brief, sans valeur postérieure.
+// 2026-11-29 : un article ancien remonté tard dans un flux garde sa date de publication (sinon il paraît du jour)
+function datesBrief(b) {
+  if (!b.publie || b.publie === b.jour) return esc(b.jour);
+  const ecart = Math.round((new Date(b.jour) - new Date(b.publie)) / 86400000);
+  const txt = `publié le ${esc(b.publie)} · traité le ${esc(b.jour)}`;
+  return ecart >= 3 ? `<span style="color:#e0a050">${txt} (${ecart} jours d'écart)</span>` : txt;
+}
 function nb(v) { return Math.abs(v) >= 1e6 ? (v / 1e9 >= 1 ? (v / 1e9).toLocaleString("fr-FR", {maximumFractionDigits: 2}) + " Md" : (v / 1e6).toLocaleString("fr-FR", {maximumFractionDigits: 2}) + " M") : Number(v).toLocaleString("fr-FR", {maximumFractionDigits: 2}); }
 function recoup(b) {
   const r = b.recoupement; if (!r) return "";

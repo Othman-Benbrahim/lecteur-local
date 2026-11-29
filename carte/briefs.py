@@ -24,7 +24,8 @@ RECOUPEMENT: dict = {}
 
 def _forme(x: dict) -> dict:
     """2026-11-25 : « recoupement » = contexte chiffré et recoupement des chiffres (bot : recoupement_briefs.py)."""
-    return {"jour": x.get("jour"), "url": x.get("url"), "media": x.get("media"), "classe": x.get("classe"),
+    # 2026-11-29 : « publie » = date de publication du flux (absente des briefs plus anciens)
+    return {"jour": x.get("jour"), "publie": x.get("publie"), "url": x.get("url"), "media": x.get("media"), "classe": x.get("classe"),
             "modele": x.get("modele"), "page_lue": x.get("page_lue", True), **x["brief"],
             "recoupement": RECOUPEMENT.get(x.get("fichier") or "")}
 
