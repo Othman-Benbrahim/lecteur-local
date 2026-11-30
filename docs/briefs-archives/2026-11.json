@@ -1,21 +1,989 @@
 {
- "genere_le": "2026-11-29T11:00:37+00:00",
+ "genere_le": "2026-11-30T12:18:46+00:00",
  "mois": "2026-11",
  "resume": {
-  "briefs": 74,
-  "jours": 5,
-  "dernier": "2026-11-29",
+  "briefs": 90,
+  "jours": 6,
+  "dernier": "2026-11-30",
   "faits": {
-   "relayé": 99,
-   "vérifié dans la source": 43,
-   "affirmé par le média": 33,
-   "chiffre non retrouvé dans la source": 9,
-   "affirmé par un média d'État": 11
+   "affirmé par le média": 38,
+   "relayé": 120,
+   "vérifié dans la source": 53,
+   "chiffre non retrouvé dans la source": 12,
+   "affirmé par un média d'État": 14
   }
  },
  "briefs": [
   {
+   "jour": "2026-11-30",
+   "publie": "2026-11-29",
+   "url": "https://legrandcontinent.eu/fr/2026/11/29/elections-en-espagne-selon-les-premieres-estimations-la-droite-serait-majoritaire-vox-se-dirige-vers-un-score-record/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Élections en Espagne : l’union des droites est majoritaire",
+   "faits": [
+    {
+     "fait": "La coalition PP‑Vox a remporté 184 sièges, constituant ainsi une majorité absolue au parlement.",
+     "chiffre": "184",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le dépouillement couvre 99,9 % des bulletins de vote.",
+     "chiffre": "99,9 %",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que l’alliance entre le Parti populaire et Vox détient la majorité parlementaire en Espagne, ce qui conditionne la capacité de gouverner sans coalition supplémentaire.",
+   "compartiments": [
+    "politique-interieure:partis",
+    "partis-politiques:systemes_partisans"
+   ],
+   "limites": [
+    "Le document ne précise pas la répartition des sièges parmi les autres partis.",
+    "Aucun chiffre n’est donné sur le pourcentage de voix obtenu par chaque formation."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://legrandcontinent.eu/fr/2026/11/29/elections-en-espagne-selon-les-premieres-estimations-la-droite-serait-majoritaire-vox-se-dirige-vers-un-score-record/",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:partis",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "partis-politiques:systemes_partisans",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "184",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "99,9 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
+   "faits": [
+    {
+     "fait": "Le président ukrainien Volodymyr Zelensky a déclaré que l’Ukraine était prête à arrêter les combats le long de la ligne de front actuelle.",
+     "chiffre": "",
+     "origine": "Zelensky (interview Al Jazeera)",
+     "statut": "relayé (attribué à Zelensky (interview Al Jazeera))"
+    },
+    {
+     "fait": "Les pourparlers entre la Russie et l’Ukraine ont repris les 10 et 11 novembre à Abu Dhabi, avec les États‑Unis comme médiateur.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "relayé (attribué à Al Jazeera)"
+    },
+    {
+     "fait": "La première dame américaine, Melania Trump, a indiqué que les trois parties négocient un cesse‑feu qui pourrait être effectif avant Noël.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "relayé (attribué à Al Jazeera)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que l’Ukraine propose un cesse‑feu le long du front, que les négociations ont repris récemment avec médiation américaine, et que les États‑Unis envisagent un accord avant les fêtes, sans préciser les conditions concrètes.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Le texte ne précise pas les exigences russes ni les concessions territoriales éventuelles.",
+    "Aucun détail n’est fourni sur les étapes concrètes ou le calendrier de mise en œuvre du cesse‑feu."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-10-26",
+        "valeur": 82.0,
+        "age_jours": 35,
+        "variation": -2.0,
+        "z": -0.08,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-11-01",
+        "valeur": 8887.0,
+        "age_jours": 29,
+        "variation": -3472.0,
+        "z": -0.88,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
+   "faits": [
+    {
+     "fait": "Le Premier ministre Shehbaz Sharif a quitté Lahore le 30 novembre 2026 pour une visite officielle de quatre jours en Russie, incluant une rencontre avec le président Vladimir Putin à Moscou.",
+     "chiffre": "",
+     "origine": "Bureau du Premier ministre (PMO)",
+     "statut": "relayé (attribué à Bureau du Premier ministre (PMO))"
+    },
+    {
+     "fait": "Lors de la visite, le Pakistan et la Russie ont signé le « Programme de coopération économique » jusqu’en 2030 et fixé un objectif de commerce bilatéral de 5 milliards de dollars d’ici cette date.",
+     "chiffre": "5 milliards",
+     "origine": "Bureau des Affaires étrangères (FO)",
+     "statut": "relayé (attribué à Bureau des Affaires étrangères (FO))"
+    },
+    {
+     "fait": "Un Forum d’affaires Pakistan‑Russie, réunissant des entrepreneurs de près de 30 secteurs, a été organisé comme élément clé de la mission pour explorer des opportunités commerciales.",
+     "chiffre": "30",
+     "origine": "Bureau des Affaires étrangères (FO)",
+     "statut": "relayé (attribué à Bureau des Affaires étrangères (FO))"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que la visite vise à approfondir la coopération économique et commerciale entre le Pakistan et la Russie, en mettant l’accent sur le commerce, l’énergie, l’agriculture et les échanges scientifiques, sans préciser les résultats concrets attendus.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "dirigeants-elus:diplomatie_personnelle"
+   ],
+   "limites": [
+    "Le texte ne fournit pas de données chiffrées sur les échanges actuels entre les deux pays.",
+    "Il ne détaille pas les contenus précis des accords signés ni les mécanismes de mise en œuvre."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:diplomatie_personnelle",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5 milliards",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "30",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
+   "faits": [
+    {
+     "fait": "Le Pakistan vise à porter le commerce bilatéral avec la Russie à 5 milliards de dollars d’ici 2030.",
+     "chiffre": "5 bn",
+     "origine": "Taimur Khan, Institute of Strategic Studies Islamabad (ISSI)",
+     "statut": "relayé (attribué à Taimur Khan, Institute of Strategic Studies Islamabad (ISSI))"
+    },
+    {
+     "fait": "Les sanctions occidentales ont déconnecté plusieurs banques russes du réseau SWIFT, compliquant les paiements entre les deux pays.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le Pakistan souhaite conclure un accord de libre-échange avec l’Union économique eurasienne avant le 30 juin de l’an prochain.",
+     "chiffre": "30 juin",
+     "origine": "Ambassadeur du Pakistan en Russie, Faisal Niaz Tirmizi",
+     "statut": "relayé (attribué à Ambassadeur du Pakistan en Russie, Faisal Niaz Tirmizi)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que la visite de Sharif cherche à transformer les liens politiques avec la Russie en coopération économique concrète, notamment via le commerce, un accord de libre-échange et la recherche de solutions de paiement alternatives.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur",
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le texte ne fournit pas de données précises sur les mécanismes de paiement envisagés.",
+    "Il ne confirme pas la signature effective d’accords économiques lors de la visite."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5 bn",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "30 juin",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strike-reported-yemens-mocha",
+   "media": "middleeasteye.net",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Strike reported in Yemen's Mocha",
+   "faits": [
+    {
+     "fait": "Un bombardement aérien a été signalé dans la ville yéménite de Mocha, située sur la côte de la mer Rouge.",
+     "chiffre": "",
+     "origine": "Al Masirah TV, affiliée aux Houthis",
+     "statut": "relayé (attribué à Al Masirah TV, affiliée aux Houthis)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique qu’une frappe aérienne a eu lieu à Mocha, selon une chaîne liée aux Houthis, sans fournir de détails supplémentaires sur les victimes ou les responsables.",
+   "compartiments": [
+    "militaire:doctrines"
+   ],
+   "limites": [
+    "Le texte ne précise pas qui a mené la frappe.",
+    "Aucune information sur les conséquences ou le nombre de victimes n’est donnée."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strike-reported-yemens-mocha",
+    "compartiments": [
+     {
+      "compartiment": "militaire:doctrines",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
+   "faits": [
+    {
+     "fait": "Des frappes aériennes et de l'artillerie ont fait 49 morts dans les territoires contrôlés par les rebelles.",
+     "chiffre": "49",
+     "origine": "résidents locaux et un travailleur humanitaire",
+     "statut": "relayé (attribué à résidents locaux et un travailleur humanitaire)"
+    },
+    {
+     "fait": "Plus de 90 personnes ont été blessées lors de ces attaques.",
+     "chiffre": "plus de 90",
+     "origine": "résidents locaux et un travailleur humanitaire",
+     "statut": "relayé (attribué à résidents locaux et un travailleur humanitaire)"
+    },
+    {
+     "fait": "Ces violences surviennent une semaine après le jugement du CIC sur le génocide au Myanmar.",
+     "chiffre": "",
+     "origine": "le média",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que les forces armées du Myanmar ont intensifié leurs frappes dans les États de Rakhine et Kayah, causant de nombreux morts et blessés, et souligne le contexte du récent jugement du CIC, sans fournir d'analyse supplémentaire.",
+   "compartiments": [
+    "militaire:forces",
+    "securite-publique:alertes"
+   ],
+   "limites": [
+    "Le texte ne précise pas les responsables exacts des frappes ni les cibles visées.",
+    "Aucune donnée indépendante n’est fournie pour corroborer les chiffres avancés."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:alertes",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "49",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "plus de 90",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-27",
+   "url": "https://www.occrp.org/en/news/iraq-sentences-six-people-to-10-years-in-uranium-trafficking-case",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Iraq Sentences Six People to 10 Years in Uranium Trafficking Case",
+   "faits": [
+    {
+     "fait": "Un tribunal irakien a condamné six personnes à dix ans de prison pour trafic d'uranium.",
+     "chiffre": "6, 10",
+     "origine": "occrp.org",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Les six individus ont été arrêtés alors qu’ils étaient en possession d’uranium radioactif.",
+     "chiffre": "",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que la justice irakienne a puni des trafiquants d’uranium, montrant l’application de la loi contre le trafic de matières radioactives.",
+   "compartiments": [
+    "dirigeants-elus:justice_immunites",
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le texte ne précise pas la quantité d’uranium saisie.",
+    "Aucun détail sur les procédures judiciaires ou les accusations précises n’est fourni."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://www.occrp.org/en/news/iraq-sentences-six-people-to-10-years-in-uranium-trafficking-case",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:justice_immunites",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "6, 10",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-27",
+   "url": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "International Court of Justice rules Myanmar committed genocide against the Rohingya people",
+   "faits": [
+    {
+     "fait": "Le 19 novembre, la Cour internationale de Justice a déclaré que les forces armées du Myanmar ont commis un génocide contre les Rohingyas lors des opérations de 2017.",
+     "chiffre": "9–6",
+     "origine": "ICJ (rapportée par Global Voices)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le verdict indique que les opérations de « clearance » ont entraîné la mort d'au moins 10 000 personnes et l'expulsion de plus de 700 000 Rohingyas vers le Bangladesh.",
+     "chiffre": "10 000, 700 000",
+     "origine": "ICJ (rapportée par Global Voices)",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "C’est la première fois que la CIJ reconnaît la responsabilité d’un État pour génocide, suite à la plainte initiée par la Gambie avec le soutien de l’OIC.",
+     "chiffre": "",
+     "origine": "ICJ (rapportée par Global Voices)",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que le jugement de la CIJ constitue une reconnaissance juridique du génocide commis contre les Rohingyas, ouvrant la voie à des appels à la responsabilité et à la protection des communautés affectées, sans préciser les mesures concrètes d’application.",
+   "compartiments": [
+    "organisations-internationales:justice_internationale"
+   ],
+   "limites": [
+    "Le document ne précise pas les mécanismes d’exécution du jugement.",
+    "Il ne fournit pas de données indépendantes vérifiant les chiffres de victimes."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/",
+    "compartiments": [
+     {
+      "compartiment": "organisations-internationales:justice_internationale",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "9–6",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "10 000, 700 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
+   "faits": [
+    {
+     "fait": "President Prabowo Subianto alleged that former police chief Listyo Sigit intended to kill him, without presenting evidence.",
+     "chiffre": "",
+     "origine": "Prabowo Subianto (president)",
+     "statut": "relayé (attribué à Prabowo Subianto (president))"
+    },
+    {
+     "fait": "Six individuals, including Listyo Sigit, were arrested on treason charges linked to an alleged wiretapping plot.",
+     "chiffre": "six",
+     "origine": "authorities",
+     "statut": "relayé (attribué à authorities)"
+    },
+    {
+     "fait": "The Indonesian rupiah reached a new record low and the president’s approval rating has fallen.",
+     "chiffre": "",
+     "origine": "article reporting",
+     "statut": "relayé (attribué à article reporting)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte rapporte les accusations du président contre un ancien chef de police, les arrestations pour trahison et la détérioration de la monnaie et de la popularité du gouvernement, soulignant des tensions politiques internes.",
+   "compartiments": [
+    "politique-interieure:dirigeants",
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Le document ne fournit aucune preuve concrète de la menace d’assassinat.",
+    "Il ne confirme pas les accusations de corruption ou d’activités illégales contre les suspects."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:dirigeants",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Indonesians demand justice after teen dies in alleged bullying attack",
+   "faits": [
+    {
+     "fait": "Un élève de 17 ans est décédé après une agression présumée par d’autres adolescents.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "La police a arrêté quatre adolescentes, âgées de 16 ou 17 ans, suspectées d’être à l’origine de l’attaque.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Des manifestations se sont déclenchées à travers l’Indonésie pour réclamer justice suite à ce décès.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte rapporte la mort d’un élève, les arrestations de quatre suspectes et le déclenchement de protestations, soulignant une mobilisation publique autour de la question du harcèlement scolaire en Indonésie.",
+   "compartiments": [
+    "politique-interieure:contestation"
+   ],
+   "limites": [
+    "Le document ne précise pas le nombre exact de manifestants ni la localisation précise des protestations.",
+    "Il ne fournit aucune information sur les suites judiciaires ou les conclusions de l’enquête."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Hong Kong unveils merger incentives for well-established schools",
+   "faits": [
+    {
+     "fait": "Les autorités éducatives de Hong Kong proposeront des incitations pour favoriser les fusions d’établissements scolaires déjà établis, dont une utilisation flexible des locaux.",
+     "chiffre": "",
+     "origine": "Education Bureau",
+     "statut": "relayé (attribué à Education Bureau)"
+    },
+    {
+     "fait": "Les subventions publiques restantes des écoles fermées seront transférées aux écoles issues de la fusion.",
+     "chiffre": "",
+     "origine": "Education Bureau",
+     "statut": "relayé (attribué à Education Bureau)"
+    },
+    {
+     "fait": "Il sera possible de conserver du personnel enseignant supplémentaire dans les écoles fusionnées.",
+     "chiffre": "",
+     "origine": "Education Bureau",
+     "statut": "relayé (attribué à Education Bureau)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que le gouvernement de Hong Kong prévoit d’ajuster le nombre d’établissements scolaires en réduisant les places excédentaires et en encourageant les fusions, afin de rationaliser le système éducatif.",
+   "compartiments": [
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Le texte ne précise pas le nombre d’écoles concernées ni le calendrier de mise en œuvre.",
+    "Aucune évaluation d’impact ou de résultat attendu n’est fournie."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://fr.allafrica.com/stories/202611300178.html",
+   "media": "allafrica.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
+   "faits": [
+    {
+     "fait": "Le 29 novembre 2026, la Guinée organise pour la première fois des élections de conseillers régionaux, un scrutin indirect.",
+     "chiffre": "",
+     "origine": "Radio France Internationale",
+     "statut": "relayé (attribué à Radio France Internationale)"
+    },
+    {
+     "fait": "Près de 8 700 élus communaux ont été appelés à élire 424 conseillers régionaux lors de ce quatrième scrutin depuis la présidentielle de décembre 2025.",
+     "chiffre": "8 700, 424",
+     "origine": "Radio France Internationale",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Le chef de l'État, Mamadi Doumbouya, décrit ce vote comme une étape de la décentralisation rapprochant la décision publique des citoyens.",
+     "chiffre": "",
+     "origine": "Radio France Internationale",
+     "statut": "relayé (attribué à Radio France Internationale)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que ces élections visent à renforcer la décentralisation en créant des instances régionales élues, tout en maintenant le contrôle du parti au pouvoir sur les résultats.",
+   "compartiments": [
+    "calendriers-echeances:elections",
+    "dirigeants-elus:mandats_succession"
+   ],
+   "limites": [
+    "Le document ne fournit pas les résultats définitifs du scrutin.",
+    "Il ne précise pas les réactions détaillées des partis d'opposition, hormis leur absence de déclaration."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://fr.allafrica.com/stories/202611300178.html",
+    "compartiments": [
+     {
+      "compartiment": "calendriers-echeances:elections",
+      "series": [
+       {
+        "adaptateur": "elections:US",
+        "source": "jours avant la prochaine élection connue aux États-Unis (Wikidata)",
+        "date": "2026-11-30",
+        "valeur": 32.0,
+        "age_jours": 0,
+        "variation": -1.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:mandats_succession",
+      "series": [
+       {
+        "adaptateur": "successions:monde:changements",
+        "source": "nouveaux chefs d'État ou de gouvernement par mois, monde, depuis 2012 (Wikidata ; reconductions exclues)",
+        "date": "2026-10-15",
+        "valeur": 2.0,
+        "age_jours": 46,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "successions:monde:anciennete:gouvernement",
+        "source": "ancienneté médiane des chefs de gouvernement en poste, années, depuis 2012 (Wikidata)",
+        "date": "2026-11-15",
+        "valeur": 3.08,
+        "age_jours": 15,
+        "variation": 0.03000000000000025,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "8 700, 424",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://tass.com/world/2226895",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Germany’s ruling coalition may face risk of collapse in early December — Bild",
+   "faits": [
+    {
+     "fait": "Des désaccords persistants sur les réformes des retraites et de la fiscalité menacent la stabilité de la coalition gouvernementale allemande dès début décembre.",
+     "chiffre": "",
+     "origine": "Bild, cité par TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le ministre du Travail SPD Alexander Schweitzer a proposé de maintenir le départ anticipé à la retraite pour certaines professions, proposition rejetée par le bloc CDU/CSU.",
+     "chiffre": "",
+     "origine": "Bild, cité par TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le 8 décembre, le parlement de Saxe-Anhalt votera un candidat AfD pour le poste de ministre-président, avec des rumeurs de votes de quelques députés CDU, suscitant des protestations du SPD, des Verts et de la Gauche.",
+     "chiffre": "8 décembre",
+     "origine": "Bild, cité par TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que ces différends internes et le vote en Saxe-Anhalt pourraient créer une rupture entre le SPD et le CDU/CSU, rendant difficile toute coopération future au sein de la coalition.",
+   "compartiments": [
+    "partis-politiques:systemes_partisans"
+   ],
+   "limites": [
+    "Le document ne fournit pas de chiffres précis sur le nombre de députés impliqués.",
+    "Il ne précise pas les conséquences concrètes sur la législation ou le gouvernement au-delà du risque de rupture."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://tass.com/world/2226895",
+    "compartiments": [
+     {
+      "compartiment": "partis-politiques:systemes_partisans",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "8 décembre",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-27",
+   "url": "https://therecord.media/france-afp-hit-by-cyberattack",
+   "media": "therecord.media",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Cyberattack disrupts global news distribution platform at France’s AFP",
+   "faits": [
+    {
+     "fait": "L'Agence France-Presse a subi une cyberattaque qui a contraint la mise hors ligne d'une plateforme majeure de diffusion de contenus journalistiques.",
+     "chiffre": "",
+     "origine": "therecord.media",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que l'attaque a interrompu la distribution de l'information depuis la plateforme d'AFP, affectant temporairement l'accès des médias mondiaux aux contenus de l'agence.",
+   "compartiments": [
+    "information-cyber:cyber",
+    "infrastructures-critiques:attaques"
+   ],
+   "limites": [
+    "Le texte ne précise pas l'origine ou le mode d'exécution de la cyberattaque.",
+    "Aucun détail n'est fourni sur la durée de l'interruption ou les conséquences opérationnelles au-delà de la mise hors ligne."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://therecord.media/france-afp-hit-by-cyberattack",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "infrastructures-critiques:attaques",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-30",
+   "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
+   "faits": [
+    {
+     "fait": "Le président brésilien Lula soutiendra au sommet du Mercosur à Montevideo que le bloc doit négocier conjointement avec les tiers, face aux accords séparés d'Argentine et d'Uruguay.",
+     "chiffre": "",
+     "origine": "Sources du ministère brésilien des Affaires étrangères (Gisela Padovan)",
+     "statut": "relayé (attribué à Sources du ministère brésilien des Affaires étrangères (Gisela Padovan))"
+    },
+    {
+     "fait": "Le Brésil craint que l’accord tarifaire signé en février entre l’Argentine et les États‑Unis, visant à réduire ou supprimer les droits, permette à l’Argentine d’importer des intrants moins chers puis de les réexporter dans le bloc.",
+     "chiffre": "",
+     "origine": "Ambassadrice Paula Barboza",
+     "statut": "relayé (attribué à Ambassadrice Paula Barboza)"
+    },
+    {
+     "fait": "Le commerce UE‑Mercosur, appliqué provisoirement depuis mai, sera à l’ordre du jour du sommet, avec la présence du commissaire européen au commerce et la première réunion du Conseil du commerce de l’accord intérimaire.",
+     "chiffre": "",
+     "origine": "Article MercoPress",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que le Brésil veut préserver la cohérence du Mercosur en imposant une négociation collective, tout en exprimant des inquiétudes sur les accords bilatéraux qui pourraient déséquilibrer les échanges internes du bloc.",
+   "compartiments": [
+    "dirigeants-elus:diplomatie_personnelle",
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne fournit pas de données chiffrées sur les volumes commerciaux affectés.",
+    "Il ne précise pas les positions officielles des autres membres du Mercosur au sujet des négociations séparées."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:diplomatie_personnelle",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-11-30",
+   "publie": "2026-11-29",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
+   "faits": [
+    {
+     "fait": "Le 20 novembre, trois missiles russes ont touché le territoire polonais, constituant une violation grave de l’espace aérien de l’OTAN.",
+     "chiffre": "3",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le gouvernement polonais a annoncé l’instauration d’une zone d’interdiction de vol le long de la frontière avec l’Ukraine.",
+     "chiffre": "",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "L’Estonie prévoit de fermer sa frontière terrestre avec la Russie, invoquant une escalade d’activités hostiles du Kremlin.",
+     "chiffre": "",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte décrit une intensification des actions de guerre hybride de la Russie en Europe, notamment des violations aériennes, des projets de fermeture de frontières et des réponses politiques européennes, soulignant la perception d’une escalade ciblée contre le soutien à l’Ukraine.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Le document ne fournit pas de données chiffrées sur l’impact économique ou humain des incidents.",
+    "Il ne prouve pas de lien direct entre ces mesures et une modification concrète du conflit en Ukraine."
+   ],
+   "recoupement": {
+    "jour": "2026-11-30",
+    "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-10-26",
+        "valeur": 82.0,
+        "age_jours": 35,
+        "variation": -2.0,
+        "z": -0.08,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-11-01",
+        "valeur": 8887.0,
+        "age_jours": 29,
+        "variation": -3472.0,
+        "z": -0.88,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "3",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://www.eff.org/deeplinks/2026/11/voters-reject-alprs-and-surveillance-tech-ballot-box",
    "media": "eff.org",
    "classe": "autre",
@@ -62,9 +1030,9 @@
        {
         "adaptateur": "rss_matiere:biometrie",
         "source": "articles qui nomment la reconnaissance faciale ou la biométrie, par jour ; flux suivis : Citizen Lab, EFF, The Record, Google TAG, CISA, CERT-FR, Intelligence O",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0
        }
       ]
@@ -85,6 +1053,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://globalvoices.org/2026/10/22/venezuela-faces-a-deepening-energy-crisis-as-protests-grow/",
    "media": "globalvoices.org",
    "classe": "autre",
@@ -143,6 +1112,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://legrandcontinent.eu/fr/2026/11/27/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux-dirigeants-de-gauche-au-conseil-europeen/",
    "media": "legrandcontinent.eu",
    "classe": "autre",
@@ -186,6 +1156,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia",
    "media": "meduza.io",
    "classe": "autre",
@@ -241,6 +1212,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://fr.allafrica.com/stories/202611280207.html",
    "media": "allafrica.com",
    "classe": "autre",
@@ -304,6 +1276,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
    "media": "aljazeera.com",
    "classe": "primaire",
@@ -368,6 +1341,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/",
    "media": "atlanticcouncil.org",
    "classe": "primaire",
@@ -424,10 +1398,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-11-01",
-        "valeur": 8636.0,
+        "valeur": 8887.0,
         "age_jours": 28,
-        "variation": -3723.0,
-        "z": -0.95,
+        "variation": -3472.0,
+        "z": -0.88,
         "anormal": false
        }
       ],
@@ -453,6 +1427,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
    "media": "aljazeera.com",
    "classe": "primaire",
@@ -497,31 +1472,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-11-27",
-        "valeur": 63.0,
-        "age_jours": 2,
-        "variation": -21.0,
-        "z": -0.32,
+        "date": "2026-11-28",
+        "valeur": 55.0,
+        "age_jours": 1,
+        "variation": -8.0,
+        "z": -0.13,
         "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-11-27",
-        "valeur": 33.0,
-        "age_jours": 2,
-        "variation": -11.0,
-        "z": -0.41,
+        "date": "2026-11-28",
+        "valeur": 11.0,
+        "age_jours": 1,
+        "variation": -22.0,
+        "z": -0.82,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-11-27",
-        "valeur": 42.0,
-        "age_jours": 2,
-        "variation": -10.0,
-        "z": -0.35,
+        "date": "2026-11-28",
+        "valeur": 55.0,
+        "age_jours": 1,
+        "variation": 13.0,
+        "z": 0.63,
         "anormal": false
        }
       ],
@@ -533,6 +1508,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece",
    "media": "thehindu.com",
    "classe": "autre",
@@ -572,31 +1548,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-11-27",
-        "valeur": 63.0,
-        "age_jours": 2,
-        "variation": -21.0,
-        "z": -0.32,
+        "date": "2026-11-28",
+        "valeur": 55.0,
+        "age_jours": 1,
+        "variation": -8.0,
+        "z": -0.13,
         "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-11-27",
-        "valeur": 33.0,
-        "age_jours": 2,
-        "variation": -11.0,
-        "z": -0.41,
+        "date": "2026-11-28",
+        "valeur": 11.0,
+        "age_jours": 1,
+        "variation": -22.0,
+        "z": -0.82,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-11-27",
-        "valeur": 42.0,
-        "age_jours": 2,
-        "variation": -10.0,
-        "z": -0.35,
+        "date": "2026-11-28",
+        "valeur": 55.0,
+        "age_jours": 1,
+        "variation": 13.0,
+        "z": 0.63,
         "anormal": false
        }
       ],
@@ -613,6 +1589,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
    "media": "restofworld.org",
    "classe": "autre",
@@ -688,6 +1665,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376165/hong-kong-launch-citywide-checks-after-cigarettes-found-tuen-mun-fire-site",
    "media": "scmp.com",
    "classe": "primaire",
@@ -729,6 +1707,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html",
    "media": "elpais.com",
    "classe": "autre",
@@ -769,20 +1748,20 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-11-29",
-        "valeur": 3.0,
+        "valeur": 13.0,
         "age_jours": 0,
-        "variation": -11.667,
-        "z": -0.17,
+        "variation": -1.6669999999999998,
+        "z": 0.2,
         "anormal": false
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
         "date": "2026-11-29",
-        "valeur": 0.0,
+        "valeur": 1.0,
         "age_jours": 0,
-        "variation": 0.0,
-        "z": 0.0,
+        "variation": 1.0,
+        "z": 0.67,
         "anormal": false
        },
        {
@@ -809,6 +1788,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies",
    "media": "dawn.com",
    "classe": "primaire",
@@ -873,6 +1853,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://www.occrp.org/en/news/citing-trafficking-risks-georgia-plans-total-ban-on-surrogacy",
    "media": "occrp.org",
    "classe": "autre",
@@ -922,6 +1903,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://www.defenseone.com/policy/2026/11/canada-joins-nato-innovation-fund-promises-business-usual-us/417391/",
    "media": "defenseone.com",
    "classe": "autre",
@@ -999,6 +1981,7 @@
   },
   {
    "jour": "2026-11-29",
+   "publie": null,
    "url": "https://tass.com/emergencies/2226465",
    "media": "tass.com",
    "classe": "autre",
@@ -1047,6 +2030,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://meduza.io/en/feature/2026/11/27/no-reports-no-strikes-russia-s-pro-war-bloggers-slam-proposed-prison-sentences-for-sharing-photos-and-videos-of-ukrainian-attacks",
    "media": "meduza.io",
    "classe": "autre",
@@ -1096,6 +2080,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://www.atlanticcouncil.org/in-depth-research-reports/toplines-why-and-how-the-united-states-and-its-allies-should-prepare-for-a-limited-nuclear-attack/",
    "media": "atlanticcouncil.org",
    "classe": "primaire",
@@ -1156,6 +2141,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://www.thehindu.com/news/international/us-military-says-it-disabled-commercial-ship-trying-to-run-iran-blockade/article71752214.ece",
    "media": "thehindu.com",
    "classe": "autre",
@@ -1216,6 +2202,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss",
    "media": "aljazeera.com",
    "classe": "primaire",
@@ -1307,6 +2294,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://www.defenseone.com/ideas/2026/11/trumps-contractor-order-affront-congress-oversight/417410/",
    "media": "defenseone.com",
    "classe": "autre",
@@ -1392,6 +2380,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://tass.com/world/2226295",
    "media": "tass.com",
    "classe": "autre",
@@ -1472,6 +2461,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://restofworld.org/2026/ghana-ai-lab-minohealth-bioweapons-threat-dna-synthesis-regulation/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
    "media": "restofworld.org",
    "classe": "autre",
@@ -1551,6 +2541,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://www.eff.org/deeplinks/2026/11/surveillance-isnt-safety-comic-about-organizing-against-surveillance",
    "media": "eff.org",
    "classe": "autre",
@@ -1600,6 +2591,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://www.scmp.com/week-asia/politics/article/3376115/sarawak-state-election-retreat-anwar-and-rivals-brings-ruling-gps-closer-victory",
    "media": "scmp.com",
    "classe": "primaire",
@@ -1655,6 +2647,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-683",
    "media": "middleeasteye.net",
    "classe": "autre",
@@ -1741,6 +2734,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://www.occrp.org/en/news/kazakhstan-sentences-prominent-anti-corruption-blogger-to-10-years",
    "media": "occrp.org",
    "classe": "autre",
@@ -1799,6 +2793,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://lefaso.net/spip.php?article150668",
    "media": "lefaso.net",
    "classe": "autre",
@@ -1861,6 +2856,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://globalvoices.org/2026/11/13/how-medical-neglect-killed-alfredo-diaz-in-a-venezuelan-cell/",
    "media": "globalvoices.org",
    "classe": "autre",
@@ -1919,6 +2915,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://legrandcontinent.eu/fr/2026/11/28/conquerir-par-le-bas-a-taiwan-la-chine-plane-sur-les-elections-locales/",
    "media": "legrandcontinent.eu",
    "classe": "autre",
@@ -1977,6 +2974,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://www.dawn.com/news/2047647/death-toll-in-baloch-colony-building-collapse-rises-to-11-as-rescuers-recover-three-more-bodies",
    "media": "dawn.com",
    "classe": "primaire",
@@ -2041,6 +3039,7 @@
   },
   {
    "jour": "2026-11-28",
+   "publie": null,
    "url": "https://en.mercopress.com/2026/11/27/argentina-bans-online-betting-advertising-including-in-football-and-on-social-media?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "media": "mercopress.com",
    "classe": "autre",
@@ -2105,6 +3104,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://meduza.io/en/feature/2026/11/26/please-return-this-precious-papa-to-his-little-daughter-wife-of-japanese-journalist-jailed-in-russia-on-espionage-charges-pleads-for-his-release",
    "media": "meduza.io",
    "classe": "autre",
@@ -2169,6 +3169,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick/",
    "media": "atlanticcouncil.org",
    "classe": "primaire",
@@ -2264,6 +3265,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://www.scmp.com/week-asia/economics/article/3376040/why-trumps-new-tariff-threats-may-spur-southeast-asia-rethink-us-trade-deals",
    "media": "scmp.com",
    "classe": "primaire",
@@ -2318,6 +3320,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://www.defenseone.com/policy/2026/11/trump-exec-order-pushes-white-house-gatekeeper-between-contractors-and-congress/417411/",
    "media": "defenseone.com",
    "classe": "autre",
@@ -2382,6 +3385,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://tass.com/world/2225755",
    "media": "tass.com",
    "classe": "autre",
@@ -2443,10 +3447,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-11-01",
-        "valeur": 8636.0,
+        "valeur": 8887.0,
         "age_jours": 26,
-        "variation": -3723.0,
-        "z": -0.95,
+        "variation": -3472.0,
+        "z": -0.88,
         "anormal": false
        }
       ],
@@ -2467,6 +3471,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://www.occrp.org/en/news/uk-hacker-sentenced-to-seven-years-then-released",
    "media": "occrp.org",
    "classe": "autre",
@@ -2510,6 +3515,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://www.thehindu.com/news/international/president-donald-trump-insists-nvidia-ceo-not-a-security-threat/article71749200.ece",
    "media": "thehindu.com",
    "classe": "autre",
@@ -2596,6 +3602,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://legrandcontinent.eu/fr/2026/11/27/plus-dun-an-apres-limposition-de-sanctions-les-etats-unis-concluent-un-accord-pour-les-actifs-de-lukoil/",
    "media": "legrandcontinent.eu",
    "classe": "autre",
@@ -2668,6 +3675,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://www.eff.org/deeplinks/2026/11/outage-chaos-when-tech-too-big-fail",
    "media": "eff.org",
    "classe": "autre",
@@ -2732,6 +3740,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://www.aljazeera.com/news/2026/11/27/new-zealand-election-results-set-up-tricky-talks-for-conservative-incumbent?traffic_source=rss",
    "media": "aljazeera.com",
    "classe": "primaire",
@@ -2794,6 +3803,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://en.mercopress.com/2026/11/27/lula-picks-banker-luiz-carlos-trabuco-to-run-the-finance-ministry-in-his-fourth-term?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "media": "mercopress.com",
    "classe": "autre",
@@ -2858,6 +3868,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://www.dawn.com/news/2047452/lahore-police-chief-denies-fazls-arrest",
    "media": "dawn.com",
    "classe": "primaire",
@@ -2918,6 +3929,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://globalvoices.org/2026/10/16/hong-kong-police-launch-ai-powered-national-security-platform-for-school-pupils/",
    "media": "globalvoices.org",
    "classe": "autre",
@@ -2982,6 +3994,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://www.middleeasteye.net/news/gazas-children-caught-grip-meningitis-outbreak",
    "media": "middleeasteye.net",
    "classe": "autre",
@@ -3061,6 +4074,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://fr.hespress.com/497460-ebola-en-rdc-loms-reclame-la-protection-des-soignants-et-des-infrastructures-sanitaires.html",
    "media": "hespress.com",
    "classe": "autre",
@@ -3119,6 +4133,7 @@
   },
   {
    "jour": "2026-11-27",
+   "publie": null,
    "url": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
    "media": "restofworld.org",
    "classe": "autre",
@@ -3198,6 +4213,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://insightcrime.org/ecuador-organized-crime-news/william-joffre-alcivar-bautista-alias-willy/",
    "media": "insightcrime.org",
    "classe": "autre",
@@ -3266,6 +4282,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://globalvoices.org/2026/10/14/norways-telenor-telecom-faces-lawsuit-for-giving-user-data-to-myanmars-junta/",
    "media": "globalvoices.org",
    "classe": "autre",
@@ -3351,6 +4368,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://www.eff.org/deeplinks/2026/11/outage-chaos-who-turned-all-computer",
    "media": "eff.org",
    "classe": "autre",
@@ -3426,6 +4444,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-interviewed-by-malaysian-business-fm-on-the-nvidia-scandal-and-implications-for-export-controls/",
    "media": "atlanticcouncil.org",
    "classe": "primaire",
@@ -3478,6 +4497,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://www.defenseone.com/threats/2026/11/nato-aims-spur-space-industry-help-militaries-new-data-marketplace/417283/",
    "media": "defenseone.com",
    "classe": "autre",
@@ -3551,6 +4571,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://www.scmp.com/news/asia/south-asia/article/3375924/modis-government-urges-netflix-keep-pakistani-urdu-drama-indian-screens",
    "media": "scmp.com",
    "classe": "primaire",
@@ -3606,6 +4627,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://legrandcontinent.eu/fr/2026/11/26/le-blocus-maritime-americain-etouffe-leconomie-iranienne/",
    "media": "legrandcontinent.eu",
    "classe": "autre",
@@ -3649,6 +4671,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://meduza.io/en/news/2026/11/26/kushner-blames-stalled-peace-talks-on-alleged-ukrainian-attack-on-putin-s-residence-an-attack-both-u-s-intelligence-and-trump-say-did-not-happen",
    "media": "meduza.io",
    "classe": "autre",
@@ -3705,10 +4728,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-11-01",
-        "valeur": 8636.0,
+        "valeur": 8887.0,
         "age_jours": 25,
-        "variation": -3723.0,
-        "z": -0.95,
+        "variation": -3472.0,
+        "z": -0.88,
         "anormal": false
        }
       ],
@@ -3725,6 +4748,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://www.aljazeera.com/news/2026/11/26/icc-judge-kimberly-prost-tries-war-crimes-shes-a-target-of-us-sanctions?traffic_source=rss",
    "media": "aljazeera.com",
    "classe": "primaire",
@@ -3818,6 +4842,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://fr.hespress.com/497494-israel-les-partis-deisenkot-et-de-netanyahu-vont-reprendre-leurs-discussions.html",
    "media": "hespress.com",
    "classe": "autre",
@@ -3861,6 +4886,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
    "media": "restofworld.org",
    "classe": "autre",
@@ -3936,6 +4962,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://en.mercopress.com/2026/11/25/falklands-outbreak-of-avian-influenza-among-gentoo-penguins?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "media": "mercopress.com",
    "classe": "autre",
@@ -4009,6 +5036,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://www.thehindu.com/news/international/cyril-ramaphosa-wins-court-bid-to-overturn-impeachment-report/article71745568.ece",
    "media": "thehindu.com",
    "classe": "autre",
@@ -4069,6 +5097,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://thediplomat.com/2026/11/could-the-jensen-huang-scandal-help-chinas-ai-industry/",
    "media": "thediplomat.com",
    "classe": "autre",
@@ -4132,6 +5161,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://www.aljazeera.com/news/2026/11/26/brazil-blasts-unacceptable-new-us-tariff-proposals?traffic_source=rss",
    "media": "aljazeera.com",
    "classe": "primaire",
@@ -4186,6 +5216,7 @@
   },
   {
    "jour": "2026-11-26",
+   "publie": null,
    "url": "https://tass.com/society/2224841",
    "media": "tass.com",
    "classe": "autre",
@@ -4254,6 +5285,7 @@
   },
   {
    "jour": "2026-11-25",
+   "publie": null,
    "url": "https://citizenlab.ca/gangsters-run-the-world-citizen-lab-founder-ron-deibert-warns-of-unchecked-spyware-buse/",
    "media": "citizenlab.ca",
    "classe": "autre",
@@ -4315,6 +5347,7 @@
   },
   {
    "jour": "2026-11-25",
+   "publie": null,
    "url": "https://citizenlab.ca/the-biometric-dragnet/",
    "media": "citizenlab.ca",
    "classe": "autre",
@@ -4390,6 +5423,7 @@
   },
   {
    "jour": "2026-11-25",
+   "publie": null,
    "url": "https://www.eff.org/deeplinks/2026/11/signal-now-blocks-ai-agents",
    "media": "eff.org",
    "classe": "autre",
@@ -4450,6 +5484,7 @@
   },
   {
    "jour": "2026-11-25",
+   "publie": null,
    "url": "https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/",
    "media": "atlanticcouncil.org",
    "classe": "primaire",
@@ -4514,6 +5549,7 @@
   },
   {
    "jour": "2026-11-25",
+   "publie": null,
    "url": "https://legrandcontinent.eu/fr/2026/11/24/moscou-est-la-troisieme-rome-il-ny-en-aura-pas-de-quatrieme/",
    "media": "legrandcontinent.eu",
    "classe": "autre",
@@ -4551,6 +5587,7 @@
   },
   {
    "jour": "2026-11-25",
+   "publie": null,
    "url": "https://legrandcontinent.eu/fr/2026/11/25/lincertitude-meteorologique-pourrait-faire-grimper-les-prix-du-gaz-en-europe-cet-hiver/",
    "media": "legrandcontinent.eu",
    "classe": "autre",
@@ -4621,6 +5658,7 @@
   },
   {
    "jour": "2026-11-25",
+   "publie": null,
    "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air/",
    "media": "atlanticcouncil.org",
    "classe": "primaire",
@@ -4675,6 +5713,7 @@
   },
   {
    "jour": "2026-11-25",
+   "publie": null,
    "url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
    "media": "eff.org",
    "classe": "autre",
@@ -4735,6 +5774,7 @@
   },
   {
    "jour": "2026-11-25",
+   "publie": null,
    "url": "https://legrandcontinent.eu/fr/2026/11/24/comment-moscou-exploite-les-manifestations-de-la-jeunesse-en-europe-pour-nourrir-sa-guerre-informationnelle/",
    "media": "legrandcontinent.eu",
    "classe": "autre",
@@ -4801,6 +5841,7 @@
   },
   {
    "jour": "2026-11-25",
+   "publie": null,
    "url": "https://legrandcontinent.eu/fr/2026/11/25/le-soudan-microcosme-de-ce-qui-succede-a-lordre-mondial-liberal/",
    "media": "legrandcontinent.eu",
    "classe": "autre",

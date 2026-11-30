@@ -1,17 +1,17 @@
 {
- "genere_le": "2026-11-29T11:00+00:00",
+ "genere_le": "2026-11-30T12:18+00:00",
  "stats": {
-  "questions": 64,
-  "binaires": 22,
-  "ouvertes": 43,
-  "a_relever": 1,
-  "resolues": 20,
+  "questions": 68,
+  "binaires": 24,
+  "ouvertes": 45,
+  "a_relever": 2,
+  "resolues": 21,
   "resolues_binaires": 8,
   "taux_reussite": 0.625,
   "brier_moyen": 0.237,
   "score_reference_moyen": 4.225,
-  "avec_brique": 2,
-  "prochaine_echeance": "2026-11-29",
+  "avec_brique": 3,
+  "prochaine_echeance": "2026-12-02",
   "calibration": [
    {
     "tranche": "20-40 %",
@@ -327,7 +327,8 @@
    "echeance": "2026-11-28",
    "prevision_texte": "médiane ≈ 12.8",
    "date_prevision": "2026-11-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "11.8"
   },
   {
    "id": "46861",
@@ -386,7 +387,7 @@
    "echeance": "2026-11-29",
    "prevision": 0.62,
    "date_prevision": "2026-11-18",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46881",
@@ -398,17 +399,7 @@
    "echeance": "2026-11-29",
    "prevision_texte": "Other outcome (45%)",
    "date_prevision": "2026-11-19",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-11-26",
-     "titre": "Modi’s government urges Netflix to keep Pakistani Urdu drama off Indian screens",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3375924/modis-government-urges-netflix-keep-pakistani-urdu-drama-indian-screens"
-    }
-   ],
-   "briefs_compartiments": [
-    "medias-diffusion:cinema_series"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46882",
@@ -917,6 +908,16 @@
      "jour": "2026-11-27",
      "titre": "What is known about failure of EU summit",
      "url": "https://tass.com/world/2225755"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
+     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
+     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ],
    "briefs_compartiments": [
@@ -1124,6 +1125,16 @@
      "jour": "2026-11-27",
      "titre": "What is known about failure of EU summit",
      "url": "https://tass.com/world/2225755"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
+     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
+     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ],
    "briefs_compartiments": [
@@ -1141,6 +1152,132 @@
    "prevision_texte": "Lucas Pinheiro Braathen (49%)",
    "date_prevision": "2026-11-29",
    "statut": "ouverte"
+  },
+  {
+   "id": "47020",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many Swiss regions will be classified as \"Very Dry\" or \"Extremely Dry\" according to the Swiss drought platform on January 1, 2027?",
+   "url": "https://www.metaculus.com/questions/46763",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ 15",
+   "date_prevision": "2026-11-29",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47021",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many US banks will fail in December 2026?",
+   "url": "https://www.metaculus.com/questions/46764",
+   "echeance": "2027-01-01",
+   "prevision_texte": "Zero (68%)",
+   "date_prevision": "2026-11-30",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47022",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-11-30",
+     0.18
+    ]
+   ],
+   "titre": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
+   "url": "https://www.metaculus.com/questions/46765",
+   "echeance": "2027-01-01",
+   "prevision": 0.18,
+   "date_prevision": "2026-11-30",
+   "statut": "ouverte",
+   "brique": {
+    "brique": "escalade",
+    "p_bot": 0.18,
+    "p_poste": 0.19931335060437913,
+    "le": "2026-11-30"
+   },
+   "briefs": [
+    {
+     "jour": "2026-11-25",
+     "titre": "L'Ukraine devient une puissance mondiale des drones militaires",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-a-drone-superpower-at-sea-on-land-and-in-the-air/"
+    },
+    {
+     "jour": "2026-11-28",
+     "titre": "Why and how the United States and its allies should prepare for a limited nuclear attack",
+     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/toplines-why-and-how-the-united-states-and-its-allies-should-prepare-for-a-limited-nuclear-attack/"
+    },
+    {
+     "jour": "2026-11-28",
+     "titre": "Morning update",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-683"
+    },
+    {
+     "jour": "2026-11-29",
+     "titre": "Ukrainian intelligence says North Korea has stopped sending troops and missiles to Russia",
+     "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia"
+    },
+    {
+     "jour": "2026-11-29",
+     "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/"
+    }
+   ],
+   "briefs_compartiments": [
+    "militaire:doctrines",
+    "militaire:forces",
+    "militaire:technologies"
+   ]
+  },
+  {
+   "id": "47028",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-11-29",
+     0.15
+    ]
+   ],
+   "titre": "Will VVD withdraw from the Dutch government before January 1, 2027?",
+   "url": "https://www.metaculus.com/questions/46771",
+   "echeance": "2027-01-01",
+   "prevision": 0.15,
+   "date_prevision": "2026-11-29",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-11-27",
+     "titre": "Lahore police chief denies Fazl’s arrest",
+     "url": "https://www.dawn.com/news/2047452/lahore-police-chief-denies-fazls-arrest"
+    },
+    {
+     "jour": "2026-11-27",
+     "titre": "Lula picks banker Luiz Carlos Trabuco to run the Finance Ministry in his fourth term",
+     "url": "https://en.mercopress.com/2026/11/27/lula-picks-banker-luiz-carlos-trabuco-to-run-the-finance-ministry-in-his-fourth-term?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-11-28",
+     "titre": "Baloch Colony building collapse – death toll rises to 11",
+     "url": "https://www.dawn.com/news/2047647/death-toll-in-baloch-colony-building-collapse-rises-to-11-as-rescuers-recover-three-more-bodies"
+    },
+    {
+     "jour": "2026-11-28",
+     "titre": "How medical neglect killed Alfredo Díaz in a Venezuelan cell",
+     "url": "https://globalvoices.org/2026/11/13/how-medical-neglect-killed-alfredo-diaz-in-a-venezuelan-cell/"
+    },
+    {
+     "jour": "2026-11-29",
+     "titre": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
+     "url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies"
+    }
+   ],
+   "briefs_compartiments": [
+    "politique-interieure:gouvernement"
+   ]
   },
   {
    "id": "46897",
