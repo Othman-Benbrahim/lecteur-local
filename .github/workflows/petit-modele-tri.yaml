@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       essai:
-        description: "1 = terme seul (fait le 2026-12-01) ; 2 = entrée enrichie par le contexte"
+        description: "1 = terme seul ; 2 = entrée enrichie (faits le 2026-12-01) ; 3 = encodeur ajusté"
         required: true
-        default: "2"
+        default: "3"
 
 permissions:
   contents: write
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   tri:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - name: Puits du bot (dépôt public, lecture seule ; essai 2)
@@ -35,10 +35,11 @@ jobs:
       - name: Dépendances (torch sur processeur seulement)
         run: |
           pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
-          pip install --quiet sentence-transformers scikit-learn numpy
+          pip install --quiet sentence-transformers transformers scikit-learn numpy
       - name: Calcul (un seul passage)
         run: |
-          if [ "${{ inputs.essai }}" = "2" ]; then python -u petit_modele_tri.py --contexte bot/registre/puits
+          if [ "${{ inputs.essai }}" = "3" ]; then python -u petit_modele_ajuste.py --puits bot/registre/puits
+          elif [ "${{ inputs.essai }}" = "2" ]; then python -u petit_modele_tri.py --contexte bot/registre/puits
           else python -u petit_modele_tri.py; fi
       - name: Résultat dans le dépôt
         run: |

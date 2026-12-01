@@ -89,3 +89,21 @@ calcul sur l'entrée enrichie ; seules les **couvertures** ont été comptées (
 validation, et les lots du test ne sont pas ceux de l'apprentissage. Le choix de cette colonne était une erreur de
 conception (de Claude) ; le résultat est gardé tel quel, sans relance.
 Pour l'essai 3 : retirer la colonne « émetteurs » ; garder terme, description Wikidata et titres.
+
+## Essai 3 : ajustement fin de l'encodeur (préenregistrement, 2026-12-01, 12 h 40, décision de l'auteur à 12 h 24)
+Écrit avant tout calcul de l'essai 3. Sur les machines de GitHub (processeur), sans carte graphique ni compte Kaggle :
+le modèle est petit (118 M) et les entrées courtes, l'ajustement tient en quelques dizaines de minutes.
+- **Entrée** : `terme | description Wikidata | jusqu'à 5 titres` (essai 2 **sans** la colonne « émetteurs »).
+  128 jetons au plus, préfixe « query: ».
+- **Modèle ajusté** : `intfloat/multilingual-e5-small`, moyenne des vecteurs de jetons, une couche linéaire de sortie.
+  - Rattachement : une sortie par fiche vue dans l'apprentissage, perte BCE multi-étiquettes ; 4 époques, lots de 16,
+    AdamW, taux 3e-5 pour l'encodeur et 1e-3 pour la couche de sortie, graine 20261201, aucun réglage sur le test.
+    Proposition = les 3 fiches de plus forte probabilité.
+  - Refus : une sortie binaire, perte BCE pondérée (poids des refus = nombre d'acceptés / nombre de refus) ; 2 époques ;
+    validation croisée 5 plis (mêmes plis que les essais 1 et 2), seuil 0,5.
+- **Témoins, même entrée** : encodeur **non ajusté** + 10 plus proches voisins (comme l'essai 1) ; encodeur non ajusté
+  + régression logistique (une par fiche) ; repère lexical.
+- **Mêmes découpage, mesures et seuils** qu'aux essais 1 et 2 (top-3 au niveau fiche ≥ 0,70 et au moins 5 points
+  au-dessus du repère lexical ; refus : rappel ≥ 0,80 et précision ≥ 0,50).
+- **Rapporté** : l'apport de l'ajustement (ajusté contre non ajusté, même entrée) ; avec et sans titre ; par langue ;
+  durée. Un seul passage.
