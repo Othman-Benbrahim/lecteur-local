@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       essai:
-        description: "1 = terme seul ; 2 = entrée enrichie (faits le 2026-12-01) ; 3 = encodeur ajusté"
+        description: "1 = terme seul ; 2 = entrée enrichie (faits le 2026-12-01) ; 3 = encodeur ajusté ; 4 = substrat élargi (inventaire, données simulées)"
         required: true
-        default: "3"
+        default: "4"
 
 permissions:
   contents: write
@@ -38,7 +38,8 @@ jobs:
           pip install --quiet sentence-transformers transformers scikit-learn numpy
       - name: Calcul (un seul passage)
         run: |
-          if [ "${{ inputs.essai }}" = "3" ]; then python -u petit_modele_ajuste.py --puits bot/registre/puits
+          if [ "${{ inputs.essai }}" = "4" ]; then python -u petit_modele_substrat.py
+          elif [ "${{ inputs.essai }}" = "3" ]; then python -u petit_modele_ajuste.py --puits bot/registre/puits
           elif [ "${{ inputs.essai }}" = "2" ]; then python -u petit_modele_tri.py --contexte bot/registre/puits
           else python -u petit_modele_tri.py; fi
       - name: Résultat dans le dépôt
@@ -46,6 +47,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rm -rf bot
-          git add resultats/petit-modele-tri-termes*.json
+          git add resultats/petit-modele-tri-termes*.json resultats/petit-modele-tri-termes*.npy || true
           git commit -m "Petit modèle de tri : résultat du passage unique" || exit 0
           git pull --rebase && git push
