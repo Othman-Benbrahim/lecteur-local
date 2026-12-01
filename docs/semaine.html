@@ -115,18 +115,27 @@ let semaine = "", fiches = [], comps = {};
 // Amendement 1 du préenregistrement : les propositions du petit modèle ne sont JAMAIS lues ni montrées ici.
 async function charger() {
   if (!jeton) return;
+  const L = document.getElementById("liste");
+  L.innerHTML = `<div class="vide">Chargement…</div>`;
+  let deja;
   try {
-    const ech = JSON.parse((await lireFichier("listes/echantillon-hebdo.json")).texte);
-    const deja = decides((await lireFichier("listes/valides.txt")).texte);
-    semaine = ech.semaine;
-    termes = ech.termes.filter(t => !deja.has(t.terme.toLowerCase())).map(t => ({...t, decision: "", fiche: "", comp: ""}));
-    document.getElementById("zoneJeton").style.display = "none";
-    afficher();
+    deja = decides((await lireFichier("listes/valides.txt")).texte);   // vérifie aussi le jeton
   } catch (e) {
-    const pasEncore = /404/.test(e.message);
-    msg(pasEncore ? "Pas encore d'échantillon : le premier tirage se fait au prochain passage du petit modèle." :
-        "Chargement impossible : " + e.message, pasEncore);
+    L.innerHTML = `<div class="vide">Le jeton est refusé ou la lecture a échoué (${esc(e.message)}). Vérifie qu'il donne « Contents : Read and write » sur lecteur-local.</div>`;
+    document.getElementById("zoneJeton").style.display = "";
+    return;
   }
+  document.getElementById("zoneJeton").style.display = "none";
+  let ech;
+  try { ech = JSON.parse((await lireFichier("listes/echantillon-hebdo.json")).texte); }
+  catch (e) {
+    L.innerHTML = `<div class="vide">Jeton accepté. Pas encore de termes : le premier lot de 20 sera tiré au prochain passage du petit modèle (le matin), dès qu'il y aura assez de nouveaux termes. Reviens demain.</div>`;
+    document.getElementById("compte").textContent = "";
+    return;
+  }
+  semaine = ech.semaine;
+  termes = ech.termes.filter(t => !deja.has(t.terme.toLowerCase())).map(t => ({...t, decision: "", fiche: "", comp: ""}));
+  afficher();
 }
 function decides(valides) {
   const d = new Set();
