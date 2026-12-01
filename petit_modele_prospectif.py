@@ -123,7 +123,8 @@ def evaluer() -> int:
     bilan = {"propositions": len(lignes), "jugees": n,
              "top3": round(sum(j["top3_ok"] for j in juges) / n, 4) if n else None,
              "top1": round(sum(j["top1_ok"] for j in juges) / n, 4) if n else None,
-             "refuses_parmi_proposes": sum(1 for l in lignes if decides.get(l["terme"].lower(), {}).get("decision") == "-"),
+             "refuses_parmi_proposes": sum(1 for l in lignes if decides.get(l["terme"].lower(), {}).get("decision") == "-"
+                                          and not decides.get(l["terme"].lower(), {}).get("claude")),
              "critere": "top-3 ≥ 0,70 sur les 100 premiers termes jugés",
              "atteint": (sum(j["top3_ok"] for j in juges[:100]) / 100 >= 0.70) if n >= 100 else None}
     BILAN.write_text(json.dumps(bilan, ensure_ascii=False, indent=1), encoding="utf-8")
