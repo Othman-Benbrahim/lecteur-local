@@ -62,3 +62,18 @@ effectifs du passage : apprentissage 3 312 termes (2 298 refus), test 2 767 term
   avec les rubriques maison. Le modèle a appris cette règle-là ; ses « faux refus » les plus sûrs sont précisément
   les rubriques thématiques que l'auteur garde.
 Erreur de Claude dans le tri délégué, sans rapport avec la capacité du modèle. Pas de rattrapage sur ces données.
+
+## Essai 2 (préenregistrement, 2026-12-01, 17 h 50, accord de l'auteur à 17 h 29)
+Cause de l'échec de l'essai 1 : étiquettes d'apprentissage contraires à la règle de l'auteur du 2026-11-22. Avant tout
+nouveau calcul, Claude a repris ses 2 303 refus : **349** rubriques thématiques génériques passent en « + » « étiquette
+seule » avec un rattachement (exemples : « Empresas », « Health and Medicine », « Vaccination », « Defense Policy ») ;
+les rubriques maison, noms d'émissions, chemins, personnes privées, lieux et sujets hors fiches restent refusés.
+Reprise faite en lisant les termes, **sans** regarder les scores ni les erreurs du modèle terme par terme au-delà des
+20 exemples publiés dans le résultat de l'essai 1 (dont seuls des termes du test, non modifiés). Le test (décisions
+de l'auteur) est inchangé.
+- Apprentissage : 3 312 termes, 1 954 refus. Test : 2 767 termes, 171 refus.
+- Même entrée, mêmes modèles, mêmes seuils, **même critère** que l'essai 1. Un seul passage ; sortie
+  `resultats/petit-modele-refus-2.json`.
+- Limite : la reprise vise justement le désaccord révélé par l'essai 1 ; un succès dirait que le modèle suit la règle
+  de l'auteur une fois les étiquettes corrigées, pas qu'il a été testé sur des données neuves. La preuve neuve viendra
+  de l'échantillon hebdomadaire au hasard (les « non » de l'auteur y comptent aussi).

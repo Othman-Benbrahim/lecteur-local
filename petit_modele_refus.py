@@ -2,7 +2,7 @@
 
 Apprentissage sur les décisions de Claude, test sur celles de l'auteur ; entrée = le terme seul. Un seul passage.
 
-    python petit_modele_refus.py
+    python petit_modele_refus.py [--essai 2]   # essai 2 : après la reprise « étiquette seule » (2026-12-01, 17 h 45)
 Sortie : resultats/petit-modele-refus.json
 """
 from __future__ import annotations
@@ -16,7 +16,9 @@ import numpy as np
 
 FICHIER = Path("listes/valides.txt")
 SIMULES = [Path("listes/simules-claude.jsonl"), Path("listes/simules-claude-v2.jsonl")]
-SORTIE = Path("resultats/petit-modele-refus.json")
+import sys
+ESSAI = sys.argv[sys.argv.index("--essai") + 1] if "--essai" in sys.argv else "1"
+SORTIE = Path("resultats/petit-modele-refus.json" if ESSAI == "1" else f"resultats/petit-modele-refus-{ESSAI}.json")
 MODELE = "intfloat/multilingual-e5-small"
 # règle fixe de l'amendement 1 (copiée telle quelle de petit_modele_prospectif.py)
 DECHET = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-|^/|\s>\s|^[a-z-]+\.[A-Z]{2,3}$|^[\w-]+/[\w-]+$")

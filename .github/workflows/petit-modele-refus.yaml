@@ -4,6 +4,11 @@ name: petit-modele-refus
 
 on:
   workflow_dispatch:
+    inputs:
+      essai:
+        description: "1 = fait le 2026-12-01 ; 2 = après la reprise « étiquette seule » du tri de Claude"
+        required: true
+        default: "2"
 
 permissions:
   contents: write
@@ -26,11 +31,11 @@ jobs:
           pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet sentence-transformers scikit-learn numpy
       - name: Calcul (un seul passage)
-        run: python -u petit_modele_refus.py
+        run: python -u petit_modele_refus.py --essai ${{ inputs.essai }}
       - name: Résultat dans le dépôt
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add resultats/petit-modele-refus.json
+          git add resultats/petit-modele-refus*.json
           git commit -m "Petit modèle, tâche 2 (refus) : résultat du passage unique" || exit 0
           git pull --rebase && git push
