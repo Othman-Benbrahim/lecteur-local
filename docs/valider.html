@@ -91,7 +91,18 @@ async function gh(chemin, options = {}) {
 }
 function texteDe(fichier) {
   const octets = Uint8Array.from(atob(fichier.content.replace(/\n/g, "")), c => c.charCodeAt(0));
+  // 2026-12-01 : au-delà de 1 Mo, l'API « contents » renvoie un contenu VIDE ; ne jamais le prendre pour un fichier vide
+  if (octets.length !== fichier.size) throw new Error(`lecture incomplète (${octets.length} octets lus sur ${fichier.size})`);
   return new TextDecoder("utf-8").decode(octets);
+}
+async function lireFichier(chemin) {
+  // métadonnées (sha, taille) puis contenu exact par le blob (jusqu'à 100 Mo), taille vérifiée
+  const f = await gh(chemin);
+  if (f.content && f.encoding === "base64" && f.content.length) {
+    try { return {texte: texteDe(f), sha: f.sha}; } catch (e) {}
+  }
+  const b = await gh("../git/blobs/" + f.sha);
+  return {texte: texteDe({content: b.content, size: f.size}), sha: f.sha};
 }
 function base64(texte) {
   const octets = new TextEncoder().encode(texte); let s = "";
@@ -112,17 +123,17 @@ async function charger() {
   if (!jeton) return;
   document.getElementById("liste").innerHTML = `<div class="vide">Chargement…</div>`;
   try {
-    const valides = texteDe(await gh("listes/valides.txt"));
+    const valides = (await lireFichier("listes/valides.txt")).texte;
     const deja = decides(valides);
     // termes déjà vus par le petit modèle (noms seulement : ses propositions ne sont jamais lues ici)
     let predits = new Set();
     try {
-      const j = texteDe(await gh("resultats/petit-modele-prospectif.jsonl"));
+      const j = (await lireFichier("resultats/petit-modele-prospectif.jsonl")).texte;
       for (const l of j.split("\n")) if (l.trim()) predits.add(JSON.parse(l).terme.toLowerCase());
     } catch (e) {}
     const vus = new Set(); termes = [];
     for (const src of SOURCES) {
-      const texte = texteDe(await gh(src));
+      const texte = (await lireFichier(src)).texte;
       for (const l of texte.split("\n")) {
         if (!l.startsWith("? | ")) continue;
         const c = l.split(" | ").map(x => x.trim());
@@ -196,16 +207,19 @@ document.getElementById("enregistrer").addEventListener("click", async () => {
      x.emetteurs].join(" | ")));
   for (let essai = 0; essai < 2; essai++) {
     try {
-      const f = await gh("listes/valides.txt");
-      const avant = texteDe(f), deja = decides(avant);
+      const f = await lireFichier("listes/valides.txt");
+      const avant = f.texte, deja = decides(avant);
       const ajout = lignes.filter((l, i) => i === 0 || !deja.has(l.split(" | ")[1].trim().toLowerCase()));
       const apres = avant.replace(/\n*$/, "\n") + ajout.join("\n") + "\n";
+      // garde-fou : on ne fait qu'AJOUTER ; tout ce qui raccourcirait le fichier est refusé
+      if (!avant.trim() || !apres.startsWith(avant.replace(/\n*$/, "")) || apres.length < avant.length || deja.size < 100)
+        throw new Error("garde-fou : le fichier lu semble incomplet, rien n'a été écrit");
       await gh("listes/valides.txt", {method: "PUT", headers: {"Content-Type": "application/json"},
         body: JSON.stringify({message: `valides : ${ajout.length - 1} décisions de l'auteur (page de validation)`, content: base64(apres), sha: f.sha})});
       msg(`${ajout.length - 1} décisions enregistrées dans valides.txt.`, true);
       bouton.textContent = "Enregistrer"; await charger(); return;
     } catch (e) {
-      if (essai === 1) { msg("Échec de l'enregistrement : " + e.message + ". Tes choix sont gardés sur la page, réessaie.", false); }
+      if (essai === 1 || String(e.message).includes("garde-fou")) { msg("Échec de l'enregistrement : " + e.message + ". Tes choix sont gardés sur la page, réessaie.", false); }
     }
   }
   bouton.textContent = "Enregistrer"; bouton.disabled = false;
