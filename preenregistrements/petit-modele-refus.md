@@ -48,3 +48,17 @@ sont des décisions de Claude.
 
 Précision avant calcul (17 h 40) : une ligne par terme distinct (la dernière décision retenue), d'où les effectifs
 effectifs du passage : apprentissage 3 312 termes (2 298 refus), test 2 767 termes (171 refus), 0 terme commun.
+
+## Résultat du passage unique (2026-12-01, run 46690686253, 50 s ; `resultats/petit-modele-refus.json`)
+**Critère non atteint.**
+- Encodeur, seuil 0,5 : rappel 0,67, précision 0,09 (1 219 termes signalés pour 171 refus) ; AUC 0,70.
+- Repère lexical : rappel 0,73, précision 0,08 ; AUC 0,61. Règle fixe : rien (3 termes signalés, aucun refusé).
+- Encodeur + simulés (sans effet) : AUC 0,75, précision 0,12. Au seuil 0,9, presque rien n'est signalé.
+**Lecture.** Les étiquettes d'apprentissage et de test ne suivent pas la même règle :
+- l'auteur garde les rubriques **thématiques** génériques (« Sport », « Industry », « Education », « Presse ») en
+  « + » « étiquette seule » (règle du 2026-11-22, 2 h 45), et refuse les **noms d'émissions ou de rubriques maison**
+  (« Débat du jour », « Pourquoi RFI dit ça ? ») ;
+- le tri délégué de Claude n'a jamais appliqué « étiquette seule » (0 ligne) : il a refusé les rubriques thématiques
+  avec les rubriques maison. Le modèle a appris cette règle-là ; ses « faux refus » les plus sûrs sont précisément
+  les rubriques thématiques que l'auteur garde.
+Erreur de Claude dans le tri délégué, sans rapport avec la capacité du modèle. Pas de rattrapage sur ces données.
