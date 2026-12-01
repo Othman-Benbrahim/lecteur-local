@@ -47,3 +47,16 @@ par terme, l'ordre du fichier sert de temps ; les refus sont peu nombreux (163) 
 
 Un seul passage. Relance seulement pour une erreur de mesure prouvée, consignée ici avant.
 Conflit d'intérêts déclaré : la procédure est rédigée par un modèle d'Anthropic.
+
+## Résultat du passage unique (2026-12-01, run 46626563376, 45 s ; `resultats/petit-modele-tri-termes.json`)
+**Critère non atteint, sur les deux tâches.**
+- Rattachement, niveau fiche (392 termes de test ; 37 à fiche nouvelle, hors critère) : bon compartiment dans les 3
+  propositions **0,29** pour l'encodeur, 0,20 pour le repère lexical, 0,10 pour le repère simple (seuil : 0,70).
+  L'encodeur bat le repère lexical de 9 points, mais reste très loin du seuil. Par langue : de 0,26 (fr) à 0,35 (de).
+- Rattachement, niveau compartiment : 375 des 429 termes de test ont un compartiment absent de l'apprentissage (les
+  derniers lots ouvrent de nouvelles fiches) ; sur les 54 restants, 0,33. Mesure peu informative.
+- Refus (163) : encodeur rappel 0,69, précision 0,27 (426 termes signalés) ; repère lexical 0,31 et 0,36.
+**Lecture** : le terme seul ne porte pas assez d'information pour deviner sa fiche (sigles, noms propres, termes
+partagés entre fiches). Suite prévue au préenregistrement : ajustement fin sur Kaggle. Alternative à soumettre à
+l'auteur : enrichir l'entrée (note de rattachement, description Wikidata, titres d'articles où le terme apparaît),
+nouveau préenregistrement dans les deux cas.
