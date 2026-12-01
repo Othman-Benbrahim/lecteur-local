@@ -132,6 +132,8 @@ async function charger() {
       for (const l of j.split("\n")) if (l.trim()) predits.add(JSON.parse(l).terme.toLowerCase());
     } catch (e) {}
     const vus = new Set(); termes = [];
+    // les 20 termes de la semaine (tirés au hasard) se décident sur semaine.html, pas ici
+    try { for (const t of JSON.parse((await lireFichier("listes/echantillon-hebdo.json")).texte).termes) vus.add(t.terme.toLowerCase()); } catch (e) {}
     for (const src of SOURCES) {
       const texte = (await lireFichier(src)).texte;
       for (const l of texte.split("\n")) {

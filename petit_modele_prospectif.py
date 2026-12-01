@@ -5,6 +5,7 @@ données simulées par Claude (listes/simules-claude.jsonl et listes/simules-cla
 
     python petit_modele_prospectif.py predire   # propose 3 fiches pour chaque terme candidat encore non décidé
     python petit_modele_prospectif.py evaluer   # compare aux décisions de l'auteur prises APRÈS la proposition
+    python petit_modele_prospectif.py tirer     # amendement 1 : 20 termes au hasard pour la semaine (docs/semaine.html)
 
 Journal append-only : resultats/petit-modele-prospectif.jsonl (une ligne par terme, à sa première apparition).
 """
@@ -27,6 +28,9 @@ MODELE = "intfloat/multilingual-e5-small"
 # des relations, pas des termes)
 FICHIERS_CANDIDATS = ("candidats.txt", "termes-proposes.txt", "tri-propose.txt")
 LIGNE_CANDIDAT = re.compile(r"^\?\s*\|\s*([^|]+?)\s*\|")
+ECHANTILLON = Path("listes/echantillon-hebdo.json")
+MARQUE_HASARD = "échantillon hebdomadaire au hasard"
+DECHET = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-|^/|\s>\s|^[a-z-]+\.[A-Z]{2,3}$|^[\w-]+/[\w-]+$")
 
 
 def empreinte() -> str:
@@ -50,7 +54,11 @@ def decisions() -> dict[str, dict]:
         if "décision de Claude" in (c[4] if len(c) > 4 else ""):
             out[c[1].lower()] = {"decision": c[0], "fiches": fiches, "claude": True}
             continue
-        out[c[1].lower()] = {"decision": c[0], "fiches": fiches}
+        note = c[4] if len(c) > 4 else ""
+        m = re.search(r"fiche de l'auteur : ([\w-]+)", note)
+        if m and not fiches:
+            fiches = [m.group(1)]
+        out[c[1].lower()] = {"decision": c[0], "fiches": fiches, "hasard": MARQUE_HASARD in note}
     return out
 
 
@@ -113,7 +121,7 @@ def evaluer() -> int:
             continue
         top = [f for f, _ in l["top3"]]
         ligne = {"terme": l["terme"], "predit_le": l["predit_le"][:10], "decision": d["decision"],
-                 "fiches_auteur": d["fiches"], "top3": l["top3"]}
+                 "fiches_auteur": d["fiches"], "top3": l["top3"], "hasard": d.get("hasard", False)}
         if d["decision"] == "+" and d["fiches"]:
             ligne["top3_ok"] = bool(set(top) & set(d["fiches"]))
             ligne["top1_ok"] = top[0] in d["fiches"]
@@ -127,6 +135,11 @@ def evaluer() -> int:
                                           and not decides.get(l["terme"].lower(), {}).get("claude")),
              "critere": "top-3 ≥ 0,70 sur les 100 premiers termes jugés",
              "atteint": (sum(j["top3_ok"] for j in juges[:100]) / 100 >= 0.70) if n >= 100 else None}
+    h = [j for j in juges if j["hasard"]]
+    bilan["hasard"] = {"jugees": len(h),
+                       "top3": round(sum(j["top3_ok"] for j in h) / len(h), 4) if h else None,
+                       "top1": round(sum(j["top1_ok"] for j in h) / len(h), 4) if h else None,
+                       "atteint": (sum(j["top3_ok"] for j in h[:100]) / 100 >= 0.70) if len(h) >= 100 else None}
     BILAN.write_text(json.dumps(bilan, ensure_ascii=False, indent=1), encoding="utf-8")
     PAGE.parent.mkdir(exist_ok=True)
     PAGE.write_text(json.dumps({"mis_a_jour": datetime.now(timezone.utc).isoformat(timespec="minutes"),
@@ -136,5 +149,39 @@ def evaluer() -> int:
     return 0
 
 
+def tirer(n: int = 20) -> int:
+    """Amendement 1 : 20 termes au hasard, une fois par semaine ISO, parmi les termes proposés et non décidés."""
+    import random
+    an, sem, _ = datetime.now(timezone.utc).isocalendar()
+    semaine = f"{an}-W{sem:02d}"
+    ancien = json.loads(ECHANTILLON.read_text(encoding="utf-8")) if ECHANTILLON.exists() else {}
+    if ancien.get("semaine") == semaine:
+        print(f"échantillon de {semaine} déjà tiré")
+        return 0
+    deja_tires = set(ancien.get("deja_tires", [])) | {t["terme"].lower() for t in ancien.get("termes", [])}
+    decides, predits = decisions(), deja_predits()
+    lignes = {}
+    for p in [Path("listes") / f for f in FICHIERS_CANDIDATS if (Path("listes") / f).exists()]:
+        for l in p.open(encoding="utf-8"):
+            m = LIGNE_CANDIDAT.match(l)
+            if m and m.group(1).lower() not in lignes:
+                lignes[m.group(1).lower()] = [x.strip() for x in l.rstrip("\n").split(" | ")]
+    vivier = sorted(k for k in lignes if k in predits and k not in decides and k not in deja_tires
+                    and not DECHET.search(lignes[k][1]))
+    if len(vivier) < n:
+        print(f"{semaine} : vivier de {len(vivier)} termes, moins de {n} ; tirage remis au prochain passage")
+        return 0
+    tires = random.Random(semaine).sample(vivier, n)
+    c = lambda k, i: lignes[k][i] if len(lignes[k]) > i else ""
+    ECHANTILLON.write_text(json.dumps({
+        "semaine": semaine, "tire_le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "vivier": len(vivier),
+        "deja_tires": sorted(deja_tires),
+        "termes": [{"terme": c(k, 1), "langue": c(k, 2), "source": c(k, 4), "emetteurs": c(k, 7)} for k in tires]},
+        ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{semaine} : {len(tires)} termes tirés sur {len(vivier)}")
+    return 0
+
+
 if __name__ == "__main__":
-    sys.exit(predire() if sys.argv[1:] == ["predire"] else evaluer())
+    commande = sys.argv[1] if sys.argv[1:] else "evaluer"
+    sys.exit({"predire": predire, "tirer": tirer}.get(commande, evaluer)())

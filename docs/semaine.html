@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termes de la semaine</title>
+<style>
+:root{--fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;--plus:#2e7d4f;--moins:#b23a3a;--attente:#e8a317}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--plus:#5fbf86;--moins:#e07070;--attente:#f0b84a}}
+:root[data-theme="dark"]{--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--plus:#5fbf86;--moins:#e07070;--attente:#f0b84a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:14px 16px;border-bottom:1px solid var(--trait);position:sticky;top:0;background:var(--fond);z-index:5}
+header h1{font-size:18px;margin:0 0 4px;font-weight:650}
+.barre{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.barre .compte{color:var(--doux);font-size:13px;margin-right:auto}
+button{font:inherit;cursor:pointer}
+.bouton{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:6px;padding:6px 12px}
+.bouton:disabled{opacity:.45;cursor:default}
+.bouton.leger{background:transparent;color:var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:14px 16px 60px}
+.jeton{background:var(--panneau);border:1px solid var(--trait);border-radius:8px;padding:12px 14px;margin-bottom:14px}
+.jeton p{margin:0 0 8px;color:var(--doux);font-size:13px}
+input[type=text],input[type=password],input[type=search]{padding:6px 8px;border:1px solid var(--trait);border-radius:6px;background:var(--fond);color:var(--texte);font:inherit;width:100%}
+.ligne-jeton{display:flex;gap:8px}
+.filtres{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.filtres button{border:1px solid var(--trait);background:var(--panneau);color:var(--texte);border-radius:999px;padding:4px 10px;font-size:12.5px}
+.filtres button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.carte{background:var(--panneau);border:1px solid var(--trait);border-left:4px solid var(--trait);border-radius:8px;padding:10px 12px;margin-bottom:8px;display:grid;grid-template-columns:1fr auto;gap:6px 12px}
+.carte.plus{border-left-color:var(--plus)}.carte.moins{border-left-color:var(--moins)}
+.terme{font-weight:650;font-size:15px}
+.meta{color:var(--doux);font-size:12px}
+.choix{display:flex;gap:6px;grid-row:1/3;grid-column:2;align-items:flex-start}
+.choix button{width:38px;height:34px;border:1px solid var(--trait);border-radius:6px;background:var(--fond);color:var(--texte);font-size:17px;font-weight:700}
+.choix button:disabled{opacity:.35;cursor:default}
+.choix button.plus.on{background:var(--plus);border-color:var(--plus);color:#fff}
+.choix button.moins.on{background:var(--moins);border-color:var(--moins);color:#fff}
+.ratt{grid-column:1/3;display:flex;gap:6px;align-items:center}
+.ratt label{font-size:12px;color:var(--doux);white-space:nowrap}
+.message{padding:10px 12px;border-radius:8px;margin-bottom:12px;font-size:13px;display:none}
+.message.ok{display:block;background:color-mix(in srgb,var(--plus) 15%,transparent);border:1px solid var(--plus)}
+.message.err{display:block;background:color-mix(in srgb,var(--moins) 15%,transparent);border:1px solid var(--moins)}
+.vide{color:var(--doux);text-align:center;padding:30px}
+a{color:var(--accent)}
+@media (max-width:600px){.carte{grid-template-columns:1fr}.choix{grid-row:auto;grid-column:1}.ratt{flex-direction:column;align-items:stretch}}
+select{font:inherit;padding:6px 8px;border:1px solid var(--trait);border-radius:6px;background:var(--fond);color:var(--texte);max-width:100%}
+.fiches{grid-column:1/3;display:flex;gap:8px;flex-wrap:wrap}
+.fiches select{flex:1 1 260px}
+.intro{color:var(--doux);font-size:13px;margin:0 0 12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Les 20 termes de la semaine</h1>
+  <div class="barre">
+    <span class="compte" id="compte">–</span>
+    <button class="bouton" id="enregistrer" disabled>Enregistrer</button>
+  </div>
+</header>
+<main>
+  <div class="message" id="message"></div>
+  <p class="intro">Tirés au hasard. Pour chaque terme : <b>Oui</b> s'il mérite d'être suivi, <b>Non</b> sinon.
+  Si oui, choisis la fiche qui lui va le mieux ; le compartiment est facultatif. Tu peux enregistrer en plusieurs fois.</p>
+  <section class="jeton" id="zoneJeton">
+    <p>Jeton d'accès GitHub (le même que pour la page de validation). Il reste dans ce navigateur.</p>
+    <div class="ligne-jeton">
+      <input type="password" id="jeton" placeholder="github_pat_…" autocomplete="off">
+      <button class="bouton" id="garder">Garder</button>
+    </div>
+  </section>
+  <div id="liste"><div class="vide">Colle ton jeton puis « Garder ».</div></div>
+</main>
+<script>
+const DEPOT = "Othman-Benbrahim/lecteur-local";
+const API = `https://api.github.com/repos/${DEPOT}/contents/`;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const lire = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
+const ecrire = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
+let jeton = lire("lecteur-jeton"), termes = [], filtre = "attente";
+
+function msg(texte, ok) { const m = document.getElementById("message"); m.className = "message " + (ok ? "ok" : "err"); m.textContent = texte; }
+async function gh(chemin, options = {}) {
+  const r = await fetch(API + chemin, {...options, headers: {"Authorization": "Bearer " + jeton,
+    "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", ...(options.headers || {})}, cache: "no-store"});
+  if (!r.ok) throw new Error(`GitHub ${r.status} sur ${chemin}`);
+  return r.json();
+}
+function texteDe(fichier) {
+  const octets = Uint8Array.from(atob(fichier.content.replace(/\n/g, "")), c => c.charCodeAt(0));
+  // 2026-12-01 : au-delà de 1 Mo, l'API « contents » renvoie un contenu VIDE ; ne jamais le prendre pour un fichier vide
+  if (octets.length !== fichier.size) throw new Error(`lecture incomplète (${octets.length} octets lus sur ${fichier.size})`);
+  return new TextDecoder("utf-8").decode(octets);
+}
+async function lireFichier(chemin) {
+  // métadonnées (sha, taille) puis contenu exact par le blob (jusqu'à 100 Mo), taille vérifiée
+  const f = await gh(chemin);
+  if (f.content && f.encoding === "base64" && f.content.length) {
+    try { return {texte: texteDe(f), sha: f.sha}; } catch (e) {}
+  }
+  const b = await gh("../git/blobs/" + f.sha);
+  return {texte: texteDe({content: b.content, size: f.size}), sha: f.sha};
+}
+function base64(texte) {
+  const octets = new TextEncoder().encode(texte); let s = "";
+  for (let i = 0; i < octets.length; i += 0x8000) s += String.fromCharCode(...octets.subarray(i, i + 0x8000));
+  return btoa(s);
+}
+function decides(valides) {
+  const d = new Set();
+  for (const l of valides.split("\n")) if (/^[+-] \| /.test(l)) d.add(l.split(" | ")[1].trim().toLowerCase());
+  return d;
+}
+
+let semaine = "", fiches = [], comps = {};
+// Amendement 1 du préenregistrement : les propositions du petit modèle ne sont JAMAIS lues ni montrées ici.
+async function charger() {
+  if (!jeton) return;
+  try {
+    const ech = JSON.parse((await lireFichier("listes/echantillon-hebdo.json")).texte);
+    const deja = decides((await lireFichier("listes/valides.txt")).texte);
+    semaine = ech.semaine;
+    termes = ech.termes.filter(t => !deja.has(t.terme.toLowerCase())).map(t => ({...t, decision: "", fiche: "", comp: ""}));
+    document.getElementById("zoneJeton").style.display = "none";
+    afficher();
+  } catch (e) {
+    const pasEncore = /404/.test(e.message);
+    msg(pasEncore ? "Pas encore d'échantillon : le premier tirage se fait au prochain passage du petit modèle." :
+        "Chargement impossible : " + e.message, pasEncore);
+  }
+}
+function decides(valides) {
+  const d = new Set();
+  for (const l of valides.split("\n")) if (/^[+-] \| /.test(l)) d.add(l.split(" | ")[1].trim().toLowerCase());
+  return d;
+}
+function afficher() {
+  const prets = termes.filter(x => x.decision === "non" || (x.decision === "oui" && x.fiche)).length;
+  document.getElementById("compte").textContent = semaine ? `Semaine ${semaine} · ${termes.length} à décider · ${prets} prêt${prets > 1 ? "s" : ""}` : "";
+  document.getElementById("enregistrer").disabled = !prets;
+  const L = document.getElementById("liste");
+  if (!termes.length) { L.innerHTML = `<div class="vide">Tout est fait pour cette semaine. Merci.</div>`; return; }
+  L.innerHTML = termes.map((x, i) => `<div class="carte ${x.decision === "oui" ? "plus" : x.decision === "non" ? "moins" : ""}" data-i="${i}">
+    <div><div class="terme">${esc(x.terme)}</div><div class="meta">${esc(x.langue)} · ${esc(x.emetteurs)}</div></div>
+    <div class="choix"><button class="plus ${x.decision === "oui" ? "on" : ""}" data-d="oui" style="width:auto;padding:0 10px;font-size:14px">Oui</button>
+      <button class="moins ${x.decision === "non" ? "on" : ""}" data-d="non" style="width:auto;padding:0 10px;font-size:14px">Non</button></div>
+    ${x.decision === "oui" ? `<div class="fiches">
+      <select data-c="fiche"><option value="">— choisir la fiche —</option>${fiches.map(f => `<option value="${esc(f.id)}" ${f.id === x.fiche ? "selected" : ""}>${esc(f.nom)}</option>`).join("")}</select>
+      ${x.fiche ? `<select data-c="comp"><option value="">compartiment : je ne sais pas</option>${(comps[x.fiche] || []).map(c => `<option value="${esc(c.id)}" ${c.id === x.comp ? "selected" : ""}>${esc(c.nom)}</option>`).join("")}</select>` : ""}
+    </div>` : ""}
+  </div>`).join("");
+}
+document.getElementById("liste").addEventListener("click", e => {
+  const b = e.target.closest(".choix button"); if (!b) return;
+  const x = termes[+b.closest(".carte").dataset.i];
+  x.decision = x.decision === b.dataset.d ? "" : b.dataset.d; afficher();
+});
+document.getElementById("liste").addEventListener("change", e => {
+  const s = e.target.closest("select"); if (!s) return;
+  const x = termes[+s.closest(".carte").dataset.i];
+  if (s.dataset.c === "fiche") { x.fiche = s.value; x.comp = ""; } else x.comp = s.value;
+  afficher();
+});
+document.getElementById("garder").addEventListener("click", () => {
+  jeton = document.getElementById("jeton").value.trim(); ecrire("lecteur-jeton", jeton); charger();
+});
+document.getElementById("enregistrer").addEventListener("click", async () => {
+  const prets = termes.filter(x => x.decision === "non" || (x.decision === "oui" && x.fiche));
+  const bouton = document.getElementById("enregistrer"); bouton.disabled = true; bouton.textContent = "Enregistrement…";
+  const jour = new Date().toISOString().slice(0, 10);
+  const lignes = [`# ${jour} : ${prets.length} décisions de l'auteur, échantillon hebdomadaire au hasard ${semaine}`].concat(prets.map(x =>
+    [x.decision === "oui" ? "+" : "-", x.terme, x.langue, x.decision === "oui" ? (x.comp || "?") : "",
+     `${x.decision === "oui" ? "validé" : "refusé"} par l'auteur, échantillon hebdomadaire au hasard ${semaine}, le ${jour}` +
+     (x.decision === "oui" ? ` ; fiche de l'auteur : ${x.fiche}` : "") + (x.source ? " ; " + x.source : ""),
+     x.emetteurs].join(" | ")));
+  try {
+    const f = await lireFichier("listes/valides.txt");
+    const avant = f.texte, deja = decides(avant);
+    const ajout = lignes.filter((l, i) => i === 0 || !deja.has(l.split(" | ")[1].trim().toLowerCase()));
+    const apres = avant.replace(/\n*$/, "\n") + ajout.join("\n") + "\n";
+    if (!avant.trim() || !apres.startsWith(avant.replace(/\n*$/, "")) || apres.length < avant.length || deja.size < 100)
+      throw new Error("garde-fou : le fichier lu semble incomplet, rien n'a été écrit");
+    await gh("listes/valides.txt", {method: "PUT", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({message: `valides : ${ajout.length - 1} décisions de l'auteur (échantillon ${semaine})`, content: base64(apres), sha: f.sha})});
+    msg(`${ajout.length - 1} décisions enregistrées.`, true);
+    await charger();
+  } catch (e) { msg("Échec : " + e.message + ". Tes choix restent sur la page, réessaie.", false); }
+  bouton.textContent = "Enregistrer"; afficher();
+});
+fetch("compartiments.json").then(r => r.json()).then(c => {
+  const vus = {};
+  for (const x of c) {
+    const [f] = x.id.split(":"), nomFiche = x.nom.split(" — ")[0];
+    if (!vus[f]) { vus[f] = 1; fiches.push({id: f, nom: nomFiche}); }
+    (comps[f] = comps[f] || []).push({id: x.id, nom: x.nom.split(" — ").slice(1).join(" — ") || x.id});
+  }
+  fiches.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
+  if (jeton) charger(); else afficher();
+});
+</script>
+</body>
+</html>

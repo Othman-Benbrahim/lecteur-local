@@ -208,3 +208,17 @@ rencontrées, puis passer au test prospectif. Écrit avant toute prédiction.
   « Maladie de Moschcowitz » → TTP) sont corrigées en « − » avec son accord ; elles sortent du test. Les deux étaient
   des échecs du modèle : le bilan passe de 0,696 à 0,705 sur l'ensemble (156 jugés), 83/100 inchangé sur les 100 premiers.
   Le chiffre d'avant correction reste le chiffre de référence.
+
+### Amendement 1 (2026-12-01, 17 h, avant tout tirage) : échantillon hebdomadaire au hasard
+
+- Accord de l'auteur (16 h 52) : chaque semaine, **20 termes tirés au hasard** lui sont présentés sur `docs/semaine.html`.
+- Tirage : `petit_modele_prospectif.py tirer`, une fois par semaine ISO, parmi les termes **déjà proposés par le modèle**
+  (journal) et non décidés, hors déchets évidents filtrés par règle fixe (identifiants hexadécimaux, chemins « /… »,
+  rubriques « a > b », catégories arXiv). Graine = la semaine (« 2026-W49 ») : tirage reproductible.
+- Réponse de l'auteur : garder oui / non ; si oui, **une fiche** choisie dans la liste complète des fiches (pas une liste
+  courte : une liste courte construite à partir des propositions du modèle les ferait voir). Compartiment facultatif.
+- Les propositions du modèle ne sont jamais affichées sur cette page.
+- Mesure : top-3 au niveau de la fiche, calculée **séparément** sur les seuls termes de l'échantillon au hasard
+  (« hasard » dans le bilan). Critère inchangé : top-3 ≥ 0,70 sur les 100 premiers termes « + » jugés au hasard.
+  Au rythme prévu (≈ 8 « + » par semaine), compter environ trois mois. Bilan intermédiaire possible, non décisif.
+- Les 20 termes de la semaine ne sont jamais triés par Claude.
