@@ -222,3 +222,13 @@ rencontrées, puis passer au test prospectif. Écrit avant toute prédiction.
   (« hasard » dans le bilan). Critère inchangé : top-3 ≥ 0,70 sur les 100 premiers termes « + » jugés au hasard.
   Au rythme prévu (≈ 8 « + » par semaine), compter environ trois mois. Bilan intermédiaire possible, non décisif.
 - Les 20 termes de la semaine ne sont jamais triés par Claude.
+
+### Amendement 2 (2026-12-01, 17 h 25, accord de l'auteur à 17 h 18) : mise en service du rattachement
+
+- La page de validation affiche désormais, pour chaque terme, les 3 fiches proposées par le petit modèle, et signale
+  quand le rattachement pré-rempli (Wikidata ou autre) n'est dans aucune d'elles (cas « Le Met », « Moschcowitz »).
+- Les décisions prises en voyant ces propositions sont notées « proposition du petit modèle visible » et **sortent du
+  test**, comme celles de Claude. Le tri délégué de Claude s'appuie aussi sur ces propositions.
+- La mesure ne repose plus que sur l'échantillon hebdomadaire au hasard (amendement 1), où le modèle reste invisible.
+- La tâche 1 (rattachement) est considérée comme en service ; son verdict viendra de l'échantillon au hasard. Tâche
+  suivante : le refus (préenregistrement à part, avant tout calcul).

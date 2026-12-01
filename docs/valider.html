@@ -126,10 +126,10 @@ async function charger() {
     const valides = (await lireFichier("listes/valides.txt")).texte;
     const deja = decides(valides);
     // termes déjà vus par le petit modèle (noms seulement : ses propositions ne sont jamais lues ici)
-    let predits = new Set();
+    let predits = new Map();   // terme → 3 fiches proposées (amendement 2 : visibles, ces décisions sortent du test)
     try {
       const j = (await lireFichier("resultats/petit-modele-prospectif.jsonl")).texte;
-      for (const l of j.split("\n")) if (l.trim()) predits.add(JSON.parse(l).terme.toLowerCase());
+      for (const l of j.split("\n")) if (l.trim()) { const o = JSON.parse(l); predits.set(o.terme.toLowerCase(), o.top3); }
     } catch (e) {}
     const vus = new Set(); termes = [];
     // les 20 termes de la semaine (tirés au hasard) se décident sur semaine.html, pas ici
@@ -143,7 +143,7 @@ async function charger() {
         if (!cle || deja.has(cle) || vus.has(cle)) continue;
         vus.add(cle);
         termes.push({terme: c[1], langue: c[2] || "", ratt: rattachementPropre(c[3]), source: c[4] || "",
-                     vu: c[5] || "", depuis: c[6] || "", emetteurs: c[7] || "", decision: "", attente: !predits.has(cle)});
+                     vu: c[5] || "", depuis: c[6] || "", emetteurs: c[7] || "", decision: "", attente: !predits.has(cle), modele: predits.get(cle) || []});
       }
     }
     document.getElementById("zoneJeton").style.display = "none";
@@ -168,7 +168,11 @@ function afficher() {
     return `<div class="carte ${x.decision}" data-i="${i}">
       <div><div class="terme">${esc(x.terme)}</div>
         <div class="meta">${esc(x.langue)} · ${esc(x.vu)} ${esc(x.depuis)} · ${esc(x.emetteurs)}${x.source ? " · " + esc(x.source) : ""}</div></div>
-      ${x.attente ? `<div class="meta" style="grid-column:1/3;color:var(--attente)">Le petit modèle n'a pas encore fait sa proposition (test en aveugle) : reviens dans quelques minutes.</div>` : ""}
+      ${x.attente ? `<div class="meta" style="grid-column:1/3;color:var(--attente)">Le petit modèle n'a pas encore fait sa proposition : reviens dans quelques minutes.</div>` : ""}
+      ${x.modele.length ? (() => {
+        const ok = !x.ratt || x.ratt.split(";").some(r => x.modele.some(([f]) => r.split(":")[0] === f));
+        return `<div class="meta" style="grid-column:1/3">Petit modèle : ${x.modele.map(([f]) => esc(NOMS[f] || f)).join(" · ")}${
+          ok ? "" : ` <b style="color:var(--moins)">· le rattachement pré-rempli n'est pas dans ses propositions : à vérifier</b>`}</div>`; })() : ""}
       <div class="choix"><button ${x.attente ? "disabled" : ""} class="plus ${x.decision === "plus" ? "on" : ""}" data-d="plus" title="Valider">+</button>
         <button ${x.attente ? "disabled" : ""} class="moins ${x.decision === "moins" ? "on" : ""}" data-d="moins" title="Refuser">−</button></div>
       <div class="ratt"><label>Rattachement</label>
@@ -205,7 +209,7 @@ document.getElementById("enregistrer").addEventListener("click", async () => {
         heure = maintenant.toLocaleTimeString("fr-FR", {hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris"}).replace(":", " h ");
   const lignes = [`# ${jour}, ${heure} : ${choisis.length} décisions de l'auteur (page de validation)`].concat(choisis.map(x =>
     [x.decision === "plus" ? "+" : "-", x.terme, x.langue, x.decision === "plus" ? (x.ratt || "?") : "",
-     `${x.decision === "plus" ? "validé" : "refusé"} par l'auteur dans la page de validation le ${jour}${x.source ? " ; " + x.source : ""}`,
+     `${x.decision === "plus" ? "validé" : "refusé"} par l'auteur dans la page de validation le ${jour}${x.modele.length ? ", proposition du petit modèle visible" : ""}${x.source ? " ; " + x.source : ""}`,
      x.emetteurs].join(" | ")));
   for (let essai = 0; essai < 2; essai++) {
     try {
@@ -226,7 +230,9 @@ document.getElementById("enregistrer").addEventListener("click", async () => {
   }
   bouton.textContent = "Enregistrer"; bouton.disabled = false;
 });
+const NOMS = {};
 fetch("compartiments.json").then(r => r.json()).then(c => {
+  for (const x of c) NOMS[x.id.split(":")[0]] = x.nom.split(" — ")[0];
   document.getElementById("compartiments").innerHTML = c.map(x => `<option value="${esc(x.id)}">${esc(x.nom)}</option>`).join("");
 }).catch(() => {});
 if (jeton) { document.getElementById("zoneJeton").style.display = "none"; charger(); }

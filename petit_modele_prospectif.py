@@ -51,7 +51,8 @@ def decisions() -> dict[str, dict]:
         fiches = sorted({r.strip().split(":", 1)[0] for r in ratt.split(";")
                          if r.strip() and not r.strip().startswith("espace:")})
         # 2026-12-01 : les décisions prises par Claude (tri délégué) ne comptent pas pour le test
-        if "décision de Claude" in (c[4] if len(c) > 4 else ""):
+        # amendement 2 : une décision prise en voyant la proposition du modèle ne le mesure plus (exclue comme Claude)
+        if "décision de Claude" in (c[4] if len(c) > 4 else "") or "proposition du petit modèle visible" in (c[4] if len(c) > 4 else ""):
             out[c[1].lower()] = {"decision": c[0], "fiches": fiches, "claude": True}
             continue
         note = c[4] if len(c) > 4 else ""
