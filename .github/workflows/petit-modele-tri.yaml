@@ -1,0 +1,36 @@
+# Petit modèle pour le tri des termes (preenregistrements/petit-modele-tri-termes.md, décision de l'auteur du
+# 2026-12-01). Lancé à la main, un seul passage ; sur processeur, sans clé, sans effet sur la collecte.
+name: petit-modele-tri
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compter
+  cancel-in-progress: false
+
+jobs:
+  tri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dépendances (torch sur processeur seulement)
+        run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet sentence-transformers scikit-learn numpy
+      - name: Calcul (un seul passage)
+        run: python -u petit_modele_tri.py
+      - name: Résultat dans le dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultats/petit-modele-tri-termes.json
+          git commit -m "Petit modèle de tri : résultat du passage unique" || exit 0
+          git pull --rebase && git push
