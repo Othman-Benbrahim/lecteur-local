@@ -1,0 +1,52 @@
+{
+ "essai": 4,
+ "modele": "intfloat/multilingual-e5-small",
+ "n_test_dans_critere": 392,
+ "tailles": {
+  "S1_decisions": 1715,
+  "S2_plus_inventaire": 4436,
+  "S3_plus_simules": 6137,
+  "S4_simules_seuls": 1701
+ },
+ "repere_lexical_S1": {
+  "n": 392,
+  "top3": 0.2015,
+  "top1": 0.0842
+ },
+ "non_ajuste_logistique_S1_decisions": {
+  "n": 392,
+  "top3": 0.324,
+  "top1": 0.1122
+ },
+ "non_ajuste_logistique_S2_plus_inventaire": {
+  "n": 392,
+  "top3": 0.3878,
+  "top1": 0.1735
+ },
+ "non_ajuste_logistique_S3_plus_simules": {
+  "n": 392,
+  "top3": 0.6301,
+  "top1": 0.3597
+ },
+ "non_ajuste_logistique_S4_simules_seuls": {
+  "n": 392,
+  "top3": 0.6964,
+  "top1": 0.4719
+ },
+ "ajuste_S3": {
+  "n": 392,
+  "top3": 0.4974,
+  "top1": 0.2296,
+  "top3_sur_apprentissage": 0.8027,
+  "ecart_type_moyen_des_probas_test": 0.04134
+ },
+ "critere": {
+  "meilleur_bras": "non_ajuste_logistique_S4_simules_seuls",
+  "top3_meilleur": 0.6964,
+  "top3_lexical_S1": 0.2015,
+  "gain_S2_moins_S1": 0.0638,
+  "gain_S3_moins_S2": 0.2423,
+  "atteint": false
+ },
+ "duree_s": 2251.0
+}
