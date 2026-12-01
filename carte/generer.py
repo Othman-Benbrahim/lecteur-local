@@ -322,6 +322,8 @@ def principal() -> int:
         ucdp["releves"] = out_r
     except Exception as e:
         print(f"relevés : {type(e).__name__} {e}")
+    # 2026-12-02 : ce bloc était indenté sous l'« except » ci-dessus (il ne tournait qu'en cas d'erreur des relevés)
+    if ucdp:
         ucdp["pays"] = [p_ for p_ in ucdp.get("pays", []) if p_["morts_mois"] > 0 or p_["mediane_12"] > 0][:40]
         # 0.10.472 : manifestations politiques violentes et déclenchements (noms en français, tables d'index retirées)
         for p_ in (ucdp.get("vpp") or {}).get("pays", []) + (ucdp.get("declenchements") or {}).get("recents", []):
@@ -331,6 +333,24 @@ def principal() -> int:
                 p_["dernier_declenchement"].pop("nom", None)
         (ucdp.get("vpp") or {}).pop("par_pays", None)
         (ucdp.get("declenchements") or {}).pop("dernier_par_pays", None)
+        # 2026-12-02 (décision de l'auteur, 0 h 44) : prévision propre à chaque pays par la brique conflit pays-mois du
+        # bot (en ombre ; preenregistrements/brique-conflit-prospective.md), et sa notation quand le mois est publié
+        try:
+            fbc = bot / "registre/brique-conflit/carte.json"
+            if fbc.exists():
+                bc = json.loads(fbc.read_text(encoding="utf-8"))
+                for p_ in bc.get("pays", []):
+                    p_["nom_fr"] = nf.get(p_["iso3"]) or _re.sub(r"\s*\(.*?\)", "", p_["nom"])
+                fsc = bot / "registre/brique-conflit/scores.json"
+                sc = json.loads(fsc.read_text(encoding="utf-8")) if fsc.exists() else {}
+                ucdp["prevision"] = {"titre": bc.get("titre"), "mois_info": bc.get("mois_info"),
+                                     "mois_cible": bc.get("mois_cible"), "modele": bc.get("modele"),
+                                     "par_pays": {p_["iso3"]: p_["p"] for p_ in bc.get("pays", [])},
+                                     "tete": bc.get("pays", [])[:25],
+                                     "scores": {"cumul": sc.get("cumul"), "n": sc.get("n"),
+                                                "par_mois": (sc.get("par_mois") or [])[-6:]}}
+        except Exception as e:
+            print(f"brique conflit : {type(e).__name__} {e}")
     types_actifs = []
     f = ICI / "comptes/types-actifs.csv"
     if f.exists():

@@ -1301,9 +1301,16 @@ function rendreUcdp(){
     `<tr><td></td>${E.map(e=>`<td style="padding:1px 8px;color:var(--doux)">→ ${NOM[e]}</td>`).join("")}</tr>`+
     E.map((e,i)=>`<tr><td style="padding:1px 8px 1px 0">${NOM[e]}</td>${PR[i].map(x=>`<td style="padding:1px 8px">${pct(x)}</td>`).join("")}</tr>`).join("")+`</table>`+
     `<p style="margin:2px 0;color:var(--doux)">Épisodes d'au moins 25 morts par mois : ${U.episodes_moyen_ou_plus.nombre}, durée médiane ${U.episodes_moyen_ou_plus.duree_mediane_mois} mois, 9 sur 10 durent ${U.episodes_moyen_ou_plus.duree_q90_mois} mois ou moins.</p>`;
+  // 2026-12-02 : prévision propre à chaque pays (brique conflit pays-mois du bot, en ombre, notée chaque mois)
+  const PV=U.prevision;
+  if(PV&&(PV.tete||[]).length){const S=PV.scores||{},C=S.cumul||{};
+    h+=`<p style="margin:8px 0 2px"><b>${esc(PV.titre)}</b> <span style="color:var(--doux)">(depuis ${esc(PV.mois_info)} ; ${esc(PV.modele)} ; en essai, rien n'est posté)</span></p>`+
+      PV.tete.map(p=>`<div>• <b>${esc(p.nom_fr)}</b> ${pct(p.p)} <span style="color:var(--doux)">· ${Math.round(p.morts_mois_info)} morts en ${esc(PV.mois_info)}</span></div>`).join("")+
+      (S.n?`<p style="margin:2px 0;color:var(--doux)">Notation sur ${S.n} prévisions (Brier, plus bas = mieux) : brique ${C.brique} · enchaînements ${C.matrice} · persistance ${C.persistance}</p>`:
+           `<p style="margin:2px 0;color:var(--doux)">Notation dès que le mois visé sera publié par l'UCDP.</p>`);}
   h+=`<p style="margin:8px 0 2px"><b>État du mois, par pays</b> <span style="color:var(--doux)">(13 derniers mois ; « mois suivant » = taux de départ de l'état, pas une prévision propre au pays)</span></p>`+
     P.map(p=>`<div>• <b>${esc(p.nom_fr)}</b> <span style="color:${COUL[p.etat]}">${NOM[p.etat]}</span> · ${Math.round(p.morts_mois)} morts ${spark(p.serie)} `+
-      `<span style="color:var(--doux)">médiane des 12 mois précédents ${Math.round(p.mediane_12)} · mois suivant : reste ${NOM[p.etat]} ${pct(p.proba_mois_suivant[p.etat]||0)}</span>`+detailUcdp(p)+`</div>`).join("");
+      `<span style="color:var(--doux)">médiane des 12 mois précédents ${Math.round(p.mediane_12)} · mois suivant : reste ${NOM[p.etat]} ${pct(p.proba_mois_suivant[p.etat]||0)}${PV&&PV.par_pays&&PV.par_pays[p.iso3]!=null?` · prévision propre au pays : ${pct(PV.par_pays[p.iso3])} d'au moins 25 morts`:""}</span>`+detailUcdp(p)+`</div>`).join("");
   // 0.10.472 : manifestations politiques violentes (VPP) et déclenchements (Onset), jeux annuels de l'UCDP
   const V=U.vpp||{};
   if((V.pays||[]).length){const ans=[];for(let a=+V.annees[0];a<=+V.annees[1];a++)ans.push(a);
