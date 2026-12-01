@@ -77,3 +77,15 @@ calcul sur l'entrée enrichie ; seules les **couvertures** ont été comptées (
   sans titre.
 - **Limite** : les titres ont été collectés après la décision pour les premiers lots ; en usage réel, les titres
   existent au moment de la proposition (le candidat est vu dans des articles), donc l'information est disponible.
+
+## Résultat de l'essai 2 (2026-12-01, run 46635407425 ; `resultats/petit-modele-tri-termes-contexte.json`)
+**Critère non atteint ; l'entrée enrichie fait moins bien que le terme seul.**
+- Rattachement, fiche (392) : encodeur **0,11** (essai 1 : 0,29), repère lexical 0,17 (essai 1 : 0,20).
+  Avec titre (129) : encodeur 0,19, lexical 0,21 ; sans titre (263) : encodeur 0,07, lexical 0,14.
+- Refus : encodeur rappel 0,87, précision 0,25 (577 signalés) ; lexical 0,74 et 0,27.
+**Cause constatée après coup (description, sans recalcul)** : la colonne « émetteurs » n'est pas un contexte mais une
+étiquette de lot. Elle n'a que 46 valeurs distinctes, dont 4 couvrent 1 243 termes (`wikidata.org` 403,
+`correctiv.org` 399, `indices` 264, `globalvoices.org` 177). Les plus proches voisins se regroupent par lot de
+validation, et les lots du test ne sont pas ceux de l'apprentissage. Le choix de cette colonne était une erreur de
+conception (de Claude) ; le résultat est gardé tel quel, sans relance.
+Pour l'essai 3 : retirer la colonne « émetteurs » ; garder terme, description Wikidata et titres.
