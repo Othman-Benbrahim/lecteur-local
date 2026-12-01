@@ -3,6 +3,8 @@
 name: proposer
 
 on:
+  schedule:
+    - cron: "53 3 * * *"      # 2026-12-01 (demande de l'auteur) : chaque nuit, après le collecteur (2 h 41 UTC)
   workflow_dispatch:
 
 permissions:
