@@ -45,3 +45,6 @@ de lot).
 Un seul passage. Relance seulement pour une erreur de mesure prouvée, consignée ici avant.
 Conflit d'intérêts déclaré : la procédure est rédigée par un modèle d'Anthropic, et les étiquettes d'apprentissage
 sont des décisions de Claude.
+
+Précision avant calcul (17 h 40) : une ligne par terme distinct (la dernière décision retenue), d'où les effectifs
+effectifs du passage : apprentissage 3 312 termes (2 298 refus), test 2 767 termes (171 refus), 0 terme commun.
