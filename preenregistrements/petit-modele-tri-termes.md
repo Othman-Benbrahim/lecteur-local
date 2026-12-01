@@ -148,3 +148,21 @@ production des données simulées et avant tout calcul.
 - **Critère** : le meilleur bras ≥ 0,70 et au moins 5 points au-dessus du repère lexical (TF-IDF caractères +
   voisins, appris sur S1). **Rapporté** : le gain S2 − S1, S3 − S2 (apport propre des données simulées), S4 seul.
 - Refus non mesuré dans cet essai (les données simulées ne contiennent pas de refus). Un seul passage.
+
+## Résultat de l'essai 4 (2026-12-01, run 46649152788, 38 min ; `resultats/petit-modele-tri-termes-substrat.json`)
+**Critère non atteint, de justesse** (meilleur bras 0,696 pour un seuil de 0,70 ; pas d'arrondi).
+Top-3 au niveau fiche, 392 termes de test, encodeur non ajusté + logistique :
+- S1 décisions seules **0,32** ; S2 + inventaire **0,39** ; S3 + données simulées **0,63** ; **S4 données simulées
+  seules 0,70 (0,696)** ; repère lexical 0,20. Encodeur ajusté sur S3 : 0,50 (0,80 sur l'apprentissage : il apprend,
+  mais généralise moins bien que la logistique).
+**Lecture** :
+1. L'hypothèse de l'auteur est confirmée sur le fond : le substrat était trop maigre. Les données simulées font
+   passer de 0,32 à 0,63-0,70, soit le doublement du score.
+2. Les données simulées seules font mieux que mélangées aux décisions : les anciens lots tirent le modèle vers les
+   fiches des anciens lots.
+3. **Réserve (constat descriptif, sans recalcul)** : 87 des 429 termes de test sont identiques à un terme simulé
+   (« Rheinmetall », « gallium », « Mauna Loa »…). Ce n'est pas une fuite (`valides.txt` n'a pas été lu pour produire les
+   données), mais une partie du score vient de noms canoniques que Claude a trouvés de lui-même ; le score sur des
+   termes réellement nouveaux est probablement plus bas.
+Pas de relance. Suite à décider par l'auteur : test **prospectif** sur les prochains lots validés (termes jamais vus
+par personne au moment de la prévision).
