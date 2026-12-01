@@ -20,6 +20,7 @@ from pathlib import Path
 DONNEES = [Path("listes/simules-claude.jsonl"), Path("listes/simules-claude-v2.jsonl")]
 JOURNAL = Path("resultats/petit-modele-prospectif.jsonl")
 BILAN = Path("resultats/petit-modele-prospectif-bilan.json")
+PAGE = Path("docs/petit-modele.json")   # page publique : seulement les termes déjà décidés (pas d'influence)
 VALIDES = Path("listes/valides.txt")
 MODELE = "intfloat/multilingual-e5-small"
 LIGNE_CANDIDAT = re.compile(r"^\?\s*\|\s*([^|]+?)\s*\|")
@@ -97,13 +98,20 @@ def evaluer() -> int:
     """Compare chaque proposition à la décision de l'auteur, quand elle existe (« + » avec rattachement hors espace)."""
     decides = decisions()
     lignes = [json.loads(l) for l in JOURNAL.open(encoding="utf-8")] if JOURNAL.exists() else []
-    juges = []
+    juges, affiches, en_attente = [], [], 0
     for l in lignes:
         d = decides.get(l["terme"].lower())
-        if d and d["decision"] == "+" and d["fiches"]:
-            top = [f for f, _ in l["top3"]]
-            juges.append({"terme": l["terme"], "top3_ok": bool(set(top) & set(d["fiches"])),
-                          "top1_ok": top[0] in d["fiches"]})
+        if not d:
+            en_attente += 1
+            continue
+        top = [f for f, _ in l["top3"]]
+        ligne = {"terme": l["terme"], "predit_le": l["predit_le"][:10], "decision": d["decision"],
+                 "fiches_auteur": d["fiches"], "top3": l["top3"]}
+        if d["decision"] == "+" and d["fiches"]:
+            ligne["top3_ok"] = bool(set(top) & set(d["fiches"]))
+            ligne["top1_ok"] = top[0] in d["fiches"]
+            juges.append(ligne)
+        affiches.append(ligne)
     n = len(juges)
     bilan = {"propositions": len(lignes), "jugees": n,
              "top3": round(sum(j["top3_ok"] for j in juges) / n, 4) if n else None,
@@ -112,6 +120,10 @@ def evaluer() -> int:
              "critere": "top-3 ≥ 0,70 sur les 100 premiers termes jugés",
              "atteint": (sum(j["top3_ok"] for j in juges[:100]) / 100 >= 0.70) if n >= 100 else None}
     BILAN.write_text(json.dumps(bilan, ensure_ascii=False, indent=1), encoding="utf-8")
+    PAGE.parent.mkdir(exist_ok=True)
+    PAGE.write_text(json.dumps({"mis_a_jour": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                                "bilan": bilan, "en_attente": en_attente, "termes": affiches[::-1]},
+                               ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(bilan, ensure_ascii=False, indent=1))
     return 0
 

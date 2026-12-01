@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petit modèle de tri</title>
+<style>
+:root{--fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;--plus:#2e7d4f;--moins:#b23a3a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--plus:#5fbf86;--moins:#e07070}}
+:root[data-theme="dark"]{--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--plus:#5fbf86;--moins:#e07070}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:14px 16px;border-bottom:1px solid var(--trait)}
+header h1{font-size:18px;margin:0 0 4px;font-weight:650}
+header p{margin:0;color:var(--doux);font-size:13px;max-width:760px}
+main{max-width:980px;margin:0 auto;padding:16px}
+.tuiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.tuile{background:var(--panneau);border:1px solid var(--trait);border-radius:8px;padding:10px 12px}
+.tuile b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.tuile span{font-size:12px;color:var(--doux)}
+.jauge{height:8px;background:var(--trait);border-radius:4px;overflow:hidden;margin-top:6px;position:relative}
+.jauge i{display:block;height:100%;background:var(--accent)}
+.jauge em{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--texte);left:70%}
+.filtres{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 10px}
+.filtres button{border:1px solid var(--trait);background:var(--panneau);color:var(--texte);border-radius:999px;padding:4px 10px;font:inherit;font-size:12.5px;cursor:pointer}
+.filtres button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tableau{overflow-x:auto;background:var(--panneau);border:1px solid var(--trait);border-radius:8px}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--trait);vertical-align:top;font-size:13px}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--doux);font-weight:600}
+tr:last-child td{border-bottom:0}
+.ok{color:var(--plus);font-weight:700}.ko{color:var(--moins);font-weight:700}.neutre{color:var(--doux)}
+.prop{display:inline-block;border:1px solid var(--trait);border-radius:999px;padding:1px 7px;margin:1px 3px 1px 0;font-size:12px}
+.prop.juste{border-color:var(--plus);color:var(--plus)}
+.prop small{color:var(--doux);margin-left:3px}
+.vide{color:var(--doux);padding:20px;text-align:center}
+footer{color:var(--doux);font-size:12px;margin-top:14px}
+a{color:var(--accent)}
+@media (max-width:600px){
+  table{min-width:0}thead{display:none}
+  tr{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:8px 10px;border-bottom:1px solid var(--trait)}
+  tr:last-child{border-bottom:0}
+  td{border:0;padding:0}
+  td:nth-child(1){grid-column:1;font-weight:600}td:nth-child(4){grid-column:2;grid-row:1}
+  td:nth-child(2),td:nth-child(3){grid-column:1/3}
+  td:nth-child(2)::before{content:"Ta décision : ";color:var(--doux);font-weight:400}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Petit modèle de tri : test prospectif</h1>
+  <p>Le modèle propose 3 fiches pour chaque terme candidat avant ta décision. Seuls les termes déjà décidés sont
+  affichés ici, pour que ses propositions n'influencent pas ton choix. Critère : ta fiche parmi ses 3 propositions dans
+  au moins 70 % des cas, sur les 100 premiers termes jugés.</p>
+</header>
+<main>
+  <div class="tuiles" id="tuiles"></div>
+  <div class="filtres" id="filtres">
+    <button data-f="tous" class="on">Tous</button><button data-f="ok">Trouvés</button>
+    <button data-f="ko">Manqués</button><button data-f="refus">Refusés par toi</button>
+  </div>
+  <div class="tableau"><table>
+    <thead><tr><th>Terme</th><th>Ta décision</th><th>Propositions du modèle</th><th></th></tr></thead>
+    <tbody id="lignes"><tr><td colspan="4" class="vide">Chargement…</td></tr></tbody>
+  </table></div>
+  <footer id="pied"></footer>
+</main>
+<script>
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let donnees = null, filtre = "tous";
+function tuiles(d){
+  const b = d.bilan || {}, n = b.jugees || 0, top3 = b.top3, top1 = b.top1;
+  const pct = x => x == null ? "–" : Math.round(x * 100) + " %";
+  document.getElementById("tuiles").innerHTML = `
+    <div class="tuile"><b>${n} / 100</b><span>termes jugés</span>
+      <div class="jauge"><i style="width:${Math.min(n,100)}%"></i></div></div>
+    <div class="tuile"><b>${pct(top3)}</b><span>ta fiche parmi ses 3 propositions</span>
+      <div class="jauge"><i style="width:${top3 == null ? 0 : top3*100}%"></i><em title="seuil 70 %"></em></div></div>
+    <div class="tuile"><b>${pct(top1)}</b><span>sa 1re proposition est ta fiche</span></div>
+    <div class="tuile"><b>${d.en_attente ?? 0}</b><span>propositions en attente de ta décision (masquées)</span></div>`;
+}
+function lignes(){
+  const t = (donnees.termes || []).filter(l =>
+    filtre === "tous" ? true : filtre === "refus" ? l.decision === "-" :
+    filtre === "ok" ? l.top3_ok === true : l.top3_ok === false);
+  const corps = document.getElementById("lignes");
+  if (!t.length){ corps.innerHTML = `<tr><td colspan="4" class="vide">Aucun terme décidé pour l'instant.</td></tr>`; return; }
+  corps.innerHTML = t.map(l => {
+    const auteur = l.decision === "-" ? `<span class="neutre">refusé</span>` :
+      (l.fiches_auteur.length ? l.fiches_auteur.map(esc).join(", ") : `<span class="neutre">sans fiche</span>`);
+    const props = l.top3.map(([f, p]) =>
+      `<span class="prop ${l.fiches_auteur.includes(f) ? "juste" : ""}">${esc(f)}<small>${Math.round(p*100)} %</small></span>`).join("");
+    const marque = l.top3_ok === true ? `<span class="ok">✓</span>` : l.top3_ok === false ? `<span class="ko">✗</span>` : `<span class="neutre">–</span>`;
+    return `<tr><td>${esc(l.terme)}<br><small class="neutre">proposé le ${esc(l.predit_le)}</small></td><td>${auteur}</td><td>${props}</td><td>${marque}</td></tr>`;
+  }).join("");
+}
+document.getElementById("filtres").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  filtre = b.dataset.f;
+  document.querySelectorAll("#filtres button").forEach(x => x.classList.toggle("on", x === b));
+  lignes();
+});
+fetch("petit-modele.json", {cache: "no-store"}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => {
+  donnees = d; tuiles(d); lignes();
+  document.getElementById("pied").innerHTML = `Mis à jour le ${esc(d.mis_a_jour.slice(0,16).replace("T", " à "))} (UTC). ` +
+    `Préenregistrement : <a href="https://github.com/Othman-Benbrahim/lecteur-local/blob/main/preenregistrements/petit-modele-tri-termes.md">essai 5</a>.`;
+}).catch(() => {
+  document.getElementById("lignes").innerHTML = `<tr><td colspan="4" class="vide">Pas encore de données : le premier passage a lieu demain à 7 h 47.</td></tr>`;
+  tuiles({bilan:{}, en_attente:0});
+});
+</script>
+</body>
+</html>

@@ -35,6 +35,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add resultats/petit-modele-prospectif*.json*
+          git add resultats/petit-modele-prospectif*.json* docs/petit-modele.json
           git commit -m "Petit modèle de tri : propositions et bilan prospectifs" || exit 0
           git pull --rebase && git push
