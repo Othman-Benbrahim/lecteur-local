@@ -1,0 +1,120 @@
+"""Petit modèle de tri, essai 5 : test prospectif (preenregistrements/petit-modele-tri-termes.md, 2026-12-01).
+
+Modèle figé : encodeur multilingual-e5-small non ajusté + une régression logistique par fiche, appris sur les seules
+données simulées par Claude (listes/simules-claude.jsonl et listes/simules-claude-v2.jsonl), entrée = le terme seul.
+
+    python petit_modele_prospectif.py predire   # propose 3 fiches pour chaque terme candidat encore non décidé
+    python petit_modele_prospectif.py evaluer   # compare aux décisions de l'auteur prises APRÈS la proposition
+
+Journal append-only : resultats/petit-modele-prospectif.jsonl (une ligne par terme, à sa première apparition).
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+DONNEES = [Path("listes/simules-claude.jsonl"), Path("listes/simules-claude-v2.jsonl")]
+JOURNAL = Path("resultats/petit-modele-prospectif.jsonl")
+BILAN = Path("resultats/petit-modele-prospectif-bilan.json")
+VALIDES = Path("listes/valides.txt")
+MODELE = "intfloat/multilingual-e5-small"
+LIGNE_CANDIDAT = re.compile(r"^\?\s*\|\s*([^|]+?)\s*\|")
+
+
+def empreinte() -> str:
+    h = hashlib.sha256()
+    for p in DONNEES:
+        h.update(p.read_bytes())
+    return h.hexdigest()[:16]
+
+
+def decisions() -> dict[str, dict]:
+    """terme (minuscules) → {decision, fiches} pour toutes les lignes décidées de valides.txt."""
+    out = {}
+    for l in VALIDES.open(encoding="utf-8"):
+        if l[:2] not in ("+ ", "- "):
+            continue
+        c = [x.strip() for x in l.rstrip("\n").split(" | ")]
+        ratt = c[3] if len(c) > 3 else ""
+        fiches = sorted({r.strip().split(":", 1)[0] for r in ratt.split(";")
+                         if r.strip() and not r.strip().startswith("espace:")})
+        out[c[1].lower()] = {"decision": c[0], "fiches": fiches}
+    return out
+
+
+def candidats() -> list[str]:
+    vus, out = set(), []
+    for p in sorted(Path("listes").glob("*.txt")):
+        if p.name == VALIDES.name:
+            continue
+        for l in p.open(encoding="utf-8"):
+            m = LIGNE_CANDIDAT.match(l)
+            if m and m.group(1).lower() not in vus:
+                vus.add(m.group(1).lower())
+                out.append(m.group(1))
+    return out
+
+
+def deja_predits() -> set[str]:
+    if not JOURNAL.exists():
+        return set()
+    return {json.loads(l)["terme"].lower() for l in JOURNAL.open(encoding="utf-8") if l.strip()}
+
+
+def predire() -> int:
+    decides = decisions()
+    nouveaux = [t for t in candidats() if t.lower() not in decides and t.lower() not in deja_predits()]
+    print(f"{len(nouveaux)} termes candidats nouveaux, non encore décidés", flush=True)
+    if not nouveaux:
+        return 0
+    import numpy as np
+    from sentence_transformers import SentenceTransformer
+    from sklearn.linear_model import LogisticRegression
+    app = [json.loads(l) for p in DONNEES for l in p.open(encoding="utf-8") if l.strip()]
+    enc = SentenceTransformer(MODELE, device="cpu")
+    ea = enc.encode([f"query: {o['terme']}" for o in app], normalize_embeddings=True, batch_size=64)
+    et = enc.encode([f"query: {t}" for t in nouveaux], normalize_embeddings=True, batch_size=64)
+    fiches = sorted({o["fiche"] for o in app})
+    probas = np.zeros((len(nouveaux), len(fiches)))
+    for k, f in enumerate(fiches):
+        y = np.array([o["fiche"] == f for o in app], dtype=int)
+        probas[:, k] = LogisticRegression(max_iter=2000, class_weight="balanced").fit(ea, y).predict_proba(et)[:, 1]
+    quand = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    emp = empreinte()
+    JOURNAL.parent.mkdir(exist_ok=True)
+    with JOURNAL.open("a", encoding="utf-8") as g:
+        for t, p in zip(nouveaux, probas):
+            top = [(fiches[k], round(float(p[k]), 3)) for k in np.argsort(-p)[:3]]
+            g.write(json.dumps({"terme": t, "predit_le": quand, "donnees": emp, "top3": top}, ensure_ascii=False) + "\n")
+    return 0
+
+
+def evaluer() -> int:
+    """Compare chaque proposition à la décision de l'auteur, quand elle existe (« + » avec rattachement hors espace)."""
+    decides = decisions()
+    lignes = [json.loads(l) for l in JOURNAL.open(encoding="utf-8")] if JOURNAL.exists() else []
+    juges = []
+    for l in lignes:
+        d = decides.get(l["terme"].lower())
+        if d and d["decision"] == "+" and d["fiches"]:
+            top = [f for f, _ in l["top3"]]
+            juges.append({"terme": l["terme"], "top3_ok": bool(set(top) & set(d["fiches"])),
+                          "top1_ok": top[0] in d["fiches"]})
+    n = len(juges)
+    bilan = {"propositions": len(lignes), "jugees": n,
+             "top3": round(sum(j["top3_ok"] for j in juges) / n, 4) if n else None,
+             "top1": round(sum(j["top1_ok"] for j in juges) / n, 4) if n else None,
+             "refuses_parmi_proposes": sum(1 for l in lignes if decides.get(l["terme"].lower(), {}).get("decision") == "-"),
+             "critere": "top-3 ≥ 0,70 sur les 100 premiers termes jugés",
+             "atteint": (sum(j["top3_ok"] for j in juges[:100]) / 100 >= 0.70) if n >= 100 else None}
+    BILAN.write_text(json.dumps(bilan, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps(bilan, ensure_ascii=False, indent=1))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(predire() if sys.argv[1:] == ["predire"] else evaluer())

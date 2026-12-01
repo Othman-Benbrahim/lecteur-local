@@ -1,0 +1,40 @@
+# Petit modèle de tri, essai 5 (preenregistrements/petit-modele-tri-termes.md, 2026-12-01) : chaque jour, 3 fiches
+# proposées pour les termes candidats pas encore décidés (journal en ajout seul), puis bilan face aux décisions.
+name: petit-modele-prospectif
+
+on:
+  schedule:
+    - cron: "47 6 * * *"      # 6 h 47 UTC, après le tri du lundi et avant le travail de l'auteur
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compter
+  cancel-in-progress: false
+
+jobs:
+  prospectif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dépendances (torch sur processeur seulement)
+        run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet sentence-transformers scikit-learn numpy
+      - name: Prédictions puis bilan
+        run: |
+          python -u petit_modele_prospectif.py predire
+          python -u petit_modele_prospectif.py evaluer
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultats/petit-modele-prospectif*.json*
+          git commit -m "Petit modèle de tri : propositions et bilan prospectifs" || exit 0
+          git pull --rebase && git push

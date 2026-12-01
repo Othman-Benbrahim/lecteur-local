@@ -166,3 +166,24 @@ Top-3 au niveau fiche, 392 termes de test, encodeur non ajusté + logistique :
    termes réellement nouveaux est probablement plus bas.
 Pas de relance. Suite à décider par l'auteur : test **prospectif** sur les prochains lots validés (termes jamais vus
 par personne au moment de la prévision).
+
+## Essai 5 : données simulées enrichies et test prospectif (préenregistrement, 2026-12-01, 15 h 10)
+Décision de l'auteur (14 h 31) : enrichir encore les exemples simulés, y compris des situations pas encore
+rencontrées, puis passer au test prospectif. Écrit avant toute prédiction.
+- **Données v2** (`listes/simules-claude-v2.jsonl`, empreinte des deux fichiers `40864f3c86eefcff`) : 3 720 termes,
+  5 par compartiment pour les 744 compartiments de l'inventaire, et 414 termes « anticipation » (6 par fiche :
+  crises, ruptures, événements pas encore survenus). Produits par Claude à partir des seuls noms de fiches et de
+  compartiments, sans lire `valides.txt`. **Pas de nouvelle mesure sur les 392 termes de test des essais 1 à 4** (pour
+  ne pas régler le modèle sur ce test).
+- **Modèle figé** : encodeur `multilingual-e5-small` non ajusté + une régression logistique par fiche, appris sur les
+  données simulées v1 et v2 seules (meilleur bras de l'essai 4), entrée = le terme seul.
+- **Prédiction** (`petit_modele_prospectif.py predire`, chaque jour) : pour chaque terme marqué « ? » dans un fichier
+  de `listes/` et **pas encore décidé** dans `valides.txt`, 3 fiches proposées, horodatées, écrites une seule fois dans
+  `resultats/petit-modele-prospectif.jsonl` (journal en ajout seul). Les propositions ne sont pas montrées dans les
+  fichiers de candidats pendant le test, pour ne pas influencer la décision de l'auteur.
+- **Évaluation** (`evaluer`) : décisions « + » de l'auteur prises après la prédiction, rattachement hors `espace:`.
+  **Critère : top-3 au niveau fiche ≥ 0,70 sur les 100 premiers termes jugés.** Rapporté : top-1, nombre de termes
+  proposés puis refusés.
+- Atteint → proposition à l'auteur d'afficher la colonne « proposition du petit modèle » dans les candidats. Non
+  atteint → retour à l'auteur, sans réglage sur ces 100 termes.
+- Limite : le rythme dépend des nouveaux lots de candidats ; 100 termes jugés peuvent demander plusieurs semaines.
