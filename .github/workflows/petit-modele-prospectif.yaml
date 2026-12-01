@@ -6,6 +6,9 @@ on:
   schedule:
     - cron: "47 6 * * *"      # 6 h 47 UTC, après le tri du lundi et avant le travail de l'auteur
   workflow_dispatch:
+  workflow_run:                 # juste après chaque nouveau lot de candidats, avant que l'auteur ne décide
+    workflows: ["proposer"]
+    types: [completed]
 
 permissions:
   contents: write

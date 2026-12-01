@@ -189,3 +189,7 @@ rencontrées, puis passer au test prospectif. Écrit avant toute prédiction.
 - Limite : le rythme dépend des nouveaux lots de candidats ; 100 termes jugés peuvent demander plusieurs semaines.
 - Correction avant toute prédiction (2026-12-01, 15 h 00) : les candidats sont lus dans `candidats.txt`,
   `termes-proposes.txt` et `tri-propose.txt` seulement (`fondements-proposes.txt` contient des relations, pas des termes).
+- Page de validation (2026-12-01, 15 h 20, demande de l'auteur) : `docs/valider.html` enregistre les décisions de
+  l'auteur directement dans `valides.txt` (jeton GitHub gardé dans son navigateur). Elle n'affiche jamais les
+  propositions du modèle et **bloque la décision d'un terme tant que le modèle n'a pas fait la sienne** (le journal
+  n'est lu que pour la liste des termes déjà proposés). Le passage du modèle suit désormais chaque passage de « proposer ».

@@ -27,6 +27,8 @@ jobs:
         run: python inventaire_fiches.py bot/ecosystemes
       - name: Propositions
         run: python proposer.py bot
+      - name: Compartiments pour la page de validation
+        run: python carte/compartiments_json.py
       - name: Fichier à télécharger
         uses: actions/upload-artifact@v4
         with:
@@ -36,7 +38,7 @@ jobs:
         run: |
           git config user.name "lecteur-local"
           git config user.email "lecteur-local@users.noreply.github.com"
-          git add listes/
+          git add listes/ docs/compartiments.json
           if ! git diff --cached --quiet; then
             git commit -m "propositions du $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull --rebase || true

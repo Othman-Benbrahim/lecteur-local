@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valider les termes</title>
+<style>
+:root{--fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;--plus:#2e7d4f;--moins:#b23a3a;--attente:#e8a317}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--plus:#5fbf86;--moins:#e07070;--attente:#f0b84a}}
+:root[data-theme="dark"]{--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--plus:#5fbf86;--moins:#e07070;--attente:#f0b84a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:14px 16px;border-bottom:1px solid var(--trait);position:sticky;top:0;background:var(--fond);z-index:5}
+header h1{font-size:18px;margin:0 0 4px;font-weight:650}
+.barre{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.barre .compte{color:var(--doux);font-size:13px;margin-right:auto}
+button{font:inherit;cursor:pointer}
+.bouton{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:6px;padding:6px 12px}
+.bouton:disabled{opacity:.45;cursor:default}
+.bouton.leger{background:transparent;color:var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:14px 16px 60px}
+.jeton{background:var(--panneau);border:1px solid var(--trait);border-radius:8px;padding:12px 14px;margin-bottom:14px}
+.jeton p{margin:0 0 8px;color:var(--doux);font-size:13px}
+input[type=text],input[type=password],input[type=search]{padding:6px 8px;border:1px solid var(--trait);border-radius:6px;background:var(--fond);color:var(--texte);font:inherit;width:100%}
+.ligne-jeton{display:flex;gap:8px}
+.filtres{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.filtres button{border:1px solid var(--trait);background:var(--panneau);color:var(--texte);border-radius:999px;padding:4px 10px;font-size:12.5px}
+.filtres button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.carte{background:var(--panneau);border:1px solid var(--trait);border-left:4px solid var(--trait);border-radius:8px;padding:10px 12px;margin-bottom:8px;display:grid;grid-template-columns:1fr auto;gap:6px 12px}
+.carte.plus{border-left-color:var(--plus)}.carte.moins{border-left-color:var(--moins)}
+.terme{font-weight:650;font-size:15px}
+.meta{color:var(--doux);font-size:12px}
+.choix{display:flex;gap:6px;grid-row:1/3;grid-column:2;align-items:flex-start}
+.choix button{width:38px;height:34px;border:1px solid var(--trait);border-radius:6px;background:var(--fond);color:var(--texte);font-size:17px;font-weight:700}
+.choix button:disabled{opacity:.35;cursor:default}
+.choix button.plus.on{background:var(--plus);border-color:var(--plus);color:#fff}
+.choix button.moins.on{background:var(--moins);border-color:var(--moins);color:#fff}
+.ratt{grid-column:1/3;display:flex;gap:6px;align-items:center}
+.ratt label{font-size:12px;color:var(--doux);white-space:nowrap}
+.message{padding:10px 12px;border-radius:8px;margin-bottom:12px;font-size:13px;display:none}
+.message.ok{display:block;background:color-mix(in srgb,var(--plus) 15%,transparent);border:1px solid var(--plus)}
+.message.err{display:block;background:color-mix(in srgb,var(--moins) 15%,transparent);border:1px solid var(--moins)}
+.vide{color:var(--doux);text-align:center;padding:30px}
+a{color:var(--accent)}
+@media (max-width:600px){.carte{grid-template-columns:1fr}.choix{grid-row:auto;grid-column:1}.ratt{flex-direction:column;align-items:stretch}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Valider les termes candidats</h1>
+  <div class="barre">
+    <span class="compte" id="compte">–</span>
+    <button class="bouton leger" id="recharger">Recharger</button>
+    <button class="bouton" id="enregistrer" disabled>Enregistrer</button>
+  </div>
+</header>
+<main>
+  <div class="message" id="message"></div>
+  <section class="jeton" id="zoneJeton">
+    <p>Jeton d'accès GitHub (droit « Contents : read and write » sur le seul dépôt lecteur-local). Il reste dans ce
+    navigateur et n'est envoyé qu'à GitHub.</p>
+    <div class="ligne-jeton">
+      <input type="password" id="jeton" placeholder="github_pat_…" autocomplete="off">
+      <button class="bouton" id="garder">Garder</button>
+      <button class="bouton leger" id="oublier">Oublier</button>
+    </div>
+  </section>
+  <div class="filtres" id="filtres">
+    <button data-f="attente" class="on">À décider</button><button data-f="plus">+ validés</button>
+    <button data-f="moins">− refusés</button><button data-f="tous">Tous</button>
+  </div>
+  <input type="search" id="recherche" placeholder="Chercher un terme…" style="margin-bottom:10px">
+  <datalist id="compartiments"></datalist>
+  <div id="liste"><div class="vide">Colle ton jeton puis « Garder » pour charger les termes.</div></div>
+</main>
+<script>
+const DEPOT = "Othman-Benbrahim/lecteur-local";
+const API = `https://api.github.com/repos/${DEPOT}/contents/`;
+const SOURCES = ["listes/candidats.txt"];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const lire = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
+const ecrire = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
+let jeton = lire("lecteur-jeton"), termes = [], filtre = "attente";
+
+function msg(texte, ok) { const m = document.getElementById("message"); m.className = "message " + (ok ? "ok" : "err"); m.textContent = texte; }
+async function gh(chemin, options = {}) {
+  const r = await fetch(API + chemin, {...options, headers: {"Authorization": "Bearer " + jeton,
+    "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", ...(options.headers || {})}, cache: "no-store"});
+  if (!r.ok) throw new Error(`GitHub ${r.status} sur ${chemin}`);
+  return r.json();
+}
+function texteDe(fichier) {
+  const octets = Uint8Array.from(atob(fichier.content.replace(/\n/g, "")), c => c.charCodeAt(0));
+  return new TextDecoder("utf-8").decode(octets);
+}
+function base64(texte) {
+  const octets = new TextEncoder().encode(texte); let s = "";
+  for (let i = 0; i < octets.length; i += 0x8000) s += String.fromCharCode(...octets.subarray(i, i + 0x8000));
+  return btoa(s);
+}
+function decides(valides) {
+  const d = new Set();
+  for (const l of valides.split("\n")) if (/^[+-] \| /.test(l)) d.add(l.split(" | ")[1].trim().toLowerCase());
+  return d;
+}
+function rattachementPropre(r) {
+  // fiche:compartiment[:élément] → fiche:compartiment ; espace:pays:X gardé tel quel ; « ? » ou vide → vide
+  return (r || "").split(";").map(x => x.trim()).filter(x => x && x !== "?").map(x =>
+    x.startsWith("espace:") ? x : x.split(":").slice(0, 2).join(":")).filter((x, i, a) => a.indexOf(x) === i).join(";");
+}
+async function charger() {
+  if (!jeton) return;
+  document.getElementById("liste").innerHTML = `<div class="vide">Chargement…</div>`;
+  try {
+    const valides = texteDe(await gh("listes/valides.txt"));
+    const deja = decides(valides);
+    // termes déjà vus par le petit modèle (noms seulement : ses propositions ne sont jamais lues ici)
+    let predits = new Set();
+    try {
+      const j = texteDe(await gh("resultats/petit-modele-prospectif.jsonl"));
+      for (const l of j.split("\n")) if (l.trim()) predits.add(JSON.parse(l).terme.toLowerCase());
+    } catch (e) {}
+    const vus = new Set(); termes = [];
+    for (const src of SOURCES) {
+      const texte = texteDe(await gh(src));
+      for (const l of texte.split("\n")) {
+        if (!l.startsWith("? | ")) continue;
+        const c = l.split(" | ").map(x => x.trim());
+        const cle = (c[1] || "").toLowerCase();
+        if (!cle || deja.has(cle) || vus.has(cle)) continue;
+        vus.add(cle);
+        termes.push({terme: c[1], langue: c[2] || "", ratt: rattachementPropre(c[3]), source: c[4] || "",
+                     vu: c[5] || "", depuis: c[6] || "", emetteurs: c[7] || "", decision: "", attente: !predits.has(cle)});
+      }
+    }
+    document.getElementById("zoneJeton").style.display = "none";
+    afficher();
+  } catch (e) {
+    msg("Chargement impossible : " + e.message + ". Vérifie le jeton (dépôt lecteur-local, droit Contents).", false);
+    document.getElementById("zoneJeton").style.display = "";
+  }
+}
+function afficher() {
+  const q = document.getElementById("recherche").value.trim().toLowerCase();
+  const t = termes.filter(x => (filtre === "tous" || (filtre === "attente" ? !x.decision : x.decision === filtre))
+                              && (!q || x.terme.toLowerCase().includes(q)));
+  const n = termes.filter(x => x.decision).length;
+  document.getElementById("compte").textContent =
+    `${termes.length} terme${termes.length > 1 ? "s" : ""} en attente · ${n} décision${n > 1 ? "s" : ""} prête${n > 1 ? "s" : ""} à enregistrer`;
+  document.getElementById("enregistrer").disabled = !n;
+  const liste = document.getElementById("liste");
+  if (!t.length) { liste.innerHTML = `<div class="vide">${termes.length ? "Rien dans ce filtre." : "Aucun terme en attente. Lance le workflow « proposer » pour un nouveau lot."}</div>`; return; }
+  liste.innerHTML = t.slice(0, 300).map(x => {
+    const i = termes.indexOf(x);
+    return `<div class="carte ${x.decision}" data-i="${i}">
+      <div><div class="terme">${esc(x.terme)}</div>
+        <div class="meta">${esc(x.langue)} · ${esc(x.vu)} ${esc(x.depuis)} · ${esc(x.emetteurs)}${x.source ? " · " + esc(x.source) : ""}</div></div>
+      ${x.attente ? `<div class="meta" style="grid-column:1/3;color:var(--attente)">Le petit modèle n'a pas encore fait sa proposition (test en aveugle) : reviens dans quelques minutes.</div>` : ""}
+      <div class="choix"><button ${x.attente ? "disabled" : ""} class="plus ${x.decision === "plus" ? "on" : ""}" data-d="plus" title="Valider">+</button>
+        <button ${x.attente ? "disabled" : ""} class="moins ${x.decision === "moins" ? "on" : ""}" data-d="moins" title="Refuser">−</button></div>
+      <div class="ratt"><label>Rattachement</label>
+        <input type="text" list="compartiments" value="${esc(x.ratt)}" placeholder="fiche:compartiment (plusieurs : séparés par ;)"></div>
+    </div>`; }).join("") + (t.length > 300 ? `<div class="vide">Les 300 premiers sont affichés : utilise la recherche.</div>` : "");
+}
+document.getElementById("liste").addEventListener("click", e => {
+  const b = e.target.closest(".choix button"); if (!b) return;
+  const x = termes[+b.closest(".carte").dataset.i];
+  x.decision = x.decision === b.dataset.d ? "" : b.dataset.d;
+  afficher();
+});
+document.getElementById("liste").addEventListener("change", e => {
+  if (e.target.matches(".ratt input")) termes[+e.target.closest(".carte").dataset.i].ratt = rattachementPropre(e.target.value);
+});
+document.getElementById("filtres").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  filtre = b.dataset.f; document.querySelectorAll("#filtres button").forEach(x => x.classList.toggle("on", x === b)); afficher();
+});
+document.getElementById("recherche").addEventListener("input", afficher);
+document.getElementById("garder").addEventListener("click", () => {
+  jeton = document.getElementById("jeton").value.trim(); ecrire("lecteur-jeton", jeton); charger();
+});
+document.getElementById("oublier").addEventListener("click", () => {
+  jeton = ""; ecrire("lecteur-jeton", ""); document.getElementById("jeton").value = ""; msg("Jeton effacé de ce navigateur.", true);
+});
+document.getElementById("recharger").addEventListener("click", () => { document.getElementById("message").className = "message"; charger(); });
+document.getElementById("enregistrer").addEventListener("click", async () => {
+  const choisis = termes.filter(x => x.decision);
+  const sansRatt = choisis.filter(x => x.decision === "plus" && !x.ratt);
+  if (sansRatt.length && !confirm(`${sansRatt.length} terme(s) validé(s) sans rattachement : ils seront gardés mais ne compteront pas tant qu'ils n'ont pas de fiche. Continuer ?`)) return;
+  const bouton = document.getElementById("enregistrer"); bouton.disabled = true; bouton.textContent = "Enregistrement…";
+  const maintenant = new Date(), jour = maintenant.toISOString().slice(0, 10),
+        heure = maintenant.toLocaleTimeString("fr-FR", {hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris"}).replace(":", " h ");
+  const lignes = [`# ${jour}, ${heure} : ${choisis.length} décisions de l'auteur (page de validation)`].concat(choisis.map(x =>
+    [x.decision === "plus" ? "+" : "-", x.terme, x.langue, x.decision === "plus" ? (x.ratt || "?") : "",
+     `${x.decision === "plus" ? "validé" : "refusé"} par l'auteur dans la page de validation le ${jour}${x.source ? " ; " + x.source : ""}`,
+     x.emetteurs].join(" | ")));
+  for (let essai = 0; essai < 2; essai++) {
+    try {
+      const f = await gh("listes/valides.txt");
+      const avant = texteDe(f), deja = decides(avant);
+      const ajout = lignes.filter((l, i) => i === 0 || !deja.has(l.split(" | ")[1].trim().toLowerCase()));
+      const apres = avant.replace(/\n*$/, "\n") + ajout.join("\n") + "\n";
+      await gh("listes/valides.txt", {method: "PUT", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({message: `valides : ${ajout.length - 1} décisions de l'auteur (page de validation)`, content: base64(apres), sha: f.sha})});
+      msg(`${ajout.length - 1} décisions enregistrées dans valides.txt.`, true);
+      bouton.textContent = "Enregistrer"; await charger(); return;
+    } catch (e) {
+      if (essai === 1) { msg("Échec de l'enregistrement : " + e.message + ". Tes choix sont gardés sur la page, réessaie.", false); }
+    }
+  }
+  bouton.textContent = "Enregistrer"; bouton.disabled = false;
+});
+fetch("compartiments.json").then(r => r.json()).then(c => {
+  document.getElementById("compartiments").innerHTML = c.map(x => `<option value="${esc(x.id)}">${esc(x.nom)}</option>`).join("");
+}).catch(() => {});
+if (jeton) { document.getElementById("zoneJeton").style.display = "none"; charger(); }
+</script>
+</body>
+</html>
