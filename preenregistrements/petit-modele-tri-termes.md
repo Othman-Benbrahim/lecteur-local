@@ -123,3 +123,28 @@ sans l'atteindre.
 3. Le repère simple à 0,10 montre que les lots du test portent sur d'autres fiches que ceux de l'apprentissage :
    deviner la fiche d'un terme d'un lot nouveau est difficile par nature.
 Piste close pour le rattachement sous cette forme. Seul le refus s'approche d'un usage (pré-filtre des rubriques).
+
+## Essai 4 : substrat élargi, inventaire et données simulées (préenregistrement, 2026-12-01, 13 h 45)
+Hypothèse de l'auteur (13 h 36) : le substrat d'apprentissage est trop maigre ; des cas produits par Claude
+transféreraient sa compétence de classement au petit modèle. Décision de l'auteur à 13 h 38. Écrit **avant** la
+production des données simulées et avant tout calcul.
+- **Substrats comparés** (l'entrée est toujours le **terme seul**, meilleure entrée des essais 1 à 3) :
+  - S1 : décisions de l'auteur, part d'apprentissage (comme l'essai 1) ;
+  - S2 : S1 + l'**inventaire des fiches** (`listes/inventaire-fiches.csv`, 2 721 éléments validés, étiquette = fiche ;
+    texte de l'élément tronqué à 200 caractères) ;
+  - S3 : S2 + les **données simulées** ;
+  - S4 : données simulées seules (mesure de ce que Claude transmet).
+- **Données simulées** (`listes/simules-claude.jsonl`) : pour chacune des 69 fiches de l'inventaire, environ 25 à 30
+  termes plausibles (acteurs, sigles, lieux, expressions ; en anglais, français et allemand), produits par Claude
+  **à partir des seuls noms de fiches et de compartiments**, sans lire `valides.txt`. Réserve déclarée : Claude a vu
+  plus tôt dans la journée quelques lignes de `valides.txt` (exemples de refus, les 12 rattachements les plus
+  fréquents, le terme « EPL »).
+- **Test inchangé** : les 20 % les plus récents des décisions de l'auteur, niveau fiche, top-3, mêmes 392 termes.
+  Jamais de note sur des données simulées. Les pseudo-fiches `à identifier` et `émetteur` restent dans le test
+  telles quelles.
+- **Apprentissage** : encodeur `multilingual-e5-small` non ajusté + régression logistique une par fiche (meilleur
+  témoin de l'essai 3) ; et, pour S3 seulement, encodeur ajusté (mêmes réglages que l'essai 3), avec **précision
+  top-3 sur l'apprentissage et probabilités du test gardées** pour diagnostiquer un apprentissage raté.
+- **Critère** : le meilleur bras ≥ 0,70 et au moins 5 points au-dessus du repère lexical (TF-IDF caractères +
+  voisins, appris sur S1). **Rapporté** : le gain S2 − S1, S3 − S2 (apport propre des données simulées), S4 seul.
+- Refus non mesuré dans cet essai (les données simulées ne contiennent pas de refus). Un seul passage.
