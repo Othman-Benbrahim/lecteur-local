@@ -1,0 +1,156 @@
+{
+ "preenregistrement": "preenregistrements/petit-modele-tri-termes.md",
+ "graine": 20261201,
+ "k": 10,
+ "rattachement": {
+  "n_apprentissage": 1715,
+  "n_test_total": 429,
+  "fiche": {
+   "test_dans_critere": 392,
+   "test_a_fiche_nouvelle": 37,
+   "repere_simple": {
+    "n": 392,
+    "top3": 0.0995,
+    "top1": 0.0077
+   },
+   "repere_lexical": {
+    "n": 392,
+    "top3": 0.2015,
+    "top1": 0.0842,
+    "par_langue": {
+     "fr": {
+      "n": 140,
+      "top3": 0.1929,
+      "top1": 0.0571
+     },
+     "en": {
+      "n": 132,
+      "top3": 0.2348,
+      "top1": 0.1061
+     },
+     "de": {
+      "n": 54,
+      "top3": 0.2407,
+      "top1": 0.1296
+     },
+     "nom": {
+      "n": 66,
+      "top3": 0.1212,
+      "top1": 0.0606
+     }
+    }
+   },
+   "encodeur": {
+    "n": 392,
+    "top3": 0.2934,
+    "top1": 0.1173,
+    "par_langue": {
+     "fr": {
+      "n": 140,
+      "top3": 0.2643,
+      "top1": 0.1429
+     },
+     "en": {
+      "n": 132,
+      "top3": 0.3182,
+      "top1": 0.1515
+     },
+     "de": {
+      "n": 54,
+      "top3": 0.3519,
+      "top1": 0.1111
+     },
+     "nom": {
+      "n": 66,
+      "top3": 0.2576,
+      "top1": 0.0
+     }
+    }
+   }
+  },
+  "compartiment": {
+   "test_dans_critere": 54,
+   "test_a_fiche_nouvelle": 375,
+   "repere_simple": {
+    "n": 54,
+    "top3": 0.0556,
+    "top1": 0.0
+   },
+   "repere_lexical": {
+    "n": 54,
+    "top3": 0.2407,
+    "top1": 0.1111,
+    "par_langue": {
+     "en": {
+      "n": 25,
+      "top3": 0.28,
+      "top1": 0.2
+     },
+     "de": {
+      "n": 3,
+      "top3": 0.6667,
+      "top1": 0.3333
+     },
+     "nom": {
+      "n": 1,
+      "top3": 0.0,
+      "top1": 0.0
+     },
+     "fr": {
+      "n": 25,
+      "top3": 0.16,
+      "top1": 0.0
+     }
+    }
+   },
+   "encodeur": {
+    "n": 54,
+    "top3": 0.3333,
+    "top1": 0.1852,
+    "par_langue": {
+     "en": {
+      "n": 25,
+      "top3": 0.4,
+      "top1": 0.2
+     },
+     "de": {
+      "n": 3,
+      "top3": 0.6667,
+      "top1": 0.3333
+     },
+     "nom": {
+      "n": 1,
+      "top3": 0.0,
+      "top1": 0.0
+     },
+     "fr": {
+      "n": 25,
+      "top3": 0.24,
+      "top1": 0.16
+     }
+    }
+   }
+  }
+ },
+ "refus": {
+  "n": 2635,
+  "refuses": 163,
+  "repere_lexical": {
+   "rappel": 0.3067,
+   "precision": 0.3571,
+   "predits_refus": 140
+  },
+  "encodeur": {
+   "rappel": 0.6933,
+   "precision": 0.2653,
+   "predits_refus": 426
+  }
+ },
+ "critere": {
+  "top3_fiche_encodeur": 0.2934,
+  "top3_fiche_lexical": 0.2015,
+  "rattachement_atteint": false,
+  "refus_atteint": false
+ },
+ "duree_s": 45.4
+}
