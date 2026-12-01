@@ -43,7 +43,7 @@ def empreinte() -> str:
 def decisions() -> dict[str, dict]:
     """terme (minuscules) → {decision, fiches} pour toutes les lignes décidées de valides.txt."""
     out = {}
-    for l in VALIDES.open(encoding="utf-8"):
+    for rang, l in enumerate(VALIDES.open(encoding="utf-8")):
         if l[:2] not in ("+ ", "- "):
             continue
         c = [x.strip() for x in l.rstrip("\n").split(" | ")]
@@ -59,7 +59,8 @@ def decisions() -> dict[str, dict]:
         m = re.search(r"fiche de l'auteur : ([\w-]+)", note)
         if m and not fiches:
             fiches = [m.group(1)]
-        out[c[1].lower()] = {"decision": c[0], "fiches": fiches, "hasard": "échantillon" in note and MARQUE_HASARD in note}
+        out[c[1].lower()] = {"decision": c[0], "fiches": fiches, "hasard": "échantillon" in note and MARQUE_HASARD in note,
+                             "rang": rang}
     return out
 
 
@@ -108,6 +109,36 @@ def predire() -> int:
     return 0
 
 
+FRACTIONS = (0.05, 0.1, 0.2, 0.3, 0.5, 0.7, 0.9)
+
+
+def suivi_continu(succes: list[bool], seuil: float = 0.70, alpha: float = 0.05) -> dict:
+    """Amendement 4 (2026-12-02) : test « valide à tout moment » par paris (martingales de capital mélangées sur une
+    grille de fractions, inégalité de Ville ; Waudby-Smith et Ramdas 2023 ; idée relevée dans BranchCert, arXiv
+    2611.41181). On peut le regarder après chaque décision sans gonfler le risque d'erreur. Deux paris à α/2 chacun :
+    « le taux dépasse le seuil » et « le taux est sous le seuil ». Verdict dès qu'un capital moyen atteint 2/α."""
+    import math
+    log_haut = [0.0] * len(FRACTIONS)
+    log_bas = [0.0] * len(FRACTIONS)
+    limite = 2 / alpha
+    verdict, apres = None, None
+    for n, x in enumerate(succes, 1):
+        x = 1.0 if x else 0.0
+        for k, f in enumerate(FRACTIONS):
+            log_haut[k] += math.log1p((f / seuil) * (x - seuil))
+            log_bas[k] += math.log1p((f / (1 - seuil)) * (seuil - x))
+        haut = sum(math.exp(v) for v in log_haut) / len(FRACTIONS)
+        bas = sum(math.exp(v) for v in log_bas) / len(FRACTIONS)
+        if verdict is None and haut >= limite:
+            verdict, apres = "au-dessus du seuil", n
+        elif verdict is None and bas >= limite:
+            verdict, apres = "sous le seuil", n
+    return {"seuil": seuil, "alpha": alpha, "n": len(succes),
+            "capital_haut": round(sum(math.exp(v) for v in log_haut) / len(FRACTIONS), 3),
+            "capital_bas": round(sum(math.exp(v) for v in log_bas) / len(FRACTIONS), 3),
+            "verdict": verdict, "apres_n_decisions": apres}
+
+
 def evaluer() -> int:
     """Compare chaque proposition à la décision de l'auteur, quand elle existe (« + » avec rattachement hors espace)."""
     decides = decisions()
@@ -122,7 +153,8 @@ def evaluer() -> int:
             continue
         top = [f for f, _ in l["top3"]]
         ligne = {"terme": l["terme"], "predit_le": l["predit_le"][:10], "decision": d["decision"],
-                 "fiches_auteur": d["fiches"], "top3": l["top3"], "hasard": d.get("hasard", False)}
+                 "fiches_auteur": d["fiches"], "top3": l["top3"], "hasard": d.get("hasard", False),
+                 "rang": d.get("rang", 0)}
         if d["decision"] == "+" and d["fiches"]:
             ligne["top3_ok"] = bool(set(top) & set(d["fiches"]))
             ligne["top1_ok"] = top[0] in d["fiches"]
@@ -136,11 +168,12 @@ def evaluer() -> int:
                                           and not decides.get(l["terme"].lower(), {}).get("claude")),
              "critere": "top-3 ≥ 0,70 sur les 100 premiers termes jugés",
              "atteint": (sum(j["top3_ok"] for j in juges[:100]) / 100 >= 0.70) if n >= 100 else None}
-    h = [j for j in juges if j["hasard"]]
+    h = sorted((j for j in juges if j["hasard"]), key=lambda j: j["rang"])   # ordre des décisions (amendement 4)
     bilan["hasard"] = {"jugees": len(h),
                        "top3": round(sum(j["top3_ok"] for j in h) / len(h), 4) if h else None,
                        "top1": round(sum(j["top1_ok"] for j in h) / len(h), 4) if h else None,
-                       "atteint": (sum(j["top3_ok"] for j in h[:100]) / 100 >= 0.70) if len(h) >= 100 else None}
+                       "atteint": (sum(j["top3_ok"] for j in h[:100]) / 100 >= 0.70) if len(h) >= 100 else None,
+                       "suivi_continu": suivi_continu([j["top3_ok"] for j in h])}
     BILAN.write_text(json.dumps(bilan, ensure_ascii=False, indent=1), encoding="utf-8")
     PAGE.parent.mkdir(exist_ok=True)
     PAGE.write_text(json.dumps({"mis_a_jour": datetime.now(timezone.utc).isoformat(timespec="minutes"),

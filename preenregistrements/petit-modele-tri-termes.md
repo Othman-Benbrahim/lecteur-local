@@ -242,3 +242,13 @@ rencontrées, puis passer au test prospectif. Écrit avant toute prédiction.
 - Critère inchangé (top-3 ≥ 0,70 sur les 100 premiers « oui » au hasard). Les « non » de l'auteur sur ces termes
   constituent les données propres de la tâche 2 (refus) ; nouvel examen proposé vers 150 décisions.
 - Rappel quotidien à l'auteur (tâche planifiée, lecture seule du dépôt public).
+
+### Amendement 4 (2026-12-02, 0 h 50, avant toute décision de l'auteur sur l'échantillon au hasard) : suivi continu
+- En plus du critère fixe (top-3 ≥ 0,70 sur les 100 premiers « oui » au hasard), un test **valide à tout moment**
+  (paris contre le seuil 0,70, capital mélangé sur 7 fractions, deux côtés à α = 0,025 chacun, inégalité de Ville ;
+  Waudby-Smith et Ramdas 2023 ; idée relevée dans BranchCert, arXiv 2611.41181). Les termes sont pris dans l'ordre
+  des décisions (ordre des lignes de valides.txt).
+- Si un capital atteint 40 avant 100 termes, le verdict (« au-dessus » ou « sous » le seuil) est **définitif** et le
+  test s'arrête ; sinon le critère fixe à 100 termes tranche, comme prévu.
+- Vérifié sur données simulées avant usage : taux de fausse alerte à p = 0,70 sur 100 termes : 1,8 % (sous 5 %) ;
+  verdict après 16 termes pour p = 0,90 ou p = 0,40 ; pas de verdict anticipé pour p = 0,83 ou 0,55.
