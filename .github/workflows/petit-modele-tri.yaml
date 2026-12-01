@@ -4,6 +4,11 @@ name: petit-modele-tri
 
 on:
   workflow_dispatch:
+    inputs:
+      essai:
+        description: "1 = terme seul (fait le 2026-12-01) ; 2 = entrée enrichie par le contexte"
+        required: true
+        default: "2"
 
 permissions:
   contents: write
@@ -18,6 +23,12 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Puits du bot (dépôt public, lecture seule ; essai 2)
+        uses: actions/checkout@v4
+        with:
+          repository: Othman-Benbrahim/metac-bot-template
+          path: bot
+          sparse-checkout: registre/puits
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -26,11 +37,14 @@ jobs:
           pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet sentence-transformers scikit-learn numpy
       - name: Calcul (un seul passage)
-        run: python -u petit_modele_tri.py
+        run: |
+          if [ "${{ inputs.essai }}" = "2" ]; then python -u petit_modele_tri.py --contexte bot/registre/puits
+          else python -u petit_modele_tri.py; fi
       - name: Résultat dans le dépôt
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add resultats/petit-modele-tri-termes.json
+          rm -rf bot
+          git add resultats/petit-modele-tri-termes*.json
           git commit -m "Petit modèle de tri : résultat du passage unique" || exit 0
           git pull --rebase && git push

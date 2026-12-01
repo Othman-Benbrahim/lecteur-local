@@ -60,3 +60,20 @@ Conflit d'intérêts déclaré : la procédure est rédigée par un modèle d'An
 partagés entre fiches). Suite prévue au préenregistrement : ajustement fin sur Kaggle. Alternative à soumettre à
 l'auteur : enrichir l'entrée (note de rattachement, description Wikidata, titres d'articles où le terme apparaît),
 nouveau préenregistrement dans les deux cas.
+
+## Essai 2 : entrée enrichie par le contexte (préenregistrement, 2026-12-01, 11 h 45, décision de l'auteur à 11 h 30)
+L'auteur décide : le contexte d'abord, l'ajustement fin ensuite (essai 3, préenregistré à part). Écrit avant tout
+calcul sur l'entrée enrichie ; seules les **couvertures** ont été comptées (pas de résultat).
+- **Entrée** : `terme | description Wikidata | émetteurs | jusqu'à 5 titres d'articles`, les éléments absents omis.
+  - description Wikidata : le seul texte entre parenthèses après `wikidata:Q…` dans la note (391 termes). **Le reste
+    de la note est exclu** : il dit souvent la décision (« rubrique maison », « proposé d'après la fiche »).
+  - émetteurs : la 6ᵉ colonne de `valides.txt` (domaines où le terme a été vu au moment de la proposition ; 1 624).
+  - titres : ceux des articles où le collecteur a relevé le terme (`comptes/situations.jsonl`, champ `termes`),
+    retrouvés par leur lien dans le puits du bot (`registre/puits/*.jsonl.gz` ; 2 912 situations sur 7 528 ont un
+    titre ; 869 termes sur 2 635 ont au moins un titre). Les 5 plus récents, par ordre de date.
+- **Même découpage, mêmes graines, mêmes k, mêmes seuils** que l'essai 1. Concurrents : repère lexical sur l'entrée
+  enrichie, encodeur sur l'entrée enrichie. Le critère compare l'encodeur enrichi au repère lexical enrichi.
+- **Rapporté** : le gain sur l'encodeur à terme seul (essai 1 : 0,29) ; les résultats séparés pour les termes avec et
+  sans titre.
+- **Limite** : les titres ont été collectés après la décision pour les premiers lots ; en usage réel, les titres
+  existent au moment de la proposition (le candidat est vu dans des articles), donc l'information est disponible.

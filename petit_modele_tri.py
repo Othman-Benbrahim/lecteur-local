@@ -20,6 +20,30 @@ GRAINE = 20261201
 K = 10
 FICHIER = Path("listes/valides.txt")
 SORTIE = Path("resultats/petit-modele-tri-termes.json")
+SORTIE_CONTEXTE = Path("resultats/petit-modele-tri-termes-contexte.json")   # essai 2 (2026-12-01, 11 h 45)
+
+
+def contexte(puits: str | None) -> dict[str, list[str]]:
+    """Titres des articles où le collecteur a relevé chaque terme (5 plus récents), via le puits du bot."""
+    import glob
+    import gzip
+    titres: dict[str, str] = {}
+    for f in sorted(glob.glob(f"{puits}/*.jsonl.gz")) if puits else []:
+        for ligne in gzip.open(f, "rt", encoding="utf-8"):
+            try:
+                d = json.loads(ligne)
+            except ValueError:
+                continue
+            if d.get("u") and d.get("t"):
+                titres[d["u"]] = d["t"]
+    par_terme: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    for ligne in Path("comptes/situations.jsonl").open(encoding="utf-8"):
+        s = json.loads(ligne)
+        t = titres.get(s.get("lien"))
+        if t:
+            for terme in s.get("termes") or []:
+                par_terme[terme].append((s.get("jour") or "", t))
+    return {k: [t for _, t in sorted(set(v), reverse=True)[:5]] for k, v in par_terme.items()}
 
 
 def lire() -> list[dict]:
@@ -29,7 +53,10 @@ def lire() -> list[dict]:
             continue
         c = [x.strip() for x in ligne.rstrip("\n").split(" | ")]
         ratt = [r.strip() for r in (c[3] if len(c) > 3 else "").split(";") if r.strip()]
+        import re
+        wd = re.search(r"wikidata:Q\d+ \(([^)]*)\)", c[4] if len(c) > 4 else "")
         out.append({"decision": c[0], "terme": c[1], "langue": c[2] if len(c) > 2 else "",
+                    "wikidata": wd.group(1) if wd else "", "emetteurs": c[5] if len(c) > 5 else "",
                     "compartiments": [r for r in ratt if not r.startswith("espace:")]})
     return out
 
@@ -83,6 +110,24 @@ def rattachement(donnees: list[dict], vecteurs: dict[str, np.ndarray]) -> dict:
     return res
 
 
+def avec_sans_titre(donnees: list[dict], vecteurs: dict, titres: dict) -> dict:
+    """Top-3 au niveau fiche, séparé selon que le terme de test a au moins un titre ou non."""
+    plus = [d for d in donnees if d["decision"] == "+" and d["compartiments"]]
+    coupe = int(len(plus) * 0.8)
+    app, test = plus[:coupe], plus[coupe:]
+    et_app = [sorted({fiche(c) for c in d["compartiments"]}) for d in app]
+    connus = {e for es in et_app for e in es}
+    out = {}
+    for nom, (va, vt) in vecteurs.items():
+        props = top3_knn(vt[coupe:] @ va[:coupe].T, et_app)
+        for cle, cond in (("avec_titre", True), ("sans_titre", False)):
+            idx = [i for i, d in enumerate(test) if bool(titres.get(d["terme"])) == cond
+                   and {fiche(c) for c in d["compartiments"]} & connus]
+            out.setdefault(cle, {})[nom] = mesures([props[i] for i in idx],
+                                                   [{fiche(c) for c in test[i]["compartiments"]} for i in idx])
+    return out
+
+
 def refus(donnees: list[dict], matrices: dict) -> dict:
     from sklearn.linear_model import LogisticRegression
     from sklearn.model_selection import StratifiedKFold
@@ -109,12 +154,20 @@ def refus(donnees: list[dict], matrices: dict) -> dict:
 def principal() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--sans-encodeur", action="store_true")
+    p.add_argument("--contexte", metavar="DOSSIER_PUITS", help="essai 2 : entrée enrichie (dossier registre/puits)")
     a = p.parse_args()
     t0 = time.time()
     donnees = lire()
-    termes = [d["terme"] for d in donnees]
+    titres = contexte(a.contexte) if a.contexte else {}
+
+    def entree(d: dict) -> str:
+        if not a.contexte:
+            return d["terme"]
+        morceaux = [d["terme"], d["wikidata"], d["emetteurs"], " ; ".join(titres.get(d["terme"], []))]
+        return " | ".join(m for m in morceaux if m)
+    termes = [entree(d) for d in donnees]
     plus = [d for d in donnees if d["decision"] == "+" and d["compartiments"]]
-    termes_plus = [d["terme"] for d in plus]
+    termes_plus = [entree(d) for d in plus]
 
     from sklearn.feature_extraction.text import TfidfVectorizer
     from sklearn.preprocessing import normalize
@@ -144,10 +197,17 @@ def principal() -> int:
             "rattachement_atteint": bool(f["encodeur"]["top3"] >= 0.70
                                          and f["encodeur"]["top3"] - f["repere_lexical"]["top3"] >= 0.05),
             "refus_atteint": bool(r["rappel"] >= 0.80 and r["precision"] >= 0.50)}
+    if a.contexte:
+        res["essai"] = 2
+        res["couverture"] = {"termes_avec_titre": sum(1 for d in donnees if titres.get(d["terme"])),
+                             "termes_avec_wikidata": sum(1 for d in donnees if d["wikidata"]),
+                             "termes_avec_emetteurs": sum(1 for d in donnees if d["emetteurs"])}
+        res["rattachement"]["avec_sans_titre"] = avec_sans_titre(donnees, vecteurs, titres)
     res["duree_s"] = round(time.time() - t0, 1)
-    SORTIE.parent.mkdir(exist_ok=True)
-    SORTIE.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps(res, ensure_ascii=False, indent=1))
+    sortie = SORTIE_CONTEXTE if a.contexte else SORTIE
+    sortie.parent.mkdir(exist_ok=True)
+    sortie.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps(res, ensure_ascii=False, indent=1)[:6000])
     return 0
 
 
