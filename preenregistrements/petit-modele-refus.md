@@ -71,7 +71,7 @@ les rubriques maison, noms d'émissions, chemins, personnes privées, lieux et s
 Reprise faite en lisant les termes, **sans** regarder les scores ni les erreurs du modèle terme par terme au-delà des
 20 exemples publiés dans le résultat de l'essai 1 (dont seuls des termes du test, non modifiés). Le test (décisions
 de l'auteur) est inchangé.
-- Apprentissage : 3 312 termes, 1 954 refus. Test : 2 767 termes, 171 refus.
+- Apprentissage : 3 312 termes distincts, 1 949 refus (1 954 lignes). Test : 2 767 termes, 171 refus.
 - Même entrée, mêmes modèles, mêmes seuils, **même critère** que l'essai 1. Un seul passage ; sortie
   `resultats/petit-modele-refus-2.json`.
 - Limite : la reprise vise justement le désaccord révélé par l'essai 1 ; un succès dirait que le modèle suit la règle
