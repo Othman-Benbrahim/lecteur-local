@@ -27,6 +27,7 @@ Les types génériques, les forces non humaines et les éléments (thésaurus) v
 from __future__ import annotations
 
 import csv
+import os
 import re
 from urllib.parse import urljoin, urlparse
 import sys
@@ -207,7 +208,10 @@ def principal() -> int:
     with httpx.Client(headers={"User-Agent": politesse.UA.replace("metac-bot-template", "lecteur-local")},
                       timeout=30, follow_redirects=True) as c:
         nommes = [l for l in inv if l["sorte"] == "acteur" and l["generique"] == "non"]
-        props = wikidata(c, politesse, nommes) + flux_rss(c, politesse, FLUX, connus)
+        # 2026-12-01 : le passage automatique de la nuit ne réinterroge pas Wikidata (mêmes acteurs chaque nuit ;
+        # condition de l'auteur du 22/11 : « un intervalle raisonnable ») ; seulement au lancement manuel.
+        sans_wd = os.environ.get("SANS_WIKIDATA") == "1"
+        props = ([] if sans_wd else wikidata(c, politesse, nommes)) + flux_rss(c, politesse, FLUX, connus)
     REFS = LISTES / "references.txt"
     refs = {}
     if REFS.exists():

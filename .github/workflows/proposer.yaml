@@ -29,6 +29,8 @@ jobs:
         run: python inventaire_fiches.py bot/ecosystemes
       - name: Propositions
         run: python proposer.py bot
+        env:
+          SANS_WIKIDATA: ${{ github.event_name == 'schedule' && '1' || '' }}
       - name: Compartiments pour la page de validation
         run: python carte/compartiments_json.py
       - name: Fichier à télécharger
