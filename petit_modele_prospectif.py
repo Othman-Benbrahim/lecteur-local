@@ -46,6 +46,10 @@ def decisions() -> dict[str, dict]:
         ratt = c[3] if len(c) > 3 else ""
         fiches = sorted({r.strip().split(":", 1)[0] for r in ratt.split(";")
                          if r.strip() and not r.strip().startswith("espace:")})
+        # 2026-12-01 : les décisions prises par Claude (tri délégué) ne comptent pas pour le test
+        if "décision de Claude" in (c[4] if len(c) > 4 else ""):
+            out[c[1].lower()] = {"decision": c[0], "fiches": fiches, "claude": True}
+            continue
         out[c[1].lower()] = {"decision": c[0], "fiches": fiches}
     return out
 
@@ -104,6 +108,8 @@ def evaluer() -> int:
         d = decides.get(l["terme"].lower())
         if not d:
             en_attente += 1
+            continue
+        if d.get("claude"):
             continue
         top = [f for f, _ in l["top3"]]
         ligne = {"terme": l["terme"], "predit_le": l["predit_le"][:10], "decision": d["decision"],

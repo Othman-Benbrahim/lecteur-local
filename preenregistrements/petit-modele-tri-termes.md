@@ -193,3 +193,7 @@ rencontrées, puis passer au test prospectif. Écrit avant toute prédiction.
   l'auteur directement dans `valides.txt` (jeton GitHub gardé dans son navigateur). Elle n'affiche jamais les
   propositions du modèle et **bloque la décision d'un terme tant que le modèle n'a pas fait la sienne** (le journal
   n'est lu que pour la liste des termes déjà proposés). Le passage du modèle suit désormais chaque passage de « proposer ».
+- Tri délégué (2026-12-01, 17 h, demande de l'auteur à 16 h 24 : 3 518 candidats, « c'est trop ») : 150 termes tirés au
+  hasard (graine 20261201) sont laissés à l'auteur ; Claude tranche les 3 365 autres (1 117 « + », 2 248 « − »), notés
+  « décision de Claude » dans `valides.txt` et **exclus du test** (Claude a aussi produit les données d'apprentissage :
+  ses décisions ne mesureraient que son accord avec lui-même). Le test ne compte que les décisions de l'auteur.
