@@ -107,3 +107,19 @@ le modèle est petit (118 M) et les entrées courtes, l'ajustement tient en quel
   au-dessus du repère lexical ; refus : rappel ≥ 0,80 et précision ≥ 0,50).
 - **Rapporté** : l'apport de l'ajustement (ajusté contre non ajusté, même entrée) ; avec et sans titre ; par langue ;
   durée. Un seul passage.
+
+## Résultat de l'essai 3 (2026-12-01, run 46637249351, 59 min ; `resultats/petit-modele-tri-termes-ajuste.json`)
+**Critère non atteint.** Rattachement, fiche (392 termes de test, 67 fiches) :
+- encodeur **ajusté 0,07**, en dessous du repère simple de l'essai 1 (0,10) ;
+- témoins sur la même entrée (terme, Wikidata, titres) : non ajusté + voisins 0,18 ; non ajusté + logistique 0,21 ;
+  lexical 0,18. Pour rappel, essai 1 (terme seul, non ajusté + voisins) : 0,29.
+Refus (163) : ajusté rappel **0,77**, précision **0,46** (269 signalés) : le plus proche du seuil (0,80 et 0,50),
+sans l'atteindre.
+**Lecture** :
+1. L'ajustement a dégradé le rattachement (− 10 points contre le même encodeur non ajusté). Un apprentissage raté
+   (sortie quasi constante sur 67 fiches déséquilibrées) est possible mais **non prouvé** : les probabilités n'ont pas
+   été gardées. Pas de relance.
+2. Les titres concaténés n'aident pas : le même encodeur non ajusté passe de 0,29 (terme seul) à 0,18 avec contexte.
+3. Le repère simple à 0,10 montre que les lots du test portent sur d'autres fiches que ceux de l'apprentissage :
+   deviner la fiche d'un terme d'un lot nouveau est difficile par nature.
+Piste close pour le rattachement sous cette forme. Seul le refus s'approche d'un usage (pré-filtre des rubriques).
