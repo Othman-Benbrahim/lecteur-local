@@ -232,3 +232,13 @@ rencontrées, puis passer au test prospectif. Écrit avant toute prédiction.
 - La mesure ne repose plus que sur l'échantillon hebdomadaire au hasard (amendement 1), où le modèle reste invisible.
 - La tâche 1 (rattachement) est considérée comme en service ; son verdict viendra de l'échantillon au hasard. Tâche
   suivante : le refus (préenregistrement à part, avant tout calcul).
+
+### Amendement 3 (2026-12-01, 17 h 50, avant tout tirage ; accord de l'auteur à 17 h 40) : rythme quotidien
+- 20 termes tirés au hasard **chaque jour** (graine = la date UTC) au lieu de chaque semaine ; mêmes règles que
+  l'amendement 1 (vivier, filtre de déchets, page `docs/semaine.html`, modèle invisible, Claude ne tranche jamais ces
+  termes). Fichier `listes/echantillon.json` (un lot par jour).
+- Pas de nouveau tirage tant que 40 termes tirés ou plus attendent la décision de l'auteur (pas d'accumulation).
+- Les termes non décidés restent dans l'échantillon : ils ne sont jamais remplacés ni triés par quelqu'un d'autre.
+- Critère inchangé (top-3 ≥ 0,70 sur les 100 premiers « oui » au hasard). Les « non » de l'auteur sur ces termes
+  constituent les données propres de la tâche 2 (refus) ; nouvel examen proposé vers 150 décisions.
+- Rappel quotidien à l'auteur (tâche planifiée, lecture seule du dépôt public).

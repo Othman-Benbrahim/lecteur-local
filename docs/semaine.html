@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Termes de la semaine</title>
+<title>Termes du jour</title>
 <style>
 :root{--fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;--plus:#2e7d4f;--moins:#b23a3a;--attente:#e8a317}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--plus:#5fbf86;--moins:#e07070;--attente:#f0b84a}}
@@ -51,7 +51,7 @@ select{font:inherit;padding:6px 8px;border:1px solid var(--trait);border-radius:
 </head>
 <body>
 <header>
-  <h1>Les 20 termes de la semaine</h1>
+  <h1>Les termes du jour</h1>
   <div class="barre">
     <span class="compte" id="compte">–</span>
     <button class="bouton" id="enregistrer" disabled>Enregistrer</button>
@@ -59,7 +59,7 @@ select{font:inherit;padding:6px 8px;border:1px solid var(--trait);border-radius:
 </header>
 <main>
   <div class="message" id="message"></div>
-  <p class="intro">Tirés au hasard. Pour chaque terme : <b>Oui</b> s'il mérite d'être suivi, <b>Non</b> sinon.
+  <p class="intro">20 termes tirés au hasard chaque matin. Pour chaque terme : <b>Oui</b> s'il mérite d'être suivi, <b>Non</b> sinon.
   Si oui, choisis la fiche qui lui va le mieux ; le compartiment est facultatif. Tu peux enregistrer en plusieurs fois.</p>
   <section class="jeton" id="zoneJeton">
     <p>Jeton d'accès GitHub (le même que pour la page de validation). Il reste dans ce navigateur.</p>
@@ -127,14 +127,15 @@ async function charger() {
   }
   document.getElementById("zoneJeton").style.display = "none";
   let ech;
-  try { ech = JSON.parse((await lireFichier("listes/echantillon-hebdo.json")).texte); }
+  try { ech = JSON.parse((await lireFichier("listes/echantillon.json")).texte); }
   catch (e) {
-    L.innerHTML = `<div class="vide">Jeton accepté. Pas encore de termes : le premier lot de 20 sera tiré au prochain passage du petit modèle (le matin), dès qu'il y aura assez de nouveaux termes. Reviens demain.</div>`;
+    L.innerHTML = `<div class="vide">Jeton accepté. Pas encore de termes : le prochain lot de 20 sera tiré au prochain passage du petit modèle (le matin). Reviens demain.</div>`;
     document.getElementById("compte").textContent = "";
     return;
   }
-  semaine = ech.semaine;
-  termes = ech.termes.filter(t => !deja.has(t.terme.toLowerCase())).map(t => ({...t, decision: "", fiche: "", comp: ""}));
+  termes = ech.lots.flatMap(l => l.termes.map(t => ({...t, jour: l.jour})))
+    .filter(t => !deja.has(t.terme.toLowerCase())).map(t => ({...t, decision: "", fiche: "", comp: ""}));
+  semaine = "quotidien";
   afficher();
 }
 function decides(valides) {
@@ -144,10 +145,10 @@ function decides(valides) {
 }
 function afficher() {
   const prets = termes.filter(x => x.decision === "non" || (x.decision === "oui" && x.fiche)).length;
-  document.getElementById("compte").textContent = semaine ? `Semaine ${semaine} · ${termes.length} à décider · ${prets} prêt${prets > 1 ? "s" : ""}` : "";
+  document.getElementById("compte").textContent = semaine ? `${termes.length} à décider · ${prets} prêt${prets > 1 ? "s" : ""}` : "";
   document.getElementById("enregistrer").disabled = !prets;
   const L = document.getElementById("liste");
-  if (!termes.length) { L.innerHTML = `<div class="vide">Tout est fait pour cette semaine. Merci.</div>`; return; }
+  if (!termes.length) { L.innerHTML = `<div class="vide">Tout est fait pour aujourd’hui. Merci.</div>`; return; }
   L.innerHTML = termes.map((x, i) => `<div class="carte ${x.decision === "oui" ? "plus" : x.decision === "non" ? "moins" : ""}" data-i="${i}">
     <div><div class="terme">${esc(x.terme)}</div><div class="meta">${esc(x.langue)} · ${esc(x.emetteurs)}</div></div>
     <div class="choix"><button class="plus ${x.decision === "oui" ? "on" : ""}" data-d="oui" style="width:auto;padding:0 10px;font-size:14px">Oui</button>
@@ -176,9 +177,9 @@ document.getElementById("enregistrer").addEventListener("click", async () => {
   const prets = termes.filter(x => x.decision === "non" || (x.decision === "oui" && x.fiche));
   const bouton = document.getElementById("enregistrer"); bouton.disabled = true; bouton.textContent = "Enregistrement…";
   const jour = new Date().toISOString().slice(0, 10);
-  const lignes = [`# ${jour} : ${prets.length} décisions de l'auteur, échantillon hebdomadaire au hasard ${semaine}`].concat(prets.map(x =>
+  const lignes = [`# ${jour} : ${prets.length} décisions de l'auteur, échantillon quotidien au hasard`].concat(prets.map(x =>
     [x.decision === "oui" ? "+" : "-", x.terme, x.langue, x.decision === "oui" ? (x.comp || "?") : "",
-     `${x.decision === "oui" ? "validé" : "refusé"} par l'auteur, échantillon hebdomadaire au hasard ${semaine}, le ${jour}` +
+     `${x.decision === "oui" ? "validé" : "refusé"} par l'auteur, échantillon quotidien au hasard du ${x.jour}, le ${jour}` +
      (x.decision === "oui" ? ` ; fiche de l'auteur : ${x.fiche}` : "") + (x.source ? " ; " + x.source : ""),
      x.emetteurs].join(" | ")));
   try {
@@ -189,7 +190,7 @@ document.getElementById("enregistrer").addEventListener("click", async () => {
     if (!avant.trim() || !apres.startsWith(avant.replace(/\n*$/, "")) || apres.length < avant.length || deja.size < 100)
       throw new Error("garde-fou : le fichier lu semble incomplet, rien n'a été écrit");
     await gh("listes/valides.txt", {method: "PUT", headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({message: `valides : ${ajout.length - 1} décisions de l'auteur (échantillon ${semaine})`, content: base64(apres), sha: f.sha})});
+      body: JSON.stringify({message: `valides : ${ajout.length - 1} décisions de l'auteur (échantillon quotidien)`, content: base64(apres), sha: f.sha})});
     msg(`${ajout.length - 1} décisions enregistrées.`, true);
     await charger();
   } catch (e) { msg("Échec : " + e.message + ". Tes choix restent sur la page, réessaie.", false); }
