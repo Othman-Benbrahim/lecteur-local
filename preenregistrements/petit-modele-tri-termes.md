@@ -197,3 +197,14 @@ rencontrées, puis passer au test prospectif. Écrit avant toute prédiction.
   hasard (graine 20261201) sont laissés à l'auteur ; Claude tranche les 3 365 autres (1 117 « + », 2 248 « − »), notés
   « décision de Claude » dans `valides.txt` et **exclus du test** (Claude a aussi produit les données d'apprentissage :
   ses décisions ne mesureraient que son accord avec lui-même). Le test ne compte que les décisions de l'auteur.
+- Incident (2026-12-01, 16 h 39) : la page de validation a écrasé `valides.txt` (au-delà de 1 Mo, l'API GitHub renvoie
+  un contenu vide). Fichier restauré à l'identique + les 170 décisions de l'auteur ; page corrigée (lecture par blob,
+  taille vérifiée, refus de tout enregistrement qui raccourcirait le fichier).
+- Premier bilan (170 décisions de l'auteur, termes Wikidata pris dans l'ordre de la page, **pas au hasard**, rattachement
+  pré-rempli visible) : 158 jugés, top-3 0,83 sur les 100 premiers, 0,696 sur l'ensemble.
+- 16 h 50 : l'auteur délègue aussi les 144 termes tirés au hasard restants (« Je te laisse trier ») ; décidés par Claude,
+  donc hors test. **Il n'y a donc plus d'échantillon au hasard jugé par l'auteur** : le test ne repose que sur des choix
+  non aléatoires. Deux validations de l'auteur dues à un rattachement pré-rempli erroné (« Le Met » → bancs_ia,
+  « Maladie de Moschcowitz » → TTP) sont corrigées en « − » avec son accord ; elles sortent du test. Les deux étaient
+  des échecs du modèle : le bilan passe de 0,696 à 0,705 sur l'ensemble (156 jugés), 83/100 inchangé sur les 100 premiers.
+  Le chiffre d'avant correction reste le chiffre de référence.
