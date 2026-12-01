@@ -187,3 +187,5 @@ rencontrées, puis passer au test prospectif. Écrit avant toute prédiction.
 - Atteint → proposition à l'auteur d'afficher la colonne « proposition du petit modèle » dans les candidats. Non
   atteint → retour à l'auteur, sans réglage sur ces 100 termes.
 - Limite : le rythme dépend des nouveaux lots de candidats ; 100 termes jugés peuvent demander plusieurs semaines.
+- Correction avant toute prédiction (2026-12-01, 15 h 00) : les candidats sont lus dans `candidats.txt`,
+  `termes-proposes.txt` et `tri-propose.txt` seulement (`fondements-proposes.txt` contient des relations, pas des termes).

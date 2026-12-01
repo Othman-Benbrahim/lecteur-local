@@ -23,6 +23,9 @@ BILAN = Path("resultats/petit-modele-prospectif-bilan.json")
 PAGE = Path("docs/petit-modele.json")   # page publique : seulement les termes déjà décidés (pas d'influence)
 VALIDES = Path("listes/valides.txt")
 MODELE = "intfloat/multilingual-e5-small"
+# 2026-12-01, avant toute prédiction : seulement les fichiers de TERMES candidats (fondements-proposes.txt contient
+# des relations, pas des termes)
+FICHIERS_CANDIDATS = ("candidats.txt", "termes-proposes.txt", "tri-propose.txt")
 LIGNE_CANDIDAT = re.compile(r"^\?\s*\|\s*([^|]+?)\s*\|")
 
 
@@ -49,9 +52,7 @@ def decisions() -> dict[str, dict]:
 
 def candidats() -> list[str]:
     vus, out = set(), []
-    for p in sorted(Path("listes").glob("*.txt")):
-        if p.name == VALIDES.name:
-            continue
+    for p in [Path("listes") / n for n in FICHIERS_CANDIDATS if (Path("listes") / n).exists()]:
         for l in p.open(encoding="utf-8"):
             m = LIGNE_CANDIDAT.match(l)
             if m and m.group(1).lower() not in vus:
