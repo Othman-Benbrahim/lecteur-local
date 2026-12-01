@@ -2,15 +2,15 @@
 
 Extrait automatiquement des fiches du bot, sans classement ajouté. Détail ligne par ligne : `inventaire-fiches.csv`.
 
-- 69 fiches, 744 compartiments (446 sans aucune trace collectée)
-- 2199 éléments (2083 textes distincts)
-- 522 acteurs (498 distincts) : 368 types génériques (« un média d'État »…), à peupler de noms ; 154 désignés autrement (déjà nommés, ou à relire)
+- 83 fiches, 882 compartiments (516 sans aucune trace collectée)
+- 2633 éléments (2520 textes distincts)
+- 535 acteurs (511 distincts) : 369 types génériques (« un média d'État »…), à peupler de noms ; 166 désignés autrement (déjà nommés, ou à relire)
 
 ## Acteurs par facette
 
 | | nombre |
 |---|---|
-| collectif | 322 |
+| collectif | 335 |
 | non_humain | 126 |
 | statut | 29 |
 | ideologie | 18 |
@@ -21,110 +21,124 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 
 | | nombre |
 |---|---|
-| macro | 245 |
-| méso | 175 |
-| micro | 101 |
+| macro | 246 |
+| méso | 185 |
+| micro | 103 |
 | micro à méso | 1 |
 
 ## Éléments et acteurs par niveau d'organisation
 
 | | nombre |
 |---|---|
-| economie | 362 |
-| statut | 329 |
-| geopolitique | 307 |
-| convention | 278 |
-| technique | 222 |
-| societe | 210 |
-| ideologie | 152 |
-| psychologique | 122 |
-| eau | 87 |
-| animal | 72 |
+| geopolitique | 420 |
+| economie | 418 |
+| statut | 379 |
+| convention | 319 |
+| technique | 262 |
+| societe | 251 |
+| ideologie | 170 |
+| psychologique | 129 |
+| eau | 90 |
+| relief | 88 |
+| animal | 73 |
 | chimique | 71 |
-| relief | 56 |
-| meteo | 51 |
+| mineral | 69 |
+| meteo | 54 |
+| climat | 53 |
 | corps | 50 |
-| mineral | 47 |
+| vegetal | 48 |
 | microbiologique | 46 |
-| climat | 46 |
-| vegetal | 45 |
-| physique | 37 |
+| physique | 38 |
+| personne | 36 |
 | entourage | 34 |
-| personne | 33 |
+| ocean | 32 |
 | atomique | 27 |
-| ocean | 26 |
 | sol_vivant | 11 |
 
 ## Par fiche
 
 | fiche | compartiments | éléments | acteurs | compartiments sans trace collectée |
 |---|---|---|---|---|
-| afrique-subsaharienne | 15 | 29 | 12 | 13 |
-| alimentation-mondiale | 14 | 58 | 21 | 8 |
+| afrique | 9 | 25 | 0 | 5 |
+| afrique-subsaharienne | 15 | 37 | 12 | 12 |
+| alimentation-mondiale | 14 | 59 | 21 | 8 |
+| amerique-latine | 6 | 16 | 0 | 3 |
+| antarctique | 6 | 9 | 0 | 5 |
+| arctique | 6 | 8 | 0 | 5 |
+| asie-centrale | 5 | 8 | 0 | 5 |
 | asie-du-nord-est | 6 | 14 | 4 | 4 |
-| asie-du-sud | 7 | 15 | 4 | 5 |
+| asie-du-sud | 7 | 17 | 4 | 5 |
+| asie-du-sud-est | 6 | 13 | 0 | 3 |
+| australie | 6 | 9 | 0 | 5 |
 | biocenose | 9 | 21 | 1 | 6 |
 | biodiversite-sols | 8 | 26 | 13 | 8 |
-| calendriers-echeances | 10 | 32 | 10 | 2 |
+| calendriers-echeances | 10 | 32 | 10 | 1 |
+| canada | 5 | 8 | 0 | 5 |
 | classes-sociales | 11 | 15 | 0 | 10 |
-| climat-extremes | 13 | 42 | 17 | 6 |
-| competitions-culture | 9 | 35 | 8 | 7 |
+| climat-extremes | 13 | 43 | 17 | 6 |
+| competitions-culture | 11 | 41 | 8 | 7 |
 | corps-humain | 10 | 30 | 4 | 9 |
-| corruption | 8 | 17 | 4 | 8 |
-| crime-organise | 8 | 9 | 1 | 4 |
-| crises-bancaires | 10 | 35 | 9 | 1 |
+| corruption | 8 | 17 | 4 | 7 |
+| crime-organise | 8 | 15 | 1 | 4 |
+| crises-bancaires | 11 | 41 | 9 | 1 |
 | croyances-religions | 18 | 27 | 19 | 15 |
 | culture-memoire | 7 | 18 | 2 | 7 |
+| cultures-emboitees | 7 | 12 | 0 | 7 |
 | cycles-biogeochimiques | 11 | 37 | 9 | 6 |
-| dette-emergents | 12 | 47 | 17 | 6 |
-| dirigeants-elus | 11 | 16 | 4 | 11 |
-| eau-douce-potable | 11 | 36 | 4 | 10 |
-| eau-moyen-orient | 14 | 48 | 19 | 10 |
-| economie-chinoise | 14 | 55 | 25 | 6 |
-| economie-entreprises | 13 | 27 | 2 | 13 |
+| dette-emergents | 12 | 48 | 17 | 6 |
+| dirigeants-elus | 13 | 25 | 4 | 10 |
+| eau-douce-potable | 11 | 38 | 4 | 8 |
+| eau-moyen-orient | 14 | 50 | 19 | 10 |
+| economie-chinoise | 14 | 56 | 25 | 6 |
+| economie-entreprises | 13 | 30 | 2 | 13 |
 | elections-amerique-latine | 9 | 31 | 6 | 5 |
 | energie-mondiale | 13 | 56 | 8 | 2 |
-| environnement-dechets | 13 | 33 | 7 | 13 |
+| environnement-dechets | 13 | 33 | 7 | 11 |
 | epidemies | 10 | 39 | 8 | 6 |
 | famille-genre | 7 | 7 | 0 | 5 |
+| flux-mondiaux | 11 | 21 | 0 | 3 |
 | foret-et-sols-vivants | 13 | 34 | 8 | 13 |
-| frontieres | 8 | 13 | 0 | 8 |
-| guerre-levant | 14 | 60 | 24 | 4 |
-| humain | 40 | 165 | 0 | 24 |
+| frontieres | 8 | 15 | 0 | 8 |
+| guerre-levant | 14 | 71 | 24 | 4 |
+| humain | 45 | 180 | 0 | 25 |
+| inde | 11 | 31 | 0 | 6 |
 | inflation-mondiale | 13 | 46 | 13 | 2 |
-| information-cyber | 10 | 33 | 7 | 1 |
-| infrastructures-critiques | 9 | 30 | 5 | 2 |
+| information-cyber | 15 | 64 | 7 | 5 |
+| infrastructures-critiques | 9 | 32 | 5 | 2 |
+| insularite | 8 | 12 | 0 | 8 |
 | iran-nucleaire | 14 | 53 | 21 | 4 |
 | liban-institutions | 9 | 30 | 8 | 3 |
-| medias-diffusion | 11 | 23 | 1 | 11 |
-| migrations-demographie | 10 | 38 | 10 | 5 |
-| militaire | 9 | 13 | 3 | 4 |
-| minerais-critiques | 7 | 13 | 2 | 5 |
-| monnaie-pouvoir | 7 | 8 | 0 | 2 |
+| medias-diffusion | 11 | 24 | 1 | 11 |
+| migrations-demographie | 10 | 40 | 10 | 3 |
+| militaire | 9 | 13 | 3 | 3 |
+| minerais-critiques | 12 | 38 | 2 | 9 |
+| monnaie-pouvoir | 7 | 9 | 0 | 2 |
 | niveaux-de-base | 3 | 3 | 0 | 3 |
-| non-proliferation | 9 | 26 | 2 | 5 |
+| non-proliferation | 9 | 27 | 2 | 5 |
 | nucleaire-radiologique | 10 | 34 | 8 | 7 |
-| observateur-mesure | 15 | 47 | 3 | 1 |
-| oceans-et-fleuves | 16 | 47 | 11 | 11 |
-| organisations-internationales | 9 | 11 | 1 | 8 |
+| observateur-mesure | 16 | 56 | 4 | 2 |
+| oceans-et-fleuves | 16 | 48 | 11 | 8 |
+| organisations-internationales | 10 | 15 | 1 | 8 |
 | ormuz | 13 | 60 | 15 | 2 |
-| partis-politiques | 14 | 17 | 1 | 14 |
+| partis-politiques | 14 | 18 | 1 | 14 |
 | plancher-social | 6 | 14 | 9 | 5 |
-| politique-americaine | 14 | 56 | 25 | 1 |
+| politique-americaine | 16 | 67 | 25 | 1 |
 | politique-interieure | 8 | 34 | 3 | 8 |
 | psyche | 12 | 14 | 0 | 10 |
 | relief-et-montagnes | 11 | 34 | 6 | 7 |
 | reseaux-humains | 9 | 12 | 0 | 9 |
 | reseaux-sociaux | 12 | 24 | 3 | 10 |
 | reseaux-transport | 6 | 8 | 0 | 4 |
-| rivalite-sino-americaine | 12 | 46 | 20 | 1 |
-| russie-ukraine | 13 | 51 | 25 | 3 |
-| sciences-techniques | 10 | 33 | 5 | 1 |
-| securite-europeenne | 9 | 28 | 3 | 4 |
+| rivalite-sino-americaine | 12 | 47 | 20 | 1 |
+| russie-ukraine | 13 | 53 | 25 | 3 |
+| sciences-techniques | 14 | 49 | 11 | 4 |
+| securite-europeenne | 9 | 29 | 3 | 4 |
 | securite-publique | 10 | 31 | 4 | 5 |
 | societe-droits | 5 | 15 | 0 | 5 |
 | soleil-espace | 10 | 33 | 5 | 7 |
 | soudan | 5 | 16 | 4 | 1 |
-| transport-maritime | 13 | 51 | 15 | 6 |
+| surveillance-espionnage | 7 | 14 | 2 | 0 |
+| transport-maritime | 23 | 84 | 19 | 16 |
 | transports-villes | 7 | 16 | 10 | 6 |
-| union-europeenne | 8 | 24 | 4 | 8 |
+| turquie | 6 | 22 | 0 | 2 |
+| union-europeenne | 9 | 32 | 4 | 7 |
