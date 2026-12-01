@@ -77,3 +77,17 @@ de l'auteur) est inchangé.
 - Limite : la reprise vise justement le désaccord révélé par l'essai 1 ; un succès dirait que le modèle suit la règle
   de l'auteur une fois les étiquettes corrigées, pas qu'il a été testé sur des données neuves. La preuve neuve viendra
   de l'échantillon hebdomadaire au hasard (les « non » de l'auteur y comptent aussi).
+
+## Résultat de l'essai 2 (2026-12-01, run 46692512371 ; `resultats/petit-modele-refus-2.json`)
+**Critère non atteint ; quasi aucun changement.** Encodeur, seuil 0,5 : rappel 0,63, précision 0,10 ; AUC 0,70
+(essai 1 : 0,67, 0,09, 0,70). Lexical : AUC 0,61. Encodeur + simulés (sans effet) : AUC 0,76, précision 0,13.
+**Lecture.** La reprise « étiquette seule » était juste pour la carte mais n'était pas la cause principale. Les deux
+refus ne désignent pas la même chose :
+- les refus de l'auteur portent surtout sur des noms **ambigus à compter** (« Banque mondiale », « Congress », « EC »,
+  sigles et alias Wikidata : « compterait autre chose que l'acteur ») et des émissions (« Débat du jour ») ;
+- ceux de Claude portent sur des rubriques de presse, des signatures, des lieux et des personnes peu connues ; le
+  modèle refuse donc les noms propres et mots allemands que l'auteur garde (« gernot döllner », « Kamoa-Kakula »).
+Le refus de l'auteur dépend de l'usage du terme dans le comptage, pas de sa forme : le terme seul ne suffit pas, et le
+tri de Claude ne l'enseigne pas. **Piste close sur ces données** ; pas de nouvel essai. Les « non » de l'échantillon
+hebdomadaire au hasard (même flux, même juge) serviront de données propres ; nouvel examen à soumettre à l'auteur
+quand il y en aura assez (ordre de grandeur : 150 décisions).
