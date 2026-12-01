@@ -1,0 +1,169 @@
+{
+ "essai": 3,
+ "modele": "intfloat/multilingual-e5-small",
+ "n_apprentissage": 1715,
+ "n_test_dans_critere": 392,
+ "n_fiches": 67,
+ "repere_lexical": {
+  "n": 392,
+  "top3": 0.176,
+  "top1": 0.0638,
+  "avec_titre": {
+   "n": 129,
+   "top3": 0.1938,
+   "top1": 0.031
+  },
+  "sans_titre": {
+   "n": 263,
+   "top3": 0.1673,
+   "top1": 0.0798
+  },
+  "par_langue": {
+   "fr": {
+    "n": 140,
+    "top3": 0.15,
+    "top1": 0.0643
+   },
+   "en": {
+    "n": 132,
+    "top3": 0.2121,
+    "top1": 0.0682
+   },
+   "de": {
+    "n": 54,
+    "top3": 0.1667,
+    "top1": 0.0741
+   },
+   "nom": {
+    "n": 66,
+    "top3": 0.1667,
+    "top1": 0.0455
+   }
+  }
+ },
+ "non_ajuste_knn": {
+  "n": 392,
+  "top3": 0.1786,
+  "top1": 0.051,
+  "avec_titre": {
+   "n": 129,
+   "top3": 0.186,
+   "top1": 0.0543
+  },
+  "sans_titre": {
+   "n": 263,
+   "top3": 0.1749,
+   "top1": 0.0494
+  },
+  "par_langue": {
+   "fr": {
+    "n": 140,
+    "top3": 0.1429,
+    "top1": 0.0571
+   },
+   "en": {
+    "n": 132,
+    "top3": 0.2121,
+    "top1": 0.0682
+   },
+   "de": {
+    "n": 54,
+    "top3": 0.1667,
+    "top1": 0.037
+   },
+   "nom": {
+    "n": 66,
+    "top3": 0.197,
+    "top1": 0.0152
+   }
+  }
+ },
+ "non_ajuste_logistique": {
+  "n": 392,
+  "top3": 0.2143,
+  "top1": 0.0689,
+  "avec_titre": {
+   "n": 129,
+   "top3": 0.2481,
+   "top1": 0.062
+  },
+  "sans_titre": {
+   "n": 263,
+   "top3": 0.1977,
+   "top1": 0.0722
+  },
+  "par_langue": {
+   "fr": {
+    "n": 140,
+    "top3": 0.2357,
+    "top1": 0.1
+   },
+   "en": {
+    "n": 132,
+    "top3": 0.2197,
+    "top1": 0.0682
+   },
+   "de": {
+    "n": 54,
+    "top3": 0.1667,
+    "top1": 0.037
+   },
+   "nom": {
+    "n": 66,
+    "top3": 0.197,
+    "top1": 0.0303
+   }
+  }
+ },
+ "ajuste": {
+  "n": 392,
+  "top3": 0.074,
+  "top1": 0.0281,
+  "avec_titre": {
+   "n": 129,
+   "top3": 0.0853,
+   "top1": 0.0388
+  },
+  "sans_titre": {
+   "n": 263,
+   "top3": 0.0684,
+   "top1": 0.0228
+  },
+  "par_langue": {
+   "fr": {
+    "n": 140,
+    "top3": 0.0929,
+    "top1": 0.0357
+   },
+   "en": {
+    "n": 132,
+    "top3": 0.1061,
+    "top1": 0.0303
+   },
+   "de": {
+    "n": 54,
+    "top3": 0.037,
+    "top1": 0.037
+   },
+   "nom": {
+    "n": 66,
+    "top3": 0.0,
+    "top1": 0.0
+   }
+  }
+ },
+ "refus_ajuste": {
+  "rappel": 0.7669,
+  "precision": 0.4647,
+  "predits_refus": 269,
+  "refuses": 163
+ },
+ "critere": {
+  "top3_fiche_ajuste": 0.074,
+  "top3_fiche_lexical": 0.176,
+  "apport_ajustement": -0.1046,
+  "rattachement_atteint": false,
+  "refus_atteint": false
+ },
+ "duree_s": 3547.4
+}
