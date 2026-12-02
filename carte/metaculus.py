@@ -187,8 +187,16 @@ def cheminement(reg: Path) -> dict:
             t["appels"] += int(e.get("appels") or 0)
             t["modeles"].add(str(e.get("modele") or "?").split("/")[-1])
     connus = {k for k, *_ in ETAPES}
+
+    def _classer(k: str):                       # étapes relevées depuis le 2 déc. (origine ← fonction appelante)
+        if k.startswith("recherche Exa"):
+            return (k, "Recherche Exa (prix catalogue ; offre gratuite tant que le crédit dure) — " + k.split("← ")[-1],
+                    "1. Recherche", "moteur")
+        if k.startswith("coût direct"):
+            return (k, k, "autre", "modèle")
+        return (k, k, "autre", "modèle")
     lignes = []
-    for k, lib, phase, nature in ETAPES + [(k, k, "autre", "modèle") for k in tot if k not in connus]:
+    for k, lib, phase, nature in ETAPES + [_classer(k) for k in tot if k not in connus]:
         if k not in tot:
             continue
         t = tot[k]
