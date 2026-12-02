@@ -53,6 +53,20 @@ td a:hover{color:var(--accent);text-decoration:underline}
 .barre-p{display:inline-block;width:60px;height:6px;background:var(--barre);border-radius:3px;vertical-align:middle;margin-left:6px;position:relative}
 .barre-p i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:3px}
 .vide{padding:20px;text-align:center;color:var(--doux)}
+.flux{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;align-items:start}
+.phase{background:var(--panneau);border:1px solid var(--trait);border-radius:10px;padding:8px 10px;position:relative}
+.phase h3{font-size:12px;margin:0 0 6px;color:var(--accent);font-weight:650}
+.etape{border-top:1px solid var(--trait);padding:6px 0 4px;font-size:12.5px}
+.etape:first-of-type{border-top:0}
+.etape .c{font-variant-numeric:tabular-nums;color:var(--doux);font-size:11.5px}
+.jauge{height:6px;background:var(--barre);border-radius:3px;margin-top:4px;overflow:hidden}
+.jauge i{display:block;height:100%;background:var(--accent)}
+.empile{display:flex;height:22px;border-radius:6px;overflow:hidden;border:1px solid var(--trait);margin:6px 0}
+.empile span{display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;white-space:nowrap;overflow:hidden}
+.legende{font-size:12px;color:var(--doux);display:flex;flex-wrap:wrap;gap:4px 14px}
+.legende b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.barres .l{display:grid;grid-template-columns:130px 1fr 40px;gap:8px;align-items:center;font-size:12.5px;margin:3px 0}
+.alerte{border-left:3px solid var(--attente);padding:6px 10px;background:var(--panneau);font-size:12.5px;margin:8px 0;border-radius:4px}
 @media (max-width:640px){th:nth-child(5),td:nth-child(5),th:nth-child(7),td:nth-child(7){display:none}}
 </style>
 </head>
@@ -67,6 +81,9 @@ td a:hover{color:var(--accent);text-decoration:underline}
   <p class="note">Réussite : prévision du bon côté de 50 % sur les questions binaires résolues. Score de référence : règle de
   Metaculus, 100 × (log₂ p + 1) ; 0 = pile ou face, 100 = certitude juste, négatif = pire que pile ou face. Brier : plus bas
   = mieux. Les issues sont relevées chaque lundi sur Metaculus ; les autres types de questions gardent le score de Metaculus.</p>
+
+  <h2>Cheminement d'une question</h2>
+  <div id="chemin"><div class="vide">chargement…</div></div>
 
   <h2>Calibration et briques</h2>
   <div class="cartes">
@@ -112,6 +129,34 @@ function blocs(s) {
     b.sort((x, y) => y[1].n - x[1].n).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${v.n}</td><td class="num">${pc(v.taux_reussite)}</td><td class="num">${v.score_reference_moyen == null ? "—" : v.score_reference_moyen.toFixed(1)}</td></tr>`).join("") + `</tbody></table>`
     : `<div class="vide">Aucune question résolue avec brique pour l'instant.</div>`;
 }
+function cheminement(c) {
+  const z = document.getElementById("chemin");
+  if (!c) { z.innerHTML = `<div class="vide">Pas encore de relevé.</div>`; return; }
+  const d = v => v == null ? "—" : (v < 0.01 ? (1000 * v).toFixed(2) + " m$" : v.toFixed(3) + " $");
+  const reel = c.cout_par_question.moyenne, releve = c.cout_modele_par_question;
+  let h = `<div class="tuiles">
+    <div class="tuile"><div class="v">${d(reel)}</div><div class="l">coût réel moyen par question (${c.cout_par_question.n} questions)</div></div>
+    <div class="tuile"><div class="v">${d(releve)}</div><div class="l">coût relevé étape par étape (${c.questions_relevees} question(s) depuis le ${esc(c.depuis || "—")} UTC)</div></div>
+    <div class="tuile"><div class="v">${reel && releve ? pc(Math.max(0, 1 - releve / reel)) : "—"}</div><div class="l">part du coût que le relevé par étape ne voit pas encore</div></div></div>`;
+  if (reel && releve && releve < 0.8 * reel) h += `<div class="alerte">Le relevé par étape ne voit qu'une partie de la dépense : une partie des appels (recherche du chercheur, appels hors de la bibliothèque suivie) échappe encore au traceur. Les parts ci-dessous portent sur la dépense relevée seulement. Le relevé ne compte que ${c.questions_relevees} questions : chiffres indicatifs.</div>`;
+  const phases = {};
+  c.etapes.forEach(e => (phases[e.phase] = phases[e.phase] || []).push(e));
+  h += `<div class="flux" style="margin-top:8px">` + Object.keys(phases).sort().map(ph => `<div class="phase"><h3>${esc(ph === "—" ? "Non attribué" : ph)}</h3>` +
+    phases[ph].map(e => `<div class="etape">${esc(e.etape)}<div class="c">${e.prix_inconnu ? "prix inconnu du compteur" : d(e.cout_par_question) + " / question"} · ${e.appels_par_question} appel(s) · ${esc(e.modeles.join(", "))}</div><div class="jauge"><i style="width:${100 * (e.part || 0)}%"></i></div></div>`).join("") + `</div>`).join("") + `</div>`;
+  const D_ = c.decision, couleurs = ["#2f5d8a", "#7a5ea8", "#2e7d4f", "#b5651d", "#8a8a8a"];
+  const br = Object.entries(D_.bras_poste).sort((a, b) => b[1] - a[1]);
+  h += `<div class="cartes" style="margin-top:10px"><div class="bloc"><div style="font-size:12.5px">Qui décide la prévision postée (${D_.questions} questions binaires)</div>
+    <div class="empile">${br.map(([k, v], i) => `<span style="width:${100 * v / D_.questions}%;background:${couleurs[i % 5]}" title="${esc(k)} : ${v}">${Math.round(100 * v / D_.questions)} %</span>`).join("")}</div>
+    <div class="legende">${br.map(([k, v], i) => `<span><b style="background:${couleurs[i % 5]}"></b>${esc(k)} : ${v}</span>`).join("")}</div>
+    <p class="note">Brique consultée (règle mesurée, contrôlée par le juge) : ${D_.avec_brique} question(s) sur ${D_.questions}. La brique fournit un point de départ chiffré ; le juge peut l'écarter.</p></div>`;
+  const barres = (titre, o) => { const e = Object.entries(o).sort((a, b) => b[1] - a[1]), m = Math.max(1, ...e.map(x => x[1]));
+    return `<div class="bloc barres"><div style="font-size:12.5px;margin-bottom:4px">${titre}</div>${e.length ? e.map(([k, v]) => `<div class="l"><span>${esc(k)}</span><div class="jauge"><i style="width:${100 * v / m}%"></i></div><span class="num">${v}</span></div>`).join("") : `<div class="vide">—</div>`}</div>`; };
+  const R_ = c.recherche;
+  h += barres("Recherche générale : moteur utilisé (passages)", R_.recherche_generale) +
+       barres("Recherches de la classe de référence : moteur (requêtes)", R_.recherches_classe_reference) +
+       barres(`Puits de données : sources lues (${R_.questions_avec_puits} questions)`, R_.puits_sources) + `</div>`;
+  z.innerHTML = h;
+}
 function cle(q, c) {
   if (c === "p") return q.prevision ?? -1;
   if (c === "brique") return (q.brique || {}).brique || "";
@@ -136,7 +181,7 @@ function rendre() {
 fetch("metaculus.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   D = d;
   document.getElementById("meta").textContent = `mis à jour le ${d.genere_le.replace("T", " à ").replace("+00:00", " UTC")}`;
-  tuiles(d.stats); blocs(d.stats);
+  tuiles(d.stats); blocs(d.stats); cheminement(d.cheminement);
   const types = [...new Set(d.questions.map(q => q.type))].sort();
   document.getElementById("type").insertAdjacentHTML("beforeend", types.map(t => `<option>${esc(t)}</option>`).join(""));
   ["cherche", "statut", "type"].forEach(i => document.getElementById(i).addEventListener("input", rendre));

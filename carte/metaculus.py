@@ -148,7 +148,90 @@ def construire(bot: Path) -> dict:
         if x and q.get("statut") == "ouverte":
             q["briefs"] = [{"jour": b.get("jour"), "titre": b.get("titre"), "url": b.get("url")} for b in x.get("briefs", [])]
             q["briefs_compartiments"] = x.get("compartiments", [])
-    return {"genere_le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "stats": stats, "questions": L}
+    return {"genere_le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "stats": stats, "questions": L,
+            "cheminement": cheminement(reg)}
+
+
+# 2026-12-02 (décision de l'auteur, 15 h 07) : cheminement d'une question dans le bot — coût de chaque étape, part des
+# briques et du raisonnement du modèle, moteurs de recherche et puits de données. Lu dans le registre du bot.
+ETAPES = [  # (fonction relevée par le traceur du bot, libellé, phase, nature)
+    ("alphabet_bot.<module>", "Recherche générale : synthèse du chercheur", "1. Recherche", "modèle"),
+    ("alphabet_pipeline._alphabet", "Plan : lecture de la question, strates et cartes", "2. Lecture", "modèle"),
+    ("alphabet_pipeline.json_avec_reprise", "Lectures structurées (plan, fidélité, dossier)", "2. Lecture", "modèle"),
+    ("alphabet_pipeline.puits", "Choix des séries dans le puits de données", "3. Données", "modèle"),
+    ("alphabet_pipeline.definir_classe", "Classe de référence", "4. Taux de base", "modèle"),
+    ("alphabet_pipeline.vues_exterieures", "Vues extérieures (taux de base estimés)", "4. Taux de base", "modèle"),
+    ("main._binary_prompt_to_forecast", "Bras A : raisonnement et prévision", "5. Prévision", "modèle"),
+    ("alphabet_bot._run_forecast_on_binary", "Bras A : essais et négation (ombres)", "5. Prévision", "modèle"),
+    ("bras_m._prevoir_m", "Bras M : situations emboîtées (matriochka)", "5. Prévision", "modèle"),
+    ("alphabet_bot._critique", "Contradicteur", "6. Contrôle", "modèle"),
+    ("alphabet_bot._juge", "Juge de la brique", "6. Contrôle", "modèle"),
+]
+BRAS = {"A": "modèle seul (bras A)", "M": "modèle guidé par l'alphabet (bras M)", "B": "classe de référence (calcul)",
+        "C": "cartes de l'alphabet (bras C)"}
+
+
+def cheminement(reg: Path) -> dict:
+    """Agrégats du traitement des questions : coût par étape (registre/couts-etapes.jsonl, depuis le 1er déc.), coût
+    par question (couts.jsonl), bras posté et briques (journal-bot, journal-juge), recherches et puits (journal-bot,
+    capture-tournoi)."""
+    tous = _jsonl(reg / "couts-etapes.jsonl")
+    # seuls les relevés d'après la correction du traceur (2 déc.) attribuent chaque appel à une étape
+    relev = [x for x in tous if not any(e.get("etape") == "alphabet_bot.invoke" for e in x.get("etapes") or [])]
+    nq = sum(int(x.get("questions") or 0) for x in relev) or 0
+    tot: dict[str, dict] = {}
+    for x in relev:
+        for e in x.get("etapes") or []:
+            t = tot.setdefault(e["etape"], {"cout": 0.0, "appels": 0, "modeles": set()})
+            t["cout"] += float(e.get("cout_usd") or 0)
+            t["appels"] += int(e.get("appels") or 0)
+            t["modeles"].add(str(e.get("modele") or "?").split("/")[-1])
+    connus = {k for k, *_ in ETAPES}
+    lignes = []
+    for k, lib, phase, nature in ETAPES + [(k, k, "autre", "modèle") for k in tot if k not in connus]:
+        if k not in tot:
+            continue
+        t = tot[k]
+        lignes.append({"cle": k, "etape": lib, "phase": phase, "nature": nature, "modeles": sorted(t["modeles"]),
+                       "cout_par_question": round(t["cout"] / nq, 5) if nq else None,
+                       "appels_par_question": round(t["appels"] / nq, 1) if nq else None,
+                       "prix_inconnu": t["cout"] == 0 and t["appels"] > 0})
+    somme = sum(l["cout_par_question"] or 0 for l in lignes)
+    for l in lignes:
+        l["part"] = round((l["cout_par_question"] or 0) / somme, 4) if somme else None
+    couts = [x for x in _jsonl(reg / "couts.jsonl") if x.get("cout_usd") is not None]
+    J = [x for x in _jsonl(reg / "journal-bot.jsonl") if not _essai(x)]
+    bras: dict[str, int] = {}
+    for x in J:
+        b = BRAS.get(x.get("bras_poste"), x.get("bras_poste") or "?")
+        bras[b] = bras.get(b, 0) + 1
+    juges = {str(x.get("question_id")) for x in _jsonl(reg / "journal-juge.jsonl")}
+    avec_brique = sum(1 for x in J if str(x.get("question_id")) in juges)
+    moteurs: dict[str, int] = {}
+    for x in _jsonl(reg / "capture-tournoi.jsonl"):
+        m = (x.get("trace") or {}).get("moteur") or "?"
+        moteurs[m] = moteurs.get(m, 0) + 1
+    ref: dict[str, int] = {}
+    puits: dict[str, int] = {}
+    q_puits = 0
+    for x in J:
+        B = ((x.get("bras") or {}).get("B") or {})
+        for r in B.get("recherches") or []:
+            m = r.get("moteur") or "non précisé"
+            ref[m] = ref.get(m, 0) + 1
+        appels = ((B.get("puits") or {}).get("appels") or [])
+        q_puits += bool(appels)
+        for a in appels:
+            s_ = a.get("source") or "?"
+            puits[s_] = puits.get(s_, 0) + 1
+    return {"releves": len(relev), "releves_ecartes": len(tous) - len(relev), "questions_relevees": nq,
+            "depuis": relev[0]["horodatage"][:16].replace("T", " ") if relev else None,
+            "etapes": lignes, "cout_modele_par_question": round(somme, 4) if somme else None,
+            "cout_par_question": {"moyenne": round(sum(x["cout_usd"] for x in couts) / len(couts), 4) if couts else None,
+                                  "n": len(couts)},
+            "decision": {"questions": len(J), "bras_poste": bras, "avec_brique": avec_brique},
+            "recherche": {"recherche_generale": moteurs, "recherches_classe_reference": ref,
+                          "puits_sources": puits, "questions_avec_puits": q_puits}}
 
 
 def principal() -> int:
