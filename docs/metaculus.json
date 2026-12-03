@@ -1,17 +1,17 @@
 {
- "genere_le": "2026-12-02T14:20+00:00",
+ "genere_le": "2026-12-03T01:06+00:00",
  "stats": {
-  "questions": 120,
+  "questions": 122,
   "binaires": 51,
-  "ouvertes": 96,
-  "a_relever": 2,
+  "ouvertes": 97,
+  "a_relever": 3,
   "resolues": 22,
   "resolues_binaires": 8,
   "taux_reussite": 0.625,
   "brier_moyen": 0.237,
   "score_reference_moyen": 4.225,
   "avec_brique": 4,
-  "prochaine_echeance": "2026-12-02",
+  "prochaine_echeance": "2026-12-03",
   "calibration": [
    {
     "tranche": "20-40 %",
@@ -411,7 +411,7 @@
    "echeance": "2026-12-02",
    "prevision_texte": ">1,615 mil. & <1,670 mil. (60%)",
    "date_prevision": "2026-11-19",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46883",
@@ -437,6 +437,49 @@
    "date_prevision": "2026-11-28",
    "statut": "résolue",
    "issue": "Chuck Schumer"
+  },
+  {
+   "id": "47071",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
+   "url": "https://www.metaculus.com/questions/46813",
+   "echeance": "2026-12-09",
+   "prevision_texte": "4 (56%)",
+   "date_prevision": "2026-12-02",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-11-26",
+     "titre": "Israël : les partis d'Eisenkot et de Netanyahu vont reprendre leurs discussions",
+     "url": "https://fr.hespress.com/497494-israel-les-partis-deisenkot-et-de-netanyahu-vont-reprendre-leurs-discussions.html"
+    },
+    {
+     "jour": "2026-11-28",
+     "titre": "Sarawak state election: retreat by Anwar and rivals brings ruling GPS closer to victory",
+     "url": "https://www.scmp.com/week-asia/politics/article/3376115/sarawak-state-election-retreat-anwar-and-rivals-brings-ruling-gps-closer-victory"
+    },
+    {
+     "jour": "2026-11-29",
+     "titre": "Une défaite de Sánchez en Espagne laisserait seulement deux dirigeants de gauche au Conseil européen",
+     "url": "https://legrandcontinent.eu/fr/2026/11/27/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux-dirigeants-de-gauche-au-conseil-europeen/"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Germany’s ruling coalition may face risk of collapse in early December — Bild",
+     "url": "https://tass.com/world/2226895"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Élections en Espagne : l’union des droites est majoritaire",
+     "url": "https://legrandcontinent.eu/fr/2026/11/29/elections-en-espagne-selon-les-premieres-estimations-la-droite-serait-majoritaire-vox-se-dirige-vers-un-score-record/"
+    }
+   ],
+   "briefs_compartiments": [
+    "partis-politiques:systemes_partisans",
+    "politique-interieure:partis"
+   ]
   },
   {
    "id": "47090",
@@ -1227,7 +1270,38 @@
     "p_bot": 0.21,
     "p_poste": 0.18227261202901612,
     "le": "2026-12-01"
-   }
+   },
+   "briefs": [
+    {
+     "jour": "2026-11-26",
+     "titre": "Kushner blames stalled peace talks on alleged Ukrainian attack on Putin’s residence — an attack both U.S. intelligence and Trump say did not happen",
+     "url": "https://meduza.io/en/news/2026/11/26/kushner-blames-stalled-peace-talks-on-alleged-ukrainian-attack-on-putin-s-residence-an-attack-both-u-s-intelligence-and-trump-say-did-not-happen"
+    },
+    {
+     "jour": "2026-11-27",
+     "titre": "What is known about failure of EU summit",
+     "url": "https://tass.com/world/2225755"
+    },
+    {
+     "jour": "2026-11-29",
+     "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
+     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
+     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin"
+    }
+   ],
+   "briefs_compartiments": [
+    "dirigeants-elus:diplomatie_personnelle",
+    "russie-ukraine:negociations"
+   ]
   },
   {
    "id": "47157",
@@ -1244,7 +1318,38 @@
    "echeance": "2026-12-11",
    "prevision": 0.23,
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-11-25",
+     "titre": "Retour de Jensen Huang chez Nvidia et tensions persistantes sur les exportations de puces",
+     "url": "https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/"
+    },
+    {
+     "jour": "2026-11-26",
+     "titre": "Cyril Ramaphosa wins court bid to overturn impeachment report",
+     "url": "https://www.thehindu.com/news/international/cyril-ramaphosa-wins-court-bid-to-overturn-impeachment-report/article71745568.ece"
+    },
+    {
+     "jour": "2026-11-27",
+     "titre": "White House sets limits on contractors' contacts with Congress",
+     "url": "https://www.defenseone.com/policy/2026/11/trump-exec-order-pushes-white-house-gatekeeper-between-contractors-and-congress/417411/"
+    },
+    {
+     "jour": "2026-11-28",
+     "titre": "‘No reports, no strikes’: Russia’s pro‑war bloggers slam proposed prison sentences for sharing photos and videos of Ukrainian attacks",
+     "url": "https://meduza.io/en/feature/2026/11/27/no-reports-no-strikes-russia-s-pro-war-bloggers-slam-proposed-prison-sentences-for-sharing-photos-and-videos-of-ukrainian-attacks"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
+     "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do"
+    }
+   ],
+   "briefs_compartiments": [
+    "politique-americaine:congres",
+    "politique-interieure:procedures"
+   ]
   },
   {
    "id": "47092",
@@ -1466,7 +1571,38 @@
    "echeance": "2026-12-12",
    "prevision_texte": "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026) (36%)",
    "date_prevision": "2026-12-02",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-11-25",
+     "titre": "Retour de Jensen Huang chez Nvidia et tensions persistantes sur les exportations de puces",
+     "url": "https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/"
+    },
+    {
+     "jour": "2026-11-26",
+     "titre": "Cyril Ramaphosa wins court bid to overturn impeachment report",
+     "url": "https://www.thehindu.com/news/international/cyril-ramaphosa-wins-court-bid-to-overturn-impeachment-report/article71745568.ece"
+    },
+    {
+     "jour": "2026-11-27",
+     "titre": "White House sets limits on contractors' contacts with Congress",
+     "url": "https://www.defenseone.com/policy/2026/11/trump-exec-order-pushes-white-house-gatekeeper-between-contractors-and-congress/417411/"
+    },
+    {
+     "jour": "2026-11-28",
+     "titre": "‘No reports, no strikes’: Russia’s pro‑war bloggers slam proposed prison sentences for sharing photos and videos of Ukrainian attacks",
+     "url": "https://meduza.io/en/feature/2026/11/27/no-reports-no-strikes-russia-s-pro-war-bloggers-slam-proposed-prison-sentences-for-sharing-photos-and-videos-of-ukrainian-attacks"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
+     "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do"
+    }
+   ],
+   "briefs_compartiments": [
+    "politique-americaine:congres",
+    "politique-interieure:procedures"
+   ]
   },
   {
    "id": "47159",
@@ -1483,7 +1619,39 @@
    "echeance": "2026-12-12",
    "prevision": 0.22,
    "date_prevision": "2026-12-02",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-11-26",
+     "titre": "Cyril Ramaphosa wins court bid to overturn impeachment report",
+     "url": "https://www.thehindu.com/news/international/cyril-ramaphosa-wins-court-bid-to-overturn-impeachment-report/article71745568.ece"
+    },
+    {
+     "jour": "2026-11-27",
+     "titre": "White House sets limits on contractors' contacts with Congress",
+     "url": "https://www.defenseone.com/policy/2026/11/trump-exec-order-pushes-white-house-gatekeeper-between-contractors-and-congress/417411/"
+    },
+    {
+     "jour": "2026-11-28",
+     "titre": "‘No reports, no strikes’: Russia’s pro‑war bloggers slam proposed prison sentences for sharing photos and videos of Ukrainian attacks",
+     "url": "https://meduza.io/en/feature/2026/11/27/no-reports-no-strikes-russia-s-pro-war-bloggers-slam-proposed-prison-sentences-for-sharing-photos-and-videos-of-ukrainian-attacks"
+    },
+    {
+     "jour": "2026-11-29",
+     "titre": "Myanmar nationalists protest UN court's genocide ruling",
+     "url": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "International Court of Justice rules Myanmar committed genocide against the Rohingya people",
+     "url": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/"
+    }
+   ],
+   "briefs_compartiments": [
+    "dirigeants-elus:departs",
+    "organisations-internationales:justice_internationale",
+    "politique-interieure:procedures"
+   ]
   },
   {
    "id": "47160",
@@ -1500,7 +1668,38 @@
    "echeance": "2026-12-12",
    "prevision": 0.43,
    "date_prevision": "2026-12-02",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-11-25",
+     "titre": "Retour de Jensen Huang chez Nvidia et tensions persistantes sur les exportations de puces",
+     "url": "https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/"
+    },
+    {
+     "jour": "2026-11-26",
+     "titre": "Cyril Ramaphosa wins court bid to overturn impeachment report",
+     "url": "https://www.thehindu.com/news/international/cyril-ramaphosa-wins-court-bid-to-overturn-impeachment-report/article71745568.ece"
+    },
+    {
+     "jour": "2026-11-27",
+     "titre": "White House sets limits on contractors' contacts with Congress",
+     "url": "https://www.defenseone.com/policy/2026/11/trump-exec-order-pushes-white-house-gatekeeper-between-contractors-and-congress/417411/"
+    },
+    {
+     "jour": "2026-11-28",
+     "titre": "‘No reports, no strikes’: Russia’s pro‑war bloggers slam proposed prison sentences for sharing photos and videos of Ukrainian attacks",
+     "url": "https://meduza.io/en/feature/2026/11/27/no-reports-no-strikes-russia-s-pro-war-bloggers-slam-proposed-prison-sentences-for-sharing-photos-and-videos-of-ukrainian-attacks"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
+     "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do"
+    }
+   ],
+   "briefs_compartiments": [
+    "politique-americaine:congres",
+    "politique-interieure:procedures"
+   ]
   },
   {
    "id": "46884",
@@ -1608,6 +1807,11 @@
      "jour": "2026-12-01",
      "titre": "British actor Michael Caine dies at 93",
      "url": "https://tass.com/society/2227831"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "Michael Caine, two-time Oscar-winning British actor, dies at 93",
+     "url": "https://en.mercopress.com/2026/12/02/michael-caine-two-time-oscar-winning-british-actor-dies-at-93?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ],
    "briefs_compartiments": [
@@ -1640,6 +1844,11 @@
      "jour": "2026-12-01",
      "titre": "British actor Michael Caine dies at 93",
      "url": "https://tass.com/society/2227831"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "Michael Caine, two-time Oscar-winning British actor, dies at 93",
+     "url": "https://en.mercopress.com/2026/12/02/michael-caine-two-time-oscar-winning-british-actor-dies-at-93?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ],
    "briefs_compartiments": [
@@ -1892,6 +2101,18 @@
    "briefs_compartiments": [
     "dirigeants-elus:executifs"
    ]
+  },
+  {
+   "id": "46505",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many inches of snow will fall in Central Park in December 2026?",
+   "url": "https://www.metaculus.com/questions/46275",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ 4",
+   "date_prevision": "2026-12-02",
+   "statut": "ouverte"
   },
   {
    "id": "46887",
@@ -2818,9 +3039,9 @@
   }
  ],
  "cheminement": {
-  "releves": 2,
+  "releves": 4,
   "releves_ecartes": 5,
-  "questions_relevees": 2,
+  "questions_relevees": 4,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -2831,10 +3052,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00392,
+    "cout_par_question": 0.00405,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0499
+    "part": 0.0454
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -2844,10 +3065,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00982,
+    "cout_par_question": 0.00963,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.1251
+    "part": 0.108
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -2857,10 +3078,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00639,
-    "appels_par_question": 0.5,
+    "cout_par_question": 0.0032,
+    "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0814
+    "part": 0.0359
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -2870,10 +3091,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00335,
+    "cout_par_question": 0.00274,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0427
+    "part": 0.0307
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -2883,10 +3104,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00551,
+    "cout_par_question": 0.00508,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0702
+    "part": 0.057
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -2896,10 +3117,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.01672,
+    "cout_par_question": 0.01712,
     "appels_par_question": 3.0,
     "prix_inconnu": false,
-    "part": 0.213
+    "part": 0.192
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -2909,10 +3130,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.02121,
-    "appels_par_question": 9.0,
+    "cout_par_question": 0.0106,
+    "appels_par_question": 4.5,
     "prix_inconnu": false,
-    "part": 0.2702
+    "part": 0.1189
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -2922,10 +3143,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00312,
-    "appels_par_question": 0.5,
+    "cout_par_question": 0.00156,
+    "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0398
+    "part": 0.0175
    },
    {
     "cle": "bras_m._prevoir_m",
@@ -2935,10 +3156,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00664,
-    "appels_par_question": 2.0,
+    "cout_par_question": 0.00332,
+    "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0846
+    "part": 0.0372
    },
    {
     "cle": "alphabet_bot._critique",
@@ -2949,7 +3170,7 @@
      "grok-4.7"
     ],
     "cout_par_question": 0.0,
-    "appels_par_question": 1.0,
+    "appels_par_question": 0.5,
     "prix_inconnu": true,
     "part": 0.0
    },
@@ -2961,16 +3182,159 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00181,
-    "appels_par_question": 1.0,
+    "cout_par_question": 0.00091,
+    "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0231
+    "part": 0.0102
+   },
+   {
+    "cle": "coût direct hors traceur : general_llm ← alphabet_pipeline.vues_exterieures",
+    "etape": "coût direct hors traceur : general_llm ← alphabet_pipeline.vues_exterieures",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "?"
+    ],
+    "cout_par_question": 0.00876,
+    "appels_par_question": 1.5,
+    "prix_inconnu": false,
+    "part": 0.0983
+   },
+   {
+    "cle": "coût direct hors traceur : general_llm ← alphabet_pipeline._alphabet",
+    "etape": "coût direct hors traceur : general_llm ← alphabet_pipeline._alphabet",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "?"
+    ],
+    "cout_par_question": 0.00473,
+    "appels_par_question": 0.5,
+    "prix_inconnu": false,
+    "part": 0.0531
+   },
+   {
+    "cle": "coût direct hors traceur : general_llm ← main._numeric_prompt_to_forecast",
+    "etape": "coût direct hors traceur : general_llm ← main._numeric_prompt_to_forecast",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "?"
+    ],
+    "cout_par_question": 0.00164,
+    "appels_par_question": 0.8,
+    "prix_inconnu": false,
+    "part": 0.0184
+   },
+   {
+    "cle": "main._numeric_prompt_to_forecast",
+    "etape": "main._numeric_prompt_to_forecast",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "gpt-5-mini"
+    ],
+    "cout_par_question": 0.00164,
+    "appels_par_question": 0.8,
+    "prix_inconnu": false,
+    "part": 0.0184
+   },
+   {
+    "cle": "coût direct hors traceur : general_llm ← alphabet_bot.<module>",
+    "etape": "coût direct hors traceur : general_llm ← alphabet_bot.<module>",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "?"
+    ],
+    "cout_par_question": 0.00209,
+    "appels_par_question": 0.5,
+    "prix_inconnu": false,
+    "part": 0.0234
+   },
+   {
+    "cle": "coût direct hors traceur : general_llm ← alphabet_pipeline.definir_classe",
+    "etape": "coût direct hors traceur : general_llm ← alphabet_pipeline.definir_classe",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "?"
+    ],
+    "cout_par_question": 0.00233,
+    "appels_par_question": 0.5,
+    "prix_inconnu": false,
+    "part": 0.0261
+   },
+   {
+    "cle": "coût direct hors traceur : general_llm ← alphabet_pipeline.puits",
+    "etape": "coût direct hors traceur : general_llm ← alphabet_pipeline.puits",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "?"
+    ],
+    "cout_par_question": 0.00106,
+    "appels_par_question": 0.5,
+    "prix_inconnu": false,
+    "part": 0.0119
+   },
+   {
+    "cle": "coût direct hors traceur : general_llm ← alphabet_pipeline.relire_fidelite",
+    "etape": "coût direct hors traceur : general_llm ← alphabet_pipeline.relire_fidelite",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "?"
+    ],
+    "cout_par_question": 0.00092,
+    "appels_par_question": 0.5,
+    "prix_inconnu": false,
+    "part": 0.0103
+   },
+   {
+    "cle": "alphabet_pipeline.relire_fidelite",
+    "etape": "alphabet_pipeline.relire_fidelite",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "gpt-5-mini"
+    ],
+    "cout_par_question": 0.00092,
+    "appels_par_question": 0.5,
+    "prix_inconnu": false,
+    "part": 0.0103
+   },
+   {
+    "cle": "coût direct hors traceur : general_llm ← main._multiple_choice_prompt_to_forecast",
+    "etape": "coût direct hors traceur : general_llm ← main._multiple_choice_prompt_to_forecast",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "?"
+    ],
+    "cout_par_question": 0.00343,
+    "appels_par_question": 0.8,
+    "prix_inconnu": false,
+    "part": 0.0385
+   },
+   {
+    "cle": "main._multiple_choice_prompt_to_forecast",
+    "etape": "main._multiple_choice_prompt_to_forecast",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "gpt-5-mini"
+    ],
+    "cout_par_question": 0.00343,
+    "appels_par_question": 0.8,
+    "prix_inconnu": false,
+    "part": 0.0385
    }
   ],
-  "cout_modele_par_question": 0.0785,
+  "cout_modele_par_question": 0.0892,
   "cout_par_question": {
-   "moyenne": 0.2393,
-   "n": 109
+   "moyenne": 0.2368,
+   "n": 111
   },
   "decision": {
    "questions": 59,
@@ -2986,7 +3350,7 @@
     "aucun": 58,
     "tavily": 87,
     "adresses du texte": 10,
-    "keenable": 7
+    "keenable": 9
    },
    "recherches_classe_reference": {
     "non précisé": 19,

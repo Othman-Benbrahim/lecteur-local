@@ -1,19 +1,981 @@
 {
- "genere_le": "2026-12-01T19:57:25+00:00",
+ "genere_le": "2026-12-03T01:06:46+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 16,
-  "jours": 1,
-  "dernier": "2026-12-01",
+  "briefs": 32,
+  "jours": 2,
+  "dernier": "2026-12-02",
   "faits": {
-   "relayé": 26,
-   "vérifié dans la source": 8,
-   "affirmé par le média": 10,
-   "chiffre non retrouvé dans la source": 1,
-   "affirmé par un média d'État": 3
+   "vérifié dans la source": 20,
+   "relayé": 47,
+   "affirmé par un média d'État": 6,
+   "chiffre non retrouvé dans la source": 2,
+   "affirmé par le média": 14
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-01",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+   "media": "cisa.gov",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Vulnérabilités critiques dans Nextgen Healthcare Mirth Connect et produits associés",
+   "faits": [
+    {
+     "fait": "Trois vulnérabilités critiques dans Mirth Connect, BridgeLink et Open Integration Engine permettent des attaques par exécution de scripts arbitraires et usurpation de serveur.",
+     "chiffre": "9,8",
+     "origine": "CISA",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les versions antérieures à 4.7.0 pour Mirth Connect, 26.3.1 pour BridgeLink et 4.6.1 pour Open Integration Engine sont concernées par ces failles.",
+     "chiffre": "",
+     "origine": "CISA",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les correctifs incluent la désactivation par défaut des scripts et la mise à jour des exigences de mots de passe via le fichier mirth.properties.",
+     "chiffre": "",
+     "origine": "CISA",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale des failles de sécurité majeures dans des logiciels médicaux utilisés mondialement, exposant les systèmes à des risques d'intrusion et de manipulation. Les correctifs proposés visent à limiter ces risques en modifiant les configurations par défaut et en renforçant les exigences de mots",
+   "compartiments": [
+    "information-cyber:cyber"
+   ],
+   "limites": [
+    "Aucune preuve d'exploitation publique de ces vulnérabilités n'est mentionnée.",
+    "Les détails techniques complets des failles ne sont pas fournis dans le document."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "9,8",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-11-30",
+   "url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Venezuela : rôle clé du pouvoir judiciaire dans la transition démocratique",
+   "faits": [
+    {
+     "fait": "Le 22 octobre 2026, l’Assemblée nationale vénézuélienne a nommé 12 représentants de la société civile et 11 députés à un comité chargé de renouveler le Tribunal suprême de justice.",
+     "chiffre": "12",
+     "origine": "Assemblée nationale vénézuélienne",
+     "statut": "relayé (attribué à Assemblée nationale vénézuélienne)"
+    },
+    {
+     "fait": "Plus de 1 300 candidatures ont été déposées pour intégrer le Tribunal suprême de justice, dont des membres du parti au pouvoir et des personnes liées à des affaires d’impunité.",
+     "chiffre": "1 300",
+     "origine": "Documentation publique",
+     "statut": "relayé (attribué à Documentation publique)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne que la réforme du système judiciaire est présentée comme une priorité pour garantir des élections libres et crédibles dans le cadre de la transition politique actuelle. Il met en avant les efforts de dialogue entre l’opposition et le gouvernement intérimaire, tout en",
+   "compartiments": [],
+   "limites": [
+    "Aucun détail n’est fourni sur le contenu concret du plan en trois étapes évoqué par le secrétaire d’État américain Marco Rubio.",
+    "Le document ne précise pas si les 300 prisonniers politiques mentionnés ont été libérés ou non."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "12",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "1 300",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-03",
+   "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+   "faits": [
+    {
+     "fait": "La Cour d'appel du 10e circuit des États‑Unis a autorisé la mise à mort du tireur de Fort Hood.",
+     "chiffre": "",
+     "origine": "10e Circuit Court of Appeals",
+     "statut": "relayé (attribué à 10e Circuit Court of Appeals)"
+    },
+    {
+     "fait": "Cette décision devrait être portée devant la Cour suprême américaine pour un éventuel appel.",
+     "chiffre": "",
+     "origine": "Le même texte",
+     "statut": "relayé (attribué à Le même texte)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que la procédure d’exécution peut se poursuivre, mais qu’une contestation devant la Cour suprême est envisagée, soulignant la continuité du processus judiciaire.",
+   "compartiments": [
+    "politique-americaine:tribunaux"
+   ],
+   "limites": [
+    "Le document ne précise pas les motifs juridiques de la décision.",
+    "Il ne fournit aucune information sur le statut actuel de l’appel ou les délais associés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:tribunaux",
+      "series": [
+       {
+        "adaptateur": "tribunaux:scotus",
+        "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+        "date": "2026-12-01",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": 1.0
+       },
+       {
+        "adaptateur": "tribunaux:cadc",
+        "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+        "date": "2026-11-30",
+        "valeur": 2.0,
+        "age_jours": 2,
+        "variation": 2.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://tass.com/politics/2228505",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Poutine propose un entretien privé à Pachinian après des négociations officielles",
+   "faits": [
+    {
+     "fait": "Vladimir Poutine a invité Nikol Pachinian à poursuivre leurs échanges lors d'un dîner après des négociations bilatérales à Moscou.",
+     "chiffre": "",
+     "origine": "Vladimir Poutine",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Les deux dirigeants ont mené des négociations officielles en présence des délégations arménienne et russe.",
+     "chiffre": "",
+     "origine": "TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Poutine a évoqué les plans de l'Arménie pour rejoindre l'Union européenne comme un défi à aborder.",
+     "chiffre": "",
+     "origine": "Vladimir Poutine",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme la tenue de discussions approfondies entre la Russie et l'Arménie, incluant un volet diplomatique sensible. Il souligne aussi l'intérêt russe pour les orientations stratégiques de l'Arménie, notamment son rapprochement avec l'UE.",
+   "compartiments": [
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Aucun détail sur le contenu des négociations officielles n'est précisé.",
+    "L'impact concret des échanges privés n'est pas documenté."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://tass.com/politics/2228505",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/report-us-suffered-more-losses-iran-disclosed",
+   "media": "middleeasteye.net",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Pertes américaines sous-estimées dans le détroit d'Ormuz selon un rapport",
+   "faits": [
+    {
+     "fait": "Les attaques iraniennes ont causé plus de pertes à l'US Navy que celles reconnues officiellement par le Pentagone.",
+     "chiffre": "",
+     "origine": "The New York Times (citant des responsables américains non identifiés)",
+     "statut": "relayé (attribué à The New York Times (citant des responsables américains non identifiés))"
+    },
+    {
+     "fait": "Quinze navires commerciaux ont été touchés par des missiles iraniens dans le détroit d'Ormuz fin novembre 2026.",
+     "chiffre": "15",
+     "origine": "The New York Times (citant des responsables américains non identifiés)",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Les forces américaines interceptent en moyenne douze drones iraniens par jour au-dessus du détroit, sans communication publique.",
+     "chiffre": "12",
+     "origine": "The New York Times (citant des responsables américains non identifiés)",
+     "statut": "relayé (attribué à The New York Times (citant des responsables américains non identifiés))"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle une sous-estimation des pertes et activités militaires américaines dans le détroit d'Ormuz. Il souligne une intensification des tensions et des actions iraniennes non communiquées officiellement.",
+   "compartiments": [
+    "ormuz:navigation",
+    "militaire:bases_projection"
+   ],
+   "limites": [
+    "Aucune preuve directe des pertes humaines ou matérielles détaillées n'est fournie.",
+    "L'origine des informations repose sur des sources anonymes, sans vérification indépendante."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/report-us-suffered-more-losses-iran-disclosed",
+    "compartiments": [
+     {
+      "compartiment": "ormuz:navigation",
+      "series": [
+       {
+        "adaptateur": "portwatch:ormuz:navires",
+        "source": "IMF PortWatch (navires par jour)",
+        "date": "2026-11-29",
+        "valeur": 3.0,
+        "age_jours": 3,
+        "variation": 1.0,
+        "z": 0.34,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:bases_projection",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "15",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "12",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://www.dawn.com/news/2048527/pakistan-promoted-to-medium-human-development-category-from-low-in-undps-hdi-ranking",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Pakistan passe de faible à moyen développement humain selon le HDI 2026",
+   "faits": [
+    {
+     "fait": "Le score du Pakistan sur l'IDH est passé de 0,544 à 0,560, le classant dans la catégorie « moyen ».",
+     "chiffre": "0,560",
+     "origine": "UNDP",
+     "statut": "relayé (attribué à UNDP)"
+    },
+    {
+     "fait": "Le pays se situe au 166ᵉ rang sur 193 dans le Rapport annuel du Développement Humain 2026.",
+     "chiffre": "166",
+     "origine": "UNDP",
+     "statut": "relayé (attribué à UNDP)"
+    },
+    {
+     "fait": "Lorsque l’on ajuste l’IDH pour les inégalités, le score chute de 33,9 % à 0,370.",
+     "chiffre": "33,9 % ; 0,370",
+     "origine": "UNDP",
+     "statut": "relayé (attribué à UNDP)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que le Pakistan a amélioré son indice de développement humain, mais que les inégalités restent importantes, réduisant fortement le score ajusté.",
+   "compartiments": [
+    "plancher-social:inegalites",
+    "organisations-internationales:onu"
+   ],
+   "limites": [
+    "Le texte ne fournit pas de données détaillées sur les composantes santé, éducation ou revenu.",
+    "Il ne précise pas les mesures politiques envisagées pour réduire les inégalités."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://www.dawn.com/news/2048527/pakistan-promoted-to-medium-human-development-category-from-low-in-undps-hdi-ranking",
+    "compartiments": [
+     {
+      "compartiment": "plancher-social:inegalites",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "organisations-internationales:onu",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "0,560",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "166",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "33,9 % ; 0,370",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://www.defenseone.com/threats/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption/417520/",
+   "media": "defenseone.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "NSA recommande une accélération du passage à la cryptographie résistante au quantique",
+   "faits": [
+    {
+     "fait": "Les adversaires collectent déjà des communications chiffrées pour les déchiffrer plus tard avec des moyens quantiques.",
+     "chiffre": "",
+     "origine": "NSA",
+     "statut": "relayé (attribué à NSA)"
+    },
+    {
+     "fait": "Les équipements achetés aujourd’hui pourraient ne plus pouvoir être sécurisés ultérieurement.",
+     "chiffre": "",
+     "origine": "NSA",
+     "statut": "relayé (attribué à NSA)"
+    },
+    {
+     "fait": "Les nouveaux systèmes commerciaux pour la sécurité nationale devront supporter les algorithmes CNSA 2.0 dès 2027.",
+     "chiffre": "2027",
+     "origine": "NSA",
+     "statut": "relayé (attribué à NSA)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l’urgence de migrer vers des standards cryptographiques résistants au quantique pour éviter des vulnérabilités futures. Il impose des échéances pour les systèmes gouvernementaux et encourage les vérifications contractuelles.",
+   "compartiments": [
+    "information-cyber:cyber"
+   ],
+   "limites": [
+    "Ne précise pas les faiblesses exactes découvertes par les entreprises d’IA.",
+    "N’indique pas les coûts ou obstacles techniques liés à cette transition."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://www.defenseone.com/threats/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption/417520/",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2027",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://www.occrp.org/en/investigation/the-mysterious-death-of-a-young-american-in-iraqi-kurdistan",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Mort suspecte d'un Américain de 25 ans dans les montagnes du Kurdistan irakien",
+   "faits": [
+    {
+     "fait": "Un jeune Américain de 25 ans est mort dans les montagnes reculées du Kurdistan irakien, officiellement lors d'une randonnée.",
+     "chiffre": "25",
+     "origine": "autorités locales",
+     "statut": "relayé (attribué à autorités locales)"
+    },
+    {
+     "fait": "Des documents obtenus par des journalistes et l'absence de transparence du gouvernement américain alimentent des doutes sur les circonstances de sa mort.",
+     "chiffre": "",
+     "origine": "enquête journalistique et gouvernement américain",
+     "statut": "relayé (attribué à enquête journalistique et gouvernement américain)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle des incohérences entre les déclarations officielles et les éléments recueillis, sans conclure sur les causes réelles de la mort. Il souligne aussi un manque d'information de la part des autorités américaines.",
+   "compartiments": [],
+   "limites": [
+    "Aucune preuve directe d'un acte criminel ou d'une négligence n'est présentée",
+    "Le rôle éventuel d'acteurs locaux ou internationaux n'est pas documenté"
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://www.occrp.org/en/investigation/the-mysterious-death-of-a-young-american-in-iraqi-kurdistan",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "25",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://en.mercopress.com/2026/12/02/michael-caine-two-time-oscar-winning-british-actor-dies-at-93?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Michael Caine, two-time Oscar-winning British actor, dies at 93",
+   "faits": [
+    {
+     "fait": "Michael Caine est décédé à son domicile londonien à l'âge de 93 ans, selon sa famille.",
+     "chiffre": "93",
+     "origine": "MercoPress",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Il a reçu deux Oscars, pour le meilleur second rôle dans « Hannah and Her Sisters » (1986) et « The Cider House Rules » (1999).",
+     "chiffre": "",
+     "origine": "MercoPress",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Sa filmographie compte plus de 130 films réalisés sur sept décennies.",
+     "chiffre": "130",
+     "origine": "MercoPress",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte informe du décès de Michael Caine, rappelle ses deux Oscars et son vaste parcours cinématographique, soulignant son statut d'acteur majeur du cinéma britannique.",
+   "compartiments": [
+    "medias-diffusion:cinema_series"
+   ],
+   "limites": [
+    "Le document ne précise pas les causes du décès.",
+    "Il ne fournit aucune analyse de l'impact de sa mort sur l'industrie cinématographique."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://en.mercopress.com/2026/12/02/michael-caine-two-time-oscar-winning-british-actor-dies-at-93?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "medias-diffusion:cinema_series",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "93",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "130",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-moves-sanction-one-pakistans-largest-banks-uae-citing-ties-iran",
+   "media": "middleeasteye.net",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Menace de sanctions américaines contre une banque pakistanaise aux Émirats pour liens avec l'Iran",
+   "faits": [
+    {
+     "fait": "Washington envisage de priver d'accès au dollar les succursales émiriennes d'United Bank Limited pour des liens supposés avec l'Iran.",
+     "chiffre": "",
+     "origine": "Département du Trésor américain",
+     "statut": "relayé (attribué à Département du Trésor américain)"
+    },
+    {
+     "fait": "Ces agences auraient traité des centaines de millions de dollars pour des réseaux bancaires clandestins liés à Téhéran depuis 2024.",
+     "chiffre": "$775m",
+     "origine": "Département du Trésor américain",
+     "statut": "relayé (attribué à Département du Trésor américain)"
+    },
+    {
+     "fait": "Le dispositif de sanction envisagé exclut explicitement la maison mère au Pakistan ainsi que ses implantations dans d'autres pays.",
+     "chiffre": "",
+     "origine": "Département du Trésor américain",
+     "statut": "relayé (attribué à Département du Trésor américain)"
+    }
+   ],
+   "ce_que_ca_change": "Si cette proposition se concrétise, les succursales émiriennes de l'établissement perdront l'accès au dollar américain, limitant leurs opérations financières internationales.",
+   "compartiments": [
+    "politique-americaine:sanctions",
+    "monnaie-pouvoir:sanctions_financieres"
+   ],
+   "limites": [
+    "Le texte ne précise pas si la mesure a été formellement adoptée ni la date de sa mise en œuvre.",
+    "La réponse d'United Bank Limited ou des autorités pakistanaises et émiriennes n'est pas mentionnée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-moves-sanction-one-pakistans-largest-banks-uae-citing-ties-iran",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions:IR",
+        "source": "listes de sanctions (désignations visant l'Iran)",
+        "date": "2026-11-23",
+        "valeur": 30.0,
+        "age_jours": 9,
+        "variation": 26.0,
+        "z": 2.92,
+        "anormal": true
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "listes de sanctions (désignations visant la Russie)",
+        "date": "2026-11-12",
+        "valeur": 11.0,
+        "age_jours": 20,
+        "variation": 10.0,
+        "z": 0.34,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register:tous:Treasury",
+        "source": "textes du Trésor déposés au Federal Register",
+        "date": "2026-11-27",
+        "valeur": 3.0,
+        "age_jours": 5,
+        "variation": 3.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "monnaie-pouvoir:sanctions_financieres",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "$775m",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "La loi BAAJA sur les permis accélère les projets énergétiques aux États-Unis",
+   "faits": [
+    {
+     "fait": "Le Congrès américain a adopté la loi BAAJA pour simplifier et accélérer les permis des projets énergétiques, électriques et d'infrastructures.",
+     "chiffre": "",
+     "origine": "Atlantic Council (médias)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "La loi limite les recours juridiques contre les pipelines de gaz naturel à 150 jours et restreint les revues environnementales aux actions fédérales majeures.",
+     "chiffre": "150 jours",
+     "origine": "Atlantic Council (médias)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le Sénat avait déjà adopté BAAJA en novembre, et le président Trump devrait la promulguer sous 48 heures.",
+     "chiffre": "",
+     "origine": "Atlantic Council (médias)",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que cette loi modifie les procédures de permis aux États-Unis en réduisant les délais et les incertitudes juridiques. Elle vise à accélérer les projets énergétiques, notamment les infrastructures critiques comme les réseaux électriques et les pipelines de gaz.",
+   "compartiments": [
+    "politique-americaine:congres"
+   ],
+   "limites": [
+    "Les impacts concrets dépendent de l'application par l'administration et du contrôle du Congrès.",
+    "Le document ne détaille pas les effets sur les émissions de CO₂ ou les coûts réels pour les consommateurs."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:congres",
+      "series": [
+       {
+        "adaptateur": "congres",
+        "source": "réunions de commission du Congrès par date prévue",
+        "date": "2026-12-02",
+        "valeur": 20.0,
+        "age_jours": 0,
+        "variation": -6.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "150 jours",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://legrandcontinent.eu/fr/2026/12/02/en-asie-centrale-les-sanctions-contre-la-russie-transforment-leconomie/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Impact des sanctions contre la Russie sur l'économie du Kirghizistan",
+   "faits": [],
+   "ce_que_ca_change": "Le document affirme que les sanctions contre la Russie modifient la conjoncture économique du Kirghizistan, notamment via une hausse significative de son PIB en dollars. Cela suggère une réorientation des flux économiques dans la région.",
+   "compartiments": [
+    "monnaie-pouvoir:sanctions_financieres"
+   ],
+   "limites": [
+    "Le document ne précise pas les causes exactes de cette croissance du PIB.",
+    "Aucun lien direct n'est établi entre les sanctions et la hausse du PIB dans le texte."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://legrandcontinent.eu/fr/2026/12/02/en-asie-centrale-les-sanctions-contre-la-russie-transforment-leconomie/",
+    "compartiments": [
+     {
+      "compartiment": "monnaie-pouvoir:sanctions_financieres",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Hezbollah’s unprecedented legal challenge fuelling supporter protests",
+   "faits": [
+    {
+     "fait": "Des partisans du Hezbollah ont manifesté dans les rues de Beyrouth pour le deuxième jour consécutif.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le gouvernement libanais a transmis une affaire de trafic d’explosifs impliquant treize suspects liés au Hezbollah au Conseil judiciaire.",
+     "chiffre": "13",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Cette transmission est présentée comme une démarche sans précédent contre le Hezbollah.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que le gouvernement libanais a engagé une procédure judiciaire inédite contre le Hezbollah, déclenchant de nouvelles manifestations de ses partisans à Beyrouth.",
+   "compartiments": [
+    "guerre-levant:liban",
+    "politique-interieure:contestation"
+   ],
+   "limites": [
+    "Le document ne précise pas le nombre de manifestants ni les revendications exactes.",
+    "Il ne fournit aucune information sur l’avancement ou le résultat de la procédure judiciaire."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:liban",
+      "series": [
+       {
+        "adaptateur": "feux:LB",
+        "source": "feux actifs au Liban (FIRMS)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire:IL:LB:force",
+        "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "13",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "France expels two Russians who flew a drone over Les Invalides in Paris",
+   "faits": [
+    {
+     "fait": "Les autorités françaises ont expulsé deux citoyens russes après qu’ils aient fait voler un drone au-dessus du complexe des Invalides à Paris.",
+     "chiffre": "",
+     "origine": "Le Figaro, via AFP et La Tribune",
+     "statut": "relayé (attribué à Le Figaro, via AFP et La Tribune)"
+    },
+    {
+     "fait": "Le drone a été détecté par le système de vidéosurveillance local, saisi, et les opérateurs ont été arrêtés à proximité.",
+     "chiffre": "",
+     "origine": "Le Figaro, via AFP et La Tribune",
+     "statut": "relayé (attribué à Le Figaro, via AFP et La Tribune)"
+    },
+    {
+     "fait": "Le site des Invalides abrite le Secrétariat général de la défense et de la sécurité nationale ainsi que l’Agence nationale de la sécurité des systèmes d’information.",
+     "chiffre": "",
+     "origine": "Le Figaro, via AFP et La Tribune",
+     "statut": "relayé (attribué à Le Figaro, via AFP et La Tribune)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que la France a réagi à une intrusion aérienne non autorisée en expulsant les responsables, soulignant la présence d’institutions de sécurité sensibles au sein des Invalides.",
+   "compartiments": [
+    "militaire:forces",
+    "militaire:technologies"
+   ],
+   "limites": [
+    "Le texte ne précise ni le moment exact de l’incident ni les motivations des opérateurs.",
+    "Les noms des deux ressortissants russes ne sont pas divulgués."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:technologies",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-12-02",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Fort Hood gunman Nidal Hasan’s execution can proceed, US appeal court rules",
+   "faits": [
+    {
+     "fait": "La Cour d’appel fédérale américaine a de nouveau autorisé l’exécution de Nidal Hasan par peloton d’exécution.",
+     "chiffre": "",
+     "origine": "Cour d’appel fédérale américaine",
+     "statut": "relayé (attribué à Cour d’appel fédérale américaine)"
+    },
+    {
+     "fait": "Nidal Hasan, ancien major de l’armée, est jugé pour l’attaque meurtrière de Fort Hood survenue en 2009.",
+     "chiffre": "2009",
+     "origine": "document",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Cette exécution serait la première prévue par les forces armées américaines depuis plusieurs décennies.",
+     "chiffre": "",
+     "origine": "document",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que la justice militaire américaine envisage d’exécuter un condamné pour un attentat, marquant une reprise de la peine capitale au sein des forces armées.",
+   "compartiments": [
+    "militaire:forces",
+    "politique-americaine:tribunaux"
+   ],
+   "limites": [
+    "Le document ne précise pas si l’exécution a effectivement eu lieu.",
+    "Il ne détaille pas les modalités ou le calendrier exact de l’exécution."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:tribunaux",
+      "series": [
+       {
+        "adaptateur": "tribunaux:scotus",
+        "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+        "date": "2026-12-01",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": 1.0
+       },
+       {
+        "adaptateur": "tribunaux:cadc",
+        "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+        "date": "2026-11-30",
+        "valeur": 2.0,
+        "age_jours": 2,
+        "variation": 2.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2009",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-02",
+   "publie": "2026-11-30",
+   "url": "https://fr.hespress.com/498647-espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-droite-se-preparent-au-pouvoir.html",
+   "media": "hespress.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Espagne : Sanchez quitte la tête du PSOE, droite et extrême droite se préparent au pouvoir",
+   "faits": [
+    {
+     "fait": "Pedro Sanchez a annoncé sa démission de la direction du Parti socialiste espagnol, poste qu’il occupait depuis 2017.",
+     "chiffre": "",
+     "origine": "hespress.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le texte indique que la droite et l’extrême droite se préparent à exercer le pouvoir après ces élections.",
+     "chiffre": "",
+     "origine": "hespress.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale le départ du leader du PSOE et l’émergence d’une coalition de droite et d’extrême droite prête à gouverner, sans détailler les conséquences concrètes.",
+   "compartiments": [
+    "politique-interieure:partis",
+    "dirigeants-elus:departs"
+   ],
+   "limites": [
+    "Le texte ne précise pas les résultats chiffrés des élections.",
+    "Il ne décrit pas les programmes ou les coalitions envisagées par la droite et l’extrême droite."
+   ],
+   "recoupement": {
+    "jour": "2026-12-02",
+    "url": "https://fr.hespress.com/498647-espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-droite-se-preparent-au-pouvoir.html",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:partis",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:departs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
   {
    "jour": "2026-12-01",
    "publie": "2026-12-01",
@@ -77,9 +1039,9 @@
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": -1.0,
         "z": -0.67,
         "anormal": false
@@ -87,11 +1049,11 @@
        {
         "adaptateur": "federal_register",
         "source": "textes déposés en inspection publique au Federal Register par jour",
-        "date": "2026-11-27",
-        "valeur": 140.0,
-        "age_jours": 4,
-        "variation": 140.0,
-        "z": 1.03,
+        "date": "2026-12-01",
+        "valeur": 66.0,
+        "age_jours": 0,
+        "variation": 61.0,
+        "z": 0.45,
         "anormal": false
        }
       ],
@@ -213,9 +1175,9 @@
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": -1.0,
         "z": -0.67,
         "anormal": false
@@ -223,11 +1185,11 @@
        {
         "adaptateur": "federal_register",
         "source": "textes déposés en inspection publique au Federal Register par jour",
-        "date": "2026-11-27",
-        "valeur": 140.0,
-        "age_jours": 4,
-        "variation": 140.0,
-        "z": 1.03,
+        "date": "2026-12-01",
+        "valeur": 66.0,
+        "age_jours": 0,
+        "variation": 61.0,
+        "z": 0.45,
         "anormal": false
        }
       ],
@@ -679,10 +1641,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-11-01",
-        "valeur": 8887.0,
+        "valeur": 9440.0,
         "age_jours": 30,
-        "variation": -3472.0,
-        "z": -0.88,
+        "variation": -2919.0,
+        "z": -0.72,
         "anormal": false
        }
       ],
