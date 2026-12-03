@@ -40,6 +40,13 @@ h2{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--doux
 .filtres input{flex:1;min-width:180px}
 .table-zone{overflow-x:auto;background:var(--panneau);border:1px solid var(--trait);border-radius:10px;margin-top:8px}
 table{border-collapse:collapse;width:100%;font-size:13px}
+/* 2026-12-03 : colonnes du tableau des questions bornées pour qu'il tienne dans la page (débordait à droite) */
+#questions td.titre{min-width:200px}
+#questions td.prev{min-width:120px;max-width:240px}
+#questions td.prev.bin{white-space:nowrap}
+#questions td.statut{min-width:100px;max-width:200px}
+#questions .pastille{white-space:normal;border-radius:8px}
+#questions td.brique{max-width:180px;overflow-wrap:anywhere}
 th,td{padding:7px 10px;border-bottom:1px solid var(--trait);text-align:left;vertical-align:top}
 th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--doux);cursor:pointer;white-space:nowrap;user-select:none;position:sticky;top:0;background:var(--panneau)}
 td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -54,9 +61,9 @@ td a:hover{color:var(--accent);text-decoration:underline}
 .barre-p i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:3px}
 .vide{padding:20px;text-align:center;color:var(--doux)}
 .flux{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;align-items:start}
-.phase{background:var(--panneau);border:1px solid var(--trait);border-radius:10px;padding:8px 10px;position:relative}
+.phase{min-width:0;background:var(--panneau);border:1px solid var(--trait);border-radius:10px;padding:8px 10px;position:relative}
 .phase h3{font-size:12px;margin:0 0 6px;color:var(--accent);font-weight:650}
-.etape{border-top:1px solid var(--trait);padding:6px 0 4px;font-size:12.5px}
+.etape{border-top:1px solid var(--trait);padding:6px 0 4px;font-size:12.5px;overflow-wrap:anywhere}
 .etape:first-of-type{border-top:0}
 .etape .c{font-variant-numeric:tabular-nums;color:var(--doux);font-size:11.5px}
 .jauge{height:6px;background:var(--barre);border-radius:3px;margin-top:4px;overflow:hidden}
@@ -67,7 +74,8 @@ td a:hover{color:var(--accent);text-decoration:underline}
 .legende b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 .barres .l{display:grid;grid-template-columns:130px 1fr 40px;gap:8px;align-items:center;font-size:12.5px;margin:3px 0}
 .alerte{border-left:3px solid var(--attente);padding:6px 10px;background:var(--panneau);font-size:12.5px;margin:8px 0;border-radius:4px}
-@media (max-width:640px){th:nth-child(5),td:nth-child(5),th:nth-child(7),td:nth-child(7){display:none}}
+@media (max-width:640px){#questions th:nth-child(3),#questions td:nth-child(3),#questions th:nth-child(5),#questions td:nth-child(5),#questions th:nth-child(7),#questions td:nth-child(7){display:none}
+  th,td{padding:6px 5px}#questions th{white-space:normal;font-size:10.5px;letter-spacing:0}#questions{font-size:12px}#questions td.titre{min-width:120px}#questions td.prev{min-width:70px}#questions td.prev.bin{white-space:normal}#questions td.statut{min-width:62px}#questions td{overflow-wrap:anywhere}#questions td.titre{min-width:110px}#questions td.num:first-child{white-space:normal;min-width:72px}.barre-p{display:none}}
 </style>
 </head>
 <body>
@@ -97,7 +105,7 @@ td a:hover{color:var(--accent);text-decoration:underline}
     <select id="statut"><option value="">tous les statuts</option><option>ouverte</option><option>résolue</option><option>échéance passée, issue à relever</option><option value="__briefs">touchée par un brief récent</option></select>
     <select id="type"><option value="">tous les types</option></select>
   </div>
-  <div class="table-zone"><table>
+  <div class="table-zone"><table id="questions">
     <thead><tr>
       <th data-c="echeance">Échéance</th><th data-c="titre">Question</th><th data-c="type">Type</th>
       <th data-c="p">Prévision</th><th data-c="brique">Brique</th><th data-c="statut">Statut</th><th data-c="score">Score réf.</th>
@@ -142,7 +150,7 @@ function cheminement(c) {
   const phases = {};
   c.etapes.forEach(e => (phases[e.phase] = phases[e.phase] || []).push(e));
   h += `<div class="flux" style="margin-top:8px">` + Object.keys(phases).sort().map(ph => `<div class="phase"><h3>${esc(ph === "—" ? "Non attribué" : ph)}</h3>` +
-    phases[ph].map(e => `<div class="etape">${esc(e.etape)}<div class="c">${e.prix_inconnu ? "prix inconnu du compteur" : d(e.cout_par_question) + " / question"} · ${e.appels_par_question} appel(s) · ${esc(e.modeles.join(", "))}</div><div class="jauge"><i style="width:${100 * (e.part || 0)}%"></i></div></div>`).join("") + `</div>`).join("") + `</div>`;
+    phases[ph].map(e => `<div class="etape" title="${esc(e.etape)}">${esc(NOMS_ETAPES[e.etape] || e.etape)}<div class="c">${e.prix_inconnu ? "prix inconnu du compteur" : d(e.cout_par_question) + " / question"} · ${e.appels_par_question} appel(s) · ${esc(e.modeles.join(", "))}</div><div class="jauge"><i style="width:${100 * (e.part || 0)}%"></i></div></div>`).join("") + `</div>`).join("") + `</div>`;
   const D_ = c.decision, couleurs = ["#2f5d8a", "#7a5ea8", "#2e7d4f", "#b5651d", "#8a8a8a"];
   const br = Object.entries(D_.bras_poste).sort((a, b) => b[1] - a[1]);
   h += `<div class="cartes" style="margin-top:10px"><div class="bloc"><div style="font-size:12.5px">Qui décide la prévision postée (${D_.questions} questions binaires)</div>
@@ -163,6 +171,13 @@ function cle(q, c) {
   if (c === "score") return q.score_reference ?? -1e9;
   return q[c] || "";
 }
+// 2026-12-03 : noms lisibles pour les étapes qui n'ont qu'un nom de fonction (le nom d'origine reste au survol)
+const NOMS_ETAPES = {
+  "main._numeric_prompt_to_forecast": "Prévision numérique : consigne du modèle",
+  "main._multiple_choice_prompt_to_forecast": "Prévision à choix multiple : consigne du modèle",
+  "main._binary_prompt_to_forecast": "Prévision binaire : consigne du modèle",
+  "alphabet_pipeline.relire_fidelite": "Relecture de fidélité",
+};
 function rendre() {
   const f = document.getElementById("cherche").value.toLowerCase(), st = document.getElementById("statut").value,
         ty = document.getElementById("type").value;
@@ -174,8 +189,8 @@ function rendre() {
     if (q.statut === "résolue") { cl = q.type !== "binaire" ? "ouverte" : (q.reussite ? "oui" : "non"); lib = "résolue : " + q.issue + (q.type === "binaire" ? (q.reussite ? " ✓" : " ✗") : ""); }
     else if (q.statut.startsWith("échéance")) cl = "attente";
     const br = q.brique ? `${esc(q.brique.brique)}<br><span style="color:var(--doux);font-size:11.5px">bot ${pc(q.brique.p_bot)} → posté ${pc(q.brique.p_poste)}</span>` : `<span style="color:var(--doux)">—</span>`;
-    return `<tr><td class="num">${esc(q.echeance || "—")}</td><td><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.titre)}</a>${(q.briefs||[]).length ? `<br><span class="pastille attente" title="${esc(q.briefs.map(b => b.jour + " : " + (b.titre || "")).join("\n"))}">fait nouveau possible : ${q.briefs.length} brief${q.briefs.length > 1 ? "s" : ""}</span> <a href="briefs.html" style="font-size:11.5px">voir</a>` : ""}${q.mises_a_jour > 1 ? `<br><span style="color:var(--doux);font-size:11.5px">${q.mises_a_jour} prévisions, dernière le ${esc(q.date_prevision)}</span>` : ""}</td>` +
-      `<td>${esc(q.type)}</td><td class="num">${prev}</td><td>${br}</td><td><span class="pastille ${cl}">${esc(lib)}</span></td><td class="num">${q.score_reference == null ? "—" : q.score_reference.toFixed(1)}</td></tr>`;
+    return `<tr><td class="num">${esc(q.echeance || "—")}</td><td class="titre"><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.titre)}</a>${(q.briefs||[]).length ? `<br><span class="pastille attente" title="${esc(q.briefs.map(b => b.jour + " : " + (b.titre || "")).join("\n"))}">fait nouveau possible : ${q.briefs.length} brief${q.briefs.length > 1 ? "s" : ""}</span> <a href="briefs.html" style="font-size:11.5px">voir</a>` : ""}${q.mises_a_jour > 1 ? `<br><span style="color:var(--doux);font-size:11.5px">${q.mises_a_jour} prévisions, dernière le ${esc(q.date_prevision)}</span>` : ""}</td>` +
+      `<td>${esc(q.type)}</td><td class="prev${q.type === "binaire" ? " bin num" : ""}">${prev}</td><td class="brique">${br}</td><td class="statut"><span class="pastille ${cl}">${esc(lib)}</span></td><td class="num">${q.score_reference == null ? "—" : q.score_reference.toFixed(1)}</td></tr>`;
   }).join("") : `<tr><td colspan="7" class="vide">Aucune question ne correspond.</td></tr>`;
 }
 fetch("metaculus.json", {cache: "no-store"}).then(r => r.json()).then(d => {
