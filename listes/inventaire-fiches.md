@@ -2,8 +2,8 @@
 
 Extrait automatiquement des fiches du bot, sans classement ajouté. Détail ligne par ligne : `inventaire-fiches.csv`.
 
-- 83 fiches, 882 compartiments (516 sans aucune trace collectée)
-- 2633 éléments (2520 textes distincts)
+- 83 fiches, 883 compartiments (517 sans aucune trace collectée)
+- 2643 éléments (2530 textes distincts)
 - 535 acteurs (511 distincts) : 369 types génériques (« un média d'État »…), à peupler de noms ; 166 désignés autrement (déjà nommés, ou à relire)
 
 ## Acteurs par facette
@@ -34,7 +34,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | economie | 418 |
 | statut | 379 |
 | convention | 319 |
-| technique | 262 |
+| technique | 272 |
 | societe | 251 |
 | ideologie | 170 |
 | psychologique | 129 |
@@ -96,7 +96,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | environnement-dechets | 13 | 33 | 7 | 11 |
 | epidemies | 10 | 39 | 8 | 6 |
 | famille-genre | 7 | 7 | 0 | 5 |
-| flux-mondiaux | 11 | 21 | 0 | 3 |
+| flux-mondiaux | 12 | 31 | 0 | 4 |
 | foret-et-sols-vivants | 13 | 34 | 8 | 13 |
 | frontieres | 8 | 15 | 0 | 8 |
 | guerre-levant | 14 | 71 | 24 | 4 |
