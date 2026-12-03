@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T09:05+00:00",
+ "genere_le": "2026-12-03T09:38+00:00",
  "stats": {
   "questions": 122,
   "binaires": 51,
@@ -3055,7 +3055,7 @@
     "cout_par_question": 0.00405,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0454
+    "part": 0.0631
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -3068,7 +3068,7 @@
     "cout_par_question": 0.00963,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.108
+    "part": 0.15
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -3081,7 +3081,7 @@
     "cout_par_question": 0.0032,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0359
+    "part": 0.0498
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -3094,7 +3094,7 @@
     "cout_par_question": 0.00274,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0307
+    "part": 0.0427
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -3107,7 +3107,7 @@
     "cout_par_question": 0.00508,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.057
+    "part": 0.0791
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -3120,7 +3120,7 @@
     "cout_par_question": 0.01712,
     "appels_par_question": 3.0,
     "prix_inconnu": false,
-    "part": 0.192
+    "part": 0.2667
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -3133,7 +3133,7 @@
     "cout_par_question": 0.0106,
     "appels_par_question": 4.5,
     "prix_inconnu": false,
-    "part": 0.1189
+    "part": 0.1651
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -3146,7 +3146,7 @@
     "cout_par_question": 0.00156,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0175
+    "part": 0.0243
    },
    {
     "cle": "bras_m._prevoir_m",
@@ -3159,7 +3159,7 @@
     "cout_par_question": 0.00332,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0372
+    "part": 0.0517
    },
    {
     "cle": "alphabet_bot._critique",
@@ -3185,46 +3185,7 @@
     "cout_par_question": 0.00091,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0102
-   },
-   {
-    "cle": "coût direct hors traceur : general_llm ← alphabet_pipeline.vues_exterieures",
-    "etape": "coût direct hors traceur : general_llm ← alphabet_pipeline.vues_exterieures",
-    "phase": "autre",
-    "nature": "modèle",
-    "modeles": [
-     "?"
-    ],
-    "cout_par_question": 0.00876,
-    "appels_par_question": 1.5,
-    "prix_inconnu": false,
-    "part": 0.0983
-   },
-   {
-    "cle": "coût direct hors traceur : general_llm ← alphabet_pipeline._alphabet",
-    "etape": "coût direct hors traceur : general_llm ← alphabet_pipeline._alphabet",
-    "phase": "autre",
-    "nature": "modèle",
-    "modeles": [
-     "?"
-    ],
-    "cout_par_question": 0.00473,
-    "appels_par_question": 0.5,
-    "prix_inconnu": false,
-    "part": 0.0531
-   },
-   {
-    "cle": "coût direct hors traceur : general_llm ← main._numeric_prompt_to_forecast",
-    "etape": "coût direct hors traceur : general_llm ← main._numeric_prompt_to_forecast",
-    "phase": "autre",
-    "nature": "modèle",
-    "modeles": [
-     "?"
-    ],
-    "cout_par_question": 0.00164,
-    "appels_par_question": 0.8,
-    "prix_inconnu": false,
-    "part": 0.0184
+    "part": 0.0142
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -3237,59 +3198,7 @@
     "cout_par_question": 0.00164,
     "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.0184
-   },
-   {
-    "cle": "coût direct hors traceur : general_llm ← alphabet_bot.<module>",
-    "etape": "coût direct hors traceur : general_llm ← alphabet_bot.<module>",
-    "phase": "autre",
-    "nature": "modèle",
-    "modeles": [
-     "?"
-    ],
-    "cout_par_question": 0.00209,
-    "appels_par_question": 0.5,
-    "prix_inconnu": false,
-    "part": 0.0234
-   },
-   {
-    "cle": "coût direct hors traceur : general_llm ← alphabet_pipeline.definir_classe",
-    "etape": "coût direct hors traceur : general_llm ← alphabet_pipeline.definir_classe",
-    "phase": "autre",
-    "nature": "modèle",
-    "modeles": [
-     "?"
-    ],
-    "cout_par_question": 0.00233,
-    "appels_par_question": 0.5,
-    "prix_inconnu": false,
-    "part": 0.0261
-   },
-   {
-    "cle": "coût direct hors traceur : general_llm ← alphabet_pipeline.puits",
-    "etape": "coût direct hors traceur : general_llm ← alphabet_pipeline.puits",
-    "phase": "autre",
-    "nature": "modèle",
-    "modeles": [
-     "?"
-    ],
-    "cout_par_question": 0.00106,
-    "appels_par_question": 0.5,
-    "prix_inconnu": false,
-    "part": 0.0119
-   },
-   {
-    "cle": "coût direct hors traceur : general_llm ← alphabet_pipeline.relire_fidelite",
-    "etape": "coût direct hors traceur : general_llm ← alphabet_pipeline.relire_fidelite",
-    "phase": "autre",
-    "nature": "modèle",
-    "modeles": [
-     "?"
-    ],
-    "cout_par_question": 0.00092,
-    "appels_par_question": 0.5,
-    "prix_inconnu": false,
-    "part": 0.0103
+    "part": 0.0255
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -3302,20 +3211,7 @@
     "cout_par_question": 0.00092,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0103
-   },
-   {
-    "cle": "coût direct hors traceur : general_llm ← main._multiple_choice_prompt_to_forecast",
-    "etape": "coût direct hors traceur : general_llm ← main._multiple_choice_prompt_to_forecast",
-    "phase": "autre",
-    "nature": "modèle",
-    "modeles": [
-     "?"
-    ],
-    "cout_par_question": 0.00343,
-    "appels_par_question": 0.8,
-    "prix_inconnu": false,
-    "part": 0.0385
+    "part": 0.0143
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -3328,13 +3224,15 @@
     "cout_par_question": 0.00343,
     "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.0385
+    "part": 0.0534
    }
   ],
-  "cout_modele_par_question": 0.0892,
+  "cout_modele_par_question": 0.0642,
   "cout_par_question": {
-   "moyenne": 0.2368,
-   "n": 111
+   "moyenne": 0.1184,
+   "moyenne_comptee_avant_correction": 0.2368,
+   "n": 111,
+   "lignes_corrigees": 111
   },
   "decision": {
    "questions": 59,

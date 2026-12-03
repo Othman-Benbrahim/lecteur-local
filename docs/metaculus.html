@@ -135,10 +135,10 @@ function cheminement(c) {
   const d = v => v == null ? "—" : (v < 0.01 ? (1000 * v).toFixed(2) + " m$" : v.toFixed(3) + " $");
   const reel = c.cout_par_question.moyenne, releve = c.cout_modele_par_question;
   let h = `<div class="tuiles">
-    <div class="tuile"><div class="v">${d(reel)}</div><div class="l">coût réel moyen par question (${c.cout_par_question.n} questions)</div></div>
+    <div class="tuile"><div class="v">${d(reel)}</div><div class="l">coût réel moyen par question (${c.cout_par_question.n} questions ; corrigé du double comptage)</div></div>
     <div class="tuile"><div class="v">${d(releve)}</div><div class="l">coût relevé étape par étape (${c.questions_relevees} question(s) depuis le ${esc(c.depuis || "—")} UTC)</div></div>
-    <div class="tuile"><div class="v">${reel && releve ? pc(Math.max(0, 1 - releve / reel)) : "—"}</div><div class="l">part du coût que le relevé par étape ne voit pas encore</div></div></div>`;
-  if (reel && releve && releve < 0.8 * reel) h += `<div class="alerte">Le relevé par étape ne voit qu'une partie de la dépense : une partie des appels (recherche du chercheur, appels hors de la bibliothèque suivie) échappe encore au traceur. Les parts ci-dessous portent sur la dépense relevée seulement. Le relevé ne compte que ${c.questions_relevees} questions : chiffres indicatifs.</div>`;
+    <div class="tuile"><div class="v">${d(c.cout_par_question.moyenne_comptee_avant_correction)}</div><div class="l">moyenne affichée par le compteur du bot avant la correction (chaque appel compté deux fois)</div></div></div>`;
+  h += `<div class="alerte">3 décembre 2026 : la bibliothèque forecasting_tools comptait chaque appel de modèle deux fois (rapport mesuré : 2,00). La « part non vue » de la dépense n'existait pas : c'était ce double comptage. Corrigé dans le bot 0.10.411 ; les ${c.cout_par_question.lignes_corrigees || 0} lignes plus anciennes sont divisées par deux : estimation basse (les appels qui passaient hors de la bibliothèque ou les recherches Exa n'étaient comptés qu'une fois). Le coût vrai des anciens passages est entre cette moyenne et l'ancienne. Le relevé par étape compte ${c.questions_relevees} question(s) : chiffres indicatifs.</div>`;
   const phases = {};
   c.etapes.forEach(e => (phases[e.phase] = phases[e.phase] || []).push(e));
   h += `<div class="flux" style="margin-top:8px">` + Object.keys(phases).sort().map(ph => `<div class="phase"><h3>${esc(ph === "—" ? "Non attribué" : ph)}</h3>` +

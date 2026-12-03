@@ -182,6 +182,8 @@ def cheminement(reg: Path) -> dict:
     tot: dict[str, dict] = {}
     for x in relev:
         for e in x.get("etapes") or []:
+            if str(e.get("etape", "")).startswith("coût direct hors traceur : general_llm"):
+                continue                          # 3 déc. : double comptage de forecasting_tools (même appel deux fois)
             t = tot.setdefault(e["etape"], {"cout": 0.0, "appels": 0, "modeles": set()})
             t["cout"] += float(e.get("cout_usd") or 0)
             t["appels"] += int(e.get("appels") or 0)
@@ -208,6 +210,16 @@ def cheminement(reg: Path) -> dict:
     for l in lignes:
         l["part"] = round((l["cout_par_question"] or 0) / somme, 4) if somme else None
     couts = [x for x in _jsonl(reg / "couts.jsonl") if x.get("cout_usd") is not None]
+
+    def _v(x):
+        try:
+            return tuple(int(p) for p in str(x.get("version_bot") or "0").split("."))
+        except ValueError:
+            return (0,)
+    # 3 déc. : avant le bot 0.10.411, le compteur de forecasting_tools comptait chaque appel de modèle deux fois
+    # (rapport mesuré 2,00) ; ces lignes sont divisées par deux (estimation : la part Exa éventuelle, comptée une fois,
+    # est alors sous-estimée).
+    corr = [x["cout_usd"] / 2 if _v(x) < (0, 10, 411) else x["cout_usd"] for x in couts]
     J = [x for x in _jsonl(reg / "journal-bot.jsonl") if not _essai(x)]
     bras: dict[str, int] = {}
     for x in J:
@@ -235,8 +247,10 @@ def cheminement(reg: Path) -> dict:
     return {"releves": len(relev), "releves_ecartes": len(tous) - len(relev), "questions_relevees": nq,
             "depuis": relev[0]["horodatage"][:16].replace("T", " ") if relev else None,
             "etapes": lignes, "cout_modele_par_question": round(somme, 4) if somme else None,
-            "cout_par_question": {"moyenne": round(sum(x["cout_usd"] for x in couts) / len(couts), 4) if couts else None,
-                                  "n": len(couts)},
+            "cout_par_question": {"moyenne": round(sum(corr) / len(corr), 4) if corr else None,
+                                  "moyenne_comptee_avant_correction": round(sum(x["cout_usd"] for x in couts) / len(couts), 4) if couts else None,
+                                  "n": len(couts),
+                                  "lignes_corrigees": sum(1 for x in couts if _v(x) < (0, 10, 411))},
             "decision": {"questions": len(J), "bras_poste": bras, "avec_brique": avec_brique},
             "recherche": {"recherche_generale": moteurs, "recherches_classe_reference": ref,
                           "puits_sources": puits, "questions_avec_puits": q_puits}}
