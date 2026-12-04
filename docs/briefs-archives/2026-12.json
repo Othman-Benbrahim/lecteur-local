@@ -1,19 +1,1076 @@
 {
- "genere_le": "2026-12-03T09:05:33+00:00",
+ "genere_le": "2026-12-04T03:37:43+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 32,
-  "jours": 2,
-  "dernier": "2026-12-02",
+  "briefs": 48,
+  "jours": 3,
+  "dernier": "2026-12-04",
   "faits": {
-   "vérifié dans la source": 20,
-   "relayé": 47,
-   "affirmé par un média d'État": 6,
-   "chiffre non retrouvé dans la source": 2,
-   "affirmé par le média": 14
+   "relayé": 67,
+   "vérifié dans la source": 32,
+   "affirmé par le média": 21,
+   "affirmé par un média d'État": 9,
+   "chiffre non retrouvé dans la source": 3
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-02",
+   "url": "https://www.occrp.org/en/news/belgian-university-backs-imamoglus-degree-amid-forgery-probe-and-backlash-in-turkey",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Une université belge valide le diplôme d'İmamoğlu face à une enquête turque pour faux",
+   "faits": [
+    {
+     "fait": "Une université belge confirme l'authenticité du nouveau diplôme d'Ekrem İmamoğlu après une enquête turque pour faux",
+     "chiffre": "",
+     "origine": "une université belge",
+     "statut": "relayé (attribué à une université belge)"
+    },
+    {
+     "fait": "L'enquête turque met en suspens l'éligibilité présidentielle d'İmamoğlu, actuellement maire d'Istanbul",
+     "chiffre": "",
+     "origine": "médias",
+     "statut": "relayé (attribué à médias)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme qu'un diplôme obtenu par İmamoğlu est reconnu valide par une institution belge, ce qui pourrait influencer sa situation politique en Turquie. Il ne tranche pas sur la légalité du diplôme en Turquie.",
+   "compartiments": [
+    "dirigeants-elus:mandats_succession"
+   ],
+   "limites": [
+    "L'enquête turque pour faux n'est pas conclue par le document",
+    "Le document ne précise pas si le diplôme est requis pour la présidentielle"
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.occrp.org/en/news/belgian-university-backs-imamoglus-degree-amid-forgery-probe-and-backlash-in-turkey",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:mandats_succession",
+      "series": [
+       {
+        "adaptateur": "successions:monde:changements",
+        "source": "nouveaux chefs d'État ou de gouvernement par mois, monde, depuis 2012 (Wikidata ; reconductions exclues)",
+        "date": "2026-11-15",
+        "valeur": 3.0,
+        "age_jours": 19,
+        "variation": 1.0,
+        "z": 0.34,
+        "anormal": false
+       },
+       {
+        "adaptateur": "successions:monde:anciennete:gouvernement",
+        "source": "ancienneté médiane des chefs de gouvernement en poste, années, depuis 2012 (Wikidata)",
+        "date": "2026-11-15",
+        "valeur": 3.08,
+        "age_jours": 19,
+        "variation": 0.03000000000000025,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
+   "faits": [
+    {
+     "fait": "Brock Dahl, le conseiller juridique principal du Département d’État, a démissionné après moins de six mois à ce poste.",
+     "chiffre": "",
+     "origine": "Al Jazeera Staff et Reuters",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Sean Mirski, le adjoint de Dahl, quittera également le Département avant la fin de l’année.",
+     "chiffre": "",
+     "origine": "Al Jazeera Staff et Reuters",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Dahl a été nommé par le président Donald Trump et confirmé par le Sénat américain en juin.",
+     "chiffre": "",
+     "origine": "Al Jazeera Staff et Reuters",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que ces départs surviennent alors que les démocrates s’apprêtent à prendre le contrôle du Congrès, ce qui pourrait compliquer le remplacement du conseiller juridique et influencer les enquêtes prévues sur la politique étrangère de l’administration Trump.",
+   "compartiments": [
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "Le texte ne précise pas les raisons de ces démissions.",
+    "Il ne fournit aucune information sur les conséquences concrètes pour les enquêtes ou la politique extérieure."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-03",
+        "valeur": 181.5,
+        "age_jours": 1,
+        "variation": 122.5,
+        "z": 3.47,
+        "anormal": true
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-03",
+        "valeur": 4.0,
+        "age_jours": 1,
+        "variation": 2.0,
+        "z": 1.35,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-03",
+        "valeur": 110.0,
+        "age_jours": 1,
+        "variation": -9.0,
+        "z": -0.11,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://therecord.media/ransomware-united-kingdom-ban",
+   "media": "therecord.media",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "UK moves forward on ransomware ban, waters down reporting requirements",
+   "faits": [
+    {
+     "fait": "Le Royaume‑Uni prévoit d’interdire aux hôpitaux, écoles, conseils locaux et opérateurs d’infrastructures critiques de payer des rançons.",
+     "chiffre": "",
+     "origine": "therecord.media",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le gouvernement britannique assouplit le projet initial qui obligeait les victimes à déclarer les attaques de ransomware.",
+     "chiffre": "",
+     "origine": "therecord.media",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que la nouvelle mesure vise à empêcher le paiement de rançons dans des secteurs essentiels, tout en réduisant l’obligation de signaler les incidents, selon le média.",
+   "compartiments": [
+    "information-cyber:cyber",
+    "infrastructures-critiques:attaques"
+   ],
+   "limites": [
+    "Le document ne précise pas la date d’entrée en vigueur de l’interdiction.",
+    "Il ne détaille pas les sanctions prévues en cas de non‑respect."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://therecord.media/ransomware-united-kingdom-ban",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 33,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "infrastructures-critiques:attaques",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "media": "restofworld.org",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "The myth of the shutdown‑proof satellite network",
+   "faits": [
+    {
+     "fait": "Plus de cinquante pays ont déclenché le bouton d’arrêt d’Internet l’an dernier, montrant la fréquence des coupures étatiques.",
+     "chiffre": "plus de 50",
+     "origine": "Rest of World",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le régime iranien a maintenu le pays hors ligne pendant 88 jours, la plus longue interruption de son histoire.",
+     "chiffre": "88 jours",
+     "origine": "Rest of World",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "En octobre 2025, SpaceX a désactivé plus de 2 500 terminaux Starlink près de sites soupçonnés d’escroquerie au Myanmar.",
+     "chiffre": "plus de 2 500",
+     "origine": "SpaceX (cité par Rest of World)",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que l’internet par satellite reste soumis aux licences, aux fréquences et aux décisions des fournisseurs, ce qui limite sa capacité à contourner les coupures politiques et expose les usagers à des risques lorsqu’il constitue leur unique connexion.",
+   "compartiments": [
+    "sciences-techniques:recherche",
+    "economie-entreprises:regles_sectorielles"
+   ],
+   "limites": [
+    "Le document ne fournit pas de données mesurées sur la performance réelle du satellite lors de coupures massives.",
+    "Il ne prouve pas l’efficacité des solutions alternatives comme les services directs vers les appareils."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "compartiments": [
+     {
+      "compartiment": "sciences-techniques:recherche",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "economie-entreprises:regles_sectorielles",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "plus de 50",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "88 jours",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "plus de 2 500",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://fr.allafrica.com/stories/202612030490.html",
+   "media": "allafrica.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Sénégal: Pascal Ndeye plaide pour une approche multisectorielle",
+   "faits": [
+    {
+     "fait": "Un financement de 500 000 euros (325 millions de FCFA) a été alloué au renforcement de la surveillance maritime de la Marine nationale sénégalaise.",
+     "chiffre": "500 000 euros (325 millions de FCfa)",
+     "origine": "Pascal Ndeye, coordonnateur du Miamsi, cité dans Le Soleil",
+     "statut": "relayé (attribué à Pascal Ndeye, coordonnateur du Miamsi, cité dans Le Soleil)"
+    },
+    {
+     "fait": "Des milliers de jeunes candidatent à quelques centaines de postes saisonniers, révélant un décalage entre l’offre de formation et les besoins du marché de l’emploi.",
+     "chiffre": "",
+     "origine": "Pascal Ndeye, coordonnateur du Miamsi, cité dans Le Soleil",
+     "statut": "relayé (attribué à Pascal Ndeye, coordonnateur du Miamsi, cité dans Le Soleil)"
+    },
+    {
+     "fait": "Ndeye demande d’évaluer et d’auditer les politiques migratoires, notamment l’impact des ressources de l’Union européenne depuis la crise de 2006.",
+     "chiffre": "",
+     "origine": "Pascal Ndeye, coordonnateur du Miamsi, cité dans Le Soleil",
+     "statut": "relayé (attribué à Pascal Ndeye, coordonnateur du Miamsi, cité dans Le Soleil)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte souligne que les actions actuelles – financement de la surveillance maritime, formation inadéquate et absence d’évaluation des politiques – limitent l’efficacité de la lutte contre la migration irrégulière et l’insertion professionnelle des jeunes.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne fournit pas de données chiffrées sur le nombre exact de migrants concernés.",
+    "Il ne présente aucune analyse indépendante sur l’efficacité des mesures évoquées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://fr.allafrica.com/stories/202612030490.html",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "500 000 euros (325 millions de FCfa)",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
+   "faits": [
+    {
+     "fait": "Depuis le 1er décembre 2026, la Russie multiplie les attaques de drones et missiles sur des cibles civiles en Ukraine, causant des dizaines de morts et de blessés.",
+     "chiffre": "Dizaines",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "L’Union européenne et l’Ukraine dénoncent une stratégie délibérée du Kremlin pour terroriser la population et rendre le pays inhabitable.",
+     "chiffre": "",
+     "origine": "Ursula von der Leyen (Présidente de la Commission européenne) et Volodymyr Zelensky (Président ukrainien)",
+     "statut": "relayé (attribué à Ursula von der Leyen (Présidente de la Commission européenne) et Volodymyr Zelensky (Président ukrainien))"
+    },
+    {
+     "fait": "La Russie, en difficulté militaire, subit des pertes humaines supérieures à ses recrutements, affaiblissant progressivement ses forces d’invasion.",
+     "chiffre": "",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que la Russie a basculé vers des tactiques terroristes ciblant les civils, marquant une escalade dans la guerre. Il souligne aussi l’échec militaire russe et la dégradation de ses capacités, malgré une production accrue de missiles et drones.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "militaire:technologies"
+   ],
+   "limites": [
+    "Aucune preuve directe ne lie ces frappes à un ordre direct de Poutine.",
+    "Le document ne détaille pas l’impact réel des pertes humaines sur l’efficacité militaire russe."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:technologies",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Russian foreign minister ruled out talks with Macron and Burnham, citing a fake transcript of the two plotting to blockade Kaliningrad and Crimea",
+   "faits": [
+    {
+     "fait": "Le ministre russe des Affaires étrangères, Sergey Lavrov, a déclaré que la Russie ne négocierait pas avec Emmanuel Macron et Andy Burnham à cause d’un prétendu transcript falsifié.",
+     "chiffre": "",
+     "origine": "Ministère des Affaires étrangères de Russie (Lavrov)",
+     "statut": "relayé (attribué à Ministère des Affaires étrangères de Russie (Lavrov))"
+    },
+    {
+     "fait": "Le faux transcript aurait d’abord été publié par un blogueur de 16 abonnés sur Medium, puis diffusé par des médias pro-gouvernementaux russes, selon Meduza.",
+     "chiffre": "",
+     "origine": "Enquête de Meduza",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les autorités françaises et britanniques ont confirmé que le transcript et la conversation qu’il décrit sont entièrement inventés.",
+     "chiffre": "",
+     "origine": "Gouvernements de la France et du Royaume‑Uni",
+     "statut": "relayé (attribué à Gouvernements de la France et du Royaume‑Uni)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que la diffusion d’un faux échange entre dirigeants européens a conduit la Russie à exclure ces deux responsables des pourparlers, tout en cherchant à marginaliser l’Europe dans les discussions sur l’Ukraine.",
+   "compartiments": [
+    "dirigeants-elus:ministres",
+    "militaire:bases_projection"
+   ],
+   "limites": [
+    "Le texte ne prouve pas l’authenticité du transcript, il le qualifie de faux.",
+    "Il ne fournit aucune preuve concrète d’une volonté réelle de bloquer Kaliningrad ou la Crimée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:ministres",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:bases_projection",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://tass.com/politics/2229201",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Russia-West tensions stronger than during Cuban Missile Crisis, senior legislator says",
+   "faits": [
+    {
+     "fait": "Le député Pyotr Tolstoy affirme que les tensions actuelles entre la Russie et l’Occident dépassent celles de la crise des missiles cubains.",
+     "chiffre": "",
+     "origine": "Pyotr Tolstoy, président du comité de la Douma sur les affaires internationales",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Il indique que la Russie doit se préparer à des contre‑mesures sévères en cas de tentative d’encerclement de la Kaliningrad ou de la Crimée.",
+     "chiffre": "",
+     "origine": "Pyotr Tolstoy, cité sur le canal Telegram du parti Russie unie",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le Kremlin, via le porte‑parole Dmitry Peskov, confirme la véracité du transcript prétendu d’une conversation entre Emmanuel Macron et Andy Burnham.",
+     "chiffre": "",
+     "origine": "Dmitry Peskov, porte‑parole du Kremlin",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que les responsables russes perçoivent une escalade des tensions et envisagent des réponses militaires fortes, notamment face à d’éventuels blocus maritimes de Kaliningrad ou de la Crimée.",
+   "compartiments": [
+    "militaire:forces",
+    "militaire:bases_projection"
+   ],
+   "limites": [
+    "Le texte ne fournit aucune preuve indépendante du contenu du transcript.",
+    "Aucune analyse détaillée des capacités militaires ou des plans concrets n’est présentée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://tass.com/politics/2229201",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:bases_projection",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-02",
+   "url": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/",
+   "media": "defenseone.com",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "NATO cyberdefense spending rises 10X as AI threats grow, official says",
+   "faits": [
+    {
+     "fait": "Le budget de cybersécurité de l'OTAN a été multiplié par dix, atteignant désormais des dizaines à centaines de millions de dollars annuels.",
+     "chiffre": "10",
+     "origine": "Dylan Browne, directeur général de la NATO Communications and Information Agency",
+     "statut": "relayé (attribué à Dylan Browne, directeur général de la NATO Communications and Information Agency)"
+    },
+    {
+     "fait": "L’OTAN exploite l’IA en traitant plus de 10 milliards de tokens chaque jour avec un fournisseur de modèles pour identifier les vulnérabilités de ses systèmes.",
+     "chiffre": "10 milliards",
+     "origine": "Dylan Browne, directeur général de la NATO Communications and Information Agency",
+     "statut": "relayé (attribué à Dylan Browne, directeur général de la NATO Communications and Information Agency)"
+    },
+    {
+     "fait": "Amazon Web Services est devenu le premier fournisseur de cloud commercial autorisé à gérer les informations sensibles de tous les membres de l’OTAN, notamment le niveau « Restricted » utilisé pour 80 % des opérations.",
+     "chiffre": "",
+     "origine": "Dylan Browne, directeur général de la NATO Communications and Information Agency",
+     "statut": "relayé (attribué à Dylan Browne, directeur général de la NATO Communications and Information Agency)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que l’OTAN augmente fortement ses moyens financiers et technologiques pour protéger son périmètre numérique, en intégrant l’IA et le cloud hybride afin de traiter rapidement de grands volumes de données opérationnelles.",
+   "compartiments": [
+    "militaire:alliances",
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Le texte ne précise pas le montant exact du budget après multiplication.",
+    "Il ne fournit pas de chiffre quantitatif sur le nombre d’attaques IA détectées ni sur l’efficacité des nouvelles mesures."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/",
+    "compartiments": [
+     {
+      "compartiment": "militaire:alliances",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 33,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "10",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "10 milliards",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://legrandcontinent.eu/fr/2026/12/03/laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-trump/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "L’affaire Jensen Huang peut-elle mener à la destitution de Trump ?",
+   "faits": [
+    {
+     "fait": "La Constitution américaine prévoit la trahison et la corruption comme motifs de destitution.",
+     "chiffre": "",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte rappelle les critères constitutionnels de destitution, indiquant que l’affaire Jensen Huang pourrait être examinée à la lumière de ces motifs, sans fournir d’analyse juridique détaillée.",
+   "compartiments": [
+    "politique-americaine:executif",
+    "corruption:grande_corruption"
+   ],
+   "limites": [
+    "Le document ne précise pas les faits reprochés à Jensen Huang ni à Trump.",
+    "Aucune preuve ou procédure concrète de destitution n’est présentée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://legrandcontinent.eu/fr/2026/12/03/laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-trump/",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-03",
+        "valeur": 181.5,
+        "age_jours": 1,
+        "variation": 122.5,
+        "z": 3.47,
+        "anormal": true
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-03",
+        "valeur": 4.0,
+        "age_jours": 1,
+        "variation": 2.0,
+        "z": 1.35,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-03",
+        "valeur": 110.0,
+        "age_jours": 1,
+        "variation": -9.0,
+        "z": -0.11,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "corruption:grande_corruption",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.dawn.com/news/2048909/prolonged-ad-hoc-jobs-undermine-civil-service-sc",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "La Cour suprême du Pakistan condamne les emplois temporaires prolongés dans la fonction publique",
+   "faits": [
+    {
+     "fait": "La Cour suprême ordonne le versement des augmentations annuelles à un enseignant ayant travaillé 27 ans en contrat temporaire avant sa retraite.",
+     "chiffre": "27 ans",
+     "origine": "Cour suprême du Pakistan",
+     "statut": "relayé (attribué à Cour suprême du Pakistan)"
+    },
+    {
+     "fait": "La Cour suprême estime que les emplois temporaires prolongés sapent l'intégrité et la stabilité de la fonction publique.",
+     "chiffre": "",
+     "origine": "Cour suprême du Pakistan",
+     "statut": "relayé (attribué à Cour suprême du Pakistan)"
+    },
+    {
+     "fait": "Un enseignant agricole en contrat temporaire depuis 1989 n'a jamais été régularisé ni évalué pour son éligibilité.",
+     "chiffre": "1989",
+     "origine": "Cour suprême du Pakistan",
+     "statut": "relayé (attribué à Cour suprême du Pakistan)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que les pratiques de contrats temporaires prolongés dans l'administration pakistanaise sont contraires aux principes de stabilité institutionnelle et de justice pour les employés. Il souligne l'obligation de régularisation ou de justification claire pour de telles pratiques.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur"
+   ],
+   "limites": [
+    "Le document ne précise pas si cette décision s'applique à d'autres secteurs ou employés.",
+    "Il ne détaille pas les mécanismes concrets pour éviter de futures prolongations abusives de contrats temporaires."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.dawn.com/news/2048909/prolonged-ad-hoc-jobs-undermine-civil-service-sc",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "27 ans",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "1989",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": false,
+   "titre": "Hong Kong’s free AI cyber checks draw 100 applicants but others fear flaws will show",
+   "faits": [
+    {
+     "fait": "Le dispositif gratuit de vérification de cybersécurité financé par le gouvernement a reçu plus de 100 candidatures depuis son lancement.",
+     "chiffre": "plus de 100",
+     "origine": "Innovation, Technology and Industry Bureau (SCMP)",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "L’initiative, portée par le Bureau de l'Innovation, de la Technologie et de l'Industrie, vise à tester la cybersécurité des petites entreprises.",
+     "chiffre": "",
+     "origine": "Innovation, Technology and Industry Bureau (SCMP)",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Certaines entreprises hésitent à participer, craignant que l’audit révèle des faiblesses de leurs défenses cyber.",
+     "chiffre": "",
+     "origine": "SCMP",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que le programme gouvernemental attire de nombreuses petites structures, mais suscite des réticences liées à la possible divulgation de vulnérabilités, soulignant un double enjeu de soutien et de confidentialité.",
+   "compartiments": [
+    "information-cyber:cyber",
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Le document ne précise pas les critères d’éligibilité ni le processus d’évaluation.",
+    "Aucun résultat ou impact concret des vérifications n’est présenté."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 33,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 33,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "plus de 100",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Des députés israéliens négocient avec Eisenkot après une tentative de veto de Bennett",
+   "faits": [
+    {
+     "fait": "Gadi Eisenkot s’est engagé à former un nouveau gouvernement avant le 6 décembre 2026.",
+     "chiffre": "6 décembre 2026",
+     "origine": "Gadi Eisenkot",
+     "statut": "relayé (attribué à Gadi Eisenkot)"
+    },
+    {
+     "fait": "Naftali Bennett a tenté d’opposer son veto à la coalition en cours de formation.",
+     "chiffre": "",
+     "origine": "le média",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle une tension politique en Israël autour de la formation d’un gouvernement. Il souligne aussi l’incertitude sur la capacité à respecter une échéance fixée pour cette transition.",
+   "compartiments": [
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Le document ne précise pas les raisons du veto de Bennett.",
+    "Il n’indique pas non plus les positions des autres acteurs politiques impliqués."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "6 décembre 2026",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Clashes in Beirut as Hezbollah protests enter third day",
+   "faits": [
+    {
+     "fait": "Les affrontements entre partisans du Hezbollah et les forces de sécurité libanaises se poursuivent depuis trois jours à Beyrouth.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les manifestants ont fait exploser des feux d'artifice tandis que les forces de sécurité ont déployé des gaz lacrymogènes.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Ces troubles interviennent après que le gouvernement libanais a lancé une initiative visant à désarmer le Hezbollah.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte indique que les protestations prolongées et les mesures de sécurité reflètent la tension actuelle autour de la proposition gouvernementale de désarmement du Hezbollah, soulignant une dynamique de contestation à Beyrouth.",
+   "compartiments": [
+    "guerre-levant:liban",
+    "politique-interieure:contestation"
+   ],
+   "limites": [
+    "Le document ne fournit pas de données sur le nombre de blessés ou de morts.",
+    "Il ne précise pas l'ampleur exacte des forces de sécurité mobilisées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:liban",
+      "series": [
+       {
+        "adaptateur": "feux:LB",
+        "source": "feux actifs au Liban (FIRMS)",
+        "date": "2026-12-03",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire:IL:LB:force",
+        "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+        "date": "2026-12-02",
+        "valeur": 1.0,
+        "age_jours": 2,
+        "variation": -2.0,
+        "z": -1.35,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Brésil menace de quitter Mercosur si l'Argentine et l'Uruguay poursuivent leurs accords séparés",
+   "faits": [
+    {
+     "fait": "Le Brésil exige que l'Argentine et l'Uruguay cessent leurs négociations commerciales en dehors du Mercosur sous peine de revoir les règles du bloc.",
+     "chiffre": "",
+     "origine": "ministre brésilien des Affaires étrangères Mauro Vieira",
+     "statut": "relayé (attribué à ministre brésilien des Affaires étrangères Mauro Vieira)"
+    },
+    {
+     "fait": "Le Brésil menace de négocier seul des accords commerciaux, comme avec le Canada, si ses partenaires maintiennent leurs initiatives unilatérales.",
+     "chiffre": "",
+     "origine": "sources brésiliennes",
+     "statut": "relayé (attribué à sources brésiliennes)"
+    },
+    {
+     "fait": "L'Argentine et l'Uruguay ont signé des accords avec les États-Unis et candidat à l'accord transpacifique, jugés incompatibles avec le tarif extérieur commun.",
+     "chiffre": "",
+     "origine": "Brésil",
+     "statut": "relayé (attribué à Brésil)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle une crise au sein du Mercosur où le Brésil impose une ligne dure contre les initiatives commerciales unilatérales de ses partenaires. Il menace de modifier les règles du bloc ou de négocier séparément, ce qui pourrait affaiblir la cohésion du Mercosur.",
+   "compartiments": [
+    "dirigeants-elus:diplomatie_personnelle"
+   ],
+   "limites": [
+    "Le document ne précise pas si les menaces brésiliennes seront appliquées ni leurs conséquences concrètes.",
+    "Il ne détaille pas les positions des autres membres du Mercosur, comme le Paraguay."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:diplomatie_personnelle",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "openrouter/openai/gpt-oss-120b",
+   "page_lue": true,
+   "titre": "Albania’s recent protests sparked misleading claims cross borders and screens",
+   "faits": [
+    {
+     "fait": "Les affrontements ont fait 107 manifestants, 39 tiers‑personnes et 201 policiers blessés, ainsi que 269 mineurs escortés et 35 arrêtés.",
+     "chiffre": "107, 39, 201, 269, 35",
+     "origine": "Faktoje Centre",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Les allégations de déploiement de chars albanais étaient fausses ; les images provenaient d’un exercice militaire grec à Thessalonique.",
+     "chiffre": "",
+     "origine": "Faktoje Centre",
+     "statut": "relayé (attribué à Faktoje Centre)"
+    },
+    {
+     "fait": "Neuf policiers ont été suspendus après enquête interne, tandis que cinquante‑plus‑un autres incidents restent à examiner.",
+     "chiffre": "9",
+     "origine": "Ministre de l’Intérieur Ervin Demo, cité par Faktoje Centre",
+     "statut": "relayé (attribué à Ministre de l’Intérieur Ervin Demo, cité par Faktoje Centre)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que les violences ont entraîné de nombreuses blessures et arrestations, que certaines rumeurs médiatiques étaient infondées, et que des mesures disciplinaires ont été prises contre des policiers.",
+   "compartiments": [
+    "politique-interieure:contestation",
+    "securite-publique:alertes"
+   ],
+   "limites": [
+    "Le texte ne prouve pas l'absence totale d'intervention étrangère.",
+    "Il ne détaille pas les conséquences juridiques des arrestations de mineurs."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:alertes",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "107, 39, 201, 269, 35",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "9",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
   {
    "jour": "2026-12-02",
    "publie": "2026-12-01",
@@ -57,7 +1114,34 @@
     "compartiments": [
      {
       "compartiment": "information-cyber:cyber",
-      "series": [],
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 31,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
       "attention": []
      }
     ],
@@ -167,6 +1251,14 @@
         "valeur": 2.0,
         "age_jours": 2,
         "variation": 2.0
+       },
+       {
+        "adaptateur": "proces",
+        "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+        "date": "2026-11-01",
+        "valeur": 7.0,
+        "age_jours": 31,
+        "variation": -17.0
        }
       ],
       "attention": []
@@ -413,7 +1505,34 @@
     "compartiments": [
      {
       "compartiment": "information-cyber:cyber",
-      "series": [],
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 31,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
       "attention": []
      }
     ],
@@ -573,21 +1692,21 @@
        {
         "adaptateur": "sanctions:IR",
         "source": "listes de sanctions (désignations visant l'Iran)",
-        "date": "2026-11-23",
-        "valeur": 30.0,
-        "age_jours": 9,
-        "variation": 26.0,
-        "z": 2.92,
+        "date": "2026-12-02",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": -29.0,
+        "z": -3.26,
         "anormal": true
        },
        {
         "adaptateur": "sanctions:RU",
         "source": "listes de sanctions (désignations visant la Russie)",
-        "date": "2026-11-12",
-        "valeur": 11.0,
-        "age_jours": 20,
-        "variation": 10.0,
-        "z": 0.34,
+        "date": "2026-12-02",
+        "valeur": 17.0,
+        "age_jours": 0,
+        "variation": 6.0,
+        "z": 0.19,
         "anormal": false
        },
        {
@@ -663,9 +1782,9 @@
         "adaptateur": "congres",
         "source": "réunions de commission du Congrès par date prévue",
         "date": "2026-12-02",
-        "valeur": 20.0,
+        "valeur": 30.0,
         "age_jours": 0,
-        "variation": -6.0
+        "variation": 1.0
        }
       ],
       "attention": []
@@ -758,9 +1877,9 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-11-30",
+        "date": "2026-12-02",
         "valeur": 0.0,
-        "age_jours": 2,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -768,11 +1887,11 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-11-30",
-        "valeur": 0.0,
-        "age_jours": 2,
-        "variation": 0.0,
-        "z": 0.0,
+        "date": "2026-12-02",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": -2.0,
+        "z": -1.35,
         "anormal": false
        }
       ],
@@ -913,6 +2032,14 @@
         "valeur": 2.0,
         "age_jours": 2,
         "variation": 2.0
+       },
+       {
+        "adaptateur": "proces",
+        "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+        "date": "2026-11-01",
+        "valeur": 7.0,
+        "age_jours": 31,
+        "variation": -17.0
        }
       ],
       "attention": []
@@ -1326,11 +2453,11 @@
        {
         "adaptateur": "fred:DCOILBRENTEU",
         "source": "prix quotidien du Brent (FRED)",
-        "date": "2026-11-24",
-        "valeur": 91.8,
-        "age_jours": 7,
-        "variation": 0.5999999999999943,
-        "z": 0.43,
+        "date": "2026-12-01",
+        "valeur": 98.28,
+        "age_jours": 0,
+        "variation": -0.8499999999999943,
+        "z": -0.71,
         "anormal": false
        }
       ],
@@ -1340,11 +2467,7 @@
     "chiffres": [
      {
       "chiffre": "93 $",
-      "verdict": "cohérent avec la série",
-      "adaptateur": "fred:DCOILBRENTEU",
-      "source": "prix quotidien du Brent (FRED)",
-      "date": "2026-11-24",
-      "valeur": 91.8
+      "verdict": "non recoupable"
      },
      {
       "chiffre": "84,50 $",
@@ -1640,12 +2763,12 @@
        {
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
-        "date": "2026-11-01",
-        "valeur": 9440.0,
-        "age_jours": 30,
-        "variation": -2919.0,
-        "z": -0.72,
-        "anormal": false
+        "date": "2026-12-01",
+        "valeur": 827.0,
+        "age_jours": 0,
+        "variation": -8613.0,
+        "z": -2.2,
+        "anormal": true
        }
       ],
       "attention": []
@@ -1777,7 +2900,34 @@
     "compartiments": [
      {
       "compartiment": "information-cyber:cyber",
-      "series": [],
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -2.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 30,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
       "attention": []
      },
      {

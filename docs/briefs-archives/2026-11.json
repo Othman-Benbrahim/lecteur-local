@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T09:05:33+00:00",
+ "genere_le": "2026-12-04T03:37:43+00:00",
  "mois": "2026-11",
  "resume": {
   "briefs": 90,
@@ -831,7 +831,34 @@
     "compartiments": [
      {
       "compartiment": "information-cyber:cyber",
-      "series": [],
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-11-30",
+        "valeur": 2.0,
+        "age_jours": 0,
+        "variation": 2.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 29,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
       "attention": []
      },
      {
@@ -3721,10 +3748,10 @@
        {
         "adaptateur": "certificats",
         "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
-        "date": "2026-11-26",
-        "valeur": 1.0,
-        "age_jours": 1,
-        "variation": 1.0
+        "date": "2026-11-27",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -1.0
        }
       ],
       "attention": []
@@ -4036,7 +4063,16 @@
     "compartiments": [
      {
       "compartiment": "epidemies:malades",
-      "series": [],
+      "series": [
+       {
+        "adaptateur": "rougeole",
+        "source": "cas de rougeole cumulés de l'année aux États-Unis (CDC, relevé hebdomadaire)",
+        "date": "2026-11-24",
+        "valeur": 6039.0,
+        "age_jours": 3,
+        "variation": 201.0
+       }
+      ],
       "attention": []
      },
      {
@@ -4410,7 +4446,34 @@
     "compartiments": [
      {
       "compartiment": "information-cyber:cyber",
-      "series": [],
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-11-26",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -10.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-11-26",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 25,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
       "attention": []
      },
      {
@@ -5827,10 +5890,10 @@
         "adaptateur": "recit_russe:MD",
         "source": "articles des médias d'État russes sur la Moldavie",
         "date": "2026-11-25",
-        "valeur": 0.0,
+        "valeur": 1.0,
         "age_jours": 0,
-        "variation": 0.0,
-        "z": 0.0,
+        "variation": -10.0,
+        "z": -1.69,
         "anormal": false
        }
       ]
