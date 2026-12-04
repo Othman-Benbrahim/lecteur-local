@@ -160,6 +160,7 @@ def sante(reg: Path) -> dict | None:
         return None
     d = json.loads(f.read_text(encoding="utf-8"))
     return {"date": d.get("date"), "compte": d.get("compte", {}), "alertes_bot": d.get("alertes_bot", []),
+            "serveur": d.get("serveur"),   # 2026-12-04 : place disque et dernière sauvegarde Hugging Face
             "total": len(d.get("collectes", [])),
             "bot": [{"nom": c["nom"], "etat": c["etat"], "alimente": c["alimente_le_bot"]} for c in d.get("collectes", [])
                     if c.get("alimente_le_bot")],

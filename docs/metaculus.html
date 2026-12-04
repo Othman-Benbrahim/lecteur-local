@@ -196,6 +196,15 @@ function sante(s) {
     : `<p class="note">Collectes qui alimentent le bot : ${s.bot.map(b => `${esc(b.nom)} <span class="pastille ${CL[b.etat]}">${LIB[b.etat]}</span>`).join(" ")}</p>`;
   if (s.problemes.length) h += `<div class="table-zone"><table><thead><tr><th>Collecte</th><th>Où</th><th>État</th><th>Fichiers en cause</th></tr></thead><tbody>` +
     s.problemes.map(p => `<tr><td>${p.bot ? "<b>[bot]</b> " : ""}${esc(p.nom)}</td><td>${esc(p.lieu)}</td><td><span class="pastille ${CL[p.etat]}">${LIB[p.etat]}</span></td><td style="overflow-wrap:anywhere">${p.fichiers.map(f => esc(f.fichier.replace("registre/", "")) + " : " + LIB[f.etat] + (f.age_jours ? ` (${f.age_jours} j)` : "")).join("<br>")}</td></tr>`).join("") + `</tbody></table></div>`;
+  // 2026-12-04 : ligne discrète du serveur (place disque, dernière sauvegarde des données sur Hugging Face)
+  const sv = s.serveur;
+  if (sv && (sv.disque || sv.sauvegarde)) {
+    const d = sv.disque, b = sv.sauvegarde || {};
+    const disque = d ? `disque ${Math.round(100 * d.part_utilisee)} % (${(d.utilise_octets / 1e9).toFixed(0)} Go sur ${(d.total_octets / 1e9).toFixed(0)})` : "disque : pas encore de relevé";
+    const sauv = b.etat === "ok" ? `dernière sauvegarde Hugging Face : ${esc((b.date || "").slice(0, 10))}`
+      : b.etat ? `sauvegarde Hugging Face : ${esc(b.etat)}${b.raison ? " (" + esc(b.raison) + ")" : ""}` : "sauvegarde Hugging Face : pas encore faite";
+    h += `<p class="note"${sv.alerte ? ' style="color:var(--non)"' : ""}>Serveur : ${disque} · ${sauv}</p>`;
+  }
   h += `<p class="note">Contrôle du ${esc((s.date || "").replace("T", " à "))} UTC : chaque collecte planifiée (GitHub ou serveur) doit avoir des fichiers présents, non vides et modifiés depuis moins de 2,5 fois son rythme.</p>`;
   z.innerHTML = h;
 }
