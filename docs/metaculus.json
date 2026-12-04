@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-04T16:47+00:00",
+ "genere_le": "2026-12-04T20:36+00:00",
  "stats": {
   "questions": 135,
   "binaires": 53,
@@ -3653,54 +3653,81 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-04T07:36Z",
+  "date": "2026-12-04T20:36Z",
   "compte": {
-   "absent": 3,
+   "absent": 0,
    "vide": 0,
-   "retard": 2,
-   "partiel": 10,
-   "ok": 37
+   "retard": 0,
+   "partiel": 0,
+   "attente": 2,
+   "ok": 53
   },
-  "alertes_bot": [
-   "collecte_estat"
-  ],
-  "total": 52,
+  "alertes_bot": [],
+  "serveur": {
+   "disque": {
+    "date": "2026-12-04T19:26Z",
+    "total_octets": 102888095744,
+    "utilise_octets": 7538868224,
+    "libre_octets": 95332450304,
+    "part_utilisee": 0.073,
+    "alerte": false,
+    "dossiers": {
+     "~/alphabet/metac-bot-template": 1476260959,
+     "~/alphabet/bot-relais": 1088481415,
+     "~/alphabet/bot-relais-marqueur": 505790996,
+     "~/alphabet/emo": 451984529,
+     "~/alphabet/lecteur-local": 57292359,
+     "~/alphabet/journaux": 233571,
+     "~/.cache": 1261750663,
+     "~/.local/share/uv": 90775677
+    }
+   },
+   "sauvegarde": {
+    "date": "2026-12-04T19:26Z",
+    "etat": "ok",
+    "fichiers": 1234,
+    "octets": 487775287,
+    "dossiers": [
+     "registre",
+     "briefs",
+     "ecosystemes",
+     "donnees",
+     "veille"
+    ]
+   },
+   "sauvegarde_age_jours": 0.0,
+   "alerte": false
+  },
+  "total": 55,
   "bot": [
    {
-    "nom": "collecte_estat",
-    "etat": "retard",
+    "nom": "collecte_elections",
+    "etat": "ok",
     "alimente": [
-     "inflation de Tokyo (indicateurs_lents)"
+     "élections (maintien_regle)"
     ]
    },
    {
     "nom": "collecte_elo",
-    "etat": "partiel",
+    "etat": "ok",
     "alimente": [
      "Elo des sélections (football_elo_regle)",
      "Elo du tennis (tennis_elo_regle)"
     ]
    },
    {
+    "nom": "collecte_estat",
+    "etat": "ok",
+    "alimente": [
+     "inflation de Tokyo (indicateurs_lents)"
+    ]
+   },
+   {
     "nom": "collecte_fred",
-    "etat": "partiel",
+    "etat": "ok",
     "alimente": [
      "FRED (indicateurs_lents, banque_centrale_regle, seuils_prix, traduction_regles)",
      "rougeole (comptes_cumules)"
-    ]
-   },
-   {
-    "nom": "gdelt_bigquery",
-    "etat": "partiel",
-    "alimente": [
-     "GDELT des questions ouvertes (recherche)"
-    ]
-   },
-   {
-    "nom": "collecte_elections",
-    "etat": "ok",
-    "alimente": [
-     "élections (maintien_regle)"
     ]
    },
    {
@@ -3716,262 +3743,40 @@
     "alimente": [
      "sondages (traduction_regles, bras M)"
     ]
-   }
-  ],
-  "problemes": [
-   {
-    "nom": "collecte_estat",
-    "lieu": "github",
-    "etat": "retard",
-    "rythme_jours": 1.0,
-    "bot": true,
-    "fichiers": [
-     {
-      "fichier": "registre/estat-meta-tokyo.json",
-      "etat": "retard",
-      "age_jours": 6.7
-     },
-     {
-      "fichier": "registre/estat-tableaux-tokyo.json",
-      "etat": "retard",
-      "age_jours": 13.5
-     },
-     {
-      "fichier": "registre/estat-tokyo-cpi.csv",
-      "etat": "retard",
-      "age_jours": 6.7
-     }
-    ]
-   },
-   {
-    "nom": "collecte_elo",
-    "lieu": "github",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": true,
-    "fichiers": [
-     {
-      "fichier": "registre/tennis-wiki",
-      "etat": "retard",
-      "age_jours": 7.8
-     }
-    ]
-   },
-   {
-    "nom": "collecte_fred",
-    "lieu": "github",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": true,
-    "fichiers": [
-     {
-      "fichier": "registre/rougeole-cdc.csv",
-      "etat": "retard",
-      "age_jours": 8.1
-     }
-    ]
    },
    {
     "nom": "gdelt_bigquery",
-    "lieu": "github",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": true,
-    "fichiers": [
-     {
-      "fichier": "registre/gdelt-bq-bancs.json",
-      "etat": "retard",
-      "age_jours": 15.6
-     },
-     {
-      "fichier": "registre/gdelt-bq-comptes-jeu.json",
-      "etat": "retard",
-      "age_jours": 15.5
-     },
-     {
-      "fichier": "registre/gdelt-bq-comptes-metaculus-2025.json",
-      "etat": "retard",
-      "age_jours": 15.3
-     },
-     {
-      "fichier": "registre/gdelt-bq-comptes.json",
-      "etat": "retard",
-      "age_jours": 15.5
-     },
-     {
-      "fichier": "registre/gdelt-dyades.json",
-      "etat": "retard",
-      "age_jours": 14.9
-     },
-     {
-      "fichier": "registre/gdelt-manifestations-semaines.csv",
-      "etat": "retard",
-      "age_jours": 11.5
-     }
+    "etat": "ok",
+    "alimente": [
+     "GDELT des questions ouvertes (recherche)"
     ]
-   },
+   }
+  ],
+  "problemes": [],
+  "attente": [
    {
-    "nom": "collecte_meteo",
-    "lieu": "github",
-    "etat": "absent",
-    "rythme_jours": 1.0,
-    "bot": false,
+    "nom": "collecte_brouillage_gps",
+    "lieu": "serveur",
     "fichiers": [
-     {
-      "fichier": "registre/meteo-pluie.csv",
-      "etat": "absent",
-      "age_jours": null
-     },
-     {
-      "fichier": "registre/meteo-points.csv",
-      "etat": "retard",
-      "age_jours": 9.1
-     }
-    ]
-   },
-   {
-    "nom": "collecte_openmeasures",
-    "lieu": "github",
-    "etat": "absent",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/openmeasures.csv",
-      "etat": "absent",
-      "age_jours": null
-     }
+     "registre/brouillage-gps-jours.txt",
+     "registre/brouillage-gps.csv"
     ]
    },
    {
     "nom": "collecte_webamon",
-    "lieu": "github",
-    "etat": "absent",
-    "rythme_jours": 1.0,
-    "bot": false,
+    "lieu": "serveur",
     "fichiers": [
-     {
-      "fichier": "registre/webamon.csv",
-      "etat": "absent",
-      "age_jours": null
-     }
+     "registre/webamon-totaux.csv"
     ]
    },
    {
-    "nom": "collecte_radar",
-    "lieu": "github",
-    "etat": "retard",
-    "rythme_jours": 1.0,
-    "bot": false,
+    "nom": "collecte_militaires",
+    "lieu": "serveur",
     "fichiers": [
-     {
-      "fichier": "registre/radar-coupures.csv",
-      "etat": "retard",
-      "age_jours": 9.2
-     },
-     {
-      "fichier": "registre/radar-couverture.txt",
-      "etat": "retard",
-      "age_jours": 17.7
-     }
-    ]
-   },
-   {
-    "nom": "collecte_acaps",
-    "lieu": "github",
-    "etat": "partiel",
-    "rythme_jours": 7.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/acaps-risques.csv",
-      "etat": "retard",
-      "age_jours": 17.6
-     }
-    ]
-   },
-   {
-    "nom": "collecte_agro",
-    "lieu": "github",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/secheresse-usdm.csv",
-      "etat": "absent",
-      "age_jours": null
-     }
-    ]
-   },
-   {
-    "nom": "collecte_edgar",
-    "lieu": "github",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/mise-au-point/resultats-entreprises.json",
-      "etat": "retard",
-      "age_jours": 13.5
-     }
-    ]
-   },
-   {
-    "nom": "collecte_portwatch",
-    "lieu": "github",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/portwatch-reference.csv",
-      "etat": "retard",
-      "age_jours": 14.7
-     }
-    ]
-   },
-   {
-    "nom": "collecte_rss",
-    "lieu": "github",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/calendrier-consilium.csv",
-      "etat": "absent",
-      "age_jours": null
-     }
-    ]
-   },
-   {
-    "nom": "collecte_sanctions",
-    "lieu": "github",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/sanctions-couverture.txt",
-      "etat": "retard",
-      "age_jours": 17.4
-     }
-    ]
-   },
-   {
-    "nom": "mecanique",
-    "lieu": "github",
-    "etat": "partiel",
-    "rythme_jours": 7.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/mecanique-issues.csv",
-      "etat": "vide",
-      "age_jours": null
-     }
+     "registre/militaires-adsblol-releves.txt",
+     "registre/militaires-adsblol.csv",
+     "registre/urgences-adsblol-releves.txt",
+     "registre/urgences-adsblol.csv"
     ]
    }
   ]

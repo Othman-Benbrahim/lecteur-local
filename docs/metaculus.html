@@ -185,17 +185,19 @@ const NOMS_ETAPES = {
 function sante(s) {
   const z = document.getElementById("sante");
   if (!s) { z.innerHTML = `<div class="vide">Pas encore de contrôle (il tourne sur le serveur à 7 h 47 et 19 h 47).</div>`; return; }
-  const LIB = {absent: "fichier absent", vide: "fichier vide", retard: "en retard", partiel: "un fichier en panne", ok: "à jour"};
-  const CL = {absent: "non", vide: "non", retard: "attente", partiel: "attente", ok: "oui"};
+  const LIB = {absent: "fichier absent", vide: "fichier vide", retard: "en retard", partiel: "un fichier en panne", ok: "à jour", attente: "premier passage à venir"};
+  const CL = {absent: "non", vide: "non", retard: "attente", partiel: "attente", ok: "oui", attente: "attente"};
   const c = s.compte || {};
   let h = `<div class="tuiles">` +
     [[s.total, "collectes suivies"], [c.ok || 0, "à jour"], [(c.absent || 0) + (c.vide || 0) + (c.retard || 0), "en panne ou en retard"],
-     [c.partiel || 0, "partielles"]].map(([v, l]) => `<div class="tuile"><div class="v">${esc(v)}</div><div class="l">${l}</div></div>`).join("") + `</div>`;
+     [c.partiel || 0, "partielles"], [c.attente || 0, "premier passage à venir"]].map(([v, l]) => `<div class="tuile"><div class="v">${esc(v)}</div><div class="l">${l}</div></div>`).join("") + `</div>`;
   h += s.alertes_bot.length
     ? `<div class="alerte">Attention : collecte(s) qui alimentent le bot en panne ou en retard : <b>${s.alertes_bot.map(esc).join(", ")}</b>.</div>`
     : `<p class="note">Collectes qui alimentent le bot : ${s.bot.map(b => `${esc(b.nom)} <span class="pastille ${CL[b.etat]}">${LIB[b.etat]}</span>`).join(" ")}</p>`;
   if (s.problemes.length) h += `<div class="table-zone"><table><thead><tr><th>Collecte</th><th>Où</th><th>État</th><th>Fichiers en cause</th></tr></thead><tbody>` +
     s.problemes.map(p => `<tr><td>${p.bot ? "<b>[bot]</b> " : ""}${esc(p.nom)}</td><td>${esc(p.lieu)}</td><td><span class="pastille ${CL[p.etat]}">${LIB[p.etat]}</span></td><td style="overflow-wrap:anywhere">${p.fichiers.map(f => esc(f.fichier.replace("registre/", "")) + " : " + LIB[f.etat] + (f.age_jours ? ` (${f.age_jours} j)` : "")).join("<br>")}</td></tr>`).join("") + `</tbody></table></div>`;
+  // 2026-12-04 : collectes nouvelles ou fichiers tout juste ajoutés, pas encore passés : signalés à part, sans compter comme pannes
+  if ((s.attente || []).length) h += `<p class="note">Premier passage à venir (nouvelles collectes, pas des pannes) : ${s.attente.map(a => `${esc(a.nom)} (${a.fichiers.map(f => esc(f.replace("registre/", ""))).join(", ")})`).join(" ; ")}.</p>`;
   // 2026-12-04 : ligne discrète du serveur (place disque, dernière sauvegarde des données sur Hugging Face)
   const sv = s.serveur;
   if (sv && (sv.disque || sv.sauvegarde)) {

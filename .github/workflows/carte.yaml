@@ -7,6 +7,10 @@ on:
     paths:
       - "listes/**"
   workflow_dispatch:
+  schedule:
+    # 2026-12-04 (décision de l'auteur : page santé à jour) : 33 min après chaque contrôle de santé du serveur
+    # (sante_collectes à 6 h 47 et 18 h 47 UTC), pour que la page n'affiche plus un contrôle vieux d'une demi-journée.
+    - cron: "20 7,19 * * *"
 
 permissions:
   contents: write

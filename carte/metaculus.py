@@ -167,7 +167,11 @@ def sante(reg: Path) -> dict | None:
             "problemes": [{"nom": c["nom"], "lieu": c["lieu"], "etat": c["etat"], "rythme_jours": c["rythme_jours"],
                            "bot": bool(c.get("alimente_le_bot")),
                            "fichiers": [x for x in c["fichiers"] if x["etat"] != "ok"]}
-                          for c in d.get("collectes", []) if c["etat"] != "ok"]}
+                          for c in d.get("collectes", []) if c["etat"] not in ("ok", "attente")],
+            # 2026-12-04 : nouvelles collectes (ou fichiers) dont le premier passage n'a pas encore eu lieu : pas des pannes
+            "attente": [{"nom": c["nom"], "lieu": c["lieu"],
+                         "fichiers": [x["fichier"] for x in c["fichiers"] if x["etat"] == "attente"]}
+                        for c in d.get("collectes", []) if any(x["etat"] == "attente" for x in c["fichiers"])]}
 
 
 # 2026-12-02 (décision de l'auteur, 15 h 07) : cheminement d'une question dans le bot — coût de chaque étape, part des
