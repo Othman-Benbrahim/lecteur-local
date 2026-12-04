@@ -90,6 +90,9 @@ td a:hover{color:var(--accent);text-decoration:underline}
   Metaculus, 100 × (log₂ p + 1) ; 0 = pile ou face, 100 = certitude juste, négatif = pire que pile ou face. Brier : plus bas
   = mieux. Les issues sont relevées chaque lundi sur Metaculus ; les autres types de questions gardent le score de Metaculus.</p>
 
+  <h2>Santé des collectes</h2>
+  <div id="sante"><div class="vide">chargement…</div></div>
+
   <h2>Cheminement d'une question</h2>
   <div id="chemin"><div class="vide">chargement…</div></div>
 
@@ -178,6 +181,24 @@ const NOMS_ETAPES = {
   "main._binary_prompt_to_forecast": "Prévision binaire : consigne du modèle",
   "alphabet_pipeline.relire_fidelite": "Relecture de fidélité",
 };
+// 2026-12-04 : contrôle de santé des collectes (fichiers présents, non vides, à jour selon leur rythme)
+function sante(s) {
+  const z = document.getElementById("sante");
+  if (!s) { z.innerHTML = `<div class="vide">Pas encore de contrôle (il tourne sur le serveur à 7 h 47 et 19 h 47).</div>`; return; }
+  const LIB = {absent: "fichier absent", vide: "fichier vide", retard: "en retard", partiel: "un fichier en panne", ok: "à jour"};
+  const CL = {absent: "non", vide: "non", retard: "attente", partiel: "attente", ok: "oui"};
+  const c = s.compte || {};
+  let h = `<div class="tuiles">` +
+    [[s.total, "collectes suivies"], [c.ok || 0, "à jour"], [(c.absent || 0) + (c.vide || 0) + (c.retard || 0), "en panne ou en retard"],
+     [c.partiel || 0, "partielles"]].map(([v, l]) => `<div class="tuile"><div class="v">${esc(v)}</div><div class="l">${l}</div></div>`).join("") + `</div>`;
+  h += s.alertes_bot.length
+    ? `<div class="alerte">Attention : collecte(s) qui alimentent le bot en panne ou en retard : <b>${s.alertes_bot.map(esc).join(", ")}</b>.</div>`
+    : `<p class="note">Collectes qui alimentent le bot : ${s.bot.map(b => `${esc(b.nom)} <span class="pastille ${CL[b.etat]}">${LIB[b.etat]}</span>`).join(" ")}</p>`;
+  if (s.problemes.length) h += `<div class="table-zone"><table><thead><tr><th>Collecte</th><th>Où</th><th>État</th><th>Fichiers en cause</th></tr></thead><tbody>` +
+    s.problemes.map(p => `<tr><td>${p.bot ? "<b>[bot]</b> " : ""}${esc(p.nom)}</td><td>${esc(p.lieu)}</td><td><span class="pastille ${CL[p.etat]}">${LIB[p.etat]}</span></td><td style="overflow-wrap:anywhere">${p.fichiers.map(f => esc(f.fichier.replace("registre/", "")) + " : " + LIB[f.etat] + (f.age_jours ? ` (${f.age_jours} j)` : "")).join("<br>")}</td></tr>`).join("") + `</tbody></table></div>`;
+  h += `<p class="note">Contrôle du ${esc((s.date || "").replace("T", " à "))} UTC : chaque collecte planifiée (GitHub ou serveur) doit avoir des fichiers présents, non vides et modifiés depuis moins de 2,5 fois son rythme.</p>`;
+  z.innerHTML = h;
+}
 function rendre() {
   const f = document.getElementById("cherche").value.toLowerCase(), st = document.getElementById("statut").value,
         ty = document.getElementById("type").value;
@@ -196,7 +217,7 @@ function rendre() {
 fetch("metaculus.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   D = d;
   document.getElementById("meta").textContent = `mis à jour le ${d.genere_le.replace("T", " à ").replace("+00:00", " UTC")}`;
-  tuiles(d.stats); blocs(d.stats); cheminement(d.cheminement);
+  tuiles(d.stats); blocs(d.stats); sante(d.sante_collectes); cheminement(d.cheminement);
   const types = [...new Set(d.questions.map(q => q.type))].sort();
   document.getElementById("type").insertAdjacentHTML("beforeend", types.map(t => `<option>${esc(t)}</option>`).join(""));
   ["cherche", "statut", "type"].forEach(i => document.getElementById(i).addEventListener("input", rendre));

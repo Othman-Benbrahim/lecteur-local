@@ -149,7 +149,24 @@ def construire(bot: Path) -> dict:
             q["briefs"] = [{"jour": b.get("jour"), "titre": b.get("titre"), "url": b.get("url")} for b in x.get("briefs", [])]
             q["briefs_compartiments"] = x.get("compartiments", [])
     return {"genere_le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "stats": stats, "questions": L,
-            "cheminement": cheminement(reg)}
+            "cheminement": cheminement(reg), "sante_collectes": sante(reg)}
+
+
+def sante(reg: Path) -> dict | None:
+    """2026-12-04 : contrôle de santé des collectes (registre/sante-collectes.json, écrit par sante_collectes.py sur le
+    serveur Oracle deux fois par jour) ; recopié tel quel, sans les collectes en bon état détaillées."""
+    f = reg / "sante-collectes.json"
+    if not f.exists():
+        return None
+    d = json.loads(f.read_text(encoding="utf-8"))
+    return {"date": d.get("date"), "compte": d.get("compte", {}), "alertes_bot": d.get("alertes_bot", []),
+            "total": len(d.get("collectes", [])),
+            "bot": [{"nom": c["nom"], "etat": c["etat"], "alimente": c["alimente_le_bot"]} for c in d.get("collectes", [])
+                    if c.get("alimente_le_bot")],
+            "problemes": [{"nom": c["nom"], "lieu": c["lieu"], "etat": c["etat"], "rythme_jours": c["rythme_jours"],
+                           "bot": bool(c.get("alimente_le_bot")),
+                           "fichiers": [x for x in c["fichiers"] if x["etat"] != "ok"]}
+                          for c in d.get("collectes", []) if c["etat"] != "ok"]}
 
 
 # 2026-12-02 (décision de l'auteur, 15 h 07) : cheminement d'une question dans le bot — coût de chaque étape, part des
