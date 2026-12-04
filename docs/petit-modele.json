@@ -1,31 +1,519 @@
 {
- "mis_a_jour": "2026-12-03T08:21+00:00",
+ "mis_a_jour": "2026-12-04T04:57+00:00",
  "bilan": {
-  "propositions": 4698,
-  "jugees": 156,
-  "top3": 0.7051,
-  "top1": 0.5962,
-  "refuses_parmi_proposes": 12,
+  "propositions": 5644,
+  "jugees": 168,
+  "top3": 0.6667,
+  "top1": 0.5595,
+  "refuses_parmi_proposes": 20,
   "critere": "top-3 ≥ 0,70 sur les 100 premiers termes jugés",
   "atteint": true,
   "hasard": {
-   "jugees": 0,
-   "top3": null,
-   "top1": null,
+   "jugees": 12,
+   "top3": 0.1667,
+   "top1": 0.0833,
    "atteint": null,
    "suivi_continu": {
     "seuil": 0.7,
     "alpha": 0.05,
-    "n": 0,
-    "capital_haut": 1.0,
-    "capital_bas": 1.0,
-    "verdict": null,
-    "apres_n_decisions": null
+    "n": 12,
+    "capital_haut": 0.167,
+    "capital_bas": 424.329,
+    "verdict": "sous le seuil",
+    "apres_n_decisions": 10
    }
   }
  },
- "en_attente": 1218,
+ "en_attente": 2144,
  "termes": [
+  {
+   "terme": "Video Recordings, Downloads and Streaming",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "medias-diffusion",
+     0.917
+    ],
+    [
+     "reseaux-sociaux",
+     0.649
+    ],
+    [
+     "information-cyber",
+     0.644
+    ]
+   ],
+   "hasard": true,
+   "rang": 6157
+  },
+  {
+   "terme": "tax assessments",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "economie-entreprises"
+   ],
+   "top3": [
+    [
+     "politique-americaine",
+     0.797
+    ],
+    [
+     "dette-emergents",
+     0.667
+    ],
+    [
+     "observateur-mesure",
+     0.59
+    ]
+   ],
+   "hasard": true,
+   "rang": 6165,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Simon Harris",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-interieure"
+   ],
+   "top3": [
+    [
+     "liban-institutions",
+     0.507
+    ],
+    [
+     "economie-entreprises",
+     0.447
+    ],
+    [
+     "competitions-culture",
+     0.4
+    ]
+   ],
+   "hasard": true,
+   "rang": 6152,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "show quizness",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "humain",
+     0.792
+    ],
+    [
+     "observateur-mesure",
+     0.767
+    ],
+    [
+     "calendriers-echeances",
+     0.637
+    ]
+   ],
+   "hasard": true,
+   "rang": 6149
+  },
+  {
+   "terme": "roads",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "transports-villes",
+     0.821
+    ],
+    [
+     "reseaux-transport",
+     0.636
+    ],
+    [
+     "relief-et-montagnes",
+     0.596
+    ]
+   ],
+   "hasard": true,
+   "rang": 6162
+  },
+  {
+   "terme": "Politics, Argentina, Falkland Islands, Chile",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-interieure"
+   ],
+   "top3": [
+    [
+     "elections-amerique-latine",
+     0.955
+    ],
+    [
+     "partis-politiques",
+     0.536
+    ],
+    [
+     "frontieres",
+     0.5
+    ]
+   ],
+   "hasard": true,
+   "rang": 6148,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Labor and Jobs",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-americaine"
+   ],
+   "top3": [
+    [
+     "classes-sociales",
+     0.845
+    ],
+    [
+     "economie-entreprises",
+     0.668
+    ],
+    [
+     "plancher-social",
+     0.538
+    ]
+   ],
+   "hasard": true,
+   "rang": 6151,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Khusela Diko",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-interieure"
+   ],
+   "top3": [
+    [
+     "afrique-subsaharienne",
+     0.811
+    ],
+    [
+     "liban-institutions",
+     0.52
+    ],
+    [
+     "croyances-religions",
+     0.501
+    ]
+   ],
+   "hasard": true,
+   "rang": 6156,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Jupiter",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "?"
+   ],
+   "top3": [
+    [
+     "soleil-espace",
+     0.806
+    ],
+    [
+     "sciences-techniques",
+     0.499
+    ],
+    [
+     "croyances-religions",
+     0.437
+    ]
+   ],
+   "hasard": true,
+   "rang": 6158,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "John Prineas",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "?"
+   ],
+   "top3": [
+    [
+     "elections-amerique-latine",
+     0.512
+    ],
+    [
+     "liban-institutions",
+     0.432
+    ],
+    [
+     "iran-nucleaire",
+     0.388
+    ]
+   ],
+   "hasard": true,
+   "rang": 6161,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Helicopters",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "militaire",
+     0.926
+    ],
+    [
+     "transports-villes",
+     0.527
+    ],
+    [
+     "relief-et-montagnes",
+     0.486
+    ]
+   ],
+   "hasard": true,
+   "rang": 6160
+  },
+  {
+   "terme": "fox-news/us/disasters",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "information-cyber",
+     0.685
+    ],
+    [
+     "medias-diffusion",
+     0.453
+    ],
+    [
+     "politique-americaine",
+     0.447
+    ]
+   ],
+   "hasard": true,
+   "rang": 6159
+  },
+  {
+   "terme": "Fogging Hell",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "information-cyber",
+     0.648
+    ],
+    [
+     "crime-organise",
+     0.648
+    ],
+    [
+     "climat-extremes",
+     0.497
+    ]
+   ],
+   "hasard": true,
+   "rang": 6164
+  },
+  {
+   "terme": "Eoin Ó Broin",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-interieure"
+   ],
+   "top3": [
+    [
+     "liban-institutions",
+     0.724
+    ],
+    [
+     "afrique-subsaharienne",
+     0.684
+    ],
+    [
+     "energie-mondiale",
+     0.355
+    ]
+   ],
+   "hasard": true,
+   "rang": 6154,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Economy, Politics, United States",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-americaine"
+   ],
+   "top3": [
+    [
+     "politique-americaine",
+     0.937
+    ],
+    [
+     "inflation-mondiale",
+     0.638
+    ],
+    [
+     "rivalite-sino-americaine",
+     0.626
+    ]
+   ],
+   "hasard": true,
+   "rang": 6150,
+   "top3_ok": true,
+   "top1_ok": true
+  },
+  {
+   "terme": "Dáil Éireann",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-interieure"
+   ],
+   "top3": [
+    [
+     "dirigeants-elus",
+     0.663
+    ],
+    [
+     "politique-americaine",
+     0.63
+    ],
+    [
+     "politique-interieure",
+     0.56
+    ]
+   ],
+   "hasard": true,
+   "rang": 6147,
+   "top3_ok": true,
+   "top1_ok": false
+  },
+  {
+   "terme": "Conflictos",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "elections-amerique-latine",
+     0.83
+    ],
+    [
+     "guerre-levant",
+     0.49
+    ],
+    [
+     "humain",
+     0.465
+    ]
+   ],
+   "hasard": true,
+   "rang": 6155
+  },
+  {
+   "terme": "Airbus A350-900",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "?"
+   ],
+   "top3": [
+    [
+     "afrique-subsaharienne",
+     0.761
+    ],
+    [
+     "ormuz",
+     0.73
+    ],
+    [
+     "reseaux-transport",
+     0.68
+    ]
+   ],
+   "hasard": true,
+   "rang": 6153,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Agribusiness",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "?"
+   ],
+   "top3": [
+    [
+     "economie-entreprises",
+     0.929
+    ],
+    [
+     "alimentation-mondiale",
+     0.906
+    ],
+    [
+     "classes-sociales",
+     0.621
+    ]
+   ],
+   "hasard": true,
+   "rang": 6163,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "2025/2026 Continuous Voter Registration (CVR)",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "calendriers-echeances",
+     0.75
+    ],
+    [
+     "elections-amerique-latine",
+     0.717
+    ],
+    [
+     "politique-americaine",
+     0.443
+    ]
+   ],
+   "hasard": true,
+   "rang": 6166
+  },
   {
    "terme": "musée métropolitain de l'Art",
    "predit_le": "2026-12-01",

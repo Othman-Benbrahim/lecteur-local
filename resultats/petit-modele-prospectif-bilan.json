@@ -1,24 +1,24 @@
 {
- "propositions": 4698,
- "jugees": 156,
- "top3": 0.7051,
- "top1": 0.5962,
- "refuses_parmi_proposes": 12,
+ "propositions": 5644,
+ "jugees": 168,
+ "top3": 0.6667,
+ "top1": 0.5595,
+ "refuses_parmi_proposes": 20,
  "critere": "top-3 ≥ 0,70 sur les 100 premiers termes jugés",
  "atteint": true,
  "hasard": {
-  "jugees": 0,
-  "top3": null,
-  "top1": null,
+  "jugees": 12,
+  "top3": 0.1667,
+  "top1": 0.0833,
   "atteint": null,
   "suivi_continu": {
    "seuil": 0.7,
    "alpha": 0.05,
-   "n": 0,
-   "capital_haut": 1.0,
-   "capital_bas": 1.0,
-   "verdict": null,
-   "apres_n_decisions": null
+   "n": 12,
+   "capital_haut": 0.167,
+   "capital_bas": 424.329,
+   "verdict": "sous le seuil",
+   "apres_n_decisions": 10
   }
  }
 }
