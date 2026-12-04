@@ -2,7 +2,7 @@
 
 Extrait automatiquement des fiches du bot, sans classement ajouté. Détail ligne par ligne : `inventaire-fiches.csv`.
 
-- 83 fiches, 883 compartiments (517 sans aucune trace collectée)
+- 83 fiches, 883 compartiments (518 sans aucune trace collectée)
 - 2643 éléments (2530 textes distincts)
 - 535 acteurs (511 distincts) : 369 types génériques (« un média d'État »…), à peupler de noms ; 166 désignés autrement (déjà nommés, ou à relire)
 
@@ -65,7 +65,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | amerique-latine | 6 | 16 | 0 | 3 |
 | antarctique | 6 | 9 | 0 | 5 |
 | arctique | 6 | 8 | 0 | 5 |
-| asie-centrale | 5 | 8 | 0 | 5 |
+| asie-centrale | 5 | 8 | 0 | 4 |
 | asie-du-nord-est | 6 | 14 | 4 | 4 |
 | asie-du-sud | 7 | 17 | 4 | 5 |
 | asie-du-sud-est | 6 | 13 | 0 | 3 |
@@ -77,14 +77,14 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | classes-sociales | 11 | 15 | 0 | 10 |
 | climat-extremes | 13 | 43 | 17 | 6 |
 | competitions-culture | 11 | 41 | 8 | 7 |
-| corps-humain | 10 | 30 | 4 | 9 |
+| corps-humain | 10 | 30 | 4 | 8 |
 | corruption | 8 | 17 | 4 | 7 |
 | crime-organise | 8 | 15 | 1 | 4 |
 | crises-bancaires | 11 | 41 | 9 | 1 |
 | croyances-religions | 18 | 27 | 19 | 15 |
 | culture-memoire | 7 | 18 | 2 | 7 |
 | cultures-emboitees | 7 | 12 | 0 | 7 |
-| cycles-biogeochimiques | 11 | 37 | 9 | 6 |
+| cycles-biogeochimiques | 11 | 37 | 9 | 7 |
 | dette-emergents | 12 | 48 | 17 | 6 |
 | dirigeants-elus | 13 | 25 | 4 | 10 |
 | eau-douce-potable | 11 | 38 | 4 | 8 |
@@ -94,7 +94,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | elections-amerique-latine | 9 | 31 | 6 | 5 |
 | energie-mondiale | 13 | 56 | 8 | 2 |
 | environnement-dechets | 13 | 33 | 7 | 11 |
-| epidemies | 10 | 39 | 8 | 6 |
+| epidemies | 10 | 39 | 8 | 5 |
 | famille-genre | 7 | 7 | 0 | 5 |
 | flux-mondiaux | 12 | 31 | 0 | 4 |
 | foret-et-sols-vivants | 13 | 34 | 8 | 13 |
@@ -107,7 +107,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | infrastructures-critiques | 9 | 32 | 5 | 2 |
 | insularite | 8 | 12 | 0 | 8 |
 | iran-nucleaire | 14 | 53 | 21 | 4 |
-| liban-institutions | 9 | 30 | 8 | 3 |
+| liban-institutions | 9 | 30 | 8 | 4 |
 | medias-diffusion | 11 | 24 | 1 | 11 |
 | migrations-demographie | 10 | 40 | 10 | 3 |
 | militaire | 9 | 13 | 3 | 3 |
@@ -129,9 +129,9 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | reseaux-humains | 9 | 12 | 0 | 9 |
 | reseaux-sociaux | 12 | 24 | 3 | 10 |
 | reseaux-transport | 6 | 8 | 0 | 4 |
-| rivalite-sino-americaine | 12 | 47 | 20 | 1 |
+| rivalite-sino-americaine | 12 | 47 | 20 | 2 |
 | russie-ukraine | 13 | 53 | 25 | 3 |
-| sciences-techniques | 14 | 49 | 11 | 4 |
+| sciences-techniques | 14 | 49 | 11 | 5 |
 | securite-europeenne | 9 | 29 | 3 | 4 |
 | securite-publique | 10 | 31 | 4 | 5 |
 | societe-droits | 5 | 15 | 0 | 5 |
