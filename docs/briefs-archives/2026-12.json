@@ -1,19 +1,193 @@
 {
- "genere_le": "2026-12-04T03:37:43+00:00",
+ "genere_le": "2026-12-04T16:47:54+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 48,
+  "briefs": 64,
   "jours": 3,
   "dernier": "2026-12-04",
   "faits": {
-   "relayé": 67,
-   "vérifié dans la source": 32,
-   "affirmé par le média": 21,
-   "affirmé par un média d'État": 9,
-   "chiffre non retrouvé dans la source": 3
+   "affirmé par le média": 30,
+   "vérifié dans la source": 40,
+   "relayé": 86,
+   "chiffre non retrouvé dans la source": 4,
+   "affirmé par un média d'État": 11
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://legrandcontinent.eu/fr/2026/12/04/les-reserves-francaises-de-gaz-sepuisent-a-un-rythme-sans-precedent/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Épuisement accéléré des réserves françaises de gaz",
+   "faits": [
+    {
+     "fait": "Les stocks de gaz en France pourraient être épuisés avant la fin de la saison de chauffe.",
+     "chiffre": "",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document souligne une accélération de la depletion des réserves de gaz en France, avec un risque de rupture avant la fin de l'hiver. Il attire l'attention sur la gestion des stocks énergétiques nationaux.",
+   "compartiments": [],
+   "limites": [
+    "Aucun chiffre précis sur le volume actuel ou historique des réserves n'est fourni.",
+    "Le document ne détaille pas les causes de cet épuisement accéléré."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://legrandcontinent.eu/fr/2026/12/04/les-reserves-francaises-de-gaz-sepuisent-a-un-rythme-sans-precedent/",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "media": "restofworld.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Vente de Character.AI : transfert de données utilisateurs et enjeux juridiques",
+   "faits": [
+    {
+     "fait": "Character.AI, utilisé par plus de 50 millions de personnes surtout en Asie, Afrique et Amérique latine, vend ses données utilisateurs pour 32 millions de dollars dans le cadre d’une liquidation judiciaire.",
+     "chiffre": "50 millions",
+     "origine": "Rest of World",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un groupe de 42 procureurs généraux américains conteste la vente, arguant qu’elle viole les conditions d’utilisation de la plateforme concernant la protection des données.",
+     "chiffre": "42",
+     "origine": "coalition de procureurs généraux américains",
+     "statut": "relayé (attribué à coalition de procureurs généraux américains)"
+    },
+    {
+     "fait": "Les échanges des utilisateurs, incluant des informations sensibles comme des confessions personnelles, seront transférés au nouvel acquéreur, sauf pour les comptes des moins de 18 ans.",
+     "chiffre": "",
+     "origine": "Character Technologies",
+     "statut": "relayé (attribué à Character Technologies)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle que la vente de Character.AI transfère des données personnelles d’utilisateurs, principalement issus de pays en développement, à un nouvel opérateur sans leur consentement ni compensation. Il interroge la protection des données dans un contexte de liquidation et de transferts transfrontaliers.",
+   "compartiments": [
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Le volume exact de données collectées n’est pas précisé.",
+    "L’impact réel sur les utilisateurs après le transfert n’est pas documenté."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "compartiments": [
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 33,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "50 millions",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "42",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Utilisation de deepfakes de figures de confiance pour promouvoir des médicaments non approuvés au Bangladesh",
+   "faits": [
+    {
+     "fait": "Quatorze personnes ont été arrêtées entre avril et août 2025 pour avoir utilisé des deepfakes de médecins et personnalités religieuses afin de vendre des médicaments non approuvés.",
+     "chiffre": "14",
+     "origine": "Police bangladaise",
+     "statut": "relayé (attribué à Police bangladaise)"
+    },
+    {
+     "fait": "Des deepfakes combinant photos, vidéos génératives et voix synthétiques ont imité des figures comme le médecin Dr. Jahangir Kabir, touchant près de trois millions d'abonnés YouTube.",
+     "chiffre": "3 000 000",
+     "origine": "Global Voices et sources citées",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Seulement 49 % de la population bangladaise possède une maîtrise numérique fonctionnelle, rendant difficile la détection des contenus manipulés.",
+     "chiffre": "49 %",
+     "origine": "Asian Development Bank",
+     "statut": "relayé (attribué à Asian Development Bank)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que des outils d'IA accessibles permettent de créer des deepfakes réalistes pour promouvoir des produits médicaux non approuvés, exploitant la crédibilité de figures publiques. Il souligne aussi les difficultés des plateformes à retirer rapidement ces contenus et l'absence de données sur les",
+   "compartiments": [
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Aucune information sur les revenus générés par les fraudeurs.",
+    "Aucune preuve directe de l'impact sanitaire sur les acheteurs des produits promus."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
+    "compartiments": [
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 33,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "14",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "3 000 000",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "49 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
   {
    "jour": "2026-12-04",
    "publie": "2026-12-02",
@@ -82,6 +256,56 @@
   {
    "jour": "2026-12-04",
    "publie": "2026-12-04",
+   "url": "https://www.scmp.com/week-asia/politics/article/3376927/south-korean-minister-nominee-slammed-calling-singaporeans-worlds-filthiest-people",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Un candidat sud-coréen à un poste ministériel critiqué pour des propos sur les Singapouriens",
+   "faits": [
+    {
+     "fait": "Un candidat sud-coréen à un poste ministériel a été critiqué pour avoir qualifié les Singapouriens de « peuple le plus sale du monde » en 2011.",
+     "chiffre": "",
+     "origine": "Un média (scmp.com)",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Un député d'opposition sud-coréen a exigé la démission du candidat après ces déclarations.",
+     "chiffre": "",
+     "origine": "Un média (scmp.com)",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le candidat travaillait comme présentateur à MBC lorsqu'il a tenu ces propos lors d'une interview sur un blog interne.",
+     "chiffre": "",
+     "origine": "Un média (scmp.com)",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle des propos controversés tenus par un futur ministre sud-coréen, suscitant une demande de démission. Il met en lumière les réactions politiques et médiatiques face à des déclarations jugées discriminatoires.",
+   "compartiments": [
+    "dirigeants-elus:departs"
+   ],
+   "limites": [
+    "Le document ne précise pas si le candidat a présenté des excuses ou reconnu ses propos.",
+    "Aucune information n'est donnée sur les suites concrètes de la demande de démission."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.scmp.com/week-asia/politics/article/3376927/south-korean-minister-nominee-slammed-calling-singaporeans-worlds-filthiest-people",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:departs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
    "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
    "media": "aljazeera.com",
    "classe": "primaire",
@@ -126,22 +350,22 @@
        {
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
-        "date": "2026-12-03",
-        "valeur": 181.5,
-        "age_jours": 1,
-        "variation": 122.5,
-        "z": 3.47,
+        "date": "2026-12-04",
+        "valeur": 22.0,
+        "age_jours": 0,
+        "variation": -159.5,
+        "z": -2.99,
         "anormal": true
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-03",
-        "valeur": 4.0,
-        "age_jours": 1,
-        "variation": 2.0,
-        "z": 1.35,
-        "anormal": false
+        "date": "2026-12-04",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": -3.0,
+        "z": -2.02,
+        "anormal": true
        },
        {
         "adaptateur": "federal_register",
@@ -205,7 +429,7 @@
         "date": "2026-12-04",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -1.0
        },
        {
         "adaptateur": "cyber_kev:rancongiciel",
@@ -230,7 +454,15 @@
      },
      {
       "compartiment": "infrastructures-critiques:attaques",
-      "series": [],
+      "series": [
+       {
+        "adaptateur": "urgences:7500",
+        "source": "aéronefs affichant le code 7500 (intervention illicite), moyenne par jour (adsb.fi)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0
+       }
+      ],
       "attention": []
      }
     ],
@@ -348,6 +580,68 @@
     "chiffres": [
      {
       "chiffre": "500 000 euros (325 millions de FCfa)",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://tass.com/economy/2229807",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Stabilité du secteur corporate russe selon la Banque centrale de Russie",
+   "faits": [
+    {
+     "fait": "Le secteur corporate russe maintient une position globalement stable malgré une légère baisse des profits nets de 1,3 % en données corrigées.",
+     "chiffre": "1,3 %",
+     "origine": "Banque centrale de Russie (Bank of Russia)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le taux de défaut sur les obligations en Russie reste très bas à 0,001 %, bien inférieur aux niveaux observés pendant la pandémie.",
+     "chiffre": "0,001 %",
+     "origine": "Banque centrale de Russie (Bank of Russia)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que la stabilité financière du secteur corporate russe persiste, avec un risque de défaut quasi nul sur les obligations. Cela suggère une résilience limitée mais réelle du système économique russe face aux pressions actuelles.",
+   "compartiments": [
+    "monnaie-pouvoir:banques_centrales_puissance"
+   ],
+   "limites": [
+    "Aucune analyse des causes de cette stabilité n'est fournie.",
+    "Les données ne couvrent que les six premiers mois de l'année et excluent les secteurs financiers."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://tass.com/economy/2229807",
+    "compartiments": [
+     {
+      "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
+      "series": [
+       {
+        "adaptateur": "fred:DFF",
+        "source": "taux directeur effectif de la Réserve fédérale (FRED DFF) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
+        "date": "2026-12-02",
+        "valeur": 3.89,
+        "age_jours": 2,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "1,3 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "0,001 %",
       "verdict": "non recoupable"
      }
     ]
@@ -523,6 +817,240 @@
   },
   {
    "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+   "media": "darkreading.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Royaume-Uni : interdiction des paiements de rançon et obligation de signalement des incidents",
+   "faits": [
+    {
+     "fait": "Le Royaume-Uni interdira les paiements de rançon aux cybercriminels et imposera un signalement obligatoire des incidents.",
+     "chiffre": "",
+     "origine": "darkreading.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le pays deviendra le premier à tester l’efficacité de cette interdiction des paiements de rançon.",
+     "chiffre": "",
+     "origine": "darkreading.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document annonce une mesure inédite au Royaume-Uni visant à limiter l’impact financier des cyberattaques. Il impose aussi une transparence accrue sur les incidents, sans garantir leur prévention.",
+   "compartiments": [
+    "information-cyber:cyber"
+   ],
+   "limites": [
+    "L’efficacité réelle de l’interdiction n’est pas démontrée.",
+    "Aucun détail sur les modalités pratiques de mise en œuvre n’est fourni."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -1.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 33,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Retour d'Edmundo González au Venezuela malgré un mandat d'arrêt maintenu",
+   "faits": [
+    {
+     "fait": "Edmundo González est revenu au Venezuela après 27 mois d'exil en Espagne, malgré un mandat d'arrêt toujours en vigueur.",
+     "chiffre": "27",
+     "origine": "mercopress.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "González affirme être le dépositaire d'un mandat électoral lui attribuant 67 % des voix selon l'opposition, contre 51 % pour Maduro.",
+     "chiffre": "67 %",
+     "origine": "mercopress.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un mandat d'arrêt a été émis contre González pour usurpation de fonctions, conspiration et association, avec une récompense de 100 000 dollars offerte.",
+     "chiffre": "100 000",
+     "origine": "mercopress.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le retour de González relance la question de la légitimité électorale et de l'application de la justice au Venezuela. Il pourrait influencer les dynamiques politiques locales, notamment en vue des élections promises en 2027.",
+   "compartiments": [
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le document ne précise pas si le mandat d'arrêt a été officiellement annulé ou maintenu.",
+    "Aucune preuve indépendante n'est fournie pour valider les chiffres de l'opposition sur les résultats électoraux."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "27",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "67 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "100 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.dawn.com/news/2049010/ppp-objects-to-naveed-qamars-remarks-being-muted-in-na-proceedings-succumb-to-lack-of-quorum",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "PPP dénonce la coupure du micro d’un député et l’ajournement de l’Assemblée nationale pakistanaise",
+   "faits": [
+    {
+     "fait": "Le micro du député Naveed Qamar (PPP) a été coupé pendant son discours à l’Assemblée nationale pour avoir critiqué l’action du gouvernement contre le chef du JUI-F",
+     "chiffre": "",
+     "origine": "PPP (parti politique)",
+     "statut": "relayé (attribué à PPP (parti politique))"
+    },
+    {
+     "fait": "L’Assemblée nationale a été ajournée jusqu’à lundi en raison d’un manque de quorum après l’échec du gouvernement à réunir le nombre requis de députés",
+     "chiffre": "",
+     "origine": "JUI-F (parti politique) et médias (dawn.com)",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle des tensions au sein de la coalition gouvernementale pakistanaise concernant le respect de la liberté de parole des députés. Il souligne aussi des dysfonctionnements dans le fonctionnement de l’Assemblée nationale, notamment des interruptions de diffusion en direct et des adjournements répétés.",
+   "compartiments": [
+    "politique-interieure:partis",
+    "partis-politiques:systemes_partisans"
+   ],
+   "limites": [
+    "Aucune preuve n’est apportée sur les motivations réelles du gouvernement dans l’action contre le JUI-F",
+    "Le document ne détaille pas les conséquences politiques ou institutionnelles à long terme de ces événements"
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.dawn.com/news/2049010/ppp-objects-to-naveed-qamars-remarks-being-muted-in-na-proceedings-succumb-to-lack-of-quorum",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:partis",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "partis-politiques:systemes_partisans",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/",
+   "media": "defenseone.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Nvidia : le PDG nie avoir signalé une relation ayant suscité des craintes d'espionnage chinois",
+   "faits": [
+    {
+     "fait": "Le PDG de Nvidia, Jensen Huang, affirme n'avoir jamais signalé sa relation avec une femme d'affaires chinoise aux autorités américaines.",
+     "chiffre": "",
+     "origine": "Jensen Huang (PDG de Nvidia)",
+     "statut": "relayé (attribué à Jensen Huang (PDG de Nvidia))"
+    },
+    {
+     "fait": "Une enquête du département du Commerce américain examine si l'entreprise de cette femme, Megaspeed, a détourné des ordinateurs équipés de puces IA de Nvidia vers la Chine.",
+     "chiffre": "",
+     "origine": "Département du Commerce (États-Unis)",
+     "statut": "relayé (attribué à Département du Commerce (États-Unis))"
+    },
+    {
+     "fait": "Huang reconnaît que des puces Nvidia sont probablement smuggledes vers la Chine, mais nie que Megaspeed en soit responsable.",
+     "chiffre": "",
+     "origine": "Jensen Huang (PDG de Nvidia)",
+     "statut": "relayé (attribué à Jensen Huang (PDG de Nvidia))"
+    }
+   ],
+   "ce_que_ca_change": "Ce témoignage met en lumière les lacunes dans le signalement des relations personnelles des dirigeants d'entreprises technologiques avec des étrangers, et questionne l'efficacité des contrôles sur l'exportation de technologies sensibles. Il révèle aussi les tensions entre sécurité nationale et intérêts économiques dans le secteur des",
+   "compartiments": [
+    "economie-entreprises:dirigeants_entreprise"
+   ],
+   "limites": [
+    "Le document ne précise pas si les allégations d'espionnage contre la femme d'affaires chinoise sont fondées.",
+    "Il ne détaille pas les preuves des détournements de puces par Megaspeed ou d'autres acteurs."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/",
+    "compartiments": [
+     {
+      "compartiment": "economie-entreprises:dirigeants_entreprise",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
    "publie": "2026-12-02",
    "url": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/",
    "media": "defenseone.com",
@@ -633,22 +1161,22 @@
        {
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
-        "date": "2026-12-03",
-        "valeur": 181.5,
-        "age_jours": 1,
-        "variation": 122.5,
-        "z": 3.47,
+        "date": "2026-12-04",
+        "valeur": 22.0,
+        "age_jours": 0,
+        "variation": -159.5,
+        "z": -2.99,
         "anormal": true
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-03",
-        "valeur": 4.0,
-        "age_jours": 1,
-        "variation": 2.0,
-        "z": 1.35,
-        "anormal": false
+        "date": "2026-12-04",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": -3.0,
+        "z": -2.02,
+        "anormal": true
        },
        {
         "adaptateur": "federal_register",
@@ -734,6 +1262,161 @@
   {
    "jour": "2026-12-04",
    "publie": "2026-12-04",
+   "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Interview sur les sanctions américaines contre la CPI : analyse des enjeux",
+   "faits": [
+    {
+     "fait": "Les États-Unis ont imposé des sanctions contre la Cour pénale internationale (CPI) pour ses enquêtes sur des crimes de guerre présumés.",
+     "chiffre": "",
+     "origine": "Atlantic Council (interview de Lize de Kruijf)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Ces sanctions visent à entraver les activités financières et les déplacements des responsables de la CPI.",
+     "chiffre": "",
+     "origine": "Atlantic Council (interview de Lize de Kruijf)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "L’interview analyse les répercussions potentielles de ces mesures sur la coopération internationale et la justice pénale.",
+     "chiffre": "",
+     "origine": "Atlantic Council (interview de Lize de Kruijf)",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document expose les motivations et les cibles des sanctions américaines contre la CPI, ainsi que leurs implications sur l’autonomie de la justice internationale. Il souligne aussi les tensions entre souveraineté nationale et droit international.",
+   "compartiments": [
+    "organisations-internationales:justice_internationale",
+    "politique-americaine:sanctions"
+   ],
+   "limites": [
+    "Aucun détail chiffré sur l’impact des sanctions n’est fourni.",
+    "L’analyse repose sur une interview sans données empiriques supplémentaires."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court/",
+    "compartiments": [
+     {
+      "compartiment": "organisations-internationales:justice_internationale",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions:IR",
+        "source": "listes de sanctions (désignations visant l'Iran)",
+        "date": "2026-12-02",
+        "valeur": 1.0,
+        "age_jours": 2,
+        "variation": -29.0,
+        "z": -3.26,
+        "anormal": true
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "listes de sanctions (désignations visant la Russie)",
+        "date": "2026-12-02",
+        "valeur": 17.0,
+        "age_jours": 2,
+        "variation": 6.0,
+        "z": 0.19,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register:tous:Treasury",
+        "source": "textes du Trésor déposés au Federal Register",
+        "date": "2026-11-27",
+        "valeur": 3.0,
+        "age_jours": 7,
+        "variation": 3.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Incendie meurtrier dans le principal centre russe d'armes nucléaires",
+   "faits": [
+    {
+     "fait": "Un incendie dans un site industriel non nucléaire du centre nucléaire de Sarov a causé cinq morts selon les autorités locales.",
+     "chiffre": "5",
+     "origine": "ministère russe des Situations d'urgence (via Interfax)",
+     "statut": "relayé (attribué à ministère russe des Situations d'urgence (via Interfax))"
+    },
+    {
+     "fait": "Le gouverneur de la région de Nijni Novgorod a signalé plus de 80 drones ukrainiens ayant attaqué la zone le même jour.",
+     "chiffre": "80",
+     "origine": "Gleb Nikitin (gouverneur de la région)",
+     "statut": "relayé (attribué à Gleb Nikitin (gouverneur de la région))"
+    },
+    {
+     "fait": "Le centre RFNC-VNIIEF, spécialisé dans le développement et les tests d'armes nucléaires, affirme que l'incendie n'a pas touché les zones contenant du matériel fissile.",
+     "chiffre": "",
+     "origine": "RFNC-VNIIEF",
+     "statut": "relayé (attribué à RFNC-VNIIEF)"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme un incident grave dans une installation nucléaire russe, sans impact radiologique signalé. Il évoque aussi une attaque par drones ukrainiens dans la même région, sans lien établi avec l'incendie.",
+   "compartiments": [
+    "militaire:arsenaux_nucleaires"
+   ],
+   "limites": [
+    "Aucune preuve ne lie l'incendie aux drones ukrainiens.",
+    "L'absence de danger radiologique n'exclut pas d'éventuels dommages structurels ou logistiques."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center",
+    "compartiments": [
+     {
+      "compartiment": "militaire:arsenaux_nucleaires",
+      "series": [
+       {
+        "adaptateur": "owid:nuclear-warhead-stockpiles:somme",
+        "source": "stocks estimés d'ogives nucléaires, somme des pays (Federation of American Scientists, via Our World in Data)",
+        "date": "2026-07-01",
+        "valeur": 9745.0,
+        "age_jours": 156,
+        "variation": 131.0,
+        "z": 0.06,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "80",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
    "media": "scmp.com",
    "classe": "primaire",
@@ -782,7 +1465,7 @@
         "date": "2026-12-04",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -1.0
        },
        {
         "adaptateur": "cyber_kev:rancongiciel",
@@ -832,6 +1515,118 @@
   },
   {
    "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Escalade des tensions dans le détroit d'Ormuz entre les États-Unis et l'Iran",
+   "faits": [
+    {
+     "fait": "L'Iran menace de maintenir fermé le détroit d'Ormuz jusqu'à ce que sept conditions soient remplies, dont la levée des sanctions américaines.",
+     "chiffre": "",
+     "origine": "Mohsen Rezaei, chef du Conseil suprême de sécurité nationale iranien",
+     "statut": "relayé (attribué à Mohsen Rezaei, chef du Conseil suprême de sécurité nationale iranien)"
+    },
+    {
+     "fait": "Au moins 150 incidents impliquant des navires commerciaux ont été recensés depuis le début de la guerre, avec un pic de 35 en octobre.",
+     "chiffre": "150",
+     "origine": "Organisation maritime internationale (OMI)",
+     "statut": "relayé (attribué à Organisation maritime internationale (OMI))"
+    },
+    {
+     "fait": "Le trafic maritime dans le détroit a chuté de 18,3 % en une semaine fin novembre, passant de 131 à 107 traversées.",
+     "chiffre": "18,3 %",
+     "origine": "MarineTraffic",
+     "statut": "relayé (attribué à MarineTraffic)"
+    }
+   ],
+   "ce_que_ca_change": "Le document décrit une intensification des attaques dans le détroit d'Ormuz, affectant la navigation commerciale et illustrant l'impasse entre les États-Unis et l'Iran. Il souligne aussi les tentatives iraniennes de contourner le blocus naval américain via des alliances régionales.",
+   "compartiments": [
+    "ormuz:navigation",
+    "transport-maritime:detroit_ormuz"
+   ],
+   "limites": [
+    "Le document ne précise pas l'impact réel sur les approvisionnements mondiaux en énergie.",
+    "Il n'évalue pas la capacité iranienne à maintenir une escalade prolongée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "ormuz:navigation",
+      "series": [
+       {
+        "adaptateur": "portwatch:ormuz:navires",
+        "source": "IMF PortWatch (navires par jour)",
+        "date": "2026-11-29",
+        "valeur": 3.0,
+        "age_jours": 5,
+        "variation": 1.0,
+        "z": 0.34,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "transport-maritime:detroit_ormuz",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "150",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "18,3 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.thehindu.com/news/international/uk-police-launch-murder-probe-after-indian-womans-body-found-buried-in-park/article71775714.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Enquête pour meurtre au Royaume-Uni après la découverte d'une femme indienne enterrée dans un parc",
+   "faits": [
+    {
+     "fait": "Une femme originaire du Gujarat est arrivée à Londres en juin et aurait péri en septembre.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "La police britannique a ouvert une enquête pour meurtre après la découverte de son corps enterré dans un parc.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale l'ouverture d'une procédure judiciaire au Royaume-Uni. Il confirme que les circonstances de la mort font l'objet d'une investigation policière.",
+   "compartiments": [],
+   "limites": [
+    "Les causes exactes du décès ne sont pas précisées.",
+    "Aucun détail n'est donné sur les circonstances entourant l'enterrement du corps."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.thehindu.com/news/international/uk-police-launch-murder-probe-after-indian-womans-body-found-buried-in-park/article71775714.ece",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
    "publie": "2026-12-03",
    "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
    "media": "thehindu.com",
@@ -874,6 +1669,98 @@
     "chiffres": [
      {
       "chiffre": "6 décembre 2026",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-02",
+   "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
+   "faits": [
+    {
+     "fait": "La Cour d'appel de Paris valide la condamnation à 5 ans de prison de l'ex-président Sarkozy pour financement libyen de sa campagne de 2007.",
+     "chiffre": "5 ans",
+     "origine": "Cour d'appel de Paris",
+     "statut": "relayé (attribué à Cour d'appel de Paris)"
+    },
+    {
+     "fait": "Nicolas Sarkozy reste libre en attendant un éventuel recours devant la Cour de cassation, juridiction suprême française.",
+     "chiffre": "",
+     "origine": "Cour d'appel de Paris",
+     "statut": "relayé (attribué à Cour d'appel de Paris)"
+    }
+   ],
+   "ce_que_ca_change": "Ce jugement confirme une condamnation pénale contre un ancien chef d'État français pour des faits liés à une campagne électorale. La décision maintient la possibilité d'un recours final, sans exécution immédiate de la peine.",
+   "compartiments": [
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne précise pas les motifs détaillés de la décision.",
+    "Il n'indique pas si d'autres personnes sont concernées par cette affaire."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5 ans",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://burkina24.com/2026/12/04/marche-financier-regional-coris-bank-international-ci-attire-27-641-investisseurs/",
+   "media": "burkina24.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Coris Bank CI : succès record de son OPV en 2h30 avec 27 641 investisseurs",
+   "faits": [
+    {
+     "fait": "L'OPV de Coris Bank CI a attiré 27 641 investisseurs en 2h30, clôturée par anticipation.",
+     "chiffre": "27 641",
+     "origine": "burkina24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document montre une forte attractivité pour les titres de Coris Bank CI, avec une demande dépassant largement l'offre. Il illustre aussi la rapidité des souscriptions sur le marché financier régional.",
+   "compartiments": [
+    "dette-emergents:banques"
+   ],
+   "limites": [
+    "Aucun détail sur la répartition géographique des investisseurs.",
+    "Pas d'information sur les critères de sélection des souscripteurs."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://burkina24.com/2026/12/04/marche-financier-regional-coris-bank-international-ci-attire-27-641-investisseurs/",
+    "compartiments": [
+     {
+      "compartiment": "dette-emergents:banques",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "27 641",
       "verdict": "non recoupable"
      }
     ]
@@ -937,11 +1824,11 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-02",
-        "valeur": 1.0,
-        "age_jours": 2,
-        "variation": -2.0,
-        "z": -1.35,
+        "date": "2026-12-03",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": -1.0,
+        "z": -0.67,
         "anormal": false
        }
       ],
@@ -1004,6 +1891,96 @@
      }
     ],
     "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Attaque à la grenade contre des soldats libanais lors de manifestations du Hezbollah",
+   "faits": [
+    {
+     "fait": "Trois soldats libanais ont été blessés par une attaque à la grenade et aux armes près de l’aéroport de Beyrouth lors d’une manifestation du Hezbollah.",
+     "chiffre": "3",
+     "origine": "L’armée libanaise",
+     "statut": "relayé (attribué à L’armée libanaise)"
+    },
+    {
+     "fait": "Le Hezbollah appelle à une « Journée de la colère » après la saisie d’un camion d’explosifs lié au groupe et l’arrestation de 13 de ses membres.",
+     "chiffre": "13",
+     "origine": "Hezbollah et médias (Anadolu, AP)",
+     "statut": "relayé (attribué à Hezbollah et médias (Anadolu, AP))"
+    },
+    {
+     "fait": "Un soldat libanais est décédé après avoir été percuté par un véhicule lors de manifestations sur la route de l’aéroport.",
+     "chiffre": "",
+     "origine": "L’armée libanaise",
+     "statut": "relayé (attribué à L’armée libanaise)"
+    }
+   ],
+   "ce_que_ca_change": "Le document décrit une escalade de tensions entre l’armée libanaise et le Hezbollah, marqué par des violences et des blocages routiers. Il souligne les tensions autour du désarmement du groupe et les réactions des autorités face à ces événements.",
+   "compartiments": [
+    "guerre-levant:liban",
+    "politique-interieure:contestation"
+   ],
+   "limites": [
+    "Aucun détail sur les responsabilités exactes de l’attaque à la grenade.",
+    "Le document ne précise pas l’état actuel des négociations ou des mesures de désarmement."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:liban",
+      "series": [
+       {
+        "adaptateur": "feux:LB",
+        "source": "feux actifs au Liban (FIRMS)",
+        "date": "2026-12-03",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire:IL:LB:force",
+        "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+        "date": "2026-12-03",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": -1.0,
+        "z": -0.67,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "3",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "paire:IL:LB:force",
+      "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+      "date": "2026-12-01",
+      "valeur": 3.0
+     },
+     {
+      "chiffre": "13",
+      "verdict": "non recoupable"
+     }
+    ]
    }
   },
   {
@@ -2753,21 +3730,21 @@
        {
         "adaptateur": "gestes:RUS:UKR",
         "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
-        "date": "2026-10-26",
-        "valeur": 82.0,
-        "age_jours": 36,
-        "variation": -2.0,
-        "z": -0.08,
+        "date": "2026-11-30",
+        "valeur": 17.0,
+        "age_jours": 1,
+        "variation": -21.0,
+        "z": -0.67,
         "anormal": false
        },
        {
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 827.0,
+        "valeur": 1208.0,
         "age_jours": 0,
-        "variation": -8613.0,
-        "z": -2.2,
+        "variation": -8232.0,
+        "z": -2.1,
         "anormal": true
        }
       ],

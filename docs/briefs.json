@@ -1,18 +1,192 @@
 {
- "genere_le": "2026-12-04T03:37:43+00:00",
+ "genere_le": "2026-12-04T16:47:54+00:00",
  "resume": {
-  "briefs": 138,
+  "briefs": 154,
   "jours": 9,
   "dernier": "2026-12-04",
   "faits": {
-   "relayé": 187,
-   "vérifié dans la source": 85,
-   "affirmé par le média": 59,
-   "affirmé par un média d'État": 23,
-   "chiffre non retrouvé dans la source": 15
+   "affirmé par le média": 68,
+   "vérifié dans la source": 93,
+   "relayé": 206,
+   "chiffre non retrouvé dans la source": 16,
+   "affirmé par un média d'État": 25
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://legrandcontinent.eu/fr/2026/12/04/les-reserves-francaises-de-gaz-sepuisent-a-un-rythme-sans-precedent/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Épuisement accéléré des réserves françaises de gaz",
+   "faits": [
+    {
+     "fait": "Les stocks de gaz en France pourraient être épuisés avant la fin de la saison de chauffe.",
+     "chiffre": "",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document souligne une accélération de la depletion des réserves de gaz en France, avec un risque de rupture avant la fin de l'hiver. Il attire l'attention sur la gestion des stocks énergétiques nationaux.",
+   "compartiments": [],
+   "limites": [
+    "Aucun chiffre précis sur le volume actuel ou historique des réserves n'est fourni.",
+    "Le document ne détaille pas les causes de cet épuisement accéléré."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://legrandcontinent.eu/fr/2026/12/04/les-reserves-francaises-de-gaz-sepuisent-a-un-rythme-sans-precedent/",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "media": "restofworld.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Vente de Character.AI : transfert de données utilisateurs et enjeux juridiques",
+   "faits": [
+    {
+     "fait": "Character.AI, utilisé par plus de 50 millions de personnes surtout en Asie, Afrique et Amérique latine, vend ses données utilisateurs pour 32 millions de dollars dans le cadre d’une liquidation judiciaire.",
+     "chiffre": "50 millions",
+     "origine": "Rest of World",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un groupe de 42 procureurs généraux américains conteste la vente, arguant qu’elle viole les conditions d’utilisation de la plateforme concernant la protection des données.",
+     "chiffre": "42",
+     "origine": "coalition de procureurs généraux américains",
+     "statut": "relayé (attribué à coalition de procureurs généraux américains)"
+    },
+    {
+     "fait": "Les échanges des utilisateurs, incluant des informations sensibles comme des confessions personnelles, seront transférés au nouvel acquéreur, sauf pour les comptes des moins de 18 ans.",
+     "chiffre": "",
+     "origine": "Character Technologies",
+     "statut": "relayé (attribué à Character Technologies)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle que la vente de Character.AI transfère des données personnelles d’utilisateurs, principalement issus de pays en développement, à un nouvel opérateur sans leur consentement ni compensation. Il interroge la protection des données dans un contexte de liquidation et de transferts transfrontaliers.",
+   "compartiments": [
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Le volume exact de données collectées n’est pas précisé.",
+    "L’impact réel sur les utilisateurs après le transfert n’est pas documenté."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "compartiments": [
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 33,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "50 millions",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "42",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Utilisation de deepfakes de figures de confiance pour promouvoir des médicaments non approuvés au Bangladesh",
+   "faits": [
+    {
+     "fait": "Quatorze personnes ont été arrêtées entre avril et août 2025 pour avoir utilisé des deepfakes de médecins et personnalités religieuses afin de vendre des médicaments non approuvés.",
+     "chiffre": "14",
+     "origine": "Police bangladaise",
+     "statut": "relayé (attribué à Police bangladaise)"
+    },
+    {
+     "fait": "Des deepfakes combinant photos, vidéos génératives et voix synthétiques ont imité des figures comme le médecin Dr. Jahangir Kabir, touchant près de trois millions d'abonnés YouTube.",
+     "chiffre": "3 000 000",
+     "origine": "Global Voices et sources citées",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Seulement 49 % de la population bangladaise possède une maîtrise numérique fonctionnelle, rendant difficile la détection des contenus manipulés.",
+     "chiffre": "49 %",
+     "origine": "Asian Development Bank",
+     "statut": "relayé (attribué à Asian Development Bank)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que des outils d'IA accessibles permettent de créer des deepfakes réalistes pour promouvoir des produits médicaux non approuvés, exploitant la crédibilité de figures publiques. Il souligne aussi les difficultés des plateformes à retirer rapidement ces contenus et l'absence de données sur les",
+   "compartiments": [
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Aucune information sur les revenus générés par les fraudeurs.",
+    "Aucune preuve directe de l'impact sanitaire sur les acheteurs des produits promus."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
+    "compartiments": [
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 33,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "14",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "3 000 000",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "49 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
   {
    "jour": "2026-12-04",
    "publie": "2026-12-02",
@@ -81,6 +255,56 @@
   {
    "jour": "2026-12-04",
    "publie": "2026-12-04",
+   "url": "https://www.scmp.com/week-asia/politics/article/3376927/south-korean-minister-nominee-slammed-calling-singaporeans-worlds-filthiest-people",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Un candidat sud-coréen à un poste ministériel critiqué pour des propos sur les Singapouriens",
+   "faits": [
+    {
+     "fait": "Un candidat sud-coréen à un poste ministériel a été critiqué pour avoir qualifié les Singapouriens de « peuple le plus sale du monde » en 2011.",
+     "chiffre": "",
+     "origine": "Un média (scmp.com)",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Un député d'opposition sud-coréen a exigé la démission du candidat après ces déclarations.",
+     "chiffre": "",
+     "origine": "Un média (scmp.com)",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le candidat travaillait comme présentateur à MBC lorsqu'il a tenu ces propos lors d'une interview sur un blog interne.",
+     "chiffre": "",
+     "origine": "Un média (scmp.com)",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle des propos controversés tenus par un futur ministre sud-coréen, suscitant une demande de démission. Il met en lumière les réactions politiques et médiatiques face à des déclarations jugées discriminatoires.",
+   "compartiments": [
+    "dirigeants-elus:departs"
+   ],
+   "limites": [
+    "Le document ne précise pas si le candidat a présenté des excuses ou reconnu ses propos.",
+    "Aucune information n'est donnée sur les suites concrètes de la demande de démission."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.scmp.com/week-asia/politics/article/3376927/south-korean-minister-nominee-slammed-calling-singaporeans-worlds-filthiest-people",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:departs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
    "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
    "media": "aljazeera.com",
    "classe": "primaire",
@@ -125,22 +349,22 @@
        {
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
-        "date": "2026-12-03",
-        "valeur": 181.5,
-        "age_jours": 1,
-        "variation": 122.5,
-        "z": 3.47,
+        "date": "2026-12-04",
+        "valeur": 22.0,
+        "age_jours": 0,
+        "variation": -159.5,
+        "z": -2.99,
         "anormal": true
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-03",
-        "valeur": 4.0,
-        "age_jours": 1,
-        "variation": 2.0,
-        "z": 1.35,
-        "anormal": false
+        "date": "2026-12-04",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": -3.0,
+        "z": -2.02,
+        "anormal": true
        },
        {
         "adaptateur": "federal_register",
@@ -204,7 +428,7 @@
         "date": "2026-12-04",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -1.0
        },
        {
         "adaptateur": "cyber_kev:rancongiciel",
@@ -229,7 +453,15 @@
      },
      {
       "compartiment": "infrastructures-critiques:attaques",
-      "series": [],
+      "series": [
+       {
+        "adaptateur": "urgences:7500",
+        "source": "aéronefs affichant le code 7500 (intervention illicite), moyenne par jour (adsb.fi)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0
+       }
+      ],
       "attention": []
      }
     ],
@@ -347,6 +579,68 @@
     "chiffres": [
      {
       "chiffre": "500 000 euros (325 millions de FCfa)",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://tass.com/economy/2229807",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Stabilité du secteur corporate russe selon la Banque centrale de Russie",
+   "faits": [
+    {
+     "fait": "Le secteur corporate russe maintient une position globalement stable malgré une légère baisse des profits nets de 1,3 % en données corrigées.",
+     "chiffre": "1,3 %",
+     "origine": "Banque centrale de Russie (Bank of Russia)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le taux de défaut sur les obligations en Russie reste très bas à 0,001 %, bien inférieur aux niveaux observés pendant la pandémie.",
+     "chiffre": "0,001 %",
+     "origine": "Banque centrale de Russie (Bank of Russia)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que la stabilité financière du secteur corporate russe persiste, avec un risque de défaut quasi nul sur les obligations. Cela suggère une résilience limitée mais réelle du système économique russe face aux pressions actuelles.",
+   "compartiments": [
+    "monnaie-pouvoir:banques_centrales_puissance"
+   ],
+   "limites": [
+    "Aucune analyse des causes de cette stabilité n'est fournie.",
+    "Les données ne couvrent que les six premiers mois de l'année et excluent les secteurs financiers."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://tass.com/economy/2229807",
+    "compartiments": [
+     {
+      "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
+      "series": [
+       {
+        "adaptateur": "fred:DFF",
+        "source": "taux directeur effectif de la Réserve fédérale (FRED DFF) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
+        "date": "2026-12-02",
+        "valeur": 3.89,
+        "age_jours": 2,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "1,3 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "0,001 %",
       "verdict": "non recoupable"
      }
     ]
@@ -522,6 +816,240 @@
   },
   {
    "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+   "media": "darkreading.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Royaume-Uni : interdiction des paiements de rançon et obligation de signalement des incidents",
+   "faits": [
+    {
+     "fait": "Le Royaume-Uni interdira les paiements de rançon aux cybercriminels et imposera un signalement obligatoire des incidents.",
+     "chiffre": "",
+     "origine": "darkreading.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le pays deviendra le premier à tester l’efficacité de cette interdiction des paiements de rançon.",
+     "chiffre": "",
+     "origine": "darkreading.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document annonce une mesure inédite au Royaume-Uni visant à limiter l’impact financier des cyberattaques. Il impose aussi une transparence accrue sur les incidents, sans garantir leur prévention.",
+   "compartiments": [
+    "information-cyber:cyber"
+   ],
+   "limites": [
+    "L’efficacité réelle de l’interdiction n’est pas démontrée.",
+    "Aucun détail sur les modalités pratiques de mise en œuvre n’est fourni."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -1.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 33,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Retour d'Edmundo González au Venezuela malgré un mandat d'arrêt maintenu",
+   "faits": [
+    {
+     "fait": "Edmundo González est revenu au Venezuela après 27 mois d'exil en Espagne, malgré un mandat d'arrêt toujours en vigueur.",
+     "chiffre": "27",
+     "origine": "mercopress.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "González affirme être le dépositaire d'un mandat électoral lui attribuant 67 % des voix selon l'opposition, contre 51 % pour Maduro.",
+     "chiffre": "67 %",
+     "origine": "mercopress.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un mandat d'arrêt a été émis contre González pour usurpation de fonctions, conspiration et association, avec une récompense de 100 000 dollars offerte.",
+     "chiffre": "100 000",
+     "origine": "mercopress.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le retour de González relance la question de la légitimité électorale et de l'application de la justice au Venezuela. Il pourrait influencer les dynamiques politiques locales, notamment en vue des élections promises en 2027.",
+   "compartiments": [
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le document ne précise pas si le mandat d'arrêt a été officiellement annulé ou maintenu.",
+    "Aucune preuve indépendante n'est fournie pour valider les chiffres de l'opposition sur les résultats électoraux."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "27",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "67 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "100 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.dawn.com/news/2049010/ppp-objects-to-naveed-qamars-remarks-being-muted-in-na-proceedings-succumb-to-lack-of-quorum",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "PPP dénonce la coupure du micro d’un député et l’ajournement de l’Assemblée nationale pakistanaise",
+   "faits": [
+    {
+     "fait": "Le micro du député Naveed Qamar (PPP) a été coupé pendant son discours à l’Assemblée nationale pour avoir critiqué l’action du gouvernement contre le chef du JUI-F",
+     "chiffre": "",
+     "origine": "PPP (parti politique)",
+     "statut": "relayé (attribué à PPP (parti politique))"
+    },
+    {
+     "fait": "L’Assemblée nationale a été ajournée jusqu’à lundi en raison d’un manque de quorum après l’échec du gouvernement à réunir le nombre requis de députés",
+     "chiffre": "",
+     "origine": "JUI-F (parti politique) et médias (dawn.com)",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle des tensions au sein de la coalition gouvernementale pakistanaise concernant le respect de la liberté de parole des députés. Il souligne aussi des dysfonctionnements dans le fonctionnement de l’Assemblée nationale, notamment des interruptions de diffusion en direct et des adjournements répétés.",
+   "compartiments": [
+    "politique-interieure:partis",
+    "partis-politiques:systemes_partisans"
+   ],
+   "limites": [
+    "Aucune preuve n’est apportée sur les motivations réelles du gouvernement dans l’action contre le JUI-F",
+    "Le document ne détaille pas les conséquences politiques ou institutionnelles à long terme de ces événements"
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.dawn.com/news/2049010/ppp-objects-to-naveed-qamars-remarks-being-muted-in-na-proceedings-succumb-to-lack-of-quorum",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:partis",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "partis-politiques:systemes_partisans",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-03",
+   "url": "https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/",
+   "media": "defenseone.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Nvidia : le PDG nie avoir signalé une relation ayant suscité des craintes d'espionnage chinois",
+   "faits": [
+    {
+     "fait": "Le PDG de Nvidia, Jensen Huang, affirme n'avoir jamais signalé sa relation avec une femme d'affaires chinoise aux autorités américaines.",
+     "chiffre": "",
+     "origine": "Jensen Huang (PDG de Nvidia)",
+     "statut": "relayé (attribué à Jensen Huang (PDG de Nvidia))"
+    },
+    {
+     "fait": "Une enquête du département du Commerce américain examine si l'entreprise de cette femme, Megaspeed, a détourné des ordinateurs équipés de puces IA de Nvidia vers la Chine.",
+     "chiffre": "",
+     "origine": "Département du Commerce (États-Unis)",
+     "statut": "relayé (attribué à Département du Commerce (États-Unis))"
+    },
+    {
+     "fait": "Huang reconnaît que des puces Nvidia sont probablement smuggledes vers la Chine, mais nie que Megaspeed en soit responsable.",
+     "chiffre": "",
+     "origine": "Jensen Huang (PDG de Nvidia)",
+     "statut": "relayé (attribué à Jensen Huang (PDG de Nvidia))"
+    }
+   ],
+   "ce_que_ca_change": "Ce témoignage met en lumière les lacunes dans le signalement des relations personnelles des dirigeants d'entreprises technologiques avec des étrangers, et questionne l'efficacité des contrôles sur l'exportation de technologies sensibles. Il révèle aussi les tensions entre sécurité nationale et intérêts économiques dans le secteur des",
+   "compartiments": [
+    "economie-entreprises:dirigeants_entreprise"
+   ],
+   "limites": [
+    "Le document ne précise pas si les allégations d'espionnage contre la femme d'affaires chinoise sont fondées.",
+    "Il ne détaille pas les preuves des détournements de puces par Megaspeed ou d'autres acteurs."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/",
+    "compartiments": [
+     {
+      "compartiment": "economie-entreprises:dirigeants_entreprise",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
    "publie": "2026-12-02",
    "url": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/",
    "media": "defenseone.com",
@@ -632,22 +1160,22 @@
        {
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
-        "date": "2026-12-03",
-        "valeur": 181.5,
-        "age_jours": 1,
-        "variation": 122.5,
-        "z": 3.47,
+        "date": "2026-12-04",
+        "valeur": 22.0,
+        "age_jours": 0,
+        "variation": -159.5,
+        "z": -2.99,
         "anormal": true
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-03",
-        "valeur": 4.0,
-        "age_jours": 1,
-        "variation": 2.0,
-        "z": 1.35,
-        "anormal": false
+        "date": "2026-12-04",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": -3.0,
+        "z": -2.02,
+        "anormal": true
        },
        {
         "adaptateur": "federal_register",
@@ -733,6 +1261,161 @@
   {
    "jour": "2026-12-04",
    "publie": "2026-12-04",
+   "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Interview sur les sanctions américaines contre la CPI : analyse des enjeux",
+   "faits": [
+    {
+     "fait": "Les États-Unis ont imposé des sanctions contre la Cour pénale internationale (CPI) pour ses enquêtes sur des crimes de guerre présumés.",
+     "chiffre": "",
+     "origine": "Atlantic Council (interview de Lize de Kruijf)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Ces sanctions visent à entraver les activités financières et les déplacements des responsables de la CPI.",
+     "chiffre": "",
+     "origine": "Atlantic Council (interview de Lize de Kruijf)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "L’interview analyse les répercussions potentielles de ces mesures sur la coopération internationale et la justice pénale.",
+     "chiffre": "",
+     "origine": "Atlantic Council (interview de Lize de Kruijf)",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document expose les motivations et les cibles des sanctions américaines contre la CPI, ainsi que leurs implications sur l’autonomie de la justice internationale. Il souligne aussi les tensions entre souveraineté nationale et droit international.",
+   "compartiments": [
+    "organisations-internationales:justice_internationale",
+    "politique-americaine:sanctions"
+   ],
+   "limites": [
+    "Aucun détail chiffré sur l’impact des sanctions n’est fourni.",
+    "L’analyse repose sur une interview sans données empiriques supplémentaires."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court/",
+    "compartiments": [
+     {
+      "compartiment": "organisations-internationales:justice_internationale",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions:IR",
+        "source": "listes de sanctions (désignations visant l'Iran)",
+        "date": "2026-12-02",
+        "valeur": 1.0,
+        "age_jours": 2,
+        "variation": -29.0,
+        "z": -3.26,
+        "anormal": true
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "listes de sanctions (désignations visant la Russie)",
+        "date": "2026-12-02",
+        "valeur": 17.0,
+        "age_jours": 2,
+        "variation": 6.0,
+        "z": 0.19,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register:tous:Treasury",
+        "source": "textes du Trésor déposés au Federal Register",
+        "date": "2026-11-27",
+        "valeur": 3.0,
+        "age_jours": 7,
+        "variation": 3.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Incendie meurtrier dans le principal centre russe d'armes nucléaires",
+   "faits": [
+    {
+     "fait": "Un incendie dans un site industriel non nucléaire du centre nucléaire de Sarov a causé cinq morts selon les autorités locales.",
+     "chiffre": "5",
+     "origine": "ministère russe des Situations d'urgence (via Interfax)",
+     "statut": "relayé (attribué à ministère russe des Situations d'urgence (via Interfax))"
+    },
+    {
+     "fait": "Le gouverneur de la région de Nijni Novgorod a signalé plus de 80 drones ukrainiens ayant attaqué la zone le même jour.",
+     "chiffre": "80",
+     "origine": "Gleb Nikitin (gouverneur de la région)",
+     "statut": "relayé (attribué à Gleb Nikitin (gouverneur de la région))"
+    },
+    {
+     "fait": "Le centre RFNC-VNIIEF, spécialisé dans le développement et les tests d'armes nucléaires, affirme que l'incendie n'a pas touché les zones contenant du matériel fissile.",
+     "chiffre": "",
+     "origine": "RFNC-VNIIEF",
+     "statut": "relayé (attribué à RFNC-VNIIEF)"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme un incident grave dans une installation nucléaire russe, sans impact radiologique signalé. Il évoque aussi une attaque par drones ukrainiens dans la même région, sans lien établi avec l'incendie.",
+   "compartiments": [
+    "militaire:arsenaux_nucleaires"
+   ],
+   "limites": [
+    "Aucune preuve ne lie l'incendie aux drones ukrainiens.",
+    "L'absence de danger radiologique n'exclut pas d'éventuels dommages structurels ou logistiques."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center",
+    "compartiments": [
+     {
+      "compartiment": "militaire:arsenaux_nucleaires",
+      "series": [
+       {
+        "adaptateur": "owid:nuclear-warhead-stockpiles:somme",
+        "source": "stocks estimés d'ogives nucléaires, somme des pays (Federation of American Scientists, via Our World in Data)",
+        "date": "2026-07-01",
+        "valeur": 9745.0,
+        "age_jours": 156,
+        "variation": 131.0,
+        "z": 0.06,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "80",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
    "media": "scmp.com",
    "classe": "primaire",
@@ -781,7 +1464,7 @@
         "date": "2026-12-04",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -1.0
        },
        {
         "adaptateur": "cyber_kev:rancongiciel",
@@ -831,6 +1514,118 @@
   },
   {
    "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Escalade des tensions dans le détroit d'Ormuz entre les États-Unis et l'Iran",
+   "faits": [
+    {
+     "fait": "L'Iran menace de maintenir fermé le détroit d'Ormuz jusqu'à ce que sept conditions soient remplies, dont la levée des sanctions américaines.",
+     "chiffre": "",
+     "origine": "Mohsen Rezaei, chef du Conseil suprême de sécurité nationale iranien",
+     "statut": "relayé (attribué à Mohsen Rezaei, chef du Conseil suprême de sécurité nationale iranien)"
+    },
+    {
+     "fait": "Au moins 150 incidents impliquant des navires commerciaux ont été recensés depuis le début de la guerre, avec un pic de 35 en octobre.",
+     "chiffre": "150",
+     "origine": "Organisation maritime internationale (OMI)",
+     "statut": "relayé (attribué à Organisation maritime internationale (OMI))"
+    },
+    {
+     "fait": "Le trafic maritime dans le détroit a chuté de 18,3 % en une semaine fin novembre, passant de 131 à 107 traversées.",
+     "chiffre": "18,3 %",
+     "origine": "MarineTraffic",
+     "statut": "relayé (attribué à MarineTraffic)"
+    }
+   ],
+   "ce_que_ca_change": "Le document décrit une intensification des attaques dans le détroit d'Ormuz, affectant la navigation commerciale et illustrant l'impasse entre les États-Unis et l'Iran. Il souligne aussi les tentatives iraniennes de contourner le blocus naval américain via des alliances régionales.",
+   "compartiments": [
+    "ormuz:navigation",
+    "transport-maritime:detroit_ormuz"
+   ],
+   "limites": [
+    "Le document ne précise pas l'impact réel sur les approvisionnements mondiaux en énergie.",
+    "Il n'évalue pas la capacité iranienne à maintenir une escalade prolongée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "ormuz:navigation",
+      "series": [
+       {
+        "adaptateur": "portwatch:ormuz:navires",
+        "source": "IMF PortWatch (navires par jour)",
+        "date": "2026-11-29",
+        "valeur": 3.0,
+        "age_jours": 5,
+        "variation": 1.0,
+        "z": 0.34,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "transport-maritime:detroit_ormuz",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "150",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "18,3 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.thehindu.com/news/international/uk-police-launch-murder-probe-after-indian-womans-body-found-buried-in-park/article71775714.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Enquête pour meurtre au Royaume-Uni après la découverte d'une femme indienne enterrée dans un parc",
+   "faits": [
+    {
+     "fait": "Une femme originaire du Gujarat est arrivée à Londres en juin et aurait péri en septembre.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "La police britannique a ouvert une enquête pour meurtre après la découverte de son corps enterré dans un parc.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale l'ouverture d'une procédure judiciaire au Royaume-Uni. Il confirme que les circonstances de la mort font l'objet d'une investigation policière.",
+   "compartiments": [],
+   "limites": [
+    "Les causes exactes du décès ne sont pas précisées.",
+    "Aucun détail n'est donné sur les circonstances entourant l'enterrement du corps."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.thehindu.com/news/international/uk-police-launch-murder-probe-after-indian-womans-body-found-buried-in-park/article71775714.ece",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
    "publie": "2026-12-03",
    "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
    "media": "thehindu.com",
@@ -873,6 +1668,98 @@
     "chiffres": [
      {
       "chiffre": "6 décembre 2026",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-02",
+   "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
+   "faits": [
+    {
+     "fait": "La Cour d'appel de Paris valide la condamnation à 5 ans de prison de l'ex-président Sarkozy pour financement libyen de sa campagne de 2007.",
+     "chiffre": "5 ans",
+     "origine": "Cour d'appel de Paris",
+     "statut": "relayé (attribué à Cour d'appel de Paris)"
+    },
+    {
+     "fait": "Nicolas Sarkozy reste libre en attendant un éventuel recours devant la Cour de cassation, juridiction suprême française.",
+     "chiffre": "",
+     "origine": "Cour d'appel de Paris",
+     "statut": "relayé (attribué à Cour d'appel de Paris)"
+    }
+   ],
+   "ce_que_ca_change": "Ce jugement confirme une condamnation pénale contre un ancien chef d'État français pour des faits liés à une campagne électorale. La décision maintient la possibilité d'un recours final, sans exécution immédiate de la peine.",
+   "compartiments": [
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne précise pas les motifs détaillés de la décision.",
+    "Il n'indique pas si d'autres personnes sont concernées par cette affaire."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5 ans",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://burkina24.com/2026/12/04/marche-financier-regional-coris-bank-international-ci-attire-27-641-investisseurs/",
+   "media": "burkina24.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Coris Bank CI : succès record de son OPV en 2h30 avec 27 641 investisseurs",
+   "faits": [
+    {
+     "fait": "L'OPV de Coris Bank CI a attiré 27 641 investisseurs en 2h30, clôturée par anticipation.",
+     "chiffre": "27 641",
+     "origine": "burkina24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document montre une forte attractivité pour les titres de Coris Bank CI, avec une demande dépassant largement l'offre. Il illustre aussi la rapidité des souscriptions sur le marché financier régional.",
+   "compartiments": [
+    "dette-emergents:banques"
+   ],
+   "limites": [
+    "Aucun détail sur la répartition géographique des investisseurs.",
+    "Pas d'information sur les critères de sélection des souscripteurs."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://burkina24.com/2026/12/04/marche-financier-regional-coris-bank-international-ci-attire-27-641-investisseurs/",
+    "compartiments": [
+     {
+      "compartiment": "dette-emergents:banques",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "27 641",
       "verdict": "non recoupable"
      }
     ]
@@ -936,11 +1823,11 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-02",
-        "valeur": 1.0,
-        "age_jours": 2,
-        "variation": -2.0,
-        "z": -1.35,
+        "date": "2026-12-03",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": -1.0,
+        "z": -0.67,
         "anormal": false
        }
       ],
@@ -1003,6 +1890,96 @@
      }
     ],
     "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-04",
+   "publie": "2026-12-04",
+   "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Attaque à la grenade contre des soldats libanais lors de manifestations du Hezbollah",
+   "faits": [
+    {
+     "fait": "Trois soldats libanais ont été blessés par une attaque à la grenade et aux armes près de l’aéroport de Beyrouth lors d’une manifestation du Hezbollah.",
+     "chiffre": "3",
+     "origine": "L’armée libanaise",
+     "statut": "relayé (attribué à L’armée libanaise)"
+    },
+    {
+     "fait": "Le Hezbollah appelle à une « Journée de la colère » après la saisie d’un camion d’explosifs lié au groupe et l’arrestation de 13 de ses membres.",
+     "chiffre": "13",
+     "origine": "Hezbollah et médias (Anadolu, AP)",
+     "statut": "relayé (attribué à Hezbollah et médias (Anadolu, AP))"
+    },
+    {
+     "fait": "Un soldat libanais est décédé après avoir été percuté par un véhicule lors de manifestations sur la route de l’aéroport.",
+     "chiffre": "",
+     "origine": "L’armée libanaise",
+     "statut": "relayé (attribué à L’armée libanaise)"
+    }
+   ],
+   "ce_que_ca_change": "Le document décrit une escalade de tensions entre l’armée libanaise et le Hezbollah, marqué par des violences et des blocages routiers. Il souligne les tensions autour du désarmement du groupe et les réactions des autorités face à ces événements.",
+   "compartiments": [
+    "guerre-levant:liban",
+    "politique-interieure:contestation"
+   ],
+   "limites": [
+    "Aucun détail sur les responsabilités exactes de l’attaque à la grenade.",
+    "Le document ne précise pas l’état actuel des négociations ou des mesures de désarmement."
+   ],
+   "recoupement": {
+    "jour": "2026-12-04",
+    "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:liban",
+      "series": [
+       {
+        "adaptateur": "feux:LB",
+        "source": "feux actifs au Liban (FIRMS)",
+        "date": "2026-12-03",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire:IL:LB:force",
+        "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+        "date": "2026-12-03",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": -1.0,
+        "z": -0.67,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "3",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "paire:IL:LB:force",
+      "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+      "date": "2026-12-01",
+      "valeur": 3.0
+     },
+     {
+      "chiffre": "13",
+      "verdict": "non recoupable"
+     }
+    ]
    }
   },
   {
@@ -2752,21 +3729,21 @@
        {
         "adaptateur": "gestes:RUS:UKR",
         "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
-        "date": "2026-10-26",
-        "valeur": 82.0,
-        "age_jours": 36,
-        "variation": -2.0,
-        "z": -0.08,
+        "date": "2026-11-30",
+        "valeur": 17.0,
+        "age_jours": 1,
+        "variation": -21.0,
+        "z": -0.67,
         "anormal": false
        },
        {
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 827.0,
+        "valeur": 1208.0,
         "age_jours": 0,
-        "variation": -8613.0,
-        "z": -2.2,
+        "variation": -8232.0,
+        "z": -2.1,
         "anormal": true
        }
       ],
@@ -3327,11 +4304,11 @@
        {
         "adaptateur": "gestes:RUS:UKR",
         "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
-        "date": "2026-10-26",
-        "valeur": 82.0,
-        "age_jours": 35,
-        "variation": -2.0,
-        "z": -0.08,
+        "date": "2026-11-30",
+        "valeur": 17.0,
+        "age_jours": 0,
+        "variation": -21.0,
+        "z": -0.67,
         "anormal": false
        },
        {
@@ -4180,11 +5157,11 @@
        {
         "adaptateur": "gestes:RUS:UKR",
         "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
-        "date": "2026-10-26",
-        "valeur": 82.0,
-        "age_jours": 35,
-        "variation": -2.0,
-        "z": -0.08,
+        "date": "2026-11-30",
+        "valeur": 17.0,
+        "age_jours": 0,
+        "variation": -21.0,
+        "z": -0.67,
         "anormal": false
        },
        {
@@ -4615,11 +5592,11 @@
        {
         "adaptateur": "gestes:RUS:UKR",
         "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
-        "date": "2026-10-26",
-        "valeur": 82.0,
-        "age_jours": 34,
-        "variation": -2.0,
-        "z": -0.08,
+        "date": "2026-11-23",
+        "valeur": 38.0,
+        "age_jours": 6,
+        "variation": -17.0,
+        "z": -0.55,
         "anormal": false
        },
        {
@@ -6664,11 +7641,11 @@
        {
         "adaptateur": "gestes:RUS:UKR",
         "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
-        "date": "2026-10-26",
-        "valeur": 82.0,
-        "age_jours": 32,
-        "variation": -2.0,
-        "z": -0.08,
+        "date": "2026-11-23",
+        "valeur": 38.0,
+        "age_jours": 4,
+        "variation": -17.0,
+        "z": -0.55,
         "anormal": false
        },
        {
@@ -7750,7 +8727,7 @@
         "date": "2026-11-26",
         "valeur": 1.0,
         "age_jours": 0,
-        "variation": 1.0
+        "variation": 0.0
        }
       ],
       "attention": []
@@ -7981,11 +8958,11 @@
        {
         "adaptateur": "gestes:RUS:UKR",
         "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
-        "date": "2026-10-26",
-        "valeur": 82.0,
-        "age_jours": 31,
-        "variation": -2.0,
-        "z": -0.08,
+        "date": "2026-11-23",
+        "valeur": 38.0,
+        "age_jours": 3,
+        "variation": -17.0,
+        "z": -0.55,
         "anormal": false
        },
        {
@@ -8398,7 +9375,7 @@
         "date": "2026-11-26",
         "valeur": 1.0,
         "age_jours": 0,
-        "variation": 1.0
+        "variation": 0.0
        }
       ],
       "attention": []
@@ -9136,7 +10113,7 @@
  ],
  "couche_invisible": {
   "jour": "2026-12-03",
-  "articles": 3729,
+  "articles": 3860,
   "traites": 0,
   "historique_jours": 6,
   "en_ombre_jusqu_au": "2026-12-12",
@@ -9838,13 +10815,37 @@
     "titre": "🎙️ Conflicts of Interest: F1 returns to the Gulf, but is the Middle East any safer?",
     "lien": "lettre:4df0895ac6/3e7b46f4fa",
     "source": ""
+   },
+   {
+    "detecteur": "inattendue",
+    "terme": "jalon_projet",
+    "type": "famille",
+    "titre": "Almost €338 million released to Albania, Montenegro and North Macedonia under EU Growth Plan for Western Balkans",
+    "lien": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2686",
+    "source": "ec.europa.eu"
+   },
+   {
+    "detecteur": "inattendue",
+    "terme": "entreprise",
+    "type": "famille",
+    "titre": "Woman turns layoff into Rs 11 crore online venture, helps old farmers sell produce",
+    "lien": "https://www.indiatoday.in/jobs/story/after-layoff-woman-starts-online-farming-business-earns-rs-11-crore-annually-educ-3053107-2026-12-03?utm_source=rss",
+    "source": "indiatoday.in"
+   },
+   {
+    "detecteur": "inattendue",
+    "terme": "distinction_classement",
+    "type": "famille",
+    "titre": "Saudi Arabia’s highest military award conferred on Naval Chief",
+    "lien": "https://www.nation.com.pk/04-Dec-2026/saudi-arabia-s-highest-military-award-conferred-naval-chief",
+    "source": "nation.com.pk"
    }
   ],
   "nuage": [
    {
     "terme": "Russie",
     "type": "pays",
-    "n": 145,
+    "n": 147,
     "articles": [
      {
       "titre": "Andrey Khrzhanovsky moved from Russia to Israel in 2022 and became an activist in the West Bank. Now Israel is threatening to revoke his citizenship. Meduza spoke to him.",
@@ -9951,7 +10952,7 @@
    {
     "terme": "Chine",
     "type": "pays",
-    "n": 106,
+    "n": 112,
     "articles": [
      {
       "titre": "China’s recent space test adds to orbital weapon drumbeat",
@@ -10058,7 +11059,7 @@
    {
     "terme": "Ukraine",
     "type": "pays",
-    "n": 82,
+    "n": 83,
     "articles": [
      {
       "titre": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
@@ -10165,7 +11166,7 @@
    {
     "terme": "France",
     "type": "pays",
-    "n": 63,
+    "n": 67,
     "articles": [
      {
       "titre": "Le Danemark et la France signent une déclaration sur la dissuasion nucléaire",
@@ -10272,7 +11273,7 @@
    {
     "terme": "Inde",
     "type": "pays",
-    "n": 58,
+    "n": 59,
     "articles": [
      {
       "titre": "Remembering Warren Buffett and the elusive big India bet",
@@ -10379,7 +11380,7 @@
    {
     "terme": "Pakistan",
     "type": "pays",
-    "n": 53,
+    "n": 59,
     "articles": [
      {
       "titre": "PM Shehbaz to visit Iran after Russia trip for ECO summit on Dec 4",
@@ -10486,7 +11487,7 @@
    {
     "terme": "Israël",
     "type": "pays",
-    "n": 48,
+    "n": 49,
     "articles": [
      {
       "titre": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
@@ -10593,7 +11594,7 @@
    {
     "terme": "Trump",
     "type": "nom",
-    "n": 42,
+    "n": 43,
     "articles": [
      {
       "titre": "Judge dismisses Trump administration transgender sports case against Maine",
@@ -10700,7 +11701,7 @@
    {
     "terme": "Iran",
     "type": "pays",
-    "n": 40,
+    "n": 42,
     "articles": [
      {
       "titre": "Iran war live: Houthi missile debris hits Riyadh office tower, four injured",
@@ -11019,6 +12020,113 @@
     ]
    },
    {
+    "terme": "Nigeria",
+    "type": "pays",
+    "n": 31,
+    "articles": [
+     {
+      "titre": "Green forest fire notification in Nigeria",
+      "lien": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034206",
+      "source": "gdacs.org"
+     },
+     {
+      "titre": "Green forest fire notification in Nigeria",
+      "lien": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034218",
+      "source": "gdacs.org"
+     },
+     {
+      "titre": "Green forest fire notification in Nigeria",
+      "lien": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034217",
+      "source": "gdacs.org"
+     },
+     {
+      "titre": "Dangote Eyes Third Megarefinery as European Refiners Retreat",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html",
+      "source": "oilprice.com"
+     },
+     {
+      "titre": "Audience with the Ambassadors of the Republic of Guinea-Bissau, the Kingdom of Norway, the Republic of Estonia, the Republic of Botswana and the Republic of the Marshall Islands",
+      "lien": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203a.html",
+      "source": "press.vatican.va"
+     },
+     {
+      "titre": "Nigeria’s frontline health workers stay alert for Ebola",
+      "lien": "https://www.afro.who.int/countries/nigeria/news/nigerias-frontline-health-workers-stay-alert-ebola",
+      "source": "afro.who.int"
+     },
+     {
+      "titre": "Afrique: CAF Awards 2026 - Achraf Hakimi et Temwa Chawinga primés",
+      "lien": "https://fr.allafrica.com/stories/202612030417.html",
+      "source": "fr.allafrica.com"
+     },
+     {
+      "titre": "Afrique: CAF Awards 2026 - Cinq Marocains dans l'équipe-type africaine de l'année",
+      "lien": "https://fr.allafrica.com/stories/202612030381.html",
+      "source": "fr.allafrica.com"
+     },
+     {
+      "titre": "Afrique: Achraf Hakimi sacré meilleur joueur africain pour la deuxième année consécutive",
+      "lien": "https://fr.allafrica.com/stories/202612030380.html",
+      "source": "fr.allafrica.com"
+     },
+     {
+      "titre": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+      "lien": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+      "lien": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "IHRC-RFT warns political leaders against using thugs at campaign events",
+      "lien": "https://dailypost.ng/2026/12/03/ihrc-rft-warns-political-leaders-against-using-thugs-at-campaign-events/",
+      "source": "dailypost.ng"
+     },
+     {
+      "titre": "Osun NUJ demands immediate release of two remanded journalists",
+      "lien": "https://dailypost.ng/2026/12/03/osun-nuj-demands-immediate-release-of-two-remanded-journalists/",
+      "source": "dailypost.ng"
+     },
+     {
+      "titre": "Knorr kicks off 2026 Share the Good Christmas Campaign with Festive Light-Up Experience",
+      "lien": "https://dailypost.ng/2026/12/03/knorr-kicks-off-2026-share-the-good-christmas-campaign-with-festive-light-up-experience/",
+      "source": "dailypost.ng"
+     },
+     {
+      "titre": "Ministers, key officials applaud 62% Nigerian content level, outline priorities for next phase",
+      "lien": "https://www.premiumtimesng.com/promoted/929980-ministers-key-officials-applaud-62-nigerian-content-level-outline-priorities-for-next-phase.html",
+      "source": "premiumtimesng.com"
+     },
+     {
+      "titre": "Ijebu youths endorse Abiodun for Senate, get N750m interest-free loan facility",
+      "lien": "https://www.premiumtimesng.com/promoted/929977-ijebu-youths-endorse-abiodun-for-senate-get-n750m-interest-free-loan-facility.html",
+      "source": "premiumtimesng.com"
+     },
+     {
+      "titre": "2027: Budget Office threatens to reject health ministry’s budget over family planning funding",
+      "lien": "https://www.premiumtimesng.com/health/health-news/929971-2027-budget-office-threatens-to-reject-health-ministrys-budget-over-family-planning-funding.html",
+      "source": "premiumtimesng.com"
+     },
+     {
+      "titre": "Aspira unveils Perfume Boost by Viva Plus to elevate fabric fragrance",
+      "lien": "https://www.premiumtimesng.com/promoted/929965-aspira-unveils-perfume-boost-by-viva-plus-to-elevate-fabric-fragrance.html",
+      "source": "premiumtimesng.com"
+     },
+     {
+      "titre": "HURMA, Somolu LGA partner to advance disability rights amid persistent discrimination",
+      "lien": "https://www.premiumtimesng.com/news/top-news/929959-hurma-somolu-lga-partner-to-advance-disability-rights-amid-persistent-discrimination.html",
+      "source": "premiumtimesng.com"
+     },
+     {
+      "titre": "2027: 10 opposition leaders meet to adopt their consensus presidential candidate",
+      "lien": "https://www.premiumtimesng.com/news/top-news/929957-2027-10-opposition-leaders-meet-to-adopt-their-consensus-presidential-candidate.html",
+      "source": "premiumtimesng.com"
+     }
+    ]
+   },
+   {
     "terme": "Allemagne",
     "type": "pays",
     "n": 30,
@@ -11122,113 +12230,6 @@
       "titre": "Europe must work with Russia on continental security framework — envoy",
       "lien": "https://tass.com/politics/2229043",
       "source": "tass.com"
-     }
-    ]
-   },
-   {
-    "terme": "Nigeria",
-    "type": "pays",
-    "n": 30,
-    "articles": [
-     {
-      "titre": "Green forest fire notification in Nigeria",
-      "lien": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034206",
-      "source": "gdacs.org"
-     },
-     {
-      "titre": "Green forest fire notification in Nigeria",
-      "lien": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034218",
-      "source": "gdacs.org"
-     },
-     {
-      "titre": "Green forest fire notification in Nigeria",
-      "lien": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034217",
-      "source": "gdacs.org"
-     },
-     {
-      "titre": "Dangote Eyes Third Megarefinery as European Refiners Retreat",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html",
-      "source": "oilprice.com"
-     },
-     {
-      "titre": "Audience with the Ambassadors of the Republic of Guinea-Bissau, the Kingdom of Norway, the Republic of Estonia, the Republic of Botswana and the Republic of the Marshall Islands",
-      "lien": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203a.html",
-      "source": "press.vatican.va"
-     },
-     {
-      "titre": "Nigeria’s frontline health workers stay alert for Ebola",
-      "lien": "https://www.afro.who.int/countries/nigeria/news/nigerias-frontline-health-workers-stay-alert-ebola",
-      "source": "afro.who.int"
-     },
-     {
-      "titre": "Afrique: CAF Awards 2026 - Achraf Hakimi et Temwa Chawinga primés",
-      "lien": "https://fr.allafrica.com/stories/202612030417.html",
-      "source": "fr.allafrica.com"
-     },
-     {
-      "titre": "Afrique: CAF Awards 2026 - Cinq Marocains dans l'équipe-type africaine de l'année",
-      "lien": "https://fr.allafrica.com/stories/202612030381.html",
-      "source": "fr.allafrica.com"
-     },
-     {
-      "titre": "Afrique: Achraf Hakimi sacré meilleur joueur africain pour la deuxième année consécutive",
-      "lien": "https://fr.allafrica.com/stories/202612030380.html",
-      "source": "fr.allafrica.com"
-     },
-     {
-      "titre": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-      "lien": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc.co.uk"
-     },
-     {
-      "titre": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-      "lien": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "IHRC-RFT warns political leaders against using thugs at campaign events",
-      "lien": "https://dailypost.ng/2026/12/03/ihrc-rft-warns-political-leaders-against-using-thugs-at-campaign-events/",
-      "source": "dailypost.ng"
-     },
-     {
-      "titre": "Osun NUJ demands immediate release of two remanded journalists",
-      "lien": "https://dailypost.ng/2026/12/03/osun-nuj-demands-immediate-release-of-two-remanded-journalists/",
-      "source": "dailypost.ng"
-     },
-     {
-      "titre": "Knorr kicks off 2026 Share the Good Christmas Campaign with Festive Light-Up Experience",
-      "lien": "https://dailypost.ng/2026/12/03/knorr-kicks-off-2026-share-the-good-christmas-campaign-with-festive-light-up-experience/",
-      "source": "dailypost.ng"
-     },
-     {
-      "titre": "Ministers, key officials applaud 62% Nigerian content level, outline priorities for next phase",
-      "lien": "https://www.premiumtimesng.com/promoted/929980-ministers-key-officials-applaud-62-nigerian-content-level-outline-priorities-for-next-phase.html",
-      "source": "premiumtimesng.com"
-     },
-     {
-      "titre": "Ijebu youths endorse Abiodun for Senate, get N750m interest-free loan facility",
-      "lien": "https://www.premiumtimesng.com/promoted/929977-ijebu-youths-endorse-abiodun-for-senate-get-n750m-interest-free-loan-facility.html",
-      "source": "premiumtimesng.com"
-     },
-     {
-      "titre": "2027: Budget Office threatens to reject health ministry’s budget over family planning funding",
-      "lien": "https://www.premiumtimesng.com/health/health-news/929971-2027-budget-office-threatens-to-reject-health-ministrys-budget-over-family-planning-funding.html",
-      "source": "premiumtimesng.com"
-     },
-     {
-      "titre": "Aspira unveils Perfume Boost by Viva Plus to elevate fabric fragrance",
-      "lien": "https://www.premiumtimesng.com/promoted/929965-aspira-unveils-perfume-boost-by-viva-plus-to-elevate-fabric-fragrance.html",
-      "source": "premiumtimesng.com"
-     },
-     {
-      "titre": "HURMA, Somolu LGA partner to advance disability rights amid persistent discrimination",
-      "lien": "https://www.premiumtimesng.com/news/top-news/929959-hurma-somolu-lga-partner-to-advance-disability-rights-amid-persistent-discrimination.html",
-      "source": "premiumtimesng.com"
-     },
-     {
-      "titre": "2027: 10 opposition leaders meet to adopt their consensus presidential candidate",
-      "lien": "https://www.premiumtimesng.com/news/top-news/929957-2027-10-opposition-leaders-meet-to-adopt-their-consensus-presidential-candidate.html",
-      "source": "premiumtimesng.com"
      }
     ]
    },
@@ -11340,6 +12341,434 @@
     ]
    },
    {
+    "terme": "Jensen Huang",
+    "type": "nom",
+    "n": 28,
+    "articles": [
+     {
+      "titre": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
+      "lien": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "US senators attack Jensen Huang as he responds to questions on security risks, affairs",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls",
+      "source": "scmp.com"
+     },
+     {
+      "titre": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+      "lien": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
+      "source": "thehindu.com"
+     },
+     {
+      "titre": "Trump Open To Republicans Investigations Into Jensen Huang, Report Says",
+      "lien": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/03/trump-open-to-republicans-investigations-into-jensen-huang-report-says/",
+      "source": "forbes.com"
+     },
+     {
+      "titre": "‘You don’t make Uncrustables’: Jensen Huang accused of treating ultrasensitive chips with less care than a PB&J",
+      "lien": "https://fortune.com/2026/12/03/uncrustables-jensen-huang-hearing-testimony-bernie-moreno-weaponized-technology/",
+      "source": "fortune.com"
+     },
+     {
+      "titre": "Leave it to Jensen Huang’s ‘I don’t recall’ to bring bipartisanship back to Capitol Hill",
+      "lien": "https://fortune.com/2026/12/03/leave-it-to-jensen-huangs-i-dont-recall-to-bring-bipartisanship-back-to-capitol-hill/",
+      "source": "fortune.com"
+     },
+     {
+      "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "lien": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "lien": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+      "lien": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
+      "source": "cnbc.com"
+     },
+     {
+      "titre": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
+      "lien": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
+      "lien": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "Trump sinaliza que apoio a Jensen Huang, CEO da Nvidia, tem limites",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/trump-sinaliza-que-apoio-a-jensen-huang-ceo-da-nvidia-tem-limites.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
+      "lien": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
+      "source": "faz.net"
+     },
+     {
+      "titre": "Kiss-Cam-Skandal: Kristin Cabot: „Jensen Huang hätte das Richtige tun sollen“",
+      "lien": "https://www.faz.net/aktuell/gesellschaft/menschen/bekannt-durch-kiss-cam-skandal-kristin-cabot-kritisiert-jensen-huang-201741859.html",
+      "source": "faz.net"
+     },
+     {
+      "titre": "Jensen Huang reveals timeline of affair with Alice Huang during Senate testimony",
+      "lien": "https://www.indiatoday.in/world/us-news/story/nvidia-ceo-jensen-huang-reveals-when-sexual-affair-with-alice-began-and-ended-in-senate-hearing-3053422-2026-12-03?utm_source=rss",
+      "source": "indiatoday.in"
+     },
+     {
+      "titre": "Affairs, China chip trail, Trump links: Jensen Huang's biggest revelations in Senate",
+      "lien": "https://www.indiatoday.in/world/us-news/story/nvidia-ceo-jensen-huang-biggest-revelations-on-affairs-china-chip-trail-trump-links-in-senate-grilling-3053486-2026-12-04?utm_source=rss",
+      "source": "indiatoday.in"
+     },
+     {
+      "titre": "Jensen Huang acknowledges Nvidia chips were smuggled through a complex supply chain",
+      "lien": "https://www.thehindubusinessline.com/info-tech/jensen-huang-acknowledges-nvidia-chips-were-smuggled-through-a-complex-supply-chain/article71774457.ece",
+      "source": "thehindubusinessline.com"
+     },
+     {
+      "titre": "Wall Street cierra con ‘tono mixto’ tras la atención a Nvidia y Jensen Huang; BMV baja 0.48%",
+      "lien": "https://www.elfinanciero.com.mx/mercados/2026/12/03/wall-street-arranca-la-sesion-con-perdidas-por-incertidumbre-sobre-nvidia-nasdaq-cae-036/",
+      "source": "elfinanciero.com.mx"
+     },
+     {
+      "titre": "Senadores regañan a Jensen Huang: ‘A usted no le importa la seguridad de los estadounidenses’",
+      "lien": "https://www.elfinanciero.com.mx/mundo/2026/12/03/senadores-reganan-a-jensen-huang-a-usted-no-le-importa-la-seguridad-de-los-estadounidenses/",
+      "source": "elfinanciero.com.mx"
+     },
+     {
+      "titre": "Jensen Huang reconoce ante el Senado de EEUU que \"equipos informáticos con chips\" de Nvidia entran \"de contrabando en China\"",
+      "lien": "https://www.eldiario.es/economia/jensen-huang-asegura-senado-eeuu-nvidia-no-facilitado-chips-china-no-sabia-alice-huang-fuera-espia_1_13714719.html",
+      "source": "eldiario.es"
+     }
+    ]
+   },
+   {
+    "terme": "Nvidia",
+    "type": "nom",
+    "n": 27,
+    "articles": [
+     {
+      "titre": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+      "lien": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+      "source": "cnbc.com"
+     },
+     {
+      "titre": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+      "lien": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
+      "lien": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "Wall Street cierra mixto por nerviosismo en Nvidia: ¿Cómo operó HOY?",
+      "lien": "https://www.elfinanciero.com.mx/mercados/2026/12/02/bmv-wall-street-hoy-2-de-diciembre-de-2026/",
+      "source": "elfinanciero.com.mx"
+     },
+     {
+      "titre": "Nasdaq leads mixed US stock close as Nvidia slips",
+      "lien": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/",
+      "source": "investinglive.com"
+     },
+     {
+      "titre": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+      "lien": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
+      "source": "thehindu.com"
+     },
+     {
+      "titre": "Nvidia shares pare losses on Nasdaq as Huang testifies before US Senate",
+      "lien": "https://tass.com/economy/2229245",
+      "source": "tass.com"
+     },
+     {
+      "titre": "ASX edges higher, Wall Street swings on Nvidia; Bitcoin plunges after encryption warning",
+      "lien": "https://www.smh.com.au/business/markets/asx-set-to-edge-up-wall-street-swings-bitcoin-falls-sharply-after-warning-20261204-p61jqj.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "source": "smh.com.au"
+     },
+     {
+      "titre": "Trump sinaliza que apoio a Jensen Huang, CEO da Nvidia, tem limites",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/trump-sinaliza-que-apoio-a-jensen-huang-ceo-da-nvidia-tem-limites.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "CEO da Nvidia admite no Senado dos EUA que chips da empresa podem ser contrabandeados para a China",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-nvidia-admite-no-senado-dos-eua-que-chips-da-empresa-podem-ser-contrabandeados-para-a-china.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "Nvidia scandal: CEO Jensen Huang questioned at Senate hearing",
+      "lien": "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing",
+      "source": "france24.com"
+     },
+     {
+      "titre": "Jensen Huang acknowledges Nvidia chips were smuggled through a complex supply chain",
+      "lien": "https://www.thehindubusinessline.com/info-tech/jensen-huang-acknowledges-nvidia-chips-were-smuggled-through-a-complex-supply-chain/article71774457.ece",
+      "source": "thehindubusinessline.com"
+     },
+     {
+      "titre": "Jensen Huang Ungkap Intervensi Presiden AS di Nvidia: Trump Telepon Saya 2 Kali",
+      "lien": "https://news.republika.co.id/berita/tphb4z451/jensen-huang-ungkap-intervensi-presiden-as-di-nvidia-trump-telepon-saya-2-kali",
+      "source": "news.republika.co.id"
+     },
+     {
+      "titre": "Wall Street cierra con ‘tono mixto’ tras la atención a Nvidia y Jensen Huang; BMV baja 0.48%",
+      "lien": "https://www.elfinanciero.com.mx/mercados/2026/12/03/wall-street-arranca-la-sesion-con-perdidas-por-incertidumbre-sobre-nvidia-nasdaq-cae-036/",
+      "source": "elfinanciero.com.mx"
+     },
+     {
+      "titre": "Nvidia chips trained AI for Chinese satellite network linked to Iranian strikes on US bases: report",
+      "lien": "https://tribune.com.pk/story/2643668/iran-calls-us-israeli-aggression-an-unlawful-war-of-choice",
+      "source": "tribune.com.pk"
+     },
+     {
+      "titre": "Nvidia chief acknowledges chip smuggling in bruising Senate grilling",
+      "lien": "https://tribune.com.pk/story/2643759/nvidia-chief-acknowledges-chip-smuggling-in-bruising-senate-grilling",
+      "source": "tribune.com.pk"
+     },
+     {
+      "titre": "Глава Nvidia Хуанг узнал о поддержке Трампа из телевизионного эфира",
+      "lien": "http://www.gazeta.ru/social/2026/12/03/long-23960605.shtml",
+      "source": "gazeta.ru"
+     },
+     {
+      "titre": "Jensen Huang reconoce ante el Senado de EEUU que \"equipos informáticos con chips\" de Nvidia entran \"de contrabando en China\"",
+      "lien": "https://www.eldiario.es/economia/jensen-huang-asegura-senado-eeuu-nvidia-no-facilitado-chips-china-no-sabia-alice-huang-fuera-espia_1_13714719.html",
+      "source": "eldiario.es"
+     },
+     {
+      "titre": "'I need to be more careful': Nvidia chief under scrutiny over chip smuggling and affair",
+      "lien": "https://www.latimes.com/politics/story/2026-12-03/i-need-to-be-more-careful-nvidia-chief-under-scrutiny-over-chip-smuggling-affair",
+      "source": "latimes.com"
+     },
+     {
+      "titre": "IA : la Chine et la Russie alléchées par les puces Nvidia vendues au Kazakhstan",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261203-ia-chine-russie-all%C3%A9ch%C3%A9es-par-les-puces-nvidia-vendues-kazakhstan",
+      "source": "france24.com"
+     }
+    ]
+   },
+   {
+    "terme": "États-Unis",
+    "type": "pays",
+    "n": 27,
+    "articles": [
+     {
+      "titre": "Elderly Malaysian man faces up to 10 years in jail for groping US tourist",
+      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3376640/elderly-malaysian-man-faces-10-years-jail-groping-us-tourist",
+      "source": "scmp.com"
+     },
+     {
+      "titre": "Chinese diplomat hails trilateral summit as major step toward new model of coordination",
+      "lien": "https://tass.com/world/2228615",
+      "source": "tass.com"
+     },
+     {
+      "titre": "El Niño-charged storm hits S. California causing flooding, mudslides",
+      "lien": "https://cebudailynews.inquirer.net/790398/el-nino-charged-storm-hits-s-california-causing-flooding-mudslides",
+      "source": "cebudailynews.inquirer.net"
+     },
+     {
+      "titre": "Ilhan Omar pushes back on calling Warren Buffett an American icon a day after his death",
+      "lien": "https://www.foxnews.com/politics/ilhan-omar-pushes-back-calling-warren-buffett-american-icon-day-after-death",
+      "source": "foxnews.com"
+     },
+     {
+      "titre": "Trends in Drug Form at Overdose Death Scenes and in Fentanyl Concentrations in Urine - United States, January 2023-September 2026",
+      "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766976",
+      "source": "tools.cdc.gov"
+     },
+     {
+      "titre": "Les inscriptions hebdomadaires au chômage aux États-Unis baissent à leur plus bas niveau depuis 57 ans",
+      "lien": "https://fr.investing.com/news/economic-indicators/les-inscriptions-hebdomadaires-au-chomage-aux-etatsunis-baissent-a-leur-plus-bas-niveau-depuis-57-ans-3722160",
+      "source": "fr.investing.com"
+     },
+     {
+      "titre": "États-Unis : Ronald Lauder, le milliardaire en cure de sobriété",
+      "lien": "https://www.glitz.paris/fr/familles/2026/12/03/ronald-lauder-le-milliardaire-en-cure-de-sobriete,110943257-art",
+      "source": "glitz.paris"
+     },
+     {
+      "titre": "Trump Expands U.S. Influence in the Caucasus With Landmark Deals",
+      "lien": "https://oilprice.com/Geopolitics/Asia/Trump-Expands-US-Influence-in-the-Caucasus-With-Landmark-Deals.html",
+      "source": "oilprice.com"
+     },
+     {
+      "titre": "European Gas Prices Tumble 4.5% as LNG Flows Rise",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Tumble-45-as-LNG-Flows-Rise.html",
+      "source": "oilprice.com"
+     },
+     {
+      "titre": "ExxonMobil Says Growth Plans Next Year Hinge on Hormuz Reopening",
+      "lien": "https://www.rigzone.com/news/exxonmobil_says_growth_plans_next_year_hinge_on_hormuz_reopening-03-dec-2026-185231-article/?rss=true",
+      "source": "rigzone.com"
+     },
+     {
+      "titre": "Audience with the Ambassadors of the Republic of Guinea-Bissau, the Kingdom of Norway, the Republic of Estonia, the Republic of Botswana and the Republic of the Marshall Islands",
+      "lien": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203a.html",
+      "source": "press.vatican.va"
+     },
+     {
+      "titre": "Wilmer Geovanny Chavarría Barré, alias ‘Pipo’",
+      "lien": "https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/",
+      "source": "insightcrime.org"
+     },
+     {
+      "titre": "How India’s dream of great power taints relations with China",
+      "lien": "https://www.scmp.com/opinion/asia-opinion/article/3376459/how-indias-dream-great-power-taints-relations-china",
+      "source": "scmp.com"
+     },
+     {
+      "titre": "Why US bet on proprietary AI against Chinese open-source models is doomed",
+      "lien": "https://www.scmp.com/opinion/world-opinion/article/3376484/why-us-bet-proprietary-ai-against-chinese-open-source-models-doomed",
+      "source": "scmp.com"
+     },
+     {
+      "titre": "Moscow accuses U.S. of obstructing journalism after Homeland Security detained a reporter for Russian state TV’s Channel One",
+      "lien": "https://meduza.io/en/news/2026/12/03/moscow-accuses-u-s-of-obstructing-journalism-after-homeland-security-detained-a-reporter-for-russian-state-tv-s-channel-one",
+      "source": "meduza.io"
+     },
+     {
+      "titre": "Russian State TV Journalist Detained in United States, Embassy Says",
+      "lien": "https://www.themoscowtimes.com/2026/12/03/russian-state-tv-journalist-detained-in-united-states-embassy-says-a812438",
+      "source": "themoscowtimes.com"
+     },
+     {
+      "titre": "Armenian PM sees door swinging open for buying arms from US",
+      "lien": "https://tass.com/world/2229137",
+      "source": "tass.com"
+     },
+     {
+      "titre": "The CEO of the company that invented American cheese warns RFK Jr.’s ultra-processed food crackdown could sweep up ‘70% or so of the grocery store’",
+      "lien": "https://fortune.com/2026/12/03/kraft-heinz-ceo-ultra-processed-foods-rfk-jr/",
+      "source": "fortune.com"
+     },
+     {
+      "titre": "Mexican couple start with 12 cattle; family now manages 14,000 acres, wins $10k",
+      "lien": "https://timesofindia.indiatimes.com/world/us/a-mexican-couple-moved-to-the-us-in-1989-and-worked-as-ranch-hands-before-leasing-land-for-just-12-cattle-today-their-family-manages-14000-acres-in-new-mexico-and-has-won-a-10000-conservation-award/articleshow/136419296.cms",
+      "source": "timesofindia.indiatimes.com"
+     },
+     {
+      "titre": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'",
+      "lien": "https://tribune.com.pk/story/2643731/trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled",
+      "source": "tribune.com.pk"
+     }
+    ]
+   },
+   {
+    "terme": "Canada",
+    "type": "pays",
+    "n": 26,
+    "articles": [
+     {
+      "titre": "New Manhattan gold discovery opens up 19km Canadian exploration play",
+      "lien": "https://www.smh.com.au/business/companies/new-manhattan-gold-discovery-opens-up-19km-canadian-exploration-play-20261203-p61jju.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "source": "smh.com.au"
+     },
+     {
+      "titre": "Renewed calls for safety improvements in wake of serious crash near Vernon",
+      "lien": "https://globalnews.ca/news/12176308/renewed-calls-safety-improvements-wake-serious-crash-vernon/",
+      "source": "globalnews.ca"
+     },
+     {
+      "titre": "Pentagon eyes Arctic defense overhaul, Greenland military buildup amid Russia, China threat",
+      "lien": "https://www.foxnews.com/world/pentagon-eyes-arctic-defense-overhaul-greenland-military-buildup-russia-china-threat",
+      "source": "foxnews.com"
+     },
+     {
+      "titre": "Blasting expert BME Mining Canada wins three-year supply contract for Vault Minerals",
+      "lien": "https://www.miningweekly.com/article/blasting-expert-bme-mining-canada-wins-three-year-supply-contract-for-vault-minerals-2026-12-03",
+      "source": "miningweekly.com"
+     },
+     {
+      "titre": "BHP, Lundin greenlight costlier $8.7bn investment in Argentina copper project",
+      "lien": "https://www.miningweekly.com/article/bhp-lundin-greenlight-costlier-87bn-investment-in-argentina-copper-project-2026-12-03",
+      "source": "miningweekly.com"
+     },
+     {
+      "titre": "BHP, Lundin approve $8.7bn for Stage 1 of Vicuña copper project",
+      "lien": "https://www.mining-technology.com/news/bhp-lundin-8-7bn-stage-1-vicuna-project/",
+      "source": "mining-technology.com"
+     },
+     {
+      "titre": "London Symposium: Atlantic Canada eyes antimony hub",
+      "lien": "https://www.northernminer.com/news/london-symposium-atlantic-canada-eyes-antimony-hub/1003898589/",
+      "source": "northernminer.com"
+     },
+     {
+      "titre": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
+      "lien": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/",
+      "source": "news.mongabay.com"
+     },
+     {
+      "titre": "'Men of fajr': The controversy over a social media trend asking youths to pray in mosques",
+      "lien": "https://www.middleeasteye.net/news/social-media-defends-men-dawn-prayers-trend-gulf-figures-blame-muslim-brotherhood",
+      "source": "middleeasteye.net"
+     },
+     {
+      "titre": "Brazil threatens to negotiate with Canada outside Mercosur if Argentina and Uruguay go it alone",
+      "lien": "https://en.mercopress.com/2026/12/03/brazil-threatens-to-negotiate-with-canada-outside-mercosur-if-argentina-and-uruguay-go-it-alone?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "en.mercopress.com"
+     },
+     {
+      "titre": "US reviewing Arctic defense strategy — BBC",
+      "lien": "https://tass.com/world/2228961",
+      "source": "tass.com"
+     },
+     {
+      "titre": "Carney abandons 2030 climate target as his major projects bill advances",
+      "lien": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "A UK startup is trying to refreeze the Arctic, one layer of ice at a time",
+      "lien": "https://timesofindia.indiatimes.com/science/nature/uk-startup-real-ice-aims-to-refreeze-arctic-sea-ice-in-groundbreaking-experiment/articleshow/136056683.cms",
+      "source": "timesofindia.indiatimes.com"
+     },
+     {
+      "titre": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+      "lien": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "Nearly 30 Calgary Transit trains stuck in California over tariff concerns",
+      "lien": "https://globalnews.ca/news/12177248/nearly-30-calgary-transit-trains-stuck-in-california-over-tariff-concerns/",
+      "source": "globalnews.ca"
+     },
+     {
+      "titre": "Half of child family violence victims have police contact as adults: StatsCan",
+      "lien": "https://globalnews.ca/news/12177987/family-violence-canada-data/",
+      "source": "globalnews.ca"
+     },
+     {
+      "titre": "DoorDash says some customer data breached in AI cyberattack",
+      "lien": "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/",
+      "source": "globalnews.ca"
+     },
+     {
+      "titre": "Ontario to allow billboard advertising along rail corridors in Toronto",
+      "lien": "https://globalnews.ca/news/12177984/ontario-to-allow-billboard-advertising-along-rail-corridors-in-toronto/",
+      "source": "globalnews.ca"
+     },
+     {
+      "titre": "Bill C-39 will soon be law. Here’s what it means for strikes in Canada",
+      "lien": "https://globalnews.ca/news/12177632/bill-c39-strike-impact/",
+      "source": "globalnews.ca"
+     },
+     {
+      "titre": "B.C. government adds support for Vancouver to host multinational defence bank",
+      "lien": "https://globalnews.ca/news/12177650/bc-government-support-vancouver-host-multinational-defence-bank/",
+      "source": "globalnews.ca"
+     }
+    ]
+   },
+   {
     "terme": "Hong Kong",
     "type": "pays",
     "n": 26,
@@ -11447,437 +12876,9 @@
     ]
    },
    {
-    "terme": "Canada",
-    "type": "pays",
-    "n": 25,
-    "articles": [
-     {
-      "titre": "New Manhattan gold discovery opens up 19km Canadian exploration play",
-      "lien": "https://www.smh.com.au/business/companies/new-manhattan-gold-discovery-opens-up-19km-canadian-exploration-play-20261203-p61jju.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "source": "smh.com.au"
-     },
-     {
-      "titre": "Renewed calls for safety improvements in wake of serious crash near Vernon",
-      "lien": "https://globalnews.ca/news/12176308/renewed-calls-safety-improvements-wake-serious-crash-vernon/",
-      "source": "globalnews.ca"
-     },
-     {
-      "titre": "Pentagon eyes Arctic defense overhaul, Greenland military buildup amid Russia, China threat",
-      "lien": "https://www.foxnews.com/world/pentagon-eyes-arctic-defense-overhaul-greenland-military-buildup-russia-china-threat",
-      "source": "foxnews.com"
-     },
-     {
-      "titre": "Blasting expert BME Mining Canada wins three-year supply contract for Vault Minerals",
-      "lien": "https://www.miningweekly.com/article/blasting-expert-bme-mining-canada-wins-three-year-supply-contract-for-vault-minerals-2026-12-03",
-      "source": "miningweekly.com"
-     },
-     {
-      "titre": "BHP, Lundin greenlight costlier $8.7bn investment in Argentina copper project",
-      "lien": "https://www.miningweekly.com/article/bhp-lundin-greenlight-costlier-87bn-investment-in-argentina-copper-project-2026-12-03",
-      "source": "miningweekly.com"
-     },
-     {
-      "titre": "BHP, Lundin approve $8.7bn for Stage 1 of Vicuña copper project",
-      "lien": "https://www.mining-technology.com/news/bhp-lundin-8-7bn-stage-1-vicuna-project/",
-      "source": "mining-technology.com"
-     },
-     {
-      "titre": "London Symposium: Atlantic Canada eyes antimony hub",
-      "lien": "https://www.northernminer.com/news/london-symposium-atlantic-canada-eyes-antimony-hub/1003898589/",
-      "source": "northernminer.com"
-     },
-     {
-      "titre": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
-      "lien": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/",
-      "source": "news.mongabay.com"
-     },
-     {
-      "titre": "'Men of fajr': The controversy over a social media trend asking youths to pray in mosques",
-      "lien": "https://www.middleeasteye.net/news/social-media-defends-men-dawn-prayers-trend-gulf-figures-blame-muslim-brotherhood",
-      "source": "middleeasteye.net"
-     },
-     {
-      "titre": "Brazil threatens to negotiate with Canada outside Mercosur if Argentina and Uruguay go it alone",
-      "lien": "https://en.mercopress.com/2026/12/03/brazil-threatens-to-negotiate-with-canada-outside-mercosur-if-argentina-and-uruguay-go-it-alone?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "en.mercopress.com"
-     },
-     {
-      "titre": "US reviewing Arctic defense strategy — BBC",
-      "lien": "https://tass.com/world/2228961",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Carney abandons 2030 climate target as his major projects bill advances",
-      "lien": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc.co.uk"
-     },
-     {
-      "titre": "A UK startup is trying to refreeze the Arctic, one layer of ice at a time",
-      "lien": "https://timesofindia.indiatimes.com/science/nature/uk-startup-real-ice-aims-to-refreeze-arctic-sea-ice-in-groundbreaking-experiment/articleshow/136056683.cms",
-      "source": "timesofindia.indiatimes.com"
-     },
-     {
-      "titre": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-      "lien": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "Nearly 30 Calgary Transit trains stuck in California over tariff concerns",
-      "lien": "https://globalnews.ca/news/12177248/nearly-30-calgary-transit-trains-stuck-in-california-over-tariff-concerns/",
-      "source": "globalnews.ca"
-     },
-     {
-      "titre": "Half of child family violence victims have police contact as adults: StatsCan",
-      "lien": "https://globalnews.ca/news/12177987/family-violence-canada-data/",
-      "source": "globalnews.ca"
-     },
-     {
-      "titre": "DoorDash says some customer data breached in AI cyberattack",
-      "lien": "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/",
-      "source": "globalnews.ca"
-     },
-     {
-      "titre": "Ontario to allow billboard advertising along rail corridors in Toronto",
-      "lien": "https://globalnews.ca/news/12177984/ontario-to-allow-billboard-advertising-along-rail-corridors-in-toronto/",
-      "source": "globalnews.ca"
-     },
-     {
-      "titre": "Bill C-39 will soon be law. Here’s what it means for strikes in Canada",
-      "lien": "https://globalnews.ca/news/12177632/bill-c39-strike-impact/",
-      "source": "globalnews.ca"
-     },
-     {
-      "titre": "B.C. government adds support for Vancouver to host multinational defence bank",
-      "lien": "https://globalnews.ca/news/12177650/bc-government-support-vancouver-host-multinational-defence-bank/",
-      "source": "globalnews.ca"
-     }
-    ]
-   },
-   {
-    "terme": "Jensen Huang",
-    "type": "nom",
-    "n": 25,
-    "articles": [
-     {
-      "titre": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
-      "lien": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "US senators attack Jensen Huang as he responds to questions on security risks, affairs",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls",
-      "source": "scmp.com"
-     },
-     {
-      "titre": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
-      "lien": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
-      "source": "thehindu.com"
-     },
-     {
-      "titre": "Trump Open To Republicans Investigations Into Jensen Huang, Report Says",
-      "lien": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/03/trump-open-to-republicans-investigations-into-jensen-huang-report-says/",
-      "source": "forbes.com"
-     },
-     {
-      "titre": "‘You don’t make Uncrustables’: Jensen Huang accused of treating ultrasensitive chips with less care than a PB&J",
-      "lien": "https://fortune.com/2026/12/03/uncrustables-jensen-huang-hearing-testimony-bernie-moreno-weaponized-technology/",
-      "source": "fortune.com"
-     },
-     {
-      "titre": "Leave it to Jensen Huang’s ‘I don’t recall’ to bring bipartisanship back to Capitol Hill",
-      "lien": "https://fortune.com/2026/12/03/leave-it-to-jensen-huangs-i-dont-recall-to-bring-bipartisanship-back-to-capitol-hill/",
-      "source": "fortune.com"
-     },
-     {
-      "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "lien": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc.co.uk"
-     },
-     {
-      "titre": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "lien": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "source": "bbc.co.uk"
-     },
-     {
-      "titre": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-      "lien": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
-      "source": "cnbc.com"
-     },
-     {
-      "titre": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
-      "lien": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
-      "lien": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "Trump sinaliza que apoio a Jensen Huang, CEO da Nvidia, tem limites",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/trump-sinaliza-que-apoio-a-jensen-huang-ceo-da-nvidia-tem-limites.shtml",
-      "source": "redir.folha.com.br"
-     },
-     {
-      "titre": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
-      "lien": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
-      "source": "faz.net"
-     },
-     {
-      "titre": "Kiss-Cam-Skandal: Kristin Cabot: „Jensen Huang hätte das Richtige tun sollen“",
-      "lien": "https://www.faz.net/aktuell/gesellschaft/menschen/bekannt-durch-kiss-cam-skandal-kristin-cabot-kritisiert-jensen-huang-201741859.html",
-      "source": "faz.net"
-     },
-     {
-      "titre": "Jensen Huang reveals timeline of affair with Alice Huang during Senate testimony",
-      "lien": "https://www.indiatoday.in/world/us-news/story/nvidia-ceo-jensen-huang-reveals-when-sexual-affair-with-alice-began-and-ended-in-senate-hearing-3053422-2026-12-03?utm_source=rss",
-      "source": "indiatoday.in"
-     },
-     {
-      "titre": "Affairs, China chip trail, Trump links: Jensen Huang's biggest revelations in Senate",
-      "lien": "https://www.indiatoday.in/world/us-news/story/nvidia-ceo-jensen-huang-biggest-revelations-on-affairs-china-chip-trail-trump-links-in-senate-grilling-3053486-2026-12-04?utm_source=rss",
-      "source": "indiatoday.in"
-     },
-     {
-      "titre": "Jensen Huang acknowledges Nvidia chips were smuggled through a complex supply chain",
-      "lien": "https://www.thehindubusinessline.com/info-tech/jensen-huang-acknowledges-nvidia-chips-were-smuggled-through-a-complex-supply-chain/article71774457.ece",
-      "source": "thehindubusinessline.com"
-     },
-     {
-      "titre": "Wall Street cierra con ‘tono mixto’ tras la atención a Nvidia y Jensen Huang; BMV baja 0.48%",
-      "lien": "https://www.elfinanciero.com.mx/mercados/2026/12/03/wall-street-arranca-la-sesion-con-perdidas-por-incertidumbre-sobre-nvidia-nasdaq-cae-036/",
-      "source": "elfinanciero.com.mx"
-     },
-     {
-      "titre": "Senadores regañan a Jensen Huang: ‘A usted no le importa la seguridad de los estadounidenses’",
-      "lien": "https://www.elfinanciero.com.mx/mundo/2026/12/03/senadores-reganan-a-jensen-huang-a-usted-no-le-importa-la-seguridad-de-los-estadounidenses/",
-      "source": "elfinanciero.com.mx"
-     },
-     {
-      "titre": "Jensen Huang reconoce ante el Senado de EEUU que \"equipos informáticos con chips\" de Nvidia entran \"de contrabando en China\"",
-      "lien": "https://www.eldiario.es/economia/jensen-huang-asegura-senado-eeuu-nvidia-no-facilitado-chips-china-no-sabia-alice-huang-fuera-espia_1_13714719.html",
-      "source": "eldiario.es"
-     }
-    ]
-   },
-   {
-    "terme": "États-Unis",
-    "type": "pays",
-    "n": 25,
-    "articles": [
-     {
-      "titre": "Elderly Malaysian man faces up to 10 years in jail for groping US tourist",
-      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3376640/elderly-malaysian-man-faces-10-years-jail-groping-us-tourist",
-      "source": "scmp.com"
-     },
-     {
-      "titre": "Chinese diplomat hails trilateral summit as major step toward new model of coordination",
-      "lien": "https://tass.com/world/2228615",
-      "source": "tass.com"
-     },
-     {
-      "titre": "El Niño-charged storm hits S. California causing flooding, mudslides",
-      "lien": "https://cebudailynews.inquirer.net/790398/el-nino-charged-storm-hits-s-california-causing-flooding-mudslides",
-      "source": "cebudailynews.inquirer.net"
-     },
-     {
-      "titre": "Ilhan Omar pushes back on calling Warren Buffett an American icon a day after his death",
-      "lien": "https://www.foxnews.com/politics/ilhan-omar-pushes-back-calling-warren-buffett-american-icon-day-after-death",
-      "source": "foxnews.com"
-     },
-     {
-      "titre": "Trends in Drug Form at Overdose Death Scenes and in Fentanyl Concentrations in Urine - United States, January 2023-September 2026",
-      "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766976",
-      "source": "tools.cdc.gov"
-     },
-     {
-      "titre": "Les inscriptions hebdomadaires au chômage aux États-Unis baissent à leur plus bas niveau depuis 57 ans",
-      "lien": "https://fr.investing.com/news/economic-indicators/les-inscriptions-hebdomadaires-au-chomage-aux-etatsunis-baissent-a-leur-plus-bas-niveau-depuis-57-ans-3722160",
-      "source": "fr.investing.com"
-     },
-     {
-      "titre": "États-Unis : Ronald Lauder, le milliardaire en cure de sobriété",
-      "lien": "https://www.glitz.paris/fr/familles/2026/12/03/ronald-lauder-le-milliardaire-en-cure-de-sobriete,110943257-art",
-      "source": "glitz.paris"
-     },
-     {
-      "titre": "Trump Expands U.S. Influence in the Caucasus With Landmark Deals",
-      "lien": "https://oilprice.com/Geopolitics/Asia/Trump-Expands-US-Influence-in-the-Caucasus-With-Landmark-Deals.html",
-      "source": "oilprice.com"
-     },
-     {
-      "titre": "European Gas Prices Tumble 4.5% as LNG Flows Rise",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Tumble-45-as-LNG-Flows-Rise.html",
-      "source": "oilprice.com"
-     },
-     {
-      "titre": "ExxonMobil Says Growth Plans Next Year Hinge on Hormuz Reopening",
-      "lien": "https://www.rigzone.com/news/exxonmobil_says_growth_plans_next_year_hinge_on_hormuz_reopening-03-dec-2026-185231-article/?rss=true",
-      "source": "rigzone.com"
-     },
-     {
-      "titre": "Audience with the Ambassadors of the Republic of Guinea-Bissau, the Kingdom of Norway, the Republic of Estonia, the Republic of Botswana and the Republic of the Marshall Islands",
-      "lien": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203a.html",
-      "source": "press.vatican.va"
-     },
-     {
-      "titre": "Wilmer Geovanny Chavarría Barré, alias ‘Pipo’",
-      "lien": "https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/",
-      "source": "insightcrime.org"
-     },
-     {
-      "titre": "How India’s dream of great power taints relations with China",
-      "lien": "https://www.scmp.com/opinion/asia-opinion/article/3376459/how-indias-dream-great-power-taints-relations-china",
-      "source": "scmp.com"
-     },
-     {
-      "titre": "Why US bet on proprietary AI against Chinese open-source models is doomed",
-      "lien": "https://www.scmp.com/opinion/world-opinion/article/3376484/why-us-bet-proprietary-ai-against-chinese-open-source-models-doomed",
-      "source": "scmp.com"
-     },
-     {
-      "titre": "Moscow accuses U.S. of obstructing journalism after Homeland Security detained a reporter for Russian state TV’s Channel One",
-      "lien": "https://meduza.io/en/news/2026/12/03/moscow-accuses-u-s-of-obstructing-journalism-after-homeland-security-detained-a-reporter-for-russian-state-tv-s-channel-one",
-      "source": "meduza.io"
-     },
-     {
-      "titre": "Russian State TV Journalist Detained in United States, Embassy Says",
-      "lien": "https://www.themoscowtimes.com/2026/12/03/russian-state-tv-journalist-detained-in-united-states-embassy-says-a812438",
-      "source": "themoscowtimes.com"
-     },
-     {
-      "titre": "Armenian PM sees door swinging open for buying arms from US",
-      "lien": "https://tass.com/world/2229137",
-      "source": "tass.com"
-     },
-     {
-      "titre": "The CEO of the company that invented American cheese warns RFK Jr.’s ultra-processed food crackdown could sweep up ‘70% or so of the grocery store’",
-      "lien": "https://fortune.com/2026/12/03/kraft-heinz-ceo-ultra-processed-foods-rfk-jr/",
-      "source": "fortune.com"
-     },
-     {
-      "titre": "Mexican couple start with 12 cattle; family now manages 14,000 acres, wins $10k",
-      "lien": "https://timesofindia.indiatimes.com/world/us/a-mexican-couple-moved-to-the-us-in-1989-and-worked-as-ranch-hands-before-leasing-land-for-just-12-cattle-today-their-family-manages-14000-acres-in-new-mexico-and-has-won-a-10000-conservation-award/articleshow/136419296.cms",
-      "source": "timesofindia.indiatimes.com"
-     },
-     {
-      "titre": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'",
-      "lien": "https://tribune.com.pk/story/2643731/trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled",
-      "source": "tribune.com.pk"
-     }
-    ]
-   },
-   {
-    "terme": "Nvidia",
-    "type": "nom",
-    "n": 24,
-    "articles": [
-     {
-      "titre": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-      "lien": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
-      "source": "cnbc.com"
-     },
-     {
-      "titre": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
-      "lien": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
-      "lien": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "Wall Street cierra mixto por nerviosismo en Nvidia: ¿Cómo operó HOY?",
-      "lien": "https://www.elfinanciero.com.mx/mercados/2026/12/02/bmv-wall-street-hoy-2-de-diciembre-de-2026/",
-      "source": "elfinanciero.com.mx"
-     },
-     {
-      "titre": "Nasdaq leads mixed US stock close as Nvidia slips",
-      "lien": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/",
-      "source": "investinglive.com"
-     },
-     {
-      "titre": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
-      "lien": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
-      "source": "thehindu.com"
-     },
-     {
-      "titre": "Nvidia shares pare losses on Nasdaq as Huang testifies before US Senate",
-      "lien": "https://tass.com/economy/2229245",
-      "source": "tass.com"
-     },
-     {
-      "titre": "ASX edges higher, Wall Street swings on Nvidia; Bitcoin plunges after encryption warning",
-      "lien": "https://www.smh.com.au/business/markets/asx-set-to-edge-up-wall-street-swings-bitcoin-falls-sharply-after-warning-20261204-p61jqj.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "source": "smh.com.au"
-     },
-     {
-      "titre": "Trump sinaliza que apoio a Jensen Huang, CEO da Nvidia, tem limites",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/trump-sinaliza-que-apoio-a-jensen-huang-ceo-da-nvidia-tem-limites.shtml",
-      "source": "redir.folha.com.br"
-     },
-     {
-      "titre": "CEO da Nvidia admite no Senado dos EUA que chips da empresa podem ser contrabandeados para a China",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-nvidia-admite-no-senado-dos-eua-que-chips-da-empresa-podem-ser-contrabandeados-para-a-china.shtml",
-      "source": "redir.folha.com.br"
-     },
-     {
-      "titre": "Nvidia scandal: CEO Jensen Huang questioned at Senate hearing",
-      "lien": "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing",
-      "source": "france24.com"
-     },
-     {
-      "titre": "Jensen Huang acknowledges Nvidia chips were smuggled through a complex supply chain",
-      "lien": "https://www.thehindubusinessline.com/info-tech/jensen-huang-acknowledges-nvidia-chips-were-smuggled-through-a-complex-supply-chain/article71774457.ece",
-      "source": "thehindubusinessline.com"
-     },
-     {
-      "titre": "Jensen Huang Ungkap Intervensi Presiden AS di Nvidia: Trump Telepon Saya 2 Kali",
-      "lien": "https://news.republika.co.id/berita/tphb4z451/jensen-huang-ungkap-intervensi-presiden-as-di-nvidia-trump-telepon-saya-2-kali",
-      "source": "news.republika.co.id"
-     },
-     {
-      "titre": "Wall Street cierra con ‘tono mixto’ tras la atención a Nvidia y Jensen Huang; BMV baja 0.48%",
-      "lien": "https://www.elfinanciero.com.mx/mercados/2026/12/03/wall-street-arranca-la-sesion-con-perdidas-por-incertidumbre-sobre-nvidia-nasdaq-cae-036/",
-      "source": "elfinanciero.com.mx"
-     },
-     {
-      "titre": "Nvidia chips trained AI for Chinese satellite network linked to Iranian strikes on US bases: report",
-      "lien": "https://tribune.com.pk/story/2643668/iran-calls-us-israeli-aggression-an-unlawful-war-of-choice",
-      "source": "tribune.com.pk"
-     },
-     {
-      "titre": "Nvidia chief acknowledges chip smuggling in bruising Senate grilling",
-      "lien": "https://tribune.com.pk/story/2643759/nvidia-chief-acknowledges-chip-smuggling-in-bruising-senate-grilling",
-      "source": "tribune.com.pk"
-     },
-     {
-      "titre": "Глава Nvidia Хуанг узнал о поддержке Трампа из телевизионного эфира",
-      "lien": "http://www.gazeta.ru/social/2026/12/03/long-23960605.shtml",
-      "source": "gazeta.ru"
-     },
-     {
-      "titre": "Jensen Huang reconoce ante el Senado de EEUU que \"equipos informáticos con chips\" de Nvidia entran \"de contrabando en China\"",
-      "lien": "https://www.eldiario.es/economia/jensen-huang-asegura-senado-eeuu-nvidia-no-facilitado-chips-china-no-sabia-alice-huang-fuera-espia_1_13714719.html",
-      "source": "eldiario.es"
-     },
-     {
-      "titre": "'I need to be more careful': Nvidia chief under scrutiny over chip smuggling and affair",
-      "lien": "https://www.latimes.com/politics/story/2026-12-03/i-need-to-be-more-careful-nvidia-chief-under-scrutiny-over-chip-smuggling-affair",
-      "source": "latimes.com"
-     },
-     {
-      "titre": "IA : la Chine et la Russie alléchées par les puces Nvidia vendues au Kazakhstan",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261203-ia-chine-russie-all%C3%A9ch%C3%A9es-par-les-puces-nvidia-vendues-kazakhstan",
-      "source": "france24.com"
-     }
-    ]
-   },
-   {
     "terme": "Philippines",
     "type": "pays",
-    "n": 24,
+    "n": 25,
     "articles": [
      {
       "titre": "WATCH: Sara Duterte impeachment trial | Dec. 3, 2026",
@@ -11978,6 +12979,220 @@
       "titre": "US commits $126M to Philippine economic projects",
       "lien": "https://bworldonline.com/top-stories/2026/12/03/798439/us-commits-126m-to-philippine-economic-projects/",
       "source": "bworldonline.com"
+     }
+    ]
+   },
+   {
+    "terme": "Espagne",
+    "type": "pays",
+    "n": 23,
+    "articles": [
+     {
+      "titre": "Le PMI des services en Espagne chute à son plus bas en 6 mois",
+      "lien": "https://fr.investing.com/news/economic-indicators/le-pmi-des-services-en-espagne-chute-a-son-plus-bas-en-6-mois-93CH-3721380",
+      "source": "fr.investing.com"
+     },
+     {
+      "titre": "investingLive Americas FX news wrap 3 Dec: Bitcoin breaks November low as U.S. stocks rebound",
+      "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/",
+      "source": "investinglive.com"
+     },
+     {
+      "titre": "European stocks close mixed as Italy lags and German yields fall",
+      "lien": "https://investinglive.com/stocks/european-stocks-close-mixed-as-italy-lags-and-german-yields-fall/",
+      "source": "investinglive.com"
+     },
+     {
+      "titre": "Venezuela opposition’s Edmundo Gonzalez to return from exile after 2 years",
+      "lien": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years",
+      "source": "scmp.com"
+     },
+     {
+      "titre": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "lien": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
+      "lien": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "Pourquoi Santiago Abascal, le patron de Vox, est dangereux pour l'Espagne",
+      "lien": "https://www.nouvelobs.comhttps://www.nouvelobs.com/videos/xc21ysy.DMT/pourquoi-santiago-abascal-le-patron-de-vox-est-dangereux-pour-l-espagne.html",
+      "source": "nouvelobs.comhttps:"
+     },
+     {
+      "titre": "Ireland's U17 World Cup dream ends in narrow defeat to Spain",
+      "lien": "https://www.thejournal.ie/ireland-u17-world-cup-result-2-7247467-Dec2026/",
+      "source": "thejournal.ie"
+     },
+     {
+      "titre": "Spanish election sounds a warning bell around populist politics of housing",
+      "lien": "https://www.thejournal.ie/the-housing-essay-spanish-election-property-crisis-7245320-Dec2026/",
+      "source": "thejournal.ie"
+     },
+     {
+      "titre": "FIFA U-17 WWC: Four countries qualify for quarter-final stage in Qatar",
+      "lien": "https://dailypost.ng/2026/12/03/fifa-u-17-wwc-four-countries-qualify-for-quarter-final-stage-in-qatar/",
+      "source": "dailypost.ng"
+     },
+     {
+      "titre": "Spanish right, far right begin talks to form next govt",
+      "lien": "https://www.citizen.co.za/news/news-world/spanish-right-far-right-begin-talks-to-form-next-govt/",
+      "source": "citizen.co.za"
+     },
+     {
+      "titre": "Intox et discours xénophobes sur les réseaux sociaux après la victoire de la droite en Espagne",
+      "lien": "https://www.france24.com/fr/europe/20261203-espagne-intox-discours-x%C3%A9nophobes-r%C3%A9seaux-sociaux-apr%C3%A8s-victoire-extr%C3%AAme-droite-migrants",
+      "source": "france24.com"
+     },
+     {
+      "titre": "Espagne : derrière la percée électorale de Vox, le poids des réseaux d’extrême droite latino-américains",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/03/espagne-derriere-la-percee-electorale-de-vox-le-poids-des-reseaux-d-extreme-droite-latino-americains_6817891_3210.html",
+      "source": "lemonde.fr"
+     },
+     {
+      "titre": "Quevedo, l’artiste canarien qui fait de l’ombre à Rosalía sur Spotify",
+      "lien": "https://www.courrierinternational.com/article/musique-quevedo-l-artiste-canarien-qui-fait-de-l-ombre-a-rosal-a-sur-spotify_292429",
+      "source": "courrierinternational.com"
+     },
+     {
+      "titre": "“Make Spain great again” : des footballeurs saluent la victoire de la droite aux législatives",
+      "lien": "https://www.courrierinternational.com/article/politique-make-spain-great-again-des-footballeurs-saluent-la-victoire-de-la-droite-aux-legislatives_292416",
+      "source": "courrierinternational.com"
+     },
+     {
+      "titre": "Espagne : Pedro Sanchez rattrapé par une enquête visant le Parti socialiste",
+      "lien": "https://www.la-croix.com/international/espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste-20261203",
+      "source": "la-croix.com"
+     },
+     {
+      "titre": "« Ici, on ne peut pas s’en sortir » : au Sénégal, la mer continue d’emporter les migrants et leurs rêves d’Europe",
+      "lien": "https://www.lefigaro.fr/international/ici-on-ne-peut-pas-s-en-sortir-au-senegal-la-mer-continue-d-emporter-les-migrants-et-leurs-reves-d-europe-20261203",
+      "source": "lefigaro.fr"
+     },
+     {
+      "titre": "En Espagne, la justice se rapproche encore du premier ministre sortant Pedro Sánchez",
+      "lien": "https://www.lefigaro.fr/international/en-espagne-la-justice-se-rapproche-encore-du-premier-ministre-sortant-pedro-sanchez-20261203",
+      "source": "lefigaro.fr"
+     },
+     {
+      "titre": "Union européenne : Neuf pays membres plaident pour une reprise du dialogue avec l'AES",
+      "lien": "https://lefaso.net/spip.php?article151242",
+      "source": "lefaso.net"
+     },
+     {
+      "titre": "Depuis Bruxelles, Felipe VI tente de dissocier Sebta et Melilla de leur géographie africaine",
+      "lien": "https://fr.hespress.com/499040-depuis-bruxelles-felipe-vi-tente-de-dissocier-sebta-et-melilla-de-leur-geographie-africaine.html",
+      "source": "fr.hespress.com"
+     }
+    ]
+   },
+   {
+    "terme": "Arabie saoudite",
+    "type": "pays",
+    "n": 22,
+    "articles": [
+     {
+      "titre": "Four injured as debris from intercepted Houthi missile falls on Riyadh tower",
+      "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/four-injured-debris-intercepted-houthi-missile-falls-riyadh-tower",
+      "source": "middleeasteye.net"
+     },
+     {
+      "titre": "AEW Revolution 2027 Heads To SoFi Stadium In Major Move Against WWE",
+      "lien": "https://www.forbes.com/sites/robwolkenbrod/2026/12/02/aew-revolution-2027-heads-to-sofi-stadium-in-major-move-against-wwe/",
+      "source": "forbes.com"
+     },
+     {
+      "titre": "Saudi Arabia executes 4 Bangladeshis for kidnapping, rape of Saudi woman in Riyadh",
+      "lien": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabia-executes-4-bangladeshis-for-kidnapping-rape-of-saudi-woman-in-riyadh/articleshow/136396901.cms",
+      "source": "timesofindia.indiatimes.com"
+     },
+     {
+      "titre": "Pakistan condemns Houthi missile attack on Riyadh, expresses solidarity with Saudi Arabia",
+      "lien": "https://www.dawn.com/news/2048798/pakistan-condemns-houthi-missile-attack-on-riyadh-expresses-solidarity-with-saudi-arabia",
+      "source": "dawn.com"
+     },
+     {
+      "titre": "Saudi Arabia's highest military award conferred on naval chief: ISPR",
+      "lien": "https://www.dawn.com/news/2048782/saudi-arabias-highest-military-award-conferred-on-naval-chief-ispr",
+      "source": "dawn.com"
+     },
+     {
+      "titre": "Why was Syria's navy chief in Saudi Arabia and what does his death mean for the Yemen war?",
+      "lien": "https://www.middleeasteye.net/news/why-was-syrias-navy-chief-saudi-arabia-and-what-does-death-mean-yemen-war",
+      "source": "middleeasteye.net"
+     },
+     {
+      "titre": "Saudi-led coalition says it downed Houthi drone targeting Saudi Arabia",
+      "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-houthi-drone-targeting-saudi-arabia",
+      "source": "middleeasteye.net"
+     },
+     {
+      "titre": "Evening update",
+      "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/evening-update-35",
+      "source": "middleeasteye.net"
+     },
+     {
+      "titre": "'Men of fajr': The controversy over a social media trend asking youths to pray in mosques",
+      "lien": "https://www.middleeasteye.net/news/social-media-defends-men-dawn-prayers-trend-gulf-figures-blame-muslim-brotherhood",
+      "source": "middleeasteye.net"
+     },
+     {
+      "titre": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
+      "lien": "https://www.thehindu.com/news/international/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/article71774371.ece",
+      "source": "thehindu.com"
+     },
+     {
+      "titre": "Houthis claim strikes on Riyadh airport, military sites in Saudi Arabia",
+      "lien": "https://tass.com/world/2229215",
+      "source": "tass.com"
+     },
+     {
+      "titre": "Syria’s Navy commander killed in accident during naval exercise in Saudi Arabia — TV",
+      "lien": "https://tass.com/world/2229173",
+      "source": "tass.com"
+     },
+     {
+      "titre": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "lien": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+      "lien": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+      "source": "nytimes.com"
+     },
+     {
+      "titre": "Houthi rebels strike central Riyadh for first time in years-long war",
+      "lien": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+      "source": "france24.com"
+     },
+     {
+      "titre": "Asif rubbishes any impact to Pak-Iran relations from recent troop deployment to Saudi Arabia",
+      "lien": "https://tribune.com.pk/story/2643739/asif-rubbishes-any-impact-to-pak-iran-relations-from-recent-troop-deployment-to-saudi-arabia",
+      "source": "tribune.com.pk"
+     },
+     {
+      "titre": "Syrian naval commander and three army officers killed in Houthi strike in Saudi Arabia",
+      "lien": "https://tribune.com.pk/story/2643666/four-injured-as-shrapnel-from-intercepted-houthi-missile-hits-riyadh-office-tower",
+      "source": "tribune.com.pk"
+     },
+     {
+      "titre": "Pakistan condemns continued Houthi attacks on Saudi Arabia at UNSC, calls for immediate cessation",
+      "lien": "https://tribune.com.pk/story/2643669/pakistan-condemns-continued-houthi-attacks-on-saudi-arabia-at-unsc-calls-for-immediate-cessation",
+      "source": "tribune.com.pk"
+     },
+     {
+      "titre": "AEW's Tony Khan talks Revolution, the April 10 date, Will Ospreay's health and more after major announcement",
+      "lien": "https://www.foxnews.com/outkick-sports/aew-tony-khan-talks-revolution-april-10-date-will-ospreay-health-major-announcement",
+      "source": "foxnews.com"
+     },
+     {
+      "titre": "Arabie saoudite : le centre de Riyad touché pour la première fois par une frappe des Houthis",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261203-arabie-saoudite-le-centre-de-riyad-touch%C3%A9-pour-la-premi%C3%A8re-fois-par-une-frappe-des-houthis",
+      "source": "france24.com"
      }
     ]
    },
@@ -12089,223 +13304,9 @@
     ]
    },
    {
-    "terme": "Arabie saoudite",
-    "type": "pays",
-    "n": 21,
-    "articles": [
-     {
-      "titre": "Four injured as debris from intercepted Houthi missile falls on Riyadh tower",
-      "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/four-injured-debris-intercepted-houthi-missile-falls-riyadh-tower",
-      "source": "middleeasteye.net"
-     },
-     {
-      "titre": "AEW Revolution 2027 Heads To SoFi Stadium In Major Move Against WWE",
-      "lien": "https://www.forbes.com/sites/robwolkenbrod/2026/12/02/aew-revolution-2027-heads-to-sofi-stadium-in-major-move-against-wwe/",
-      "source": "forbes.com"
-     },
-     {
-      "titre": "Saudi Arabia executes 4 Bangladeshis for kidnapping, rape of Saudi woman in Riyadh",
-      "lien": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabia-executes-4-bangladeshis-for-kidnapping-rape-of-saudi-woman-in-riyadh/articleshow/136396901.cms",
-      "source": "timesofindia.indiatimes.com"
-     },
-     {
-      "titre": "Pakistan condemns Houthi missile attack on Riyadh, expresses solidarity with Saudi Arabia",
-      "lien": "https://www.dawn.com/news/2048798/pakistan-condemns-houthi-missile-attack-on-riyadh-expresses-solidarity-with-saudi-arabia",
-      "source": "dawn.com"
-     },
-     {
-      "titre": "Saudi Arabia's highest military award conferred on naval chief: ISPR",
-      "lien": "https://www.dawn.com/news/2048782/saudi-arabias-highest-military-award-conferred-on-naval-chief-ispr",
-      "source": "dawn.com"
-     },
-     {
-      "titre": "Why was Syria's navy chief in Saudi Arabia and what does his death mean for the Yemen war?",
-      "lien": "https://www.middleeasteye.net/news/why-was-syrias-navy-chief-saudi-arabia-and-what-does-death-mean-yemen-war",
-      "source": "middleeasteye.net"
-     },
-     {
-      "titre": "Saudi-led coalition says it downed Houthi drone targeting Saudi Arabia",
-      "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-houthi-drone-targeting-saudi-arabia",
-      "source": "middleeasteye.net"
-     },
-     {
-      "titre": "Evening update",
-      "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/evening-update-35",
-      "source": "middleeasteye.net"
-     },
-     {
-      "titre": "'Men of fajr': The controversy over a social media trend asking youths to pray in mosques",
-      "lien": "https://www.middleeasteye.net/news/social-media-defends-men-dawn-prayers-trend-gulf-figures-blame-muslim-brotherhood",
-      "source": "middleeasteye.net"
-     },
-     {
-      "titre": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
-      "lien": "https://www.thehindu.com/news/international/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/article71774371.ece",
-      "source": "thehindu.com"
-     },
-     {
-      "titre": "Houthis claim strikes on Riyadh airport, military sites in Saudi Arabia",
-      "lien": "https://tass.com/world/2229215",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Syria’s Navy commander killed in accident during naval exercise in Saudi Arabia — TV",
-      "lien": "https://tass.com/world/2229173",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "lien": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "source": "bbc.co.uk"
-     },
-     {
-      "titre": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-      "lien": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-      "source": "nytimes.com"
-     },
-     {
-      "titre": "Houthi rebels strike central Riyadh for first time in years-long war",
-      "lien": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
-      "source": "france24.com"
-     },
-     {
-      "titre": "Asif rubbishes any impact to Pak-Iran relations from recent troop deployment to Saudi Arabia",
-      "lien": "https://tribune.com.pk/story/2643739/asif-rubbishes-any-impact-to-pak-iran-relations-from-recent-troop-deployment-to-saudi-arabia",
-      "source": "tribune.com.pk"
-     },
-     {
-      "titre": "Syrian naval commander and three army officers killed in Houthi strike in Saudi Arabia",
-      "lien": "https://tribune.com.pk/story/2643666/four-injured-as-shrapnel-from-intercepted-houthi-missile-hits-riyadh-office-tower",
-      "source": "tribune.com.pk"
-     },
-     {
-      "titre": "Pakistan condemns continued Houthi attacks on Saudi Arabia at UNSC, calls for immediate cessation",
-      "lien": "https://tribune.com.pk/story/2643669/pakistan-condemns-continued-houthi-attacks-on-saudi-arabia-at-unsc-calls-for-immediate-cessation",
-      "source": "tribune.com.pk"
-     },
-     {
-      "titre": "AEW's Tony Khan talks Revolution, the April 10 date, Will Ospreay's health and more after major announcement",
-      "lien": "https://www.foxnews.com/outkick-sports/aew-tony-khan-talks-revolution-april-10-date-will-ospreay-health-major-announcement",
-      "source": "foxnews.com"
-     },
-     {
-      "titre": "Arabie saoudite : le centre de Riyad touché pour la première fois par une frappe des Houthis",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261203-arabie-saoudite-le-centre-de-riyad-touch%C3%A9-pour-la-premi%C3%A8re-fois-par-une-frappe-des-houthis",
-      "source": "france24.com"
-     }
-    ]
-   },
-   {
-    "terme": "Espagne",
-    "type": "pays",
-    "n": 20,
-    "articles": [
-     {
-      "titre": "Le PMI des services en Espagne chute à son plus bas en 6 mois",
-      "lien": "https://fr.investing.com/news/economic-indicators/le-pmi-des-services-en-espagne-chute-a-son-plus-bas-en-6-mois-93CH-3721380",
-      "source": "fr.investing.com"
-     },
-     {
-      "titre": "investingLive Americas FX news wrap 3 Dec: Bitcoin breaks November low as U.S. stocks rebound",
-      "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/",
-      "source": "investinglive.com"
-     },
-     {
-      "titre": "European stocks close mixed as Italy lags and German yields fall",
-      "lien": "https://investinglive.com/stocks/european-stocks-close-mixed-as-italy-lags-and-german-yields-fall/",
-      "source": "investinglive.com"
-     },
-     {
-      "titre": "Venezuela opposition’s Edmundo Gonzalez to return from exile after 2 years",
-      "lien": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years",
-      "source": "scmp.com"
-     },
-     {
-      "titre": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "lien": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc.co.uk"
-     },
-     {
-      "titre": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
-      "lien": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "Pourquoi Santiago Abascal, le patron de Vox, est dangereux pour l'Espagne",
-      "lien": "https://www.nouvelobs.comhttps://www.nouvelobs.com/videos/xc21ysy.DMT/pourquoi-santiago-abascal-le-patron-de-vox-est-dangereux-pour-l-espagne.html",
-      "source": "nouvelobs.comhttps:"
-     },
-     {
-      "titre": "Ireland's U17 World Cup dream ends in narrow defeat to Spain",
-      "lien": "https://www.thejournal.ie/ireland-u17-world-cup-result-2-7247467-Dec2026/",
-      "source": "thejournal.ie"
-     },
-     {
-      "titre": "Spanish election sounds a warning bell around populist politics of housing",
-      "lien": "https://www.thejournal.ie/the-housing-essay-spanish-election-property-crisis-7245320-Dec2026/",
-      "source": "thejournal.ie"
-     },
-     {
-      "titre": "FIFA U-17 WWC: Four countries qualify for quarter-final stage in Qatar",
-      "lien": "https://dailypost.ng/2026/12/03/fifa-u-17-wwc-four-countries-qualify-for-quarter-final-stage-in-qatar/",
-      "source": "dailypost.ng"
-     },
-     {
-      "titre": "Spanish right, far right begin talks to form next govt",
-      "lien": "https://www.citizen.co.za/news/news-world/spanish-right-far-right-begin-talks-to-form-next-govt/",
-      "source": "citizen.co.za"
-     },
-     {
-      "titre": "Intox et discours xénophobes sur les réseaux sociaux après la victoire de la droite en Espagne",
-      "lien": "https://www.france24.com/fr/europe/20261203-espagne-intox-discours-x%C3%A9nophobes-r%C3%A9seaux-sociaux-apr%C3%A8s-victoire-extr%C3%AAme-droite-migrants",
-      "source": "france24.com"
-     },
-     {
-      "titre": "Espagne : derrière la percée électorale de Vox, le poids des réseaux d’extrême droite latino-américains",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/03/espagne-derriere-la-percee-electorale-de-vox-le-poids-des-reseaux-d-extreme-droite-latino-americains_6817891_3210.html",
-      "source": "lemonde.fr"
-     },
-     {
-      "titre": "Quevedo, l’artiste canarien qui fait de l’ombre à Rosalía sur Spotify",
-      "lien": "https://www.courrierinternational.com/article/musique-quevedo-l-artiste-canarien-qui-fait-de-l-ombre-a-rosal-a-sur-spotify_292429",
-      "source": "courrierinternational.com"
-     },
-     {
-      "titre": "“Make Spain great again” : des footballeurs saluent la victoire de la droite aux législatives",
-      "lien": "https://www.courrierinternational.com/article/politique-make-spain-great-again-des-footballeurs-saluent-la-victoire-de-la-droite-aux-legislatives_292416",
-      "source": "courrierinternational.com"
-     },
-     {
-      "titre": "Espagne : Pedro Sanchez rattrapé par une enquête visant le Parti socialiste",
-      "lien": "https://www.la-croix.com/international/espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste-20261203",
-      "source": "la-croix.com"
-     },
-     {
-      "titre": "« Ici, on ne peut pas s’en sortir » : au Sénégal, la mer continue d’emporter les migrants et leurs rêves d’Europe",
-      "lien": "https://www.lefigaro.fr/international/ici-on-ne-peut-pas-s-en-sortir-au-senegal-la-mer-continue-d-emporter-les-migrants-et-leurs-reves-d-europe-20261203",
-      "source": "lefigaro.fr"
-     },
-     {
-      "titre": "En Espagne, la justice se rapproche encore du premier ministre sortant Pedro Sánchez",
-      "lien": "https://www.lefigaro.fr/international/en-espagne-la-justice-se-rapproche-encore-du-premier-ministre-sortant-pedro-sanchez-20261203",
-      "source": "lefigaro.fr"
-     },
-     {
-      "titre": "Union européenne : Neuf pays membres plaident pour une reprise du dialogue avec l'AES",
-      "lien": "https://lefaso.net/spip.php?article151242",
-      "source": "lefaso.net"
-     },
-     {
-      "titre": "Depuis Bruxelles, Felipe VI tente de dissocier Sebta et Melilla de leur géographie africaine",
-      "lien": "https://fr.hespress.com/499040-depuis-bruxelles-felipe-vi-tente-de-dissocier-sebta-et-melilla-de-leur-geographie-africaine.html",
-      "source": "fr.hespress.com"
-     }
-    ]
-   },
-   {
     "terme": "Brésil",
     "type": "pays",
-    "n": 19,
+    "n": 20,
     "articles": [
      {
       "titre": "United traz ao Brasil novo Boeing 787 com 60% de assentos premium",
@@ -12401,6 +13402,11 @@
       "titre": "Espagne : derrière la percée électorale de Vox, le poids des réseaux d’extrême droite latino-américains",
       "lien": "https://www.lemonde.fr/international/article/2026/12/03/espagne-derriere-la-percee-electorale-de-vox-le-poids-des-reseaux-d-extreme-droite-latino-americains_6817891_3210.html",
       "source": "lemonde.fr"
+     },
+     {
+      "titre": "Brasil da un ultimátum a sus socios de Mercosur y anticipa una tensa cumbre de presidentes",
+      "lien": "https://elpais.com/america/2026-12-03/brasil-da-un-ultimatum-a-sus-socios-de-mercosur-y-anticipa-una-tensa-cumbre-de-presidentes.html",
+      "source": "elpais.com"
      }
     ]
    },
@@ -12882,7 +13888,7 @@
    {
     "terme": "Sénégal",
     "type": "pays",
-    "n": 15,
+    "n": 16,
     "articles": [
      {
       "titre": "Endeavour Mining discovers gold resource at Kawsara Main in Senegal",
@@ -12958,6 +13964,93 @@
       "titre": "Sénégal : Une première usine d’assemblage de camions Mercedes-Benz inaugurée à Diamniadio",
       "lien": "https://burkina24.com/2026/12/03/senegal-une-premiere-usine-dassemblage-de-camions-mercedes-benz-inauguree-a-diamniadio/",
       "source": "burkina24.com"
+     },
+     {
+      "titre": "Sénégal: Nguiguis, ancien haut lieu de prise de décisions des damels du Cayor",
+      "lien": "https://fr.allafrica.com/stories/202612030527.html",
+      "source": "fr.allafrica.com"
+     }
+    ]
+   },
+   {
+    "terme": "Argentine",
+    "type": "pays",
+    "n": 15,
+    "articles": [
+     {
+      "titre": "BHP, Lundin greenlight costlier $8.7bn investment in Argentina copper project",
+      "lien": "https://www.miningweekly.com/article/bhp-lundin-greenlight-costlier-87bn-investment-in-argentina-copper-project-2026-12-03",
+      "source": "miningweekly.com"
+     },
+     {
+      "titre": "BHP, Lundin approve $8.7bn for Stage 1 of Vicuña copper project",
+      "lien": "https://www.mining-technology.com/news/bhp-lundin-8-7bn-stage-1-vicuna-project/",
+      "source": "mining-technology.com"
+     },
+     {
+      "titre": "BHP, Lundin Mining commit $8.7 billion towards Stage 1 of Vicuña copper-gold project",
+      "lien": "https://im-mining.com/2026/12/03/bhp-lundin-mining-commit-8-7-billion-towards-stage-1-of-vicuna-copper-gold-project/",
+      "source": "im-mining.com"
+     },
+     {
+      "titre": "BHP and Lundin Approve Vicuña Stage 1",
+      "lien": "https://www.e-mj.com/breaking-news/bhp-and-lundin-approve-vicuna-stage-1/",
+      "source": "e-mj.com"
+     },
+     {
+      "titre": "BHP, Lundin back Argentina megaproject despite $1.6B cost increase",
+      "lien": "https://www.canadianminingjournal.com/news/bhp-lundin-back-argentina-megaproject-despite-1-6b-cost-increase/",
+      "source": "canadianminingjournal.com"
+     },
+     {
+      "titre": "Jaguarundi: Scientists race to protect a little-known Latin American wildcat",
+      "lien": "https://news.mongabay.com/2026/12/jaguarundi-scientists-race-to-protect-a-little-known-latin-american-wildcat/",
+      "source": "news.mongabay.com"
+     },
+     {
+      "titre": "BHP, Lundin back Argentina project despite $1.6 billion cost increase",
+      "lien": "https://www.mining.com/bhp-lundin-back-argentina-project-despite-1-6-billion-cost-increase/",
+      "source": "mining.com"
+     },
+     {
+      "titre": "Brazil threatens to negotiate with Canada outside Mercosur if Argentina and Uruguay go it alone",
+      "lien": "https://en.mercopress.com/2026/12/03/brazil-threatens-to-negotiate-with-canada-outside-mercosur-if-argentina-and-uruguay-go-it-alone?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "en.mercopress.com"
+     },
+     {
+      "titre": "Milei divulga vídeo feito com inteligência artificial em que agride jornalistas; veja",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/milei-divulga-video-feito-com-inteligencia-artificial-em-que-agride-jornalistas-veja.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "Argentina: Massive fire and explosions at petrochemical plant",
+      "lien": "https://www.france24.com/en/video/20261203-argentina-massive-fire-and-explosions-at-petrochemical-plant",
+      "source": "france24.com"
+     },
+     {
+      "titre": "FIFA U-17 WWC: Four countries qualify for quarter-final stage in Qatar",
+      "lien": "https://dailypost.ng/2026/12/03/fifa-u-17-wwc-four-countries-qualify-for-quarter-final-stage-in-qatar/",
+      "source": "dailypost.ng"
+     },
+     {
+      "titre": "24 hours in pictures: Argentina chemical plant fire, Mapisa-Nqakula court case and more",
+      "lien": "https://www.citizen.co.za/multimedia/24-hours-in-pictures-argentina-chemical-plant-fire-mapisa-nqakula-court-case-and-more/",
+      "source": "citizen.co.za"
+     },
+     {
+      "titre": "La Comisión Vaticana sobre abusos pide al Opus mejorar su canal de denuncias y cita el 'caso Zornoza' como mal ejemplo",
+      "lien": "https://www.eldiario.es/sociedad/comision-vaticana-abusos-pide-opus-mejorar-canal-denuncias-cita-caso-zornoza-mal-ejemplo_1_13714790.html",
+      "source": "eldiario.es"
+     },
+     {
+      "titre": "El país que recibe Feijóo no cabe en el programa económico de PP y Vox",
+      "lien": "https://www.eldiario.es/blog/contraoferta/pais-recibe-feijoo-no-programa-economico-pp-vox_132_13712063.html",
+      "source": "eldiario.es"
+     },
+     {
+      "titre": "Brasil da un ultimátum a sus socios de Mercosur y anticipa una tensa cumbre de presidentes",
+      "lien": "https://elpais.com/america/2026-12-03/brasil-da-un-ultimatum-a-sus-socios-de-mercosur-y-anticipa-una-tensa-cumbre-de-presidentes.html",
+      "source": "elpais.com"
      }
     ]
    },
@@ -13044,79 +14137,156 @@
     ]
    },
    {
-    "terme": "Argentine",
-    "type": "pays",
+    "terme": "Burnham",
+    "type": "nom",
     "n": 14,
     "articles": [
      {
-      "titre": "BHP, Lundin greenlight costlier $8.7bn investment in Argentina copper project",
-      "lien": "https://www.miningweekly.com/article/bhp-lundin-greenlight-costlier-87bn-investment-in-argentina-copper-project-2026-12-03",
-      "source": "miningweekly.com"
+      "titre": "Russian foreign minister ruled out talks with Macron and Burnham, citing a fake transcript of the two plotting to blockade Kaliningrad and Crimea",
+      "lien": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
+      "source": "meduza.io"
      },
      {
-      "titre": "BHP, Lundin approve $8.7bn for Stage 1 of Vicuña copper project",
-      "lien": "https://www.mining-technology.com/news/bhp-lundin-8-7bn-stage-1-vicuna-project/",
-      "source": "mining-technology.com"
+      "titre": "‘Russian propaganda doesn’t warrant a response’: Paris follows London in calling Macron–Burnham ‘conversation’ fake",
+      "lien": "https://meduza.io/en/news/2026/12/03/russian-propaganda-doesn-t-warrant-a-response-paris-follows-london-in-calling-macron-burnham-conversation-fake",
+      "source": "meduza.io"
      },
      {
-      "titre": "BHP, Lundin Mining commit $8.7 billion towards Stage 1 of Vicuña copper-gold project",
-      "lien": "https://im-mining.com/2026/12/03/bhp-lundin-mining-commit-8-7-billion-towards-stage-1-of-vicuna-copper-gold-project/",
-      "source": "im-mining.com"
+      "titre": "Russia summoned the French and British ambassadors to its Foreign Ministry over a fake Macron–Burnham conversation about blockading Crimea and the Baltic exclave of Kaliningrad",
+      "lien": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad",
+      "source": "meduza.io"
      },
      {
-      "titre": "BHP and Lundin Approve Vicuña Stage 1",
-      "lien": "https://www.e-mj.com/breaking-news/bhp-and-lundin-approve-vicuna-stage-1/",
-      "source": "e-mj.com"
+      "titre": "War is a strategy for Macron, Burnham — L’Antidiplomatico portal",
+      "lien": "https://tass.com/world/2229323",
+      "source": "tass.com"
      },
      {
-      "titre": "BHP, Lundin back Argentina megaproject despite $1.6B cost increase",
-      "lien": "https://www.canadianminingjournal.com/news/bhp-lundin-back-argentina-megaproject-despite-1-6b-cost-increase/",
-      "source": "canadianminingjournal.com"
+      "titre": "Macron's office says transcript of conversation with Burnham fake",
+      "lien": "https://tass.com/world/2229287",
+      "source": "tass.com"
      },
      {
-      "titre": "Jaguarundi: Scientists race to protect a little-known Latin American wildcat",
-      "lien": "https://news.mongabay.com/2026/12/jaguarundi-scientists-race-to-protect-a-little-known-latin-american-wildcat/",
-      "source": "news.mongabay.com"
+      "titre": "Lavrov says no talking to Macron or Burnham",
+      "lien": "https://tass.com/politics/2229275",
+      "source": "tass.com"
      },
      {
-      "titre": "BHP, Lundin back Argentina project despite $1.6 billion cost increase",
-      "lien": "https://www.mining.com/bhp-lundin-back-argentina-project-despite-1-6-billion-cost-increase/",
-      "source": "mining.com"
+      "titre": "Burnham, Macron gambling with people's lives hoping to prolong conflict — Duma deputy",
+      "lien": "https://tass.com/politics/2229247",
+      "source": "tass.com"
      },
      {
-      "titre": "Brazil threatens to negotiate with Canada outside Mercosur if Argentina and Uruguay go it alone",
-      "lien": "https://en.mercopress.com/2026/12/03/brazil-threatens-to-negotiate-with-canada-outside-mercosur-if-argentina-and-uruguay-go-it-alone?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "en.mercopress.com"
+      "titre": "Burnham’s office comments on media reports on transcript of his conversation with Macron",
+      "lien": "https://tass.com/world/2229141",
+      "source": "tass.com"
      },
      {
-      "titre": "Milei divulga vídeo feito com inteligência artificial em que agride jornalistas; veja",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/milei-divulga-video-feito-com-inteligencia-artificial-em-que-agride-jornalistas-veja.shtml",
+      "titre": "Kremlin asks if EU aware of Macron, Burnham's unflattering comments",
+      "lien": "https://tass.com/politics/2228969",
+      "source": "tass.com"
+     },
+     {
+      "titre": "Burnham revives idea of levy on all households to replace BBC licence fee",
+      "lien": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "Russia accusa Gb e Francia: \"Pianificano guerra nucleare contro di noi\". Burnham e Macron: \"Fake news\"",
+      "lien": "https://www.adnkronos.com/internazionale/esteri/russia-accuse-gb-francia-guerra-nucleare_pHR2VgnxUMBdgtLP68H9z",
+      "source": "adnkronos.com"
+     },
+     {
+      "titre": "Burnham says government 'not dragging our feet' over Rosebank decision",
+      "lien": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "Kaliningrad, guerre en Ukraine jusqu’en 2029 : l’Élysée dénonce le «faux grossier» d’une «conversation» entre Macron et Burnham",
+      "lien": "https://www.lefigaro.fr/international/un-faux-grossier-selon-l-elysee-la-conversation-entre-macron-et-burnham-qui-preparerait-une-guerre-contre-la-russie-20261203",
+      "source": "lefigaro.fr"
+     },
+     {
+      "titre": "Burnham, Macron mention aircraft carriers as means of waging war — Lavrov",
+      "lien": "https://tass.com/politics/2229329",
+      "source": "tass.com"
+     }
+    ]
+   },
+   {
+    "terme": "Lula",
+    "type": "nom",
+    "n": 14,
+    "articles": [
+     {
+      "titre": "Lula viaja a Montevidéu para Cúpula do Mercosul em meio a crise com Javier Milei",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-viaja-a-montevideu-para-cupula-do-mercosul-em-meio-a-crise-com-javier-milei.shtml",
       "source": "redir.folha.com.br"
      },
      {
-      "titre": "Argentina: Massive fire and explosions at petrochemical plant",
-      "lien": "https://www.france24.com/en/video/20261203-argentina-massive-fire-and-explosions-at-petrochemical-plant",
-      "source": "france24.com"
+      "titre": "Política de Lula para data centers exige corrigir cinco pontos",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/politica-de-lula-para-data-centers-exige-corrigir-cinco-pontos.shtml",
+      "source": "redir.folha.com.br"
      },
      {
-      "titre": "FIFA U-17 WWC: Four countries qualify for quarter-final stage in Qatar",
-      "lien": "https://dailypost.ng/2026/12/03/fifa-u-17-wwc-four-countries-qualify-for-quarter-final-stage-in-qatar/",
-      "source": "dailypost.ng"
+      "titre": "With Lula reelected, Brazil is ready to end diplomatic standoff with U.S.",
+      "lien": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
+      "source": "washingtonpost.com"
      },
      {
-      "titre": "24 hours in pictures: Argentina chemical plant fire, Mapisa-Nqakula court case and more",
-      "lien": "https://www.citizen.co.za/multimedia/24-hours-in-pictures-argentina-chemical-plant-fire-mapisa-nqakula-court-case-and-more/",
-      "source": "citizen.co.za"
+      "titre": "A herança do Lula 3",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/a-heranca-do-lula-3.shtml",
+      "source": "redir.folha.com.br"
      },
      {
-      "titre": "La Comisión Vaticana sobre abusos pide al Opus mejorar su canal de denuncias y cita el 'caso Zornoza' como mal ejemplo",
-      "lien": "https://www.eldiario.es/sociedad/comision-vaticana-abusos-pide-opus-mejorar-canal-denuncias-cita-caso-zornoza-mal-ejemplo_1_13714790.html",
-      "source": "eldiario.es"
+      "titre": "Lula assina pacote de R$ 3 bi em crédito para aéreas e mantém imposto reduzido sobre aluguel de aviões",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/lula-assina-pacote-de-r-3-bi-em-credito-para-aereas-e-mantem-imposto-reduzido-sobre-aluguel-de-avioes.shtml",
+      "source": "redir.folha.com.br"
      },
      {
-      "titre": "El país que recibe Feijóo no cabe en el programa económico de PP y Vox",
-      "lien": "https://www.eldiario.es/blog/contraoferta/pais-recibe-feijoo-no-programa-economico-pp-vox_132_13712063.html",
-      "source": "eldiario.es"
+      "titre": "Entenda a regulação concorrencial que mobiliza governo Lula e preocupa big techs",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/entenda-a-regulacao-concorrencial-que-mobiliza-governo-lula-e-preocupa-big-techs.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "Lula prepara convite para Kassab no Ministério das Cidades, e PSD terá dois cargos no primeiro escalão",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-prepara-convite-para-kassab-no-ministerio-das-cidades-e-psd-tera-dois-cargos-no-primeiro-escalao.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "Lindbergh Farias e neta de Lula discutem nas redes sobre ajuste fiscal e escolha de Trabuco na Fazenda",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lindbergh-farias-e-neta-de-lula-discutem-nas-redes-sobre-ajuste-fiscal-e-escolha-de-trabuco-na-fazenda.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "Lula perde a paciência com pressões para indicar ministro e deixa STF capenga até 2027; veja vídeo",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-perde-a-paciencia-com-pressoes-para-indicar-ministro-e-deixa-stf-capenga-ate-2027-veja-video.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "Lula barra mudança em pisos de saúde e educação após impasse na equipe econômica sobre PEC",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-barra-mudanca-em-pisos-de-saude-e-educacao-apos-impasse-na-equipe-economica-sobre-pec.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "Lula elogia relatório do PL das big techs e Motta conta votos para aprovar projeto",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-elogia-relatorio-do-pl-das-big-techs-e-motta-conta-votos-para-aprovar-projeto.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "Lula transfere Polícia Federal e políticas penitenciárias para ministério de Alckmin",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/lula-transfere-policia-federal-e-politicas-penitenciarias-para-ministerio-de-alckmin.shtml",
+      "source": "redir.folha.com.br"
+     },
+     {
+      "titre": "«Il n’y a pas de mots pour exprimer toute la souffrance que j’endure» : détenue en Russie, une footballeuse brésilienne espère une intervention de Lula",
+      "lien": "https://www.lefigaro.fr/international/il-n-y-a-pas-de-mots-pour-exprimer-toute-la-souffrance-que-j-endure-detenue-en-russie-une-footballeuse-bresilienne-espere-une-intervention-de-lula-20261203",
+      "source": "lefigaro.fr"
+     },
+     {
+      "titre": "Pragmatismo de planos de Lula 4 herda irrealismos e inércias de Lula 3",
+      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pragmatismo-de-planos-de-lula-4-herda-irrealismos-e-inercias-de-lula-3.shtml",
+      "source": "redir.folha.com.br"
      }
     ]
    },
@@ -13198,6 +14368,83 @@
     ]
    },
    {
+    "terme": "Senate",
+    "type": "nom",
+    "n": 14,
+    "articles": [
+     {
+      "titre": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+      "source": "aljazeera.com"
+     },
+     {
+      "titre": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+      "lien": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+      "source": "thehindu.com"
+     },
+     {
+      "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "lien": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "Nvidia scandal: CEO Jensen Huang questioned at Senate hearing",
+      "lien": "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing",
+      "source": "france24.com"
+     },
+     {
+      "titre": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+      "lien": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
+      "source": "dw.com"
+     },
+     {
+      "titre": "'Let Jensen go': Trump defends Nvidia CEO amid Senate hearing over 'chip smuggling'",
+      "lien": "https://timesofindia.indiatimes.com/world/us/let-jensen-go-trump-defends-nvidia-ceo-amid-tense-senate-hearing-over-chip-smuggling-to-china/articleshow/136428601.cms",
+      "source": "timesofindia.indiatimes.com"
+     },
+     {
+      "titre": "SLOW, More careful: What Nvidia's Jensen Huang wrote on his notes at Senate hearing",
+      "lien": "https://www.indiatoday.in/world/story/slow-more-careful-what-nvidia-ceo-jensen-huang-wrote-on-his-notes-at-senate-hearing-3053485-2026-12-04?utm_source=rss",
+      "source": "indiatoday.in"
+     },
+     {
+      "titre": "Jensen Huang reveals timeline of affair with Alice Huang during Senate testimony",
+      "lien": "https://www.indiatoday.in/world/us-news/story/nvidia-ceo-jensen-huang-reveals-when-sexual-affair-with-alice-began-and-ended-in-senate-hearing-3053422-2026-12-03?utm_source=rss",
+      "source": "indiatoday.in"
+     },
+     {
+      "titre": "Affairs, China chip trail, Trump links: Jensen Huang's biggest revelations in Senate",
+      "lien": "https://www.indiatoday.in/world/us-news/story/nvidia-ceo-jensen-huang-biggest-revelations-on-affairs-china-chip-trail-trump-links-in-senate-grilling-3053486-2026-12-04?utm_source=rss",
+      "source": "indiatoday.in"
+     },
+     {
+      "titre": "Ijebu youths endorse Abiodun for Senate, get N750m interest-free loan facility",
+      "lien": "https://www.premiumtimesng.com/promoted/929977-ijebu-youths-endorse-abiodun-for-senate-get-n750m-interest-free-loan-facility.html",
+      "source": "premiumtimesng.com"
+     },
+     {
+      "titre": "Nvidia chief acknowledges chip smuggling in bruising Senate grilling",
+      "lien": "https://tribune.com.pk/story/2643759/nvidia-chief-acknowledges-chip-smuggling-in-bruising-senate-grilling",
+      "source": "tribune.com.pk"
+     },
+     {
+      "titre": "SC orders Senate: Answer VP’s impeach vote petition",
+      "lien": "https://www.philstar.com/headlines/2026/12/04/2574474/sc-orders-senate-answer-vps-impeach-vote-petition",
+      "source": "philstar.com"
+     },
+     {
+      "titre": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+      "lien": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "en.mercopress.com"
+     },
+     {
+      "titre": "What we learned from Jensen Huang's tense Senate hearing",
+      "lien": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk"
+     }
+    ]
+   },
+   {
     "terme": "Bitcoin",
     "type": "nom",
     "n": 13,
@@ -13266,78 +14513,6 @@
       "titre": "Bitcoin hits two-year low as AI quantum concerns rattle crypto",
       "lien": "https://www.moneyweb.co.za/moneyweb-crypto/bitcoin/bitcoin-hits-two-year-low-as-ai-quantum-concerns-rattle-crypto/",
       "source": "moneyweb.co.za"
-     }
-    ]
-   },
-   {
-    "terme": "Burnham",
-    "type": "nom",
-    "n": 13,
-    "articles": [
-     {
-      "titre": "Russian foreign minister ruled out talks with Macron and Burnham, citing a fake transcript of the two plotting to blockade Kaliningrad and Crimea",
-      "lien": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
-      "source": "meduza.io"
-     },
-     {
-      "titre": "‘Russian propaganda doesn’t warrant a response’: Paris follows London in calling Macron–Burnham ‘conversation’ fake",
-      "lien": "https://meduza.io/en/news/2026/12/03/russian-propaganda-doesn-t-warrant-a-response-paris-follows-london-in-calling-macron-burnham-conversation-fake",
-      "source": "meduza.io"
-     },
-     {
-      "titre": "Russia summoned the French and British ambassadors to its Foreign Ministry over a fake Macron–Burnham conversation about blockading Crimea and the Baltic exclave of Kaliningrad",
-      "lien": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad",
-      "source": "meduza.io"
-     },
-     {
-      "titre": "War is a strategy for Macron, Burnham — L’Antidiplomatico portal",
-      "lien": "https://tass.com/world/2229323",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Macron's office says transcript of conversation with Burnham fake",
-      "lien": "https://tass.com/world/2229287",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Lavrov says no talking to Macron or Burnham",
-      "lien": "https://tass.com/politics/2229275",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Burnham, Macron gambling with people's lives hoping to prolong conflict — Duma deputy",
-      "lien": "https://tass.com/politics/2229247",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Burnham’s office comments on media reports on transcript of his conversation with Macron",
-      "lien": "https://tass.com/world/2229141",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Kremlin asks if EU aware of Macron, Burnham's unflattering comments",
-      "lien": "https://tass.com/politics/2228969",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Burnham revives idea of levy on all households to replace BBC licence fee",
-      "lien": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "Russia accusa Gb e Francia: \"Pianificano guerra nucleare contro di noi\". Burnham e Macron: \"Fake news\"",
-      "lien": "https://www.adnkronos.com/internazionale/esteri/russia-accuse-gb-francia-guerra-nucleare_pHR2VgnxUMBdgtLP68H9z",
-      "source": "adnkronos.com"
-     },
-     {
-      "titre": "Burnham says government 'not dragging our feet' over Rosebank decision",
-      "lien": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss",
-      "source": "bbc.co.uk"
-     },
-     {
-      "titre": "Kaliningrad, guerre en Ukraine jusqu’en 2029 : l’Élysée dénonce le «faux grossier» d’une «conversation» entre Macron et Burnham",
-      "lien": "https://www.lefigaro.fr/international/un-faux-grossier-selon-l-elysee-la-conversation-entre-macron-et-burnham-qui-preparerait-une-guerre-contre-la-russie-20261203",
-      "source": "lefigaro.fr"
      }
     ]
    },
@@ -13414,74 +14589,74 @@
     ]
    },
    {
-    "terme": "Lula",
-    "type": "nom",
+    "terme": "Italie",
+    "type": "pays",
     "n": 13,
     "articles": [
      {
-      "titre": "Lula viaja a Montevidéu para Cúpula do Mercosul em meio a crise com Javier Milei",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-viaja-a-montevideu-para-cupula-do-mercosul-em-meio-a-crise-com-javier-milei.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "lien": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+      "source": "aljazeera.com"
      },
      {
-      "titre": "Política de Lula para data centers exige corrigir cinco pontos",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/politica-de-lula-para-data-centers-exige-corrigir-cinco-pontos.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "Le secteur des services en Italie se contracte en novembre pour la première fois en 6 mois",
+      "lien": "https://fr.investing.com/news/economic-indicators/le-secteur-des-services-en-italie-se-contracte-en-novembre-pour-la-premiere-fois-en-6-mois-93CH-3721378",
+      "source": "fr.investing.com"
      },
      {
-      "titre": "With Lula reelected, Brazil is ready to end diplomatic standoff with U.S.",
-      "lien": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
-      "source": "washingtonpost.com"
+      "titre": "investingLive Americas FX news wrap 3 Dec: Bitcoin breaks November low as U.S. stocks rebound",
+      "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/",
+      "source": "investinglive.com"
      },
      {
-      "titre": "A herança do Lula 3",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/a-heranca-do-lula-3.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "European stocks close mixed as Italy lags and German yields fall",
+      "lien": "https://investinglive.com/stocks/european-stocks-close-mixed-as-italy-lags-and-german-yields-fall/",
+      "source": "investinglive.com"
      },
      {
-      "titre": "Lula assina pacote de R$ 3 bi em crédito para aéreas e mantém imposto reduzido sobre aluguel de aviões",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/lula-assina-pacote-de-r-3-bi-em-credito-para-aereas-e-mantem-imposto-reduzido-sobre-aluguel-de-avioes.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "Italie : Prada : le groupe change de nom mais la famille garde les murs",
+      "lien": "https://www.glitz.paris/fr/familles/2026/12/03/prada--le-groupe-change-de-nom-mais-la-famille-garde-les-murs,110943053-ge0",
+      "source": "glitz.paris"
      },
      {
-      "titre": "Entenda a regulação concorrencial que mobiliza governo Lula e preocupa big techs",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/entenda-a-regulacao-concorrencial-que-mobiliza-governo-lula-e-preocupa-big-techs.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "France/Italie : La ligne de crédit secrète des frères Della Valle à leur marque fétiche",
+      "lien": "https://www.glitz.paris/fr/familles/2026/12/03/la-ligne-de-credit-secrete-des-freres-della-valle-a-leur-marque-fetiche,110943097-art",
+      "source": "glitz.paris"
      },
      {
-      "titre": "Lula prepara convite para Kassab no Ministério das Cidades, e PSD terá dois cargos no primeiro escalão",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-prepara-convite-para-kassab-no-ministerio-das-cidades-e-psd-tera-dois-cargos-no-primeiro-escalao.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "50-vehicle pile-up in northern Italy leaves several people injured",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss",
+      "source": "aljazeera.com"
      },
      {
-      "titre": "Lindbergh Farias e neta de Lula discutem nas redes sobre ajuste fiscal e escolha de Trabuco na Fazenda",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lindbergh-farias-e-neta-de-lula-discutem-nas-redes-sobre-ajuste-fiscal-e-escolha-de-trabuco-na-fazenda.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "Kenya urges ICC to seek compromise with US, Russia and China to reduce court's powers",
+      "lien": "https://www.middleeasteye.net/news/kenya-urges-icc-seek-compromise-us-russia-and-china-and-curb-its-jurisdiction",
+      "source": "middleeasteye.net"
      },
      {
-      "titre": "Lula perde a paciência com pressões para indicar ministro e deixa STF capenga até 2027; veja vídeo",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-perde-a-paciencia-com-pressoes-para-indicar-ministro-e-deixa-stf-capenga-ate-2027-veja-video.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+      "lien": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+      "source": "nytimes.com"
      },
      {
-      "titre": "Lula barra mudança em pisos de saúde e educação após impasse na equipe econômica sobre PEC",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-barra-mudanca-em-pisos-de-saude-e-educacao-apos-impasse-na-equipe-economica-sobre-pec.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "FIFA U-17 WWC: Four countries qualify for quarter-final stage in Qatar",
+      "lien": "https://dailypost.ng/2026/12/03/fifa-u-17-wwc-four-countries-qualify-for-quarter-final-stage-in-qatar/",
+      "source": "dailypost.ng"
      },
      {
-      "titre": "Lula elogia relatório do PL das big techs e Motta conta votos para aprovar projeto",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-elogia-relatorio-do-pl-das-big-techs-e-motta-conta-votos-para-aprovar-projeto.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "Entre Giorgia Meloni et Marine Le Pen, c’est l’heure du dégel pour conquérir l’Europe",
+      "lien": "https://www.courrierinternational.com/article/vu-d-italie-entre-giorgia-meloni-et-marine-le-pen-c-est-l-heure-du-degel-pour-conquerir-l-europe_292435",
+      "source": "courrierinternational.com"
      },
      {
-      "titre": "Lula transfere Polícia Federal e políticas penitenciárias para ministério de Alckmin",
-      "lien": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/lula-transfere-policia-federal-e-politicas-penitenciarias-para-ministerio-de-alckmin.shtml",
-      "source": "redir.folha.com.br"
+      "titre": "Union européenne : Neuf pays membres plaident pour une reprise du dialogue avec l'AES",
+      "lien": "https://lefaso.net/spip.php?article151242",
+      "source": "lefaso.net"
      },
      {
-      "titre": "«Il n’y a pas de mots pour exprimer toute la souffrance que j’endure» : détenue en Russie, une footballeuse brésilienne espère une intervention de Lula",
-      "lien": "https://www.lefigaro.fr/international/il-n-y-a-pas-de-mots-pour-exprimer-toute-la-souffrance-que-j-endure-detenue-en-russie-une-footballeuse-bresilienne-espere-une-intervention-de-lula-20261203",
-      "source": "lefigaro.fr"
+      "titre": "A Pitti Bimbo in mostra 100 marchi, una selezione andrà in missione a Seoul",
+      "lien": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/02/a-pitti-bimbo-in-mostra-100-marchi-una-selezione-andra-in-missione-a-seoul_31fe0b25-5a67-491e-8020-6e4caa807c4a.html",
+      "source": "ansa.it"
      }
     ]
    },
@@ -13554,140 +14729,6 @@
       "titre": "France: les besoins en électricité revus nettement à la hausse d'ici 2050",
       "lien": "https://fr.hespress.com/498878-france-les-besoins-en-electricite-revus-nettement-a-la-hausse-dici-2050.html",
       "source": "fr.hespress.com"
-     }
-    ]
-   },
-   {
-    "terme": "Royaume-Uni",
-    "type": "pays",
-    "n": 12,
-    "articles": [
-     {
-      "titre": "Pentagon eyes Arctic defense overhaul, Greenland military buildup amid Russia, China threat",
-      "lien": "https://www.foxnews.com/world/pentagon-eyes-arctic-defense-overhaul-greenland-military-buildup-russia-china-threat",
-      "source": "foxnews.com"
-     },
-     {
-      "titre": "RECOMMENDATION on the draft Council decision on the conclusion, on behalf of the Union, of the Agreement in respect of Gibraltar between the European Union and the European Atomic Energy Community, of the one part, and the United Kingdom of Great Britain and Northern Ireland, of the other part - A10",
-      "lien": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0320_EN.html",
-      "source": "europarl.europa.eu"
-     },
-     {
-      "titre": "Audience with the Ambassadors of the Republic of Guinea-Bissau, the Kingdom of Norway, the Republic of Estonia, the Republic of Botswana and the Republic of the Marshall Islands",
-      "lien": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203a.html",
-      "source": "press.vatican.va"
-     },
-     {
-      "titre": "Europe wants a seat at Ukraine peace talks. The Kremlin says a fake transcript proves it wants nuclear war instead.",
-      "lien": "https://meduza.io/en/news/2026/12/03/europe-wants-a-seat-at-ukraine-peace-talks-the-kremlin-says-a-fake-transcript-proves-it-wants-nuclear-war-instead",
-      "source": "meduza.io"
-     },
-     {
-      "titre": "Russia summoned the French and British ambassadors to its Foreign Ministry over a fake Macron–Burnham conversation about blockading Crimea and the Baltic exclave of Kaliningrad",
-      "lien": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad",
-      "source": "meduza.io"
-     },
-     {
-      "titre": "British, French, German officials arrive in US for Ukraine talks, Axios journalist says",
-      "lien": "https://tass.com/world/2229271",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Russia has reason to believe transcript of Macron-Burnham's talk authentic — Lavrov",
-      "lien": "https://tass.com/politics/2229269",
-      "source": "tass.com"
-     },
-     {
-      "titre": "Russian Foreign Ministry summons French, British ambassadors",
-      "lien": "https://tass.com/politics/2229181",
-      "source": "tass.com"
-     },
-     {
-      "titre": "‘House Of The Dragon’ Season 2 Cost More Than Double The Estimates At $53 Million Per Episode",
-      "lien": "https://www.forbes.com/sites/carolinereid/2026/12/03/house-of-the-dragon-season-2-cost-more-than-double-the-estimates-at-53-million-per-episode/",
-      "source": "forbes.com"
-     },
-     {
-      "titre": "British police fly to Grenada to investigate suspicious death of UK national",
-      "lien": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "British charity runner in critical condition after Colombia road incident",
-      "lien": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
-      "source": "theguardian.com"
-     },
-     {
-      "titre": "Cyberattaques : le Royaume-Uni interdit aux écoles et aux hôpitaux de payer des rançons",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/03/cyberattaques-le-royaume-uni-interdit-aux-ecoles-et-aux-hopitaux-de-payer-des-rancons_6817883_3210.html",
-      "source": "lemonde.fr"
-     }
-    ]
-   },
-   {
-    "terme": "Italie",
-    "type": "pays",
-    "n": 12,
-    "articles": [
-     {
-      "titre": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
-      "lien": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
-      "source": "aljazeera.com"
-     },
-     {
-      "titre": "Le secteur des services en Italie se contracte en novembre pour la première fois en 6 mois",
-      "lien": "https://fr.investing.com/news/economic-indicators/le-secteur-des-services-en-italie-se-contracte-en-novembre-pour-la-premiere-fois-en-6-mois-93CH-3721378",
-      "source": "fr.investing.com"
-     },
-     {
-      "titre": "investingLive Americas FX news wrap 3 Dec: Bitcoin breaks November low as U.S. stocks rebound",
-      "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/",
-      "source": "investinglive.com"
-     },
-     {
-      "titre": "European stocks close mixed as Italy lags and German yields fall",
-      "lien": "https://investinglive.com/stocks/european-stocks-close-mixed-as-italy-lags-and-german-yields-fall/",
-      "source": "investinglive.com"
-     },
-     {
-      "titre": "Italie : Prada : le groupe change de nom mais la famille garde les murs",
-      "lien": "https://www.glitz.paris/fr/familles/2026/12/03/prada--le-groupe-change-de-nom-mais-la-famille-garde-les-murs,110943053-ge0",
-      "source": "glitz.paris"
-     },
-     {
-      "titre": "France/Italie : La ligne de crédit secrète des frères Della Valle à leur marque fétiche",
-      "lien": "https://www.glitz.paris/fr/familles/2026/12/03/la-ligne-de-credit-secrete-des-freres-della-valle-a-leur-marque-fetiche,110943097-art",
-      "source": "glitz.paris"
-     },
-     {
-      "titre": "50-vehicle pile-up in northern Italy leaves several people injured",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss",
-      "source": "aljazeera.com"
-     },
-     {
-      "titre": "Kenya urges ICC to seek compromise with US, Russia and China to reduce court's powers",
-      "lien": "https://www.middleeasteye.net/news/kenya-urges-icc-seek-compromise-us-russia-and-china-and-curb-its-jurisdiction",
-      "source": "middleeasteye.net"
-     },
-     {
-      "titre": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
-      "lien": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-      "source": "nytimes.com"
-     },
-     {
-      "titre": "FIFA U-17 WWC: Four countries qualify for quarter-final stage in Qatar",
-      "lien": "https://dailypost.ng/2026/12/03/fifa-u-17-wwc-four-countries-qualify-for-quarter-final-stage-in-qatar/",
-      "source": "dailypost.ng"
-     },
-     {
-      "titre": "Entre Giorgia Meloni et Marine Le Pen, c’est l’heure du dégel pour conquérir l’Europe",
-      "lien": "https://www.courrierinternational.com/article/vu-d-italie-entre-giorgia-meloni-et-marine-le-pen-c-est-l-heure-du-degel-pour-conquerir-l-europe_292435",
-      "source": "courrierinternational.com"
-     },
-     {
-      "titre": "Union européenne : Neuf pays membres plaident pour une reprise du dialogue avec l'AES",
-      "lien": "https://lefaso.net/spip.php?article151242",
-      "source": "lefaso.net"
      }
     ]
    }
