@@ -60,6 +60,11 @@ nav.pages button:disabled{opacity:.35;cursor:default}
 .espaces{display:flex;justify-content:center;gap:6px;margin:12px 0 0;flex-wrap:wrap}
 .espaces button{background:transparent;color:var(--accent);border:1px solid var(--trait);padding:4px 14px;font-size:13px}
 .tris{margin-top:6px}
+.modes{margin-top:12px}
+.modes button{font-weight:600}
+body.question #choixEspace, body.question #choixTri{display:none}
+.res .raisons{color:var(--doux);font-size:12px;margin-top:3px}
+.decoupage{font-size:12.5px;color:var(--doux);margin:6px 4px 0}
 .tris button{font-size:12px;padding:2px 12px}
 .res li.bruit{opacity:.45}
 .res li.bruit:hover{opacity:1}
@@ -135,11 +140,15 @@ nav.pages button:disabled{opacity:.35;cursor:default}
     <input id="q" type="search" placeholder="Rechercher, par exemple : drones mer Noire" aria-label="Recherche" autocomplete="off">
     <button type="submit">Chercher</button>
   </form>
-  <div class="espaces" role="radiogroup" aria-label="Où chercher">
+  <div class="espaces modes" role="radiogroup" aria-label="Façon de chercher">
+    <button type="button" role="radio" aria-checked="true" data-mode="mots">Par mots</button>
+    <button type="button" role="radio" aria-checked="false" data-mode="question" title="Collez une question entière : le moteur garde ce qui aide à la trancher">Par question</button>
+  </div>
+  <div class="espaces" id="choixEspace" role="radiogroup" aria-label="Où chercher">
     <button type="button" role="radio" aria-checked="true" data-espace="actualite">Actualité</button>
     <button type="button" role="radio" aria-checked="false" data-espace="veille">Veille (arXiv, GitHub, Zenodo)</button>
   </div>
-  <div class="espaces tris" role="radiogroup" aria-label="Ordre des résultats">
+  <div class="espaces tris" id="choixTri" role="radiogroup" aria-label="Ordre des résultats">
     <button type="button" role="radio" aria-checked="true" data-tri="recents">Récents d'abord</button>
     <button type="button" role="radio" aria-checked="false" data-tri="utiles" title="Selon tes notes : les sources souvent utiles montent (prudent tant qu'il y a peu de notes)">Utiles d'abord</button>
   </div>
@@ -164,6 +173,7 @@ nav.pages button:disabled{opacity:.35;cursor:default}
 
  <div class="bas">
   <div id="etat" class="etat" role="status"></div>
+  <div id="decoupage" class="decoupage"></div>
   <ul id="res" class="res"></ul>
   <nav id="pages" class="pages" aria-label="Pages de résultats"></nav>
 
@@ -194,6 +204,7 @@ const SIGNAUX = [
 let cle = lire("recherche_cle"), base = lire("recherche_base"), derniere = "", moteur = "", tout = [], page = 1;
 let espace = "actualite";   // « actualite » (flux et briefs) ou « veille » : jamais mélangés (décision du 2026-12-05)
 let origine = "libre";
+let mode = "mots";          // « mots » ou « question » (2026-12-05 : une question entière, notes « utile pour trancher »)
 let tri = "recents";        // « recents » (par défaut, décision de l'auteur) ou « utiles » (selon ses notes)      // d'où vient la recherche : « libre », « nuage » ou « metaculus » (enregistré avec chaque note)
 
 function majReglages() {
@@ -247,6 +258,20 @@ document.querySelectorAll(".tris button").forEach(b => b.addEventListener("click
   if (derniere) lancer(derniere, origine);
 }));
 
+function choisirMode(m) {
+  mode = m;
+  document.querySelectorAll(".modes button").forEach(b => b.setAttribute("aria-checked", String(b.dataset.mode === m)));
+  document.body.classList.toggle("question", m === "question");
+  $("q").placeholder = m === "question" ? "Collez une question, par exemple : Will Lavrov visit Florida before 2027?"
+                                        : "Rechercher, par exemple : drones mer Noire";
+  if (m === "question" && espace !== "actualite") choisirEspace("actualite");
+}
+document.querySelectorAll(".modes button").forEach(b => b.addEventListener("click", () => {
+  if (b.dataset.mode === mode) return;
+  choisirMode(b.dataset.mode);
+  $("decoupage").textContent = "";
+}));
+
 function taille(n) { return (12 + Math.min(6, Math.round(Math.log2(1 + n) * 1.6))) + "px"; }
 
 async function chargerNuages() {
@@ -258,24 +283,32 @@ async function chargerNuages() {
   $("aideG").textContent = (veille ? "Dix mots-clés de la veille (arXiv, GitHub, Zenodo)" : "Dix termes de la carte")
     + ", tirés chaque jour parmi les moins notés. Cliquez, notez quelques résultats : le terme est remplacé.";
   const puce = (e, orig) => `<button type="button" class="${e.resultats ? "" : "vide"}" data-terme="${esc(e.terme)}"
+      data-qentiere="${esc(e.qentiere || "")}"
       data-orig="${orig}" style="font-size:${taille(e.resultats)}" title="${esc((e.question ? e.question + " · " : "")
       + (e.resultats ? e.resultats + " résultat(s), " + e.notes + " noté(s)" : "aucun résultat dans nos sources"))}">${esc(e.terme)}</button>`;
   const g = d.gauche || [], dr = (d.droite && d.droite.termes) || [], off = (d.droite && d.droite.off) || {};
   $("nuageG").innerHTML = g.length ? g.map(e => puce(e, "nuage")).join("") : `<span class="aide">Tout est noté pour aujourd'hui.</span>`;
   const familles = Object.entries(off), nOff = familles.reduce((k, [, qs]) => k + qs.length, 0);
-  $("nuageD").innerHTML = (dr.length ? dr.map(e => puce({...e, question: e.famille + " · " + e.question}, "metaculus")).join("")
+  $("nuageD").innerHTML = (dr.length ? dr.map(e => puce({...e, qentiere: e.question, question: e.famille + " · " + e.question}, "metaculus")).join("")
       : `<span class="aide">Aucune question avec des résultats à noter.</span>`)
     + (nOff ? `<details class="off"><summary>Hors index : ${nOff} question${nOff > 1 ? "s" : ""}, par famille</summary>`
       + familles.map(([fam, qs]) => `<div class="fam"><div class="vide-titre">${esc(fam)} (${qs.length})</div>`
         + qs.map(q => `<div class="q" title="${esc(q.question)}">${esc(q.question)}</div>`
-          + q.termes.map(t => puce({terme: t, resultats: 0, notes: 0, question: q.question}, "metaculus")).join("")).join("")
+          + q.termes.map(t => puce({terme: t, resultats: 0, notes: 0, question: q.question, qentiere: q.question}, "metaculus")).join("")).join("")
         + `</div>`).join("") + `</details>` : "");
   $("gauche").hidden = false; $("droite").hidden = false;
   chargerBilan();
   document.querySelectorAll(".nuage button[data-terme]").forEach(b => b.addEventListener("click", () => {
-    $("q").value = b.dataset.terme;
-    if (b.dataset.orig === "metaculus" && espace !== "actualite") { choisirEspace("actualite"); chargerNuages(); }
-    lancer(b.dataset.terme, b.dataset.orig);     // gauche : dans l'espace affiché ; Metaculus : dans l'actualité
+    if (b.dataset.orig === "metaculus" && b.dataset.qentiere) {   // thème Metaculus : la question entière, mode question
+      choisirMode("question");
+      $("q").value = b.dataset.qentiere;
+      lancer(b.dataset.qentiere, "metaculus");
+    } else {
+      if (mode === "question") choisirMode("mots");
+      $("q").value = b.dataset.terme;
+      if (b.dataset.orig === "metaculus" && espace !== "actualite") { choisirEspace("actualite"); chargerNuages(); }
+      lancer(b.dataset.terme, b.dataset.orig);   // gauche : dans l'espace affiché
+    }
     window.scrollTo({top: 0, behavior: "smooth"});
   }));
 }
@@ -294,7 +327,9 @@ function afficher() {
   const n = tout.length, pages = Math.max(1, Math.ceil(n / PAR_PAGE));
   page = Math.min(Math.max(1, page), pages);
   const debut = (page - 1) * PAR_PAGE, L = tout.slice(debut, debut + PAR_PAGE);
-  $("etat").textContent = n ? `${n} résultat${n > 1 ? "s" : ""} (${espace === "veille" ? "veille" : "actualité"}), ${tri === "utiles" ? "les plus utiles d'abord" : "les plus récents d'abord"} · page ${page} sur ${pages}` : `Aucun résultat (${espace === "veille" ? "veille" : "actualité"}).`;
+  $("etat").textContent = mode === "question"
+    ? (n ? `${n} résultat${n > 1 ? "s" : ""}, les plus utiles pour trancher d'abord · page ${page} sur ${pages}` : "Aucun résultat dans nos sources pour cette question.")
+    : (n ? `${n} résultat${n > 1 ? "s" : ""} (${espace === "veille" ? "veille" : "actualité"}), ${tri === "utiles" ? "les plus utiles d'abord" : "les plus récents d'abord"} · page ${page} sur ${pages}` : `Aucun résultat (${espace === "veille" ? "veille" : "actualité"}).`);
   $("res").innerHTML = L.map((x, i) => `<li class="${(x.signaux || []).includes("bruit") ? "bruit" : ""}">
       <div class="meta">${esc(x.source)} · ${esc((x.date || "").slice(0, 10))} · ${esc(x.genre)}</div>
       <a class="t" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre_fr || x.titre)}</a>
@@ -302,9 +337,10 @@ function afficher() {
       <div class="meta">${esc(x.lien)}</div>
       ${x.mots ? `<div class="mots">Mots-clés : ${esc(x.mots)}</div>` : ""}
       ${x.themes ? `<div class="mots">Thèmes de la carte (flux) : ${esc(x.themes)}</div>` : ""}
+      ${x.raisons ? `<div class="raisons">Pourquoi : ${(x.objets_trouves || []).length ? "noms " + esc(x.objets_trouves.join(", ")) : "aucun nom"}${(x.mots_famille_trouves || []).length ? " · mots de la famille " + esc(x.mots_famille_trouves.join(", ")) : ""}${x.raisons.sens ? " · sens " + x.raisons.sens.toFixed(2) : ""}</div>` : ""}
       ${x.note === 0 || x.note === 1 || x.note === -1
         ? `<div class="juge">Noté : ${LIB_NOTE[x.note]}</div>`
-        : `<div class="juge" data-i="${debut + i}">Pertinent ?
+        : `<div class="juge" data-i="${debut + i}">${mode === "question" ? "Utile pour trancher ?" : "Pertinent ?"}
         <button type="button" class="leger p" data-note="1">oui</button>
         <button type="button" class="leger n" data-note="0">non</button>
         <button type="button" class="leger" data-note="-1" title="Je ne comprends pas ce titre : mieux vaut ne pas deviner">je ne sais pas</button>
@@ -319,7 +355,7 @@ function afficher() {
       try {
         await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
           body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur, origine, espace,
-                                tri, page, rang: +div.dataset.i + 1, score: x.score, champ: x.champ})});
+                                tri, page, rang: +div.dataset.i + 1, score: mode === "question" ? x.score_question : x.score, champ: x.champ, mode})});
         x.note = +b.dataset.note;           // la note reste, et le serveur la rendra aux prochaines recherches
         div.removeAttribute("data-i");
         div.textContent = "Noté : " + LIB_NOTE[x.note];
@@ -354,7 +390,7 @@ function afficher() {
   // 2026-12-05 : les résultats montrés et leur rang (privé, sur le serveur) : sans eux, « utile » et « en haut de la
   // liste » se confondent quand on apprend à classer.
   if (L.length) appeler("/api/affichage", {method: "POST", headers: {"Content-Type": "application/json"},
-    body: JSON.stringify({q: derniere, liens: L.map(x => x.lien), premier_rang: debut + 1, page, tri, espace, origine})})
+    body: JSON.stringify({q: derniere, liens: L.map(x => x.lien), premier_rang: debut + 1, page, tri, espace, origine, mode})})
     .catch(() => {});
   // pagination numérotée : Précédente, 1 … 10 (fenêtre autour de la page), Suivante
   const nav = $("pages");
@@ -374,8 +410,12 @@ async function lancer(q, orig) {
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = "Recherche…";
   document.body.classList.add("resultats");
   try {
-    const d = await appeler("/api/recherche?n=200&espace=" + espace + "&tri=" + tri + "&q=" + encodeURIComponent(q));
+    const d = mode === "question" ? await appeler("/api/question?q=" + encodeURIComponent(q))
+                                  : await appeler("/api/recherche?n=200&espace=" + espace + "&tri=" + tri + "&q=" + encodeURIComponent(q));
     moteur = d.moteur || "";
+    const dec = d.decoupage;
+    $("decoupage").textContent = dec ? `Question lue : noms ${dec.objets.join(", ") || "aucun"} · famille ${(dec.familles || [])[0] || "aucune"}`
+      + `${dec.echeance ? " · échéance " + dec.echeance : ""}${d.sens === false ? " · (proximité de sens indisponible)" : ""}` : "";
     tout = (d.resultats || []).slice();        // l'ordre vient du serveur (tri choisi ; « bruit » en fin de liste)
     afficher();
   } catch (err) { $("etat").textContent = err.message; }
