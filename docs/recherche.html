@@ -184,6 +184,7 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&
 const lire = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
 const ecrire = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
 const PAR_PAGE = 10;
+const LIB_NOTE = {"1": "pertinent", "0": "pas pertinent", "-1": "je ne sais pas"};
 // Signaux facultatifs (décision du 2026-12-05) : ils décrivent l'article, quelle que soit la recherche ; second clic = annuler.
 const SIGNAUX = [
   ["bruit", "Bruit", "Inutile quelle que soit la recherche (publicité, page générique, titre vide)"],
@@ -301,11 +302,12 @@ function afficher() {
       <div class="meta">${esc(x.lien)}</div>
       ${x.mots ? `<div class="mots">Mots-clés : ${esc(x.mots)}</div>` : ""}
       ${x.themes ? `<div class="mots">Thèmes de la carte (flux) : ${esc(x.themes)}</div>` : ""}
-      ${x.note === 0 || x.note === 1
-        ? `<div class="juge">Noté : ${x.note === 1 ? "pertinent" : "pas pertinent"}</div>`
+      ${x.note === 0 || x.note === 1 || x.note === -1
+        ? `<div class="juge">Noté : ${LIB_NOTE[x.note]}</div>`
         : `<div class="juge" data-i="${debut + i}">Pertinent ?
         <button type="button" class="leger p" data-note="1">oui</button>
         <button type="button" class="leger n" data-note="0">non</button>
+        <button type="button" class="leger" data-note="-1" title="Je ne comprends pas ce titre : mieux vaut ne pas deviner">je ne sais pas</button>
         <span class="ok"></span></div>`}
       <div class="signaux" data-i="${debut + i}">${SIGNAUX.filter(([k]) => k !== "traduction_fausse" || x.titre_fr)
         .map(([k, lib, aide]) => `<button type="button" data-signal="${k}" title="${aide}"
@@ -316,10 +318,11 @@ function afficher() {
       div.querySelectorAll("button").forEach(o => o.disabled = true);
       try {
         await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
-          body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur, origine, espace})});
+          body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur, origine, espace,
+                                tri, page, rang: +div.dataset.i + 1, score: x.score, champ: x.champ})});
         x.note = +b.dataset.note;           // la note reste, et le serveur la rendra aux prochaines recherches
         div.removeAttribute("data-i");
-        div.textContent = "Noté : " + (x.note === 1 ? "pertinent" : "pas pertinent");
+        div.textContent = "Noté : " + LIB_NOTE[x.note];
         if (origine !== "libre") chargerNuages();    // un terme traité est aussitôt remplacé
         else chargerBilan();
       } catch (err) {
@@ -348,6 +351,11 @@ function afficher() {
       b.disabled = false;
     }));
   });
+  // 2026-12-05 : les résultats montrés et leur rang (privé, sur le serveur) : sans eux, « utile » et « en haut de la
+  // liste » se confondent quand on apprend à classer.
+  if (L.length) appeler("/api/affichage", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({q: derniere, liens: L.map(x => x.lien), premier_rang: debut + 1, page, tri, espace, origine})})
+    .catch(() => {});
   // pagination numérotée : Précédente, 1 … 10 (fenêtre autour de la page), Suivante
   const nav = $("pages");
   if (pages <= 1) { nav.innerHTML = ""; return; }
