@@ -43,6 +43,10 @@ button.leger{background:transparent;color:var(--accent);padding:3px 11px;font-si
 .res .t:hover{text-decoration:underline}
 .juge{margin-top:6px;display:flex;gap:6px;align-items:center;font-size:12.5px;color:var(--doux)}
 .res .mots{color:var(--doux);font-size:12.5px;margin-top:3px}
+.signaux{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.signaux button{background:transparent;color:var(--doux);border:1px dashed var(--trait);border-radius:12px;padding:1px 9px;font-size:11.5px}
+.signaux button:hover{border-color:var(--doux)}
+.signaux button[aria-pressed=true]{color:var(--texte);border-style:solid;border-color:var(--texte)}
 .res .orig{color:var(--doux);font-size:13px;font-style:italic;margin-top:1px}
 nav.pages{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:22px 0 0}
 nav.pages button{background:transparent;color:var(--accent);border:1px solid transparent;border-radius:8px;min-width:36px;padding:6px 10px}
@@ -153,6 +157,12 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&
 const lire = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
 const ecrire = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
 const PAR_PAGE = 10;
+// Signaux facultatifs (décision du 2026-12-05) : ils décrivent l'article, quelle que soit la recherche ; second clic = annuler.
+const SIGNAUX = [
+  ["bruit", "Bruit", "Inutile quelle que soit la recherche (publicité, page générique, titre vide)"],
+  ["doublon", "Doublon", "Même nouvelle déjà vue dans un autre article"],
+  ["mots_faux", "Mots-clés faux", "Les mots-clés ou les thèmes affichés ne correspondent pas à l'article"],
+  ["traduction_fausse", "Traduction fausse", "La traduction du titre est fausse ou trompeuse"]];
 let cle = lire("recherche_cle"), base = lire("recherche_base"), derniere = "", moteur = "", tout = [], page = 1;
 let espace = "actualite";   // « actualite » (flux et briefs) ou « veille » : jamais mélangés (décision du 2026-12-05)
 let origine = "libre";      // d'où vient la recherche : « libre », « nuage » ou « metaculus » (enregistré avec chaque note)
@@ -238,7 +248,10 @@ function afficher() {
         : `<div class="juge" data-i="${debut + i}">Pertinent ?
         <button type="button" class="leger p" data-note="1">oui</button>
         <button type="button" class="leger n" data-note="0">non</button>
-        <span class="ok"></span></div>`}</li>`).join("");
+        <span class="ok"></span></div>`}
+      <div class="signaux" data-i="${debut + i}">${SIGNAUX.filter(([k]) => k !== "traduction_fausse" || x.titre_fr)
+        .map(([k, lib, aide]) => `<button type="button" data-signal="${k}" title="${aide}"
+          aria-pressed="${(x.signaux || []).includes(k)}">${lib}</button>`).join("")}</div></li>`).join("");
   $("res").querySelectorAll(".juge[data-i]").forEach(div => {
     const x = tout[+div.dataset.i];
     div.querySelectorAll("button").forEach(b => b.addEventListener("click", async () => {
@@ -254,6 +267,21 @@ function afficher() {
         div.querySelectorAll("button").forEach(o => o.disabled = false);
         div.querySelector(".ok").textContent = err.message;
       }
+    }));
+  });
+  $("res").querySelectorAll(".signaux").forEach(div => {
+    const x = tout[+div.dataset.i];
+    div.querySelectorAll("button").forEach(b => b.addEventListener("click", async () => {
+      const actif = b.getAttribute("aria-pressed") === "true";
+      b.disabled = true;
+      try {
+        await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, signal: b.dataset.signal, annule: actif,
+                                moteur, origine, espace})});
+        b.setAttribute("aria-pressed", String(!actif));
+        x.signaux = (x.signaux || []).filter(k => k !== b.dataset.signal).concat(actif ? [] : [b.dataset.signal]);
+      } catch (err) { b.title = err.message; }
+      b.disabled = false;
     }));
   });
   // pagination numérotée : Précédente, 1 … 10 (fenêtre autour de la page), Suivante
