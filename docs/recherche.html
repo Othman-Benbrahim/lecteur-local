@@ -120,8 +120,8 @@ nav.pages button:disabled{opacity:.35;cursor:default}
  </div>
 
  <aside id="gauche" class="cote" hidden>
-  <h2>À noter aujourd'hui</h2>
-  <p class="aide">Dix termes tirés chaque jour parmi les moins notés. Cliquez, notez quelques résultats : le terme est remplacé.</p>
+  <h2 id="titreG">À noter aujourd'hui</h2>
+  <p class="aide" id="aideG">Dix termes tirés chaque jour parmi les moins notés. Cliquez, notez quelques résultats : le terme est remplacé.</p>
   <div id="nuageG" class="nuage"></div>
  </aside>
 
@@ -179,6 +179,7 @@ function choisirEspace(e) {
 document.querySelectorAll(".espaces button").forEach(b => b.addEventListener("click", () => {
   if (b.dataset.espace === espace) return;
   choisirEspace(b.dataset.espace);
+  chargerNuages();                                   // le nuage de gauche suit l'espace choisi
   if (derniere) lancer(derniere, "libre");
 }));
 
@@ -187,7 +188,11 @@ function taille(n) { return (12 + Math.min(6, Math.round(Math.log2(1 + n) * 1.6)
 async function chargerNuages() {
   if (!cle || !base) return;
   let d;
-  try { d = await appeler("/api/nuages"); } catch (err) { return; }
+  try { d = await appeler("/api/nuages?espace=" + espace); } catch (err) { return; }
+  const veille = d.espace === "veille";
+  $("titreG").textContent = veille ? "Mots-clés de la veille à noter" : "À noter aujourd'hui";
+  $("aideG").textContent = (veille ? "Dix mots-clés de la veille (arXiv, GitHub, Zenodo)" : "Dix termes de la carte")
+    + ", tirés chaque jour parmi les moins notés. Cliquez, notez quelques résultats : le terme est remplacé.";
   const puce = (e, orig) => `<button type="button" class="${e.resultats ? "" : "vide"}" data-terme="${esc(e.terme)}"
       data-orig="${orig}" style="font-size:${taille(e.resultats)}" title="${esc((e.question ? e.question + " · " : "")
       + (e.resultats ? e.resultats + " résultat(s), " + e.notes + " noté(s)" : "aucun résultat dans nos sources"))}">${esc(e.terme)}</button>`;
@@ -200,8 +205,8 @@ async function chargerNuages() {
   $("gauche").hidden = false; $("droite").hidden = false;
   document.querySelectorAll(".nuage button[data-terme]").forEach(b => b.addEventListener("click", () => {
     $("q").value = b.dataset.terme;
-    choisirEspace("actualite");                  // les nuages cherchent dans l'actualité
-    lancer(b.dataset.terme, b.dataset.orig);
+    if (b.dataset.orig === "metaculus" && espace !== "actualite") { choisirEspace("actualite"); chargerNuages(); }
+    lancer(b.dataset.terme, b.dataset.orig);     // gauche : dans l'espace affiché ; Metaculus : dans l'actualité
     window.scrollTo({top: 0, behavior: "smooth"});
   }));
 }
@@ -240,7 +245,7 @@ function afficher() {
       div.querySelectorAll("button").forEach(o => o.disabled = true);
       try {
         await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
-          body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur, origine})});
+          body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur, origine, espace})});
         x.note = +b.dataset.note;           // la note reste, et le serveur la rendra aux prochaines recherches
         div.removeAttribute("data-i");
         div.textContent = "Noté : " + (x.note === 1 ? "pertinent" : "pas pertinent");
