@@ -59,6 +59,10 @@ nav.pages button:disabled{opacity:.35;cursor:default}
 #reglages p{font-size:12.5px;color:var(--doux);margin:8px 0 0}
 .espaces{display:flex;justify-content:center;gap:6px;margin:12px 0 0;flex-wrap:wrap}
 .espaces button{background:transparent;color:var(--accent);border:1px solid var(--trait);padding:4px 14px;font-size:13px}
+.tris{margin-top:6px}
+.tris button{font-size:12px;padding:2px 12px}
+.res li.bruit{opacity:.45}
+.res li.bruit:hover{opacity:1}
 .espaces button[aria-checked=true]{background:var(--accent);border-color:var(--accent);color:#fff}
 .cote{margin:18px 0 0;padding:12px 14px;border:1px solid var(--trait);border-radius:12px;background:var(--panneau)}
 .cote h2{font-size:14px;margin:0 0 4px}
@@ -135,6 +139,10 @@ nav.pages button:disabled{opacity:.35;cursor:default}
     <button type="button" role="radio" aria-checked="true" data-espace="actualite">Actualité</button>
     <button type="button" role="radio" aria-checked="false" data-espace="veille">Veille (arXiv, GitHub, Zenodo)</button>
   </div>
+  <div class="espaces tris" role="radiogroup" aria-label="Ordre des résultats">
+    <button type="button" role="radio" aria-checked="true" data-tri="recents">Récents d'abord</button>
+    <button type="button" role="radio" aria-checked="false" data-tri="utiles" title="Selon tes notes : les sources souvent utiles montent (prudent tant qu'il y a peu de notes)">Utiles d'abord</button>
+  </div>
  </div>
 
  <aside id="gauche" class="cote" hidden>
@@ -184,7 +192,8 @@ const SIGNAUX = [
   ["traduction_fausse", "Traduction fausse", "La traduction du titre est fausse ou trompeuse"]];
 let cle = lire("recherche_cle"), base = lire("recherche_base"), derniere = "", moteur = "", tout = [], page = 1;
 let espace = "actualite";   // « actualite » (flux et briefs) ou « veille » : jamais mélangés (décision du 2026-12-05)
-let origine = "libre";      // d'où vient la recherche : « libre », « nuage » ou « metaculus » (enregistré avec chaque note)
+let origine = "libre";
+let tri = "recents";        // « recents » (par défaut, décision de l'auteur) ou « utiles » (selon ses notes)      // d'où vient la recherche : « libre », « nuage » ou « metaculus » (enregistré avec chaque note)
 
 function majReglages() {
   $("reglages").hidden = Boolean(cle && base);
@@ -229,6 +238,13 @@ async function chargerBilan() {
     + `<p class="aide">${esc(b.avertissement || "")}. Visible ici seulement, jamais publié.</p>`;
   $("bilan").hidden = false;
 }
+
+document.querySelectorAll(".tris button").forEach(b => b.addEventListener("click", () => {
+  if (b.dataset.tri === tri) return;
+  tri = b.dataset.tri;
+  document.querySelectorAll(".tris button").forEach(o => o.setAttribute("aria-checked", String(o.dataset.tri === tri)));
+  if (derniere) lancer(derniere, origine);
+}));
 
 function taille(n) { return (12 + Math.min(6, Math.round(Math.log2(1 + n) * 1.6))) + "px"; }
 
@@ -277,8 +293,8 @@ function afficher() {
   const n = tout.length, pages = Math.max(1, Math.ceil(n / PAR_PAGE));
   page = Math.min(Math.max(1, page), pages);
   const debut = (page - 1) * PAR_PAGE, L = tout.slice(debut, debut + PAR_PAGE);
-  $("etat").textContent = n ? `${n} résultat${n > 1 ? "s" : ""} (${espace === "veille" ? "veille" : "actualité"}), les plus récents d'abord · page ${page} sur ${pages}` : `Aucun résultat (${espace === "veille" ? "veille" : "actualité"}).`;
-  $("res").innerHTML = L.map((x, i) => `<li>
+  $("etat").textContent = n ? `${n} résultat${n > 1 ? "s" : ""} (${espace === "veille" ? "veille" : "actualité"}), ${tri === "utiles" ? "les plus utiles d'abord" : "les plus récents d'abord"} · page ${page} sur ${pages}` : `Aucun résultat (${espace === "veille" ? "veille" : "actualité"}).`;
+  $("res").innerHTML = L.map((x, i) => `<li class="${(x.signaux || []).includes("bruit") ? "bruit" : ""}">
       <div class="meta">${esc(x.source)} · ${esc((x.date || "").slice(0, 10))} · ${esc(x.genre)}</div>
       <a class="t" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre_fr || x.titre)}</a>
       ${x.titre_fr ? `<div class="orig">Titre d'origine : ${esc(x.titre)}</div>` : ""}
@@ -323,6 +339,7 @@ function afficher() {
                                 moteur, origine, espace})});
         b.setAttribute("aria-pressed", String(!actif));
         x.signaux = (x.signaux || []).filter(k => k !== b.dataset.signal).concat(actif ? [] : [b.dataset.signal]);
+        div.closest("li").classList.toggle("bruit", x.signaux.includes("bruit"));   // descend en fin de liste à la prochaine recherche
         div.querySelector(".err")?.remove();
       } catch (err) {
         div.querySelector(".err")?.remove();
@@ -349,9 +366,9 @@ async function lancer(q, orig) {
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = "Recherche…";
   document.body.classList.add("resultats");
   try {
-    const d = await appeler("/api/recherche?n=200&espace=" + espace + "&q=" + encodeURIComponent(q));
+    const d = await appeler("/api/recherche?n=200&espace=" + espace + "&tri=" + tri + "&q=" + encodeURIComponent(q));
     moteur = d.moteur || "";
-    tout = (d.resultats || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+    tout = (d.resultats || []).slice();        // l'ordre vient du serveur (tri choisi ; « bruit » en fin de liste)
     afficher();
   } catch (err) { $("etat").textContent = err.message; }
 }
