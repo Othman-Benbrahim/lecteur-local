@@ -8,112 +8,187 @@
 <style>
 :root{
   --fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;
-  --oui:#2e7d4f;--non:#b23a3a;--attente:#b5651d;--ombre:rgba(0,0,0,.06);
+  --oui:#2e7d4f;--non:#b23a3a;--ombre:rgba(0,0,0,.08);
+  --i1:#2f5d8a;--i2:#5f8fbf;--i3:#b5651d;--i4:#2e7d4f;--i5:#d9d6cc;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
-  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--ombre:rgba(0,0,0,.3);}}
+  --oui:#5fbf86;--non:#e07070;--ombre:rgba(0,0,0,.35);
+  --i1:#7fb0de;--i2:#4f7fae;--i3:#e0a060;--i4:#5fbf86;--i5:#3a3934;}}
 :root[data-theme="dark"]{
   --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
-  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--ombre:rgba(0,0,0,.3);}
+  --oui:#5fbf86;--non:#e07070;--ombre:rgba(0,0,0,.35);
+  --i1:#7fb0de;--i2:#4f7fae;--i3:#e0a060;--i4:#5fbf86;--i5:#3a3934;}
 html,body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:820px;margin:0 auto;padding:28px 16px 60px}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
 a{color:var(--accent)}
-h1{font-size:22px;margin:0 0 4px}
-.sous{color:var(--doux);font-size:13px;margin:0 0 22px}
-form{display:flex;gap:8px}
-input[type=search],input[type=password],input[type=url]{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--trait);border-radius:24px;background:var(--panneau);color:var(--texte);font:inherit;box-shadow:0 1px 3px var(--ombre)}
-button{padding:10px 16px;border:1px solid var(--accent);border-radius:24px;background:var(--accent);color:#fff;font:inherit;cursor:pointer}
-button.leger{background:transparent;color:var(--accent);padding:4px 10px;font-size:12.5px}
-.etat{color:var(--doux);font-size:13px;margin:12px 4px}
-.res{list-style:none;padding:0;margin:8px 0 0}
+.retour{font-size:13px;margin:0}
+.accueil{text-align:center;margin:26px 0 18px;transition:margin .2s}
+.accueil svg{width:min(260px,70vw);height:auto;display:block;margin:0 auto 6px}
+.accueil h1{font-size:24px;font-weight:600;margin:0;letter-spacing:.2px}
+.accueil p{color:var(--doux);font-size:13px;margin:4px 0 0}
+body.resultats .accueil{margin:10px 0 12px}
+body.resultats .accueil svg{width:120px}
+body.resultats .accueil p{display:none}
+form#f{display:flex;gap:8px;max-width:640px;margin:0 auto}
+input{flex:1;min-width:0;padding:12px 18px;border:1px solid var(--trait);border-radius:26px;background:var(--panneau);color:var(--texte);font:inherit;box-shadow:0 1px 6px var(--ombre)}
+input:focus{outline:2px solid var(--accent);outline-offset:1px}
+button{padding:10px 18px;border:1px solid var(--accent);border-radius:26px;background:var(--accent);color:#fff;font:inherit;cursor:pointer}
+button.leger{background:transparent;color:var(--accent);padding:3px 11px;font-size:12.5px}
+.etat{color:var(--doux);font-size:13px;margin:14px 4px 0}
+.res{list-style:none;padding:0;margin:6px 0 0}
 .res li{padding:14px 4px;border-bottom:1px solid var(--trait)}
-.res .t{font-size:16.5px;text-decoration:none}
+.res .meta{color:var(--doux);font-size:12.5px;overflow-wrap:anywhere}
+.res .t{display:block;font-size:17px;text-decoration:none;margin-top:1px}
 .res .t:hover{text-decoration:underline}
-.meta{color:var(--doux);font-size:12.5px;margin-top:3px;overflow-wrap:anywhere}
 .juge{margin-top:6px;display:flex;gap:6px;align-items:center;font-size:12.5px;color:var(--doux)}
 .juge button[aria-pressed=true].p{background:var(--oui);border-color:var(--oui);color:#fff}
 .juge button[aria-pressed=true].n{background:var(--non);border-color:var(--non);color:#fff}
-details{margin-top:28px;font-size:13px;color:var(--doux)}
-details form{margin-top:8px;flex-wrap:wrap}
-.retour{font-size:13px}
+nav.pages{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:22px 0 0}
+nav.pages button{background:transparent;color:var(--accent);border:1px solid transparent;border-radius:8px;min-width:36px;padding:6px 10px}
+nav.pages button[aria-current=page]{border-color:var(--accent);font-weight:600;color:var(--texte)}
+nav.pages button:disabled{opacity:.35;cursor:default}
+#reglages{max-width:640px;margin:26px auto 0;padding:16px;border:1px solid var(--trait);border-radius:12px;background:var(--panneau)}
+#reglages h2{font-size:15px;margin:0 0 8px}
+#reglages form{display:flex;flex-direction:column;gap:8px}
+#reglages p{font-size:12.5px;color:var(--doux);margin:8px 0 0}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main>
   <p class="retour"><a href="index.html">← Retour à la carte des écosystèmes</a></p>
-  <h1>Recherche dans nos sources</h1>
-  <p class="sous">Flux suivis par la carte, briefs et veille (titres, dates, liens), interrogés sur le serveur. Notez chaque résultat : ces jugements servent à évaluer et à régler le moteur.</p>
+
+  <div class="accueil">
+    <!-- Illustration originale : un arbre de la connaissance dont les branches portent des sources, vu à travers une loupe -->
+    <svg viewBox="0 0 260 120" role="img" aria-label="Arbre de la connaissance vu à travers une loupe">
+      <g fill="none" stroke-linecap="round">
+        <path d="M118 108 V70" stroke="var(--i1)" stroke-width="5"/>
+        <path d="M118 84 C104 76 96 66 92 54" stroke="var(--i1)" stroke-width="3.5"/>
+        <path d="M118 78 C132 70 140 60 144 46" stroke="var(--i1)" stroke-width="3.5"/>
+        <path d="M118 72 C116 60 120 46 118 32" stroke="var(--i1)" stroke-width="3"/>
+        <path d="M92 54 C82 50 74 44 70 34" stroke="var(--i2)" stroke-width="2.4"/>
+        <path d="M92 54 C96 44 94 36 98 26" stroke="var(--i2)" stroke-width="2.4"/>
+        <path d="M144 46 C154 42 162 34 166 26" stroke="var(--i2)" stroke-width="2.4"/>
+        <path d="M144 46 C140 38 142 30 138 22" stroke="var(--i2)" stroke-width="2.4"/>
+        <path d="M100 110 Q118 102 136 110" stroke="var(--i5)" stroke-width="3"/>
+      </g>
+      <g>
+        <circle cx="70" cy="32" r="6" fill="var(--i3)"/><circle cx="98" cy="24" r="5" fill="var(--i4)"/>
+        <circle cx="118" cy="29" r="6.5" fill="var(--i2)"/><circle cx="138" cy="20" r="5" fill="var(--i3)"/>
+        <circle cx="166" cy="24" r="6" fill="var(--i4)"/><circle cx="92" cy="52" r="4" fill="var(--i2)"/>
+        <circle cx="144" cy="44" r="4" fill="var(--i2)"/>
+      </g>
+      <g>
+        <circle cx="186" cy="62" r="24" fill="var(--panneau)" fill-opacity=".55" stroke="var(--i1)" stroke-width="4.5"/>
+        <path d="M203 79 L224 100" stroke="var(--i1)" stroke-width="7" stroke-linecap="round"/>
+        <path d="M174 52 Q180 46 188 46" stroke="var(--i5)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <circle cx="186" cy="64" r="5" fill="var(--i3)"/>
+      </g>
+    </svg>
+    <h1>Recherche dans nos sources</h1>
+    <p>Flux de la carte, briefs et veille · notez chaque résultat pour régler le moteur</p>
+  </div>
 
   <form id="f" role="search">
-    <input id="q" type="search" placeholder="Rechercher (ex. : drones mer Noire)" aria-label="Recherche" autocomplete="off">
+    <input id="q" type="search" placeholder="Rechercher, par exemple : drones mer Noire" aria-label="Recherche" autocomplete="off">
     <button type="submit">Chercher</button>
   </form>
-  <div id="etat" class="etat"></div>
+  <div id="etat" class="etat" role="status"></div>
   <ul id="res" class="res"></ul>
+  <nav id="pages" class="pages" aria-label="Pages de résultats"></nav>
 
-  <details id="reglages">
-    <summary>Réglages (clé secrète, adresse du serveur)</summary>
+  <section id="reglages" hidden>
+    <h2>Réglages</h2>
     <form id="fr">
       <input id="cle" type="password" placeholder="Clé secrète" aria-label="Clé secrète" autocomplete="off">
       <input id="base" type="url" placeholder="Adresse du serveur (https://…)" aria-label="Adresse du serveur">
       <button type="submit">Enregistrer</button>
     </form>
-    <p>La clé et l'adresse restent dans ce navigateur seulement. Sans elles, la recherche ne peut pas joindre le serveur.</p>
-  </details>
+    <p>Gardés dans ce navigateur seulement. Ce cadre disparaît une fois les réglages enregistrés, et revient si la clé est refusée.</p>
+  </section>
 </main>
 <script>
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const lire = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
-const ecrire = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
-let cle = lire("recherche_cle"), base = lire("recherche_base"), derniere = "", moteur = "";
-$("cle").value = cle; $("base").value = base;
-if (!cle || !base) $("reglages").open = true;
+const ecrire = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
+const PAR_PAGE = 10;
+let cle = lire("recherche_cle"), base = lire("recherche_base"), derniere = "", moteur = "", tout = [], page = 1;
+
+function majReglages() {
+  $("reglages").hidden = Boolean(cle && base);
+  $("cle").value = cle; $("base").value = base;
+}
+majReglages();
 
 $("fr").addEventListener("submit", e => {
   e.preventDefault();
   cle = $("cle").value.trim(); base = $("base").value.trim().replace(/\/+$/, "");
   ecrire("recherche_cle", cle); ecrire("recherche_base", base);
-  $("etat").textContent = "Réglages enregistrés.";
+  majReglages();
+  $("etat").textContent = cle && base ? "Réglages enregistrés." : "Il manque la clé ou l'adresse.";
 });
 
 async function appeler(chemin, options = {}) {
-  if (!base || !cle) throw new Error("Renseignez la clé et l'adresse du serveur dans les réglages.");
+  if (!base || !cle) { majReglages(); throw new Error("Renseignez la clé et l'adresse du serveur."); }
   const r = await fetch(base + chemin, {...options, headers: {"X-Cle": cle, ...(options.headers || {})}});
   const d = await r.json().catch(() => ({}));
+  if (r.status === 401) { cle = ""; ecrire("recherche_cle", ""); majReglages(); throw new Error("Clé refusée : saisissez-la de nouveau."); }
   if (!r.ok) throw new Error(d.erreur || ("erreur " + r.status));
   return d;
+}
+
+function afficher() {
+  const n = tout.length, pages = Math.max(1, Math.ceil(n / PAR_PAGE));
+  page = Math.min(Math.max(1, page), pages);
+  const debut = (page - 1) * PAR_PAGE, L = tout.slice(debut, debut + PAR_PAGE);
+  $("etat").textContent = n ? `${n} résultat${n > 1 ? "s" : ""}, les plus récents d'abord · page ${page} sur ${pages}` : "Aucun résultat.";
+  $("res").innerHTML = L.map((x, i) => `<li>
+      <div class="meta">${esc(x.source)} · ${esc((x.date || "").slice(0, 10))} · ${esc(x.genre)}</div>
+      <a class="t" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre)}</a>
+      <div class="meta">${esc(x.lien)}</div>
+      <div class="juge" data-i="${debut + i}">Pertinent ?
+        <button type="button" class="leger p" aria-pressed="${x._note === 1}" data-note="1">oui</button>
+        <button type="button" class="leger n" aria-pressed="${x._note === 0}" data-note="0">non</button>
+        <span class="ok">${x._note === undefined ? "" : "noté"}</span></div></li>`).join("");
+  $("res").querySelectorAll(".juge").forEach(div => {
+    const x = tout[+div.dataset.i];
+    div.querySelectorAll("button").forEach(b => b.addEventListener("click", async () => {
+      try {
+        await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur})});
+        x._note = +b.dataset.note;
+        div.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
+        div.querySelector(".ok").textContent = "noté";
+      } catch (err) { div.querySelector(".ok").textContent = err.message; }
+    }));
+  });
+  // pagination numérotée : Précédente, 1 … 10 (fenêtre autour de la page), Suivante
+  const nav = $("pages");
+  if (pages <= 1) { nav.innerHTML = ""; return; }
+  const deb = Math.max(1, Math.min(page - 4, pages - 9)), fin = Math.min(pages, deb + 9);
+  let h = `<button type="button" data-p="${page - 1}" ${page === 1 ? "disabled" : ""}>‹ Précédente</button>`;
+  for (let p = deb; p <= fin; p++) h += `<button type="button" data-p="${p}" ${p === page ? 'aria-current="page"' : ""}>${p}</button>`;
+  h += `<button type="button" data-p="${page + 1}" ${page === pages ? "disabled" : ""}>Suivante ›</button>`;
+  nav.innerHTML = h;
+  nav.querySelectorAll("button[data-p]").forEach(b => b.addEventListener("click", () => {
+    page = +b.dataset.p; afficher(); window.scrollTo({top: 0, behavior: "smooth"});
+  }));
 }
 
 $("f").addEventListener("submit", async e => {
   e.preventDefault();
   const q = $("q").value.trim();
   if (!q) return;
-  derniere = q; $("res").innerHTML = ""; $("etat").textContent = "Recherche…";
+  derniere = q; tout = []; page = 1;
+  $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = "Recherche…";
+  document.body.classList.add("resultats");
   try {
-    const d = await appeler("/api/recherche?n=30&q=" + encodeURIComponent(q));
+    const d = await appeler("/api/recherche?n=200&q=" + encodeURIComponent(q));
     moteur = d.moteur || "";
-    const L = d.resultats || [];
-    $("etat").textContent = L.length ? `${L.length} résultat${L.length > 1 ? "s" : ""} · ${moteur}` : "Aucun résultat.";
-    $("res").innerHTML = L.map((x, i) => `<li>
-      <a class="t" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre)}</a>
-      <div class="meta">${esc(x.source)} · ${esc((x.date || "").slice(0, 10))} · ${esc(x.genre)} · ${esc(x.lien)}</div>
-      <div class="juge" data-i="${i}">Pertinent ?
-        <button type="button" class="leger p" aria-pressed="false" data-note="1">oui</button>
-        <button type="button" class="leger n" aria-pressed="false" data-note="0">non</button>
-        <span class="ok"></span></div></li>`).join("");
-    $("res").querySelectorAll(".juge").forEach(div => {
-      const x = L[+div.dataset.i];
-      div.querySelectorAll("button").forEach(b => b.addEventListener("click", async () => {
-        try {
-          await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
-            body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur})});
-          div.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
-          div.querySelector(".ok").textContent = "noté";
-        } catch (err) { div.querySelector(".ok").textContent = err.message; }
-      }));
-    });
+    tout = (d.resultats || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+    afficher();
   } catch (err) { $("etat").textContent = err.message; }
 });
 </script>
