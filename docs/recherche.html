@@ -68,6 +68,12 @@ nav.pages button:disabled{opacity:.35;cursor:default}
 .nuage button:hover{border-color:var(--accent)}
 .nuage button.vide{color:var(--doux);border-style:dashed}
 .nuage .vide-titre{width:100%;font-size:11.5px;color:var(--doux);margin:6px 0 0}
+.nuage details.off{width:100%;margin-top:8px;font-size:12.5px}
+.nuage details.off summary{cursor:pointer;color:var(--doux)}
+.nuage .fam{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.nuage .fam .vide-titre{font-weight:600;color:var(--texte)}
+.nuage .fam .q{width:100%;font-size:11.5px;color:var(--doux);font-style:italic;margin-top:4px}
+.nuage .fam button{font-size:11.5px!important}
 @media (min-width:1180px){
   main{max-width:1260px;display:grid;grid-template-columns:220px minmax(0,1fr) 240px;grid-template-rows:auto auto 1fr;column-gap:24px}
   .haut{grid-column:2;grid-row:1}
@@ -132,7 +138,7 @@ nav.pages button:disabled{opacity:.35;cursor:default}
 
  <aside id="droite" class="cote" hidden>
   <h2>Thèmes des questions Metaculus</h2>
-  <p class="aide">Mots de recherche des questions du bot, tels quels. En pointillé : aucun résultat dans nos sources (trou de couverture).</p>
+  <p class="aide">Un mot de recherche par question du bot, tel quel. Les questions sans aucun résultat dans nos sources sont rangées à part, par famille (trous de couverture).</p>
   <div id="nuageD" class="nuage"></div>
  </aside>
 
@@ -207,12 +213,16 @@ async function chargerNuages() {
   const puce = (e, orig) => `<button type="button" class="${e.resultats ? "" : "vide"}" data-terme="${esc(e.terme)}"
       data-orig="${orig}" style="font-size:${taille(e.resultats)}" title="${esc((e.question ? e.question + " · " : "")
       + (e.resultats ? e.resultats + " résultat(s), " + e.notes + " noté(s)" : "aucun résultat dans nos sources"))}">${esc(e.terme)}</button>`;
-  const g = d.gauche || [], dr = d.droite || [];
+  const g = d.gauche || [], dr = (d.droite && d.droite.termes) || [], off = (d.droite && d.droite.off) || {};
   $("nuageG").innerHTML = g.length ? g.map(e => puce(e, "nuage")).join("") : `<span class="aide">Tout est noté pour aujourd'hui.</span>`;
-  const pleins = dr.filter(e => e.resultats), vides = dr.filter(e => !e.resultats);
-  $("nuageD").innerHTML = pleins.map(e => puce(e, "metaculus")).join("")
-    + (vides.length ? `<div class="vide-titre">Sans résultat (${vides.length}) :</div>` + vides.map(e => puce(e, "metaculus")).join("") : "")
-    || `<span class="aide">Aucun thème pour l'instant.</span>`;
+  const familles = Object.entries(off), nOff = familles.reduce((k, [, qs]) => k + qs.length, 0);
+  $("nuageD").innerHTML = (dr.length ? dr.map(e => puce({...e, question: e.famille + " · " + e.question}, "metaculus")).join("")
+      : `<span class="aide">Aucune question avec des résultats à noter.</span>`)
+    + (nOff ? `<details class="off"><summary>Hors index : ${nOff} question${nOff > 1 ? "s" : ""}, par famille</summary>`
+      + familles.map(([fam, qs]) => `<div class="fam"><div class="vide-titre">${esc(fam)} (${qs.length})</div>`
+        + qs.map(q => `<div class="q" title="${esc(q.question)}">${esc(q.question)}</div>`
+          + q.termes.map(t => puce({terme: t, resultats: 0, notes: 0, question: q.question}, "metaculus")).join("")).join("")
+        + `</div>`).join("") + `</details>` : "");
   $("gauche").hidden = false; $("droite").hidden = false;
   document.querySelectorAll(".nuage button[data-terme]").forEach(b => b.addEventListener("click", () => {
     $("q").value = b.dataset.terme;
