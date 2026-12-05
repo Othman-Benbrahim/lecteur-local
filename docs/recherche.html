@@ -46,6 +46,7 @@ button.leger{background:transparent;color:var(--accent);padding:3px 11px;font-si
 .signaux{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
 .signaux button{background:transparent;color:var(--doux);border:1px dashed var(--trait);border-radius:12px;padding:1px 9px;font-size:11.5px}
 .signaux button:hover{border-color:var(--doux)}
+.signaux .err{font-size:11.5px;color:var(--non);align-self:center}
 .signaux button[aria-pressed=true]{color:var(--texte);border-style:solid;border-color:var(--texte)}
 .res .orig{color:var(--doux);font-size:13px;font-style:italic;margin-top:1px}
 nav.pages{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:22px 0 0}
@@ -280,7 +281,11 @@ function afficher() {
                                 moteur, origine, espace})});
         b.setAttribute("aria-pressed", String(!actif));
         x.signaux = (x.signaux || []).filter(k => k !== b.dataset.signal).concat(actif ? [] : [b.dataset.signal]);
-      } catch (err) { b.title = err.message; }
+        div.querySelector(".err")?.remove();
+      } catch (err) {
+        div.querySelector(".err")?.remove();
+        div.insertAdjacentHTML("beforeend", `<span class="err">non enregistré : ${esc(err.message)}</span>`);
+      }
       b.disabled = false;
     }));
   });
