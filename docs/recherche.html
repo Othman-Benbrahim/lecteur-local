@@ -69,6 +69,12 @@ body.question #choixEspace, body.question #choixTri{display:none}
 .listeQ button.qt{all:unset;cursor:pointer;color:var(--accent);font-size:16px;line-height:1.4;display:block}
 .listeQ button.qt:hover{text-decoration:underline}
 .listeQ button.qt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.pastille{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--trait);border-radius:12px;padding:0 4px 0 9px;margin:2px 0;color:var(--texte)}
+.pastille button{background:transparent;border:none;color:var(--doux);padding:0 4px;font-size:14px;line-height:1;cursor:pointer}
+.pastille button:hover{color:var(--non)}
+form.ajout{display:inline}
+form.ajout input{flex:none;width:150px;padding:2px 10px;font-size:12.5px;border-radius:12px;box-shadow:none}
+.res .raisons.explo{color:var(--i3, #b5651d)}
 button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;font-size:12.5px;cursor:pointer;text-decoration:underline}
 .tris button{font-size:12px;padding:2px 12px}
 .res li.bruit{opacity:.45}
@@ -269,6 +275,7 @@ document.querySelectorAll(".tris button").forEach(b => b.addEventListener("click
 }));
 
 let questionsListe = [], pageQ = 1;
+let objetsCourants = null, objetsLus = [];   // pastilles du découpage (null : ceux lus dans la question)
 
 function pagination(nav, pages, courante, aller) {     // même pagination numérotée que les résultats
   if (pages <= 1) { nav.innerHTML = ""; return; }
@@ -386,7 +393,8 @@ function afficher() {
       <div class="meta">${esc(x.lien)}</div>
       ${x.mots ? `<div class="mots">Mots-clés : ${esc(x.mots)}</div>` : ""}
       ${x.themes ? `<div class="mots">Thèmes de la carte (flux) : ${esc(x.themes)}</div>` : ""}
-      ${x.raisons ? `<div class="raisons">Pourquoi : ${(x.objets_trouves || []).length ? "noms " + esc(x.objets_trouves.join(", ")) : "aucun nom"}${(x.mots_famille_trouves || []).length ? " · mots de la famille " + esc(x.mots_famille_trouves.join(", ")) : ""}${x.raisons.sens ? " · sens " + x.raisons.sens.toFixed(2) : ""}</div>` : ""}
+      ${x.exploration ? `<div class="raisons explo">Exploration : cet article a été écarté par les filtres (${esc(x.motif_exclusion || "")}). Notez-le : s'il est souvent utile, les filtres sont trop stricts.</div>` : ""}
+      ${x.raisons && !x.exploration ? `<div class="raisons">Pourquoi : ${(x.objets_trouves || []).length ? "noms " + esc(x.objets_trouves.join(", ")) : "aucun nom"}${(x.mots_famille_trouves || []).length ? " · mots de la famille " + esc(x.mots_famille_trouves.join(", ")) : ""}${x.raisons.sens ? " · sens " + x.raisons.sens.toFixed(2) : ""}</div>` : ""}
       ${x.note === 0 || x.note === 1 || x.note === -1
         ? `<div class="juge">Noté : ${LIB_NOTE[x.note]}</div>`
         : `<div class="juge" data-i="${debut + i}">${mode === "question" ? "Utile pour trancher ?" : "Pertinent ?"}
@@ -404,7 +412,10 @@ function afficher() {
       try {
         await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
           body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur, origine, espace,
-                                tri, page, rang: +div.dataset.i + 1, score: mode === "question" ? x.score_question : x.score, champ: x.champ, mode})});
+                                tri, page, rang: +div.dataset.i + 1, score: mode === "question" ? x.score_question : x.score, champ: x.champ, mode,
+                                raisons: mode === "question" ? {...(x.raisons || {}), objets_trouves: x.objets_trouves,
+                                  mots_famille: x.mots_famille_trouves, exploration: !!x.exploration,
+                                  motif_exclusion: x.motif_exclusion} : undefined})});
         x.note = +b.dataset.note;           // la note reste, et le serveur la rendra aux prochaines recherches
         div.removeAttribute("data-i");
         div.textContent = "Noté : " + LIB_NOTE[x.note];
@@ -454,19 +465,43 @@ function afficher() {
   }));
 }
 
-async function lancer(q, orig) {
+async function corriger(objets) {        // l'auteur retire ou ajoute un nom : enregistré, puis recherche relancée
+  objetsCourants = objets;
+  appeler("/api/correction", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({q: derniere, objets_lus: objetsLus, objets})}).catch(() => {});
+  lancer(derniere, origine, true);
+}
+
+async function lancer(q, orig, corrige = false) {
+  if (!corrige) objetsCourants = null;
   derniere = q; origine = orig; tout = []; page = 1;
   $("questions").hidden = true;
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = "Recherche…";
   document.body.classList.add("resultats");
   try {
-    const d = mode === "question" ? await appeler("/api/question?q=" + encodeURIComponent(q))
+    const d = mode === "question" ? await appeler("/api/question?q=" + encodeURIComponent(q)
+                                    + (objetsCourants && corrige ? "&objets=" + encodeURIComponent(objetsCourants.join("|")) : ""))
                                   : await appeler("/api/recherche?n=200&espace=" + espace + "&tri=" + tri + "&q=" + encodeURIComponent(q));
     moteur = d.moteur || "";
     const dec = d.decoupage;
-    $("decoupage").innerHTML = dec ? esc(`Question lue : noms ${dec.objets.join(", ") || "aucun"} · famille ${(dec.familles || [])[0] || "aucune"}`
-      + `${dec.echeance ? " · échéance " + dec.echeance : ""}${d.sens === false ? " · (proximité de sens indisponible)" : ""}`)
-      + ` · <button type="button" class="retourQ" id="retourQ">← liste des questions</button>` : "";
+    if (dec) {
+      if (!dec.corrige) objetsLus = dec.objets.slice();
+      objetsCourants = dec.objets.slice();
+      $("decoupage").innerHTML = `Noms cherchés : ${dec.objets.map((o, i) =>
+          `<span class="pastille">${esc(o)}<button type="button" data-retire="${i}" title="Retirer ce nom" aria-label="Retirer ${esc(o)}">×</button></span>`).join(" ")}
+        <form id="ajoutNom" class="ajout"><input id="nomAjoute" placeholder="+ ajouter un nom" aria-label="Ajouter un nom" autocomplete="off"></form>
+        <br>${esc(`Famille ${(dec.familles || [])[0] || "aucune"}${dec.echeance ? " · échéance " + dec.echeance : ""}`
+          + `${d.sens === false ? " · (proximité de sens indisponible)" : ""}${d.exclus ? " · " + d.exclus + " article(s) écartés par les filtres" : ""}`)}
+        · <button type="button" class="retourQ" id="retourQ">← liste des questions</button>`;
+      $("decoupage").querySelectorAll("button[data-retire]").forEach(b => b.addEventListener("click", () => {
+        corriger(objetsCourants.filter((_, i) => i !== +b.dataset.retire));
+      }));
+      $("ajoutNom").addEventListener("submit", e => {
+        e.preventDefault();
+        const v = $("nomAjoute").value.trim();
+        if (v) corriger(objetsCourants.concat([v]));
+      });
+    } else $("decoupage").textContent = "";
     $("retourQ")?.addEventListener("click", () => { montrerQuestions(); window.scrollTo({top: 0, behavior: "smooth"}); });
     tout = (d.resultats || []).slice();        // l'ordre vient du serveur (tri choisi ; « bruit » en fin de liste)
     afficher();
