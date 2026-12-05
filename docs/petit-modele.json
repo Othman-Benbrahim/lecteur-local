@@ -1,31 +1,279 @@
 {
- "mis_a_jour": "2026-12-04T15:26+00:00",
+ "mis_a_jour": "2026-12-05T12:48+00:00",
  "bilan": {
-  "propositions": 5644,
-  "jugees": 168,
-  "top3": 0.6667,
-  "top1": 0.5595,
-  "refuses_parmi_proposes": 20,
+  "propositions": 6583,
+  "jugees": 182,
+  "top3": 0.6429,
+  "top1": 0.5275,
+  "refuses_parmi_proposes": 26,
   "critere": "top-3 ≥ 0,70 sur les 100 premiers termes jugés",
   "atteint": true,
   "hasard": {
-   "jugees": 12,
-   "top3": 0.1667,
-   "top1": 0.0833,
+   "jugees": 26,
+   "top3": 0.2692,
+   "top1": 0.1154,
    "atteint": null,
    "suivi_continu": {
     "seuil": 0.7,
     "alpha": 0.05,
-    "n": 12,
-    "capital_haut": 0.167,
-    "capital_bas": 424.329,
+    "n": 26,
+    "capital_haut": 0.092,
+    "capital_bas": 6088.055,
     "verdict": "sous le seuil",
     "apres_n_decisions": 10
    }
   }
  },
- "en_attente": 2144,
+ "en_attente": 3063,
  "termes": [
+  {
+   "terme": "বাণিজ্য",
+   "predit_le": "2026-12-04",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "economie-entreprises",
+     0.937
+    ],
+    [
+     "asie-du-sud",
+     0.764
+    ],
+    [
+     "rivalite-sino-americaine",
+     0.606
+    ]
+   ],
+   "hasard": true,
+   "rang": 6173
+  },
+  {
+   "terme": "president claudia sheinbaum",
+   "predit_le": "2026-12-04",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-interieure"
+   ],
+   "top3": [
+    [
+     "elections-amerique-latine",
+     0.806
+    ],
+    [
+     "dirigeants-elus",
+     0.697
+    ],
+    [
+     "liban-institutions",
+     0.638
+    ]
+   ],
+   "hasard": true,
+   "rang": 6171,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "mexico in 100 people",
+   "predit_le": "2026-12-04",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "migrations-demographie",
+     0.691
+    ],
+    [
+     "elections-amerique-latine",
+     0.555
+    ],
+    [
+     "classes-sociales",
+     0.494
+    ]
+   ],
+   "hasard": true,
+   "rang": 6186
+  },
+  {
+   "terme": "MDAs",
+   "predit_le": "2026-12-04",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "militaire",
+     0.637
+    ],
+    [
+     "politique-americaine",
+     0.425
+    ],
+    [
+     "economie-entreprises",
+     0.415
+    ]
+   ],
+   "hasard": true,
+   "rang": 6168
+  },
+  {
+   "terme": "Líbano",
+   "predit_le": "2026-12-04",
+   "decision": "+",
+   "fiches_auteur": [
+    "?"
+   ],
+   "top3": [
+    [
+     "liban-institutions",
+     0.918
+    ],
+    [
+     "guerre-levant",
+     0.685
+    ],
+    [
+     "elections-amerique-latine",
+     0.62
+    ]
+   ],
+   "hasard": true,
+   "rang": 6178,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Kupiansk (Ukraine)",
+   "predit_le": "2026-12-04",
+   "decision": "+",
+   "fiches_auteur": [
+    "?"
+   ],
+   "top3": [
+    [
+     "russie-ukraine",
+     0.949
+    ],
+    [
+     "securite-europeenne",
+     0.737
+    ],
+    [
+     "asie-du-nord-est",
+     0.671
+    ]
+   ],
+   "hasard": true,
+   "rang": 6176,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Energía nuclear",
+   "predit_le": "2026-12-04",
+   "decision": "+",
+   "fiches_auteur": [
+    "nucleaire-radiologique"
+   ],
+   "top3": [
+    [
+     "energie-mondiale",
+     0.94
+    ],
+    [
+     "non-proliferation",
+     0.92
+    ],
+    [
+     "nucleaire-radiologique",
+     0.894
+    ]
+   ],
+   "hasard": true,
+   "rang": 6172,
+   "top3_ok": true,
+   "top1_ok": false
+  },
+  {
+   "terme": "cyber attack",
+   "predit_le": "2026-12-04",
+   "decision": "+",
+   "fiches_auteur": [
+    "information-cyber"
+   ],
+   "top3": [
+    [
+     "information-cyber",
+     0.984
+    ],
+    [
+     "infrastructures-critiques",
+     0.628
+    ],
+    [
+     "securite-publique",
+     0.583
+    ]
+   ],
+   "hasard": true,
+   "rang": 6179,
+   "top3_ok": true,
+   "top1_ok": true
+  },
+  {
+   "terme": "consensus presidential candidate",
+   "predit_le": "2026-12-04",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-interieure"
+   ],
+   "top3": [
+    [
+     "dirigeants-elus",
+     0.894
+    ],
+    [
+     "politique-americaine",
+     0.836
+    ],
+    [
+     "elections-amerique-latine",
+     0.783
+    ]
+   ],
+   "hasard": true,
+   "rang": 6170,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Bashir Jelani",
+   "predit_le": "2026-12-04",
+   "decision": "+",
+   "fiches_auteur": [
+    "?"
+   ],
+   "top3": [
+    [
+     "iran-nucleaire",
+     0.713
+    ],
+    [
+     "liban-institutions",
+     0.711
+    ],
+    [
+     "croyances-religions",
+     0.703
+    ]
+   ],
+   "hasard": true,
+   "rang": 6182,
+   "top3_ok": false,
+   "top1_ok": false
+  },
   {
    "terme": "Video Recordings, Downloads and Streaming",
    "predit_le": "2026-12-03",
@@ -71,6 +319,32 @@
    ],
    "hasard": true,
    "rang": 6165,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Strugis-Walton",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "minerais-critiques"
+   ],
+   "top3": [
+    [
+     "relief-et-montagnes",
+     0.484
+    ],
+    [
+     "foret-et-sols-vivants",
+     0.455
+    ],
+    [
+     "reseaux-humains",
+     0.409
+    ]
+   ],
+   "hasard": true,
+   "rang": 6175,
    "top3_ok": false,
    "top1_ok": false
   },
@@ -145,6 +419,58 @@
    "rang": 6162
   },
   {
+   "terme": "Queensland",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "?"
+   ],
+   "top3": [
+    [
+     "frontieres",
+     0.435
+    ],
+    [
+     "politique-americaine",
+     0.434
+    ],
+    [
+     "relief-et-montagnes",
+     0.413
+    ]
+   ],
+   "hasard": true,
+   "rang": 6187,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
+   "terme": "Public Accounts Committee",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-interieure"
+   ],
+   "top3": [
+    [
+     "dette-emergents",
+     0.798
+    ],
+    [
+     "corruption",
+     0.785
+    ],
+    [
+     "economie-chinoise",
+     0.673
+    ]
+   ],
+   "hasard": true,
+   "rang": 6177,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
    "terme": "Politics, Argentina, Falkland Islands, Chile",
    "predit_le": "2026-12-03",
    "decision": "+",
@@ -169,6 +495,54 @@
    "rang": 6148,
    "top3_ok": false,
    "top1_ok": false
+  },
+  {
+   "terme": "Political parties",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-interieure"
+   ],
+   "top3": [
+    [
+     "partis-politiques",
+     0.993
+    ],
+    [
+     "politique-interieure",
+     0.874
+    ],
+    [
+     "politique-americaine",
+     0.657
+    ]
+   ],
+   "hasard": true,
+   "rang": 6184,
+   "top3_ok": true,
+   "top1_ok": false
+  },
+  {
+   "terme": "Oracle of Omaha",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "afrique-subsaharienne",
+     0.74
+    ],
+    [
+     "calendriers-echeances",
+     0.576
+    ],
+    [
+     "corruption",
+     0.553
+    ]
+   ],
+   "hasard": true,
+   "rang": 6169
   },
   {
    "terme": "Labor and Jobs",
@@ -275,6 +649,28 @@
    "top1_ok": false
   },
   {
+   "terme": "hike",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "relief-et-montagnes",
+     0.861
+    ],
+    [
+     "humain",
+     0.567
+    ],
+    [
+     "climat-extremes",
+     0.557
+    ]
+   ],
+   "hasard": true,
+   "rang": 6174
+  },
+  {
    "terme": "Helicopters",
    "predit_le": "2026-12-03",
    "decision": "-",
@@ -297,6 +693,32 @@
    "rang": 6160
   },
   {
+   "terme": "FSAI",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "politique-interieure"
+   ],
+   "top3": [
+    [
+     "iran-nucleaire",
+     0.667
+    ],
+    [
+     "sciences-techniques",
+     0.664
+    ],
+    [
+     "soudan",
+     0.572
+    ]
+   ],
+   "hasard": true,
+   "rang": 6181,
+   "top3_ok": false,
+   "top1_ok": false
+  },
+  {
    "terme": "fox-news/us/disasters",
    "predit_le": "2026-12-03",
    "decision": "-",
@@ -317,6 +739,32 @@
    ],
    "hasard": true,
    "rang": 6159
+  },
+  {
+   "terme": "force internationale de stabilisation",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "militaire"
+   ],
+   "top3": [
+    [
+     "organisations-internationales",
+     0.878
+    ],
+    [
+     "militaire",
+     0.593
+    ],
+    [
+     "iran-nucleaire",
+     0.508
+    ]
+   ],
+   "hasard": true,
+   "rang": 6185,
+   "top3_ok": true,
+   "top1_ok": false
   },
   {
    "terme": "Fogging Hell",
@@ -365,6 +813,28 @@
    "rang": 6154,
    "top3_ok": false,
    "top1_ok": false
+  },
+  {
+   "terme": "El Jalapeño",
+   "predit_le": "2026-12-03",
+   "decision": "-",
+   "fiches_auteur": [],
+   "top3": [
+    [
+     "elections-amerique-latine",
+     0.862
+    ],
+    [
+     "crime-organise",
+     0.651
+    ],
+    [
+     "relief-et-montagnes",
+     0.572
+    ]
+   ],
+   "hasard": true,
+   "rang": 6183
   },
   {
    "terme": "Economy, Politics, United States",
@@ -439,6 +909,32 @@
    ],
    "hasard": true,
    "rang": 6155
+  },
+  {
+   "terme": "Business / Companies",
+   "predit_le": "2026-12-03",
+   "decision": "+",
+   "fiches_auteur": [
+    "economie-entreprises"
+   ],
+   "top3": [
+    [
+     "economie-entreprises",
+     0.976
+    ],
+    [
+     "rivalite-sino-americaine",
+     0.5
+    ],
+    [
+     "politique-americaine",
+     0.477
+    ]
+   ],
+   "hasard": true,
+   "rang": 6180,
+   "top3_ok": true,
+   "top1_ok": true
   },
   {
    "terme": "Airbus A350-900",
