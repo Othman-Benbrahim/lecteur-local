@@ -1,19 +1,880 @@
 {
- "genere_le": "2026-12-04T16:47:54+00:00",
+ "genere_le": "2026-12-05T11:13:53+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 64,
-  "jours": 3,
-  "dernier": "2026-12-04",
+  "briefs": 80,
+  "jours": 4,
+  "dernier": "2026-12-05",
   "faits": {
+   "vérifié dans la source": 47,
+   "relayé": 113,
+   "affirmé par un média d'État": 14,
    "affirmé par le média": 30,
-   "vérifié dans la source": 40,
-   "relayé": 86,
-   "chiffre non retrouvé dans la source": 4,
-   "affirmé par un média d'État": 11
+   "chiffre non retrouvé dans la source": 4
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Violences en ligne et hors ligne contre les personnes LGBTQ+ en Égypte",
+   "faits": [
+    {
+     "fait": "Les personnes LGBTQ+ en Égypte subissent des violences en ligne quotidiennes incluant menaces, harcèlement et diffamation, souvent liées à des risques hors ligne.",
+     "chiffre": "",
+     "origine": "Global Voices (article republié d’UntoldMag)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un rapport de 2025 indique que les femmes transgenres reçoivent des peines 50 % plus sévères que les hommes gays dans les affaires de « débauche ».",
+     "chiffre": "50 %",
+     "origine": "Groupe d’organisations de droits des femmes (rapport 2019–2024)",
+     "statut": "relayé (attribué à Groupe d’organisations de droits des femmes (rapport 2019–2024))"
+    },
+    {
+     "fait": "En 2025, 264 des 370 recommandations onusiennes sur les droits humains en Égypte ont été pleinement soutenues par le gouvernement égyptien.",
+     "chiffre": "264/370",
+     "origine": "Réponse officielle de l’Égypte à l’Examen périodique universel (UPR)",
+     "statut": "relayé (attribué à Réponse officielle de l’Égypte à l’Examen périodique universel (UPR))"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que les violences contre les personnes LGBTQ+ en Égypte s’articulent entre espaces numériques et physiques, sans séparation nette. Il révèle aussi une politique étatique ambiguë : soutien partiel à des recommandations internationales tout en maintenant des cadres juridiques répressifs.",
+   "compartiments": [
+    "societe-droits:genre_minorites"
+   ],
+   "limites": [
+    "Aucun chiffre précis sur le nombre de victimes ou d’affaires judiciaires.",
+    "Ne détaille pas les mécanismes concrets de protection ou de répression appliqués par les autorités."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt/",
+    "compartiments": [
+     {
+      "compartiment": "societe-droits:genre_minorites",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "50 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "264/370",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-05",
+   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376948/china-mum-locks-girl-home-over-unfriendly-school-set-homeschool-example-humanity",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Une mère chinoise emprisonnée pour avoir refusé l'école et promouvoir l'instruction à domicile",
+   "faits": [
+    {
+     "fait": "Un tribunal de Shanghai a retiré la garde d'une enfant de huit ans à sa mère pour refus de scolarisation, invoquant un exemple d'instruction à domicile.",
+     "chiffre": "",
+     "origine": "Un tribunal de Shanghai",
+     "statut": "relayé (attribué à Un tribunal de Shanghai)"
+    },
+    {
+     "fait": "La mère, après le jugement, a refusé de livrer l'enfant, ce qui a conduit à une détention de 15 jours.",
+     "chiffre": "15",
+     "origine": "Un tribunal de Shanghai",
+     "statut": "relayé (attribué à Un tribunal de Shanghai)"
+    },
+    {
+     "fait": "L'affaire, rapportée fin novembre par la télévision shanghaienne, a suscité une large attention sur les réseaux sociaux chinois.",
+     "chiffre": "",
+     "origine": "Shanghai TV",
+     "statut": "relayé (attribué à Shanghai TV)"
+    }
+   ],
+   "ce_que_ca_change": "Le document illustre l'application stricte de la loi chinoise sur la scolarisation obligatoire et les tensions entre éducation traditionnelle et alternatives. Il met en lumière l'impact des réseaux sociaux sur la visibilité de tels cas.",
+   "compartiments": [
+    "medias-diffusion:plateformes_sociales"
+   ],
+   "limites": [
+    "Le document ne précise pas les motifs exacts de la mère pour refuser l'école.",
+    "Aucun détail n'est donné sur les conditions de détention ou l'état de l'enfant."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376948/china-mum-locks-girl-home-over-unfriendly-school-set-homeschool-example-humanity",
+    "compartiments": [
+     {
+      "compartiment": "medias-diffusion:plateformes_sociales",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "15",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://meduza.io/en/feature/2026/12/04/how-russian-propaganda-is-using-a-fake-macron-burnham-conversation-to-frighten-russians-meduza-collected-some-of-this-week-s-unsettling-headlines",
+   "media": "meduza.io",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Une fausse conversation Macron-Burnham instrumentalisée par la propagande russe",
+   "faits": [
+    {
+     "fait": "Un faux échange entre Macron et Burnham, évoquant un blocus de Kaliningrad et de la Crimée, circule depuis le 2 décembre 2026 dans les médias pro-Kremlin.",
+     "chiffre": "2 décembre 2026",
+     "origine": "Meduza",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "L’Agence pour la conception sociale, liée à l’administration présidentielle russe, est à l’origine de cette manipulation selon des sources proches du Kremlin.",
+     "chiffre": "",
+     "origine": "Sources proches du Kremlin (Meduza)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Des responsables russes, dont Matviyenko et Volodin, ont relayé publiquement cette fake news, légitimant ainsi son impact malgré son caractère faux.",
+     "chiffre": "",
+     "origine": "Meduza",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Ce document révèle comment une désinformation ciblée est amplifiée par des canaux officiels pour influencer l’opinion publique russe. Il montre aussi l’instrumentalisation des institutions pour servir une narrative de menace extérieure.",
+   "compartiments": [
+    "information-cyber:recits",
+    "reseaux-sociaux:desinformation"
+   ],
+   "limites": [
+    "Le document n’explique pas les réactions internationales à cette fake news.",
+    "Il ne précise pas si cette manipulation a eu un impact concret sur les politiques russes."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://meduza.io/en/feature/2026/12/04/how-russian-propaganda-is-using-a-fake-macron-burnham-conversation-to-frighten-russians-meduza-collected-some-of-this-week-s-unsettling-headlines",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:recits",
+      "series": [],
+      "attention": [
+       {
+        "adaptateur": "recit_russe:MD",
+        "source": "articles des médias d'État russes sur la Moldavie",
+        "date": "2026-12-02",
+        "valeur": 2.0,
+        "age_jours": 3,
+        "variation": -1.0,
+        "z": -0.17,
+        "anormal": false
+       }
+      ]
+     },
+     {
+      "compartiment": "reseaux-sociaux:desinformation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2 décembre 2026",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
+   "faits": [
+    {
+     "fait": "Un juge de Kiev a demandé sa démission en attendant une nomination définitive après des questions sur les propriétés de son époux aux États-Unis et à Dubaï.",
+     "chiffre": "",
+     "origine": "ocrcp.org",
+     "statut": "relayé (attribué à ocrcp.org)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle qu'un juge ukrainien a sollicité sa démission après des interrogations sur des biens non déclarés de son conjoint. Cela met en lumière des procédures de contrôle des déclarations de patrimoine dans le système judiciaire.",
+   "compartiments": [
+    "politique-interieure:procedures"
+   ],
+   "limites": [
+    "Le document ne précise pas si la démission sera effective.",
+    "Aucun détail n'est donné sur les suites de l'enquête ou les éventuelles sanctions."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:procedures",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Trois anciens membres d'un groupe rebelle arrêtés en Colombie pour des attentats contre des médias",
+   "faits": [
+    {
+     "fait": "Trois suspects liés à des attentats à la bombe contre des médias en Colombie ont été arrêtés par les autorités.",
+     "chiffre": "",
+     "origine": "Al Jazeera Staff et AFP",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les arrestations font suite à des attaques contre les sièges de RCN et Caracol Radio à Cali en novembre et décembre, sans victimes.",
+     "chiffre": "",
+     "origine": "Police colombienne",
+     "statut": "relayé (attribué à Police colombienne)"
+    },
+    {
+     "fait": "Les forces de l'ordre ont saisi des explosifs, armes et équipements de communication, empêchant six autres attaques prévues.",
+     "chiffre": "",
+     "origine": "Police colombienne",
+     "statut": "relayé (attribué à Police colombienne)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne la persistance de violences malgré l'accord de paix de 2016. Il met en lumière l'implication de dissidents des FARC dans des attaques ciblant les médias, ainsi que les opérations policières pour démanteler ces groupes.",
+   "compartiments": [],
+   "limites": [
+    "Aucun détail sur l'identité des suspects ou leur rôle précis dans les attentats.",
+    "Le document ne précise pas si les attaques sont liées à des rivalités entre groupes armés ou à d'autres motivations."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Lewis Hamilton appelle à une aide internationale urgente face aux inondations à Gaza",
+   "faits": [
+    {
+     "fait": "Lewis Hamilton demande aux gouvernements d'agir d'urgence pour aider les Palestiniens touchés par des inondations et des conditions hivernales sévères à Gaza.",
+     "chiffre": "",
+     "origine": "Lewis Hamilton",
+     "statut": "relayé (attribué à Lewis Hamilton)"
+    },
+    {
+     "fait": "Le pilote de course automobile s'est rendu au point de passage de Rafah le 10 novembre.",
+     "chiffre": "10",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte la prise de parole publique d'une personnalité sportive internationale pour inciter les États à soutenir les habitants de Gaza face aux intempéries.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne fournit aucun détail sur la nature précise de l'aide sollicitée ni sur l'ampleur chiffrée des inondations."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "10",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Les présidents du Mercosur soutiennent l'Argentine sur l'activité pétrolière aux Malouines",
+   "faits": [
+    {
+     "fait": "Les présidents du Mercosur ont endorsed les droits de souveraineté de l'Argentine sur les Malouines dans une déclaration conjointe.",
+     "chiffre": "",
+     "origine": "Mercosur (déclaration conjointe des présidents)",
+     "statut": "relayé (attribué à Mercosur (déclaration conjointe des présidents))"
+    },
+    {
+     "fait": "Ils ont jugé l'exploitation des ressources naturelles dans la zone disputée incompatible avec la résolution 31/49 de l'ONU.",
+     "chiffre": "31/49",
+     "origine": "Mercosur (déclaration conjointe des présidents)",
+     "statut": "relayé (attribué à Mercosur (déclaration conjointe des présidents))"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que le Mercosur prend position en faveur de l'Argentine dans le conflit des Malouines, en s'opposant à l'activité pétrolière britannique. Il souligne aussi l'appel à relancer les négociations sous l'égide de l'ONU.",
+   "compartiments": [
+    "frontieres:etats"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences juridiques ou économiques de cette déclaration.",
+    "Il ne détaille pas les arguments du Royaume-Uni ou des îles Malouines sur le projet Sea Lion."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "frontieres:etats",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "31/49",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-05",
+   "url": "https://tass.com/politics/2230023",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Le ministère russe des Affaires étrangères dénonce la pression économique américaine sur Cuba",
+   "faits": [
+    {
+     "fait": "Le directeur du département Amérique latine du ministère russe des Affaires étrangères condamne fermement la pression économique des États-Unis sur Cuba.",
+     "chiffre": "",
+     "origine": "ministère russe des Affaires étrangères",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "La Russie exprime une solidarité sans faille avec le peuple cubain face à l'aggravation du blocus américain.",
+     "chiffre": "",
+     "origine": "ministère russe des Affaires étrangères",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le blocus américain est qualifié d'illégitime et de restriction unilatérale touchant le commerce, l'économie, la finance et l'énergie de Cuba.",
+     "chiffre": "",
+     "origine": "ministère russe des Affaires étrangères",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Ce communiqué officialise la position russe contre les sanctions américaines envers Cuba. Il souligne l'opposition de Moscou à toute ingérence dans les affaires intérieures d'un État souverain et à l'usage de mesures coercitives unilatérales.",
+   "compartiments": [],
+   "limites": [
+    "Aucun élément ne détaille les conséquences concrètes du blocus sur Cuba ou les réponses possibles de la Russie.",
+    "Le document ne présente pas de preuve ou de source indépendante pour étayer les affirmations."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://tass.com/politics/2230023",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-05",
+   "url": "https://www.thehindu.com/news/international/pakistan-pm-sharif-offers-to-host-peace-talks-between-us-and-iran/article71779852.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Le Premier ministre pakistanais propose d'accueillir des pourparlers de paix entre les États-Unis et l'Iran",
+   "faits": [
+    {
+     "fait": "Le Premier ministre pakistanais propose d'organiser des négociations entre les États-Unis et l'Iran",
+     "chiffre": "",
+     "origine": "Pakistan PM Sharif",
+     "statut": "relayé (attribué à Pakistan PM Sharif)"
+    },
+    {
+     "fait": "Le Premier ministre pakistanais évoque la question du Cachemire et la suspension du traité des eaux de l'Indus par l'Inde",
+     "chiffre": "",
+     "origine": "Pakistan PM Sharif",
+     "statut": "relayé (attribué à Pakistan PM Sharif)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que le Pakistan se positionne comme médiateur potentiel dans un conflit international. Il souligne aussi les tensions bilatérales persistantes avec l'Inde.",
+   "compartiments": [
+    "guerre-levant:mediateurs"
+   ],
+   "limites": [
+    "Aucun détail sur les modalités ou la réaction des États-Unis et de l'Iran.",
+    "Aucune mention des conséquences concrètes de la suspension du traité des eaux de l'Indus."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://www.thehindu.com/news/international/pakistan-pm-sharif-offers-to-host-peace-talks-between-us-and-iran/article71779852.ece",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:mediateurs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://www.defenseone.com/threats/2026/12/fbi-cyber-chief-quantum-resistant-encryption/417579/",
+   "media": "defenseone.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "FBI : les entreprises doivent préparer la transition vers le chiffrement résistant au quantique",
+   "faits": [
+    {
+     "fait": "Le FBI recommande aux entreprises d’adopter dès maintenant le chiffrement post-quantique pour protéger leurs données face à une future menace des ordinateurs quantiques.",
+     "chiffre": "",
+     "origine": "Brett Leatherman, directeur des opérations de la branche cyber du FBI",
+     "statut": "relayé (attribué à Brett Leatherman, directeur des opérations de la branche cyber du FBI)"
+    },
+    {
+     "fait": "L’activité du groupe de hackers ShinyHunters a diminué après une campagne d’arrestations mondiales menée par le FBI contre ses membres présumés.",
+     "chiffre": "",
+     "origine": "Brett Leatherman, FBI",
+     "statut": "relayé (attribué à Brett Leatherman, FBI)"
+    },
+    {
+     "fait": "Le FBI lance une campagne de 90 jours, « Countershift », pour adapter les défenses des organisations face aux évolutions rapides des tactiques des cybercriminels.",
+     "chiffre": "90 jours",
+     "origine": "FBI",
+     "statut": "relayé (attribué à FBI)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l’urgence pour les entreprises et institutions de se préparer à l’arrivée des ordinateurs quantiques, qui pourraient rendre obsolètes les standards de chiffrement actuels. Il met aussi en avant l’importance de la collaboration entre le FBI et les acteurs privés pour renforcer la",
+   "compartiments": [
+    "information-cyber:cyber"
+   ],
+   "limites": [
+    "Le document ne précise pas de calendrier exact pour l’arrivée des ordinateurs quantiques capables de casser les chiffrement actuels.",
+    "Il n’indique pas d’évaluation chiffrée de l’impact des arrestations de ShinyHunters sur l’activité du groupe."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://www.defenseone.com/threats/2026/12/fbi-cyber-chief-quantum-resistant-encryption/417579/",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-05",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-05",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 34,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "90 jours",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "cyber_nvd:critiques",
+      "source": "failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)",
+      "date": "2026-10-01",
+      "valeur": 93.0
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-quoted-in-the-dispatch-on-the-challenges-of-enforcing-export-controls-on-ai-chips/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Difficultés à faire respecter les contrôles à l'exportation des puces IA selon Nikoladze",
+   "faits": [
+    {
+     "fait": "Les contrôles à l'exportation des puces IA se heurtent à des défis pratiques et logistiques majeurs.",
+     "chiffre": "",
+     "origine": "Maia Nikoladze",
+     "statut": "relayé (attribué à Maia Nikoladze)"
+    },
+    {
+     "fait": "Les puces IA sont devenues un enjeu central dans les tensions technologiques entre les États-Unis et la Chine.",
+     "chiffre": "",
+     "origine": "Maia Nikoladze",
+     "statut": "relayé (attribué à Maia Nikoladze)"
+    },
+    {
+     "fait": "Les exportations de puces IA vers la Chine sont déjà soumises à des restrictions strictes aux États-Unis.",
+     "chiffre": "",
+     "origine": "Maia Nikoladze",
+     "statut": "relayé (attribué à Maia Nikoladze)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne les obstacles concrets à l'application des restrictions sur les puces IA, mettant en lumière les limites des politiques actuelles face à la complexité des chaînes d'approvisionnement et aux stratégies d'évitement.",
+   "compartiments": [
+    "rivalite-sino-americaine:technologie"
+   ],
+   "limites": [
+    "Aucun détail sur les mécanismes précis des contrôles ou leur efficacité réelle.",
+    "Pas d'analyse des positions des autres acteurs internationaux (UE, autres pays)."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-quoted-in-the-dispatch-on-the-challenges-of-enforcing-export-controls-on-ai-chips/",
+    "compartiments": [
+     {
+      "compartiment": "rivalite-sino-americaine:technologie",
+      "series": [
+       {
+        "adaptateur": "certificats",
+        "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
+        "date": "2026-12-04",
+        "valeur": 3.0,
+        "age_jours": 1,
+        "variation": 1.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Des militants ouvrent une fausse boutique Ray-Ban pour réclamer l'interdiction des lunettes connectées de Meta",
+   "faits": [
+    {
+     "fait": "Un groupe militant anonyme a ouvert une boutique éphémère imitant Ray-Ban à Londres pour dénoncer les lunettes connectées de Meta",
+     "chiffre": "",
+     "origine": "médias-diffusion:diffuseurs_internationaux",
+     "statut": "relayé (attribué à médias-diffusion:diffuseurs_internationaux)"
+    },
+    {
+     "fait": "Le groupe accuse les lunettes Meta de servir à la surveillance et au harcèlement des femmes",
+     "chiffre": "",
+     "origine": "médias-diffusion:diffuseurs_internationaux",
+     "statut": "relayé (attribué à médias-diffusion:diffuseurs_internationaux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document présente une action militante symbolique visant à alerter sur les risques perçus des lunettes connectées de Meta. Il met en lumière une critique sociale liée à la vie privée et à la sécurité des utilisatrices.",
+   "compartiments": [
+    "medias-diffusion:diffuseurs_internationaux"
+   ],
+   "limites": [
+    "Aucune preuve ou étude citée pour étayer les accusations de surveillance ou de harcèlement",
+    "L'impact réel des lunettes Meta n'est pas documenté dans le texte"
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "medias-diffusion:diffuseurs_internationaux",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-03",
+   "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
+   "faits": [
+    {
+     "fait": "Dario Amodei, fondateur et PDG d'Anthropic, réitère sa demande de ralentir l'avancée des technologies d'intelligence artificielle.",
+     "chiffre": "",
+     "origine": "Dario Amodei (Anthropic)",
+     "statut": "relayé (attribué à Dario Amodei (Anthropic))"
+    }
+   ],
+   "ce_que_ca_change": "Ce document souligne une position publique répétée d'un acteur majeur de l'IA, soulignant des préoccupations sur les risques liés à son développement accéléré.",
+   "compartiments": [
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Le document ne précise pas les motifs exacts de cette demande.",
+    "Aucun détail n'est fourni sur les mesures concrètes proposées pour ralentir le développement."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/",
+    "compartiments": [
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 34,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://fr.allafrica.com/stories/202612040619.html",
+   "media": "allafrica.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Dangote Petroleum intègre l'indice MSCI Global Standard 15 jours après son introduction en bourse",
+   "faits": [
+    {
+     "fait": "La raffinerie Dangote Petroleum rejoindra l'indice MSCI Global Standard le 15 décembre 2026, deux semaines après son introduction à la Bourse du Nigeria.",
+     "chiffre": "15 décembre 2026",
+     "origine": "MSCI",
+     "statut": "relayé (attribué à MSCI)"
+    },
+    {
+     "fait": "La raffinerie dispose d'une capacité de traitement de 700 000 barils de pétrole brut par jour.",
+     "chiffre": "700 000 barils",
+     "origine": "Daba Finance",
+     "statut": "relayé (attribué à Daba Finance)"
+    }
+   ],
+   "ce_que_ca_change": "Cette intégration dans l'indice MSCI Global Standard pourrait accroître la visibilité internationale de la raffinerie et du marché boursier nigérian. Elle permet aux fonds d'investissement internationaux de suivre plus facilement ses actions, sans garantir une hausse du cours ou des flux d'investissements.",
+   "compartiments": [
+    "economie-entreprises:entreprises"
+   ],
+   "limites": [
+    "Le document ne précise pas l'impact réel sur le cours de l'action ou les volumes d'achat par les fonds.",
+    "Il ne détaille pas les critères exacts de MSCI pour cette inclusion accélérée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://fr.allafrica.com/stories/202612040619.html",
+    "compartiments": [
+     {
+      "compartiment": "economie-entreprises:entreprises",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "15 décembre 2026",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "700 000 barils",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+   "media": "eff.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Certbot accélère la transition vers des certificats post-quantum pour sécuriser 50 millions de domaines",
+   "faits": [
+    {
+     "fait": "Certbot, outil de l'EFF, protège près de 50 millions de domaines en automatisant la gestion des certificats HTTPS.",
+     "chiffre": "50 millions",
+     "origine": "EFF (Electronic Frontier Foundation)",
+     "statut": "relayé (attribué à EFF (Electronic Frontier Foundation))"
+    },
+    {
+     "fait": "Le projet Certbot a permis de faire passer la proportion de sites web chiffrés de moins de 40 % en 2016 à 90 % aujourd’hui.",
+     "chiffre": "40 % et 90 %",
+     "origine": "EFF",
+     "statut": "relayé (attribué à EFF)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l’urgence de migrer vers des certificats post-quantum pour anticiper les risques liés aux futures attaques quantiques. Il détaille les actions techniques d’EFF et Certbot pour adapter l’infrastructure web actuelle, sans garantir leur efficacité future.",
+   "compartiments": [
+    "information-cyber:cyber"
+   ],
+   "limites": [
+    "Le document ne précise pas les délais réels de déploiement des mises à jour.",
+    "Aucune évaluation indépendante n’est mentionnée pour valider l’impact des changements proposés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-05",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_kev:rancongiciel",
+        "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-05",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "cyber_nvd",
+        "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+        "date": "2026-11-01",
+        "valeur": 17750.0,
+        "age_jours": 34,
+        "variation": 269.0,
+        "z": 0.42,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "50 millions",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "40 % et 90 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-05",
+   "publie": "2026-12-04",
+   "url": "https://www.dawn.com/news/2049009/bushra-bibi-refused-medical-procedure-for-eye-condition-report-submitted-in-ihc-reveals",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Bushra Bibi refuse une intervention médicale pour son état oculaire selon un rapport judiciaire",
+   "faits": [
+    {
+     "fait": "Un rapport médical soumis à la Haute Cour d'Islamabad indique que Bushra Bibi a refusé une chirurgie oculaire recommandée et des analyses sanguines en détention.",
+     "chiffre": "",
+     "origine": "rapport médical soumis à l'Islamabad High Court (IHC)",
+     "statut": "relayé (attribué à rapport médical soumis à l'Islamabad High Court (IHC))"
+    },
+    {
+     "fait": "Bushra Bibi purge une peine de sept ans dans une affaire de corruption de 190 millions de livres sterling, selon le document.",
+     "chiffre": "7 ans",
+     "origine": "document",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle que Bushra Bibi, incarcérée, conteste les soins proposés par les autorités judiciaires et médicales. Cela pourrait influencer les décisions de la cour lors de l'audience du 9 décembre concernant ses recours contre sa condamnation.",
+   "compartiments": [
+    "dirigeants-elus:justice_immunites"
+   ],
+   "limites": [
+    "Le document ne précise pas les raisons exactes du refus de Bushra Bibi.",
+    "Il ne confirme pas si les soins proposés étaient effectivement adaptés à son état médical."
+   ],
+   "recoupement": {
+    "jour": "2026-12-05",
+    "url": "https://www.dawn.com/news/2049009/bushra-bibi-refused-medical-procedure-for-eye-condition-report-submitted-in-ihc-reveals",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:justice_immunites",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "7 ans",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
   {
    "jour": "2026-12-04",
    "publie": "2026-12-04",
@@ -351,30 +1212,30 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-12-04",
-        "valeur": 22.0,
+        "valeur": 129.8,
         "age_jours": 0,
-        "variation": -159.5,
-        "z": -2.99,
-        "anormal": true
+        "variation": -51.69999999999999,
+        "z": -0.91,
+        "anormal": false
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
         "date": "2026-12-04",
-        "valeur": 1.0,
+        "valeur": 5.0,
         "age_jours": 0,
-        "variation": -3.0,
-        "z": -2.02,
-        "anormal": true
+        "variation": 1.0,
+        "z": 0.67,
+        "anormal": false
        },
        {
         "adaptateur": "federal_register",
         "source": "textes déposés en inspection publique au Federal Register par jour",
-        "date": "2026-12-03",
-        "valeur": 110.0,
-        "age_jours": 1,
-        "variation": -9.0,
-        "z": -0.11,
+        "date": "2026-12-04",
+        "valeur": 103.0,
+        "age_jours": 0,
+        "variation": -7.0,
+        "z": -0.08,
         "anormal": false
        }
       ],
@@ -626,9 +1487,9 @@
        {
         "adaptateur": "fred:DFF",
         "source": "taux directeur effectif de la Réserve fédérale (FRED DFF) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "valeur": 3.89,
-        "age_jours": 2,
+        "age_jours": 1,
         "variation": 0.0
        }
       ],
@@ -1162,30 +2023,30 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-12-04",
-        "valeur": 22.0,
+        "valeur": 129.8,
         "age_jours": 0,
-        "variation": -159.5,
-        "z": -2.99,
-        "anormal": true
+        "variation": -51.69999999999999,
+        "z": -0.91,
+        "anormal": false
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
         "date": "2026-12-04",
-        "valeur": 1.0,
+        "valeur": 5.0,
         "age_jours": 0,
-        "variation": -3.0,
-        "z": -2.02,
-        "anormal": true
+        "variation": 1.0,
+        "z": 0.67,
+        "anormal": false
        },
        {
         "adaptateur": "federal_register",
         "source": "textes déposés en inspection publique au Federal Register par jour",
-        "date": "2026-12-03",
-        "valeur": 110.0,
-        "age_jours": 1,
-        "variation": -9.0,
-        "z": -0.11,
+        "date": "2026-12-04",
+        "valeur": 103.0,
+        "age_jours": 0,
+        "variation": -7.0,
+        "z": -0.08,
         "anormal": false
        }
       ],
@@ -2216,10 +3077,10 @@
        {
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-        "date": "2026-12-01",
-        "valeur": 1.0,
-        "age_jours": 1,
-        "variation": 1.0
+        "date": "2026-12-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -1.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -2759,9 +3620,9 @@
         "adaptateur": "congres",
         "source": "réunions de commission du Congrès par date prévue",
         "date": "2026-12-02",
-        "valeur": 30.0,
+        "valeur": 31.0,
         "age_jours": 0,
-        "variation": 1.0
+        "variation": 2.0
        }
       ],
       "attention": []
@@ -2997,10 +3858,10 @@
        {
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-        "date": "2026-12-01",
-        "valeur": 1.0,
-        "age_jours": 1,
-        "variation": 1.0
+        "date": "2026-12-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -1.0
        },
        {
         "adaptateur": "tribunaux:cadc",
