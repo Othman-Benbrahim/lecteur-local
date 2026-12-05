@@ -43,6 +43,7 @@ button.leger{background:transparent;color:var(--accent);padding:3px 11px;font-si
 .res .t:hover{text-decoration:underline}
 .juge{margin-top:6px;display:flex;gap:6px;align-items:center;font-size:12.5px;color:var(--doux)}
 .res .mots{color:var(--doux);font-size:12.5px;margin-top:3px}
+.res .orig{color:var(--doux);font-size:13px;font-style:italic;margin-top:1px}
 nav.pages{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:22px 0 0}
 nav.pages button{background:transparent;color:var(--accent);border:1px solid transparent;border-radius:8px;min-width:36px;padding:6px 10px}
 nav.pages button[aria-current=page]{border-color:var(--accent);font-weight:600;color:var(--texte)}
@@ -86,7 +87,7 @@ nav.pages button:disabled{opacity:.35;cursor:default}
       </g>
     </svg>
     <h1>Recherche dans nos sources</h1>
-    <p>Flux de la carte, briefs et veille · titres et mots-clés · notez chaque résultat pour régler le moteur</p>
+    <p>Flux de la carte, briefs et veille · titres traduits et mots-clés · notez chaque résultat pour régler le moteur</p>
   </div>
 
   <form id="f" role="search">
@@ -145,9 +146,11 @@ function afficher() {
   $("etat").textContent = n ? `${n} résultat${n > 1 ? "s" : ""}, les plus récents d'abord · page ${page} sur ${pages}` : "Aucun résultat.";
   $("res").innerHTML = L.map((x, i) => `<li>
       <div class="meta">${esc(x.source)} · ${esc((x.date || "").slice(0, 10))} · ${esc(x.genre)}</div>
-      <a class="t" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre)}</a>
+      <a class="t" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre_fr || x.titre)}</a>
+      ${x.titre_fr ? `<div class="orig">Titre d'origine : ${esc(x.titre)}</div>` : ""}
       <div class="meta">${esc(x.lien)}</div>
       ${x.mots ? `<div class="mots">Mots-clés : ${esc(x.mots)}</div>` : ""}
+      ${x.themes ? `<div class="mots">Thèmes de la carte (flux) : ${esc(x.themes)}</div>` : ""}
       ${x.note === 0 || x.note === 1
         ? `<div class="juge">Noté : ${x.note === 1 ? "pertinent" : "pas pertinent"}</div>`
         : `<div class="juge" data-i="${debut + i}">Pertinent ?
