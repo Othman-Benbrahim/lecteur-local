@@ -52,6 +52,9 @@ nav.pages button:disabled{opacity:.35;cursor:default}
 #reglages h2{font-size:15px;margin:0 0 8px}
 #reglages form{display:flex;flex-direction:column;gap:8px}
 #reglages p{font-size:12.5px;color:var(--doux);margin:8px 0 0}
+.espaces{display:flex;justify-content:center;gap:6px;margin:12px 0 0;flex-wrap:wrap}
+.espaces button{background:transparent;color:var(--accent);border:1px solid var(--trait);padding:4px 14px;font-size:13px}
+.espaces button[aria-checked=true]{background:var(--accent);border-color:var(--accent);color:#fff}
 .cote{margin:18px 0 0;padding:12px 14px;border:1px solid var(--trait);border-radius:12px;background:var(--panneau)}
 .cote h2{font-size:14px;margin:0 0 4px}
 .cote .aide{font-size:12px;color:var(--doux);margin:0 0 10px}
@@ -110,6 +113,10 @@ nav.pages button:disabled{opacity:.35;cursor:default}
     <input id="q" type="search" placeholder="Rechercher, par exemple : drones mer Noire" aria-label="Recherche" autocomplete="off">
     <button type="submit">Chercher</button>
   </form>
+  <div class="espaces" role="radiogroup" aria-label="Où chercher">
+    <button type="button" role="radio" aria-checked="true" data-espace="actualite">Actualité</button>
+    <button type="button" role="radio" aria-checked="false" data-espace="veille">Veille (arXiv, GitHub, Zenodo)</button>
+  </div>
  </div>
 
  <aside id="gauche" class="cote" hidden>
@@ -147,6 +154,7 @@ const lire = k => { try { return localStorage.getItem(k) || ""; } catch (e) { re
 const ecrire = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
 const PAR_PAGE = 10;
 let cle = lire("recherche_cle"), base = lire("recherche_base"), derniere = "", moteur = "", tout = [], page = 1;
+let espace = "actualite";   // « actualite » (flux et briefs) ou « veille » : jamais mélangés (décision du 2026-12-05)
 let origine = "libre";      // d'où vient la recherche : « libre », « nuage » ou « metaculus » (enregistré avec chaque note)
 
 function majReglages() {
@@ -163,6 +171,16 @@ $("fr").addEventListener("submit", e => {
   $("etat").textContent = cle && base ? "Réglages enregistrés." : "Il manque la clé ou l'adresse.";
   chargerNuages();
 });
+
+function choisirEspace(e) {
+  espace = e;
+  document.querySelectorAll(".espaces button").forEach(b => b.setAttribute("aria-checked", String(b.dataset.espace === e)));
+}
+document.querySelectorAll(".espaces button").forEach(b => b.addEventListener("click", () => {
+  if (b.dataset.espace === espace) return;
+  choisirEspace(b.dataset.espace);
+  if (derniere) lancer(derniere, "libre");
+}));
 
 function taille(n) { return (12 + Math.min(6, Math.round(Math.log2(1 + n) * 1.6))) + "px"; }
 
@@ -182,6 +200,7 @@ async function chargerNuages() {
   $("gauche").hidden = false; $("droite").hidden = false;
   document.querySelectorAll(".nuage button[data-terme]").forEach(b => b.addEventListener("click", () => {
     $("q").value = b.dataset.terme;
+    choisirEspace("actualite");                  // les nuages cherchent dans l'actualité
     lancer(b.dataset.terme, b.dataset.orig);
     window.scrollTo({top: 0, behavior: "smooth"});
   }));
@@ -201,7 +220,7 @@ function afficher() {
   const n = tout.length, pages = Math.max(1, Math.ceil(n / PAR_PAGE));
   page = Math.min(Math.max(1, page), pages);
   const debut = (page - 1) * PAR_PAGE, L = tout.slice(debut, debut + PAR_PAGE);
-  $("etat").textContent = n ? `${n} résultat${n > 1 ? "s" : ""}, les plus récents d'abord · page ${page} sur ${pages}` : "Aucun résultat.";
+  $("etat").textContent = n ? `${n} résultat${n > 1 ? "s" : ""} (${espace === "veille" ? "veille" : "actualité"}), les plus récents d'abord · page ${page} sur ${pages}` : `Aucun résultat (${espace === "veille" ? "veille" : "actualité"}).`;
   $("res").innerHTML = L.map((x, i) => `<li>
       <div class="meta">${esc(x.source)} · ${esc((x.date || "").slice(0, 10))} · ${esc(x.genre)}</div>
       <a class="t" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre_fr || x.titre)}</a>
@@ -250,7 +269,7 @@ async function lancer(q, orig) {
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = "Recherche…";
   document.body.classList.add("resultats");
   try {
-    const d = await appeler("/api/recherche?n=200&q=" + encodeURIComponent(q));
+    const d = await appeler("/api/recherche?n=200&espace=" + espace + "&q=" + encodeURIComponent(q));
     moteur = d.moteur || "";
     tout = (d.resultats || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
     afficher();
