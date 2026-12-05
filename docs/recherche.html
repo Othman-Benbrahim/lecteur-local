@@ -80,7 +80,14 @@ nav.pages button:disabled{opacity:.35;cursor:default}
   .bas{grid-column:2;grid-row:2}
   #gauche{grid-column:1;grid-row:1 / 4;align-self:start;margin-top:60px}
   #droite{grid-column:3;grid-row:1 / 4;align-self:start;margin-top:60px}
+  #gauche{grid-row:1 / 2}
+  #bilan{grid-column:1;grid-row:2 / 4;align-self:start}
 }
+.bilan{font-size:12.5px}
+.bilan h3{font-size:12.5px;margin:10px 0 3px}
+.bilan ul{margin:0;padding-left:16px}
+.bilan .aide{margin:6px 0 0}
+#bilan summary{cursor:pointer}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -135,6 +142,11 @@ nav.pages button:disabled{opacity:.35;cursor:default}
   <p class="aide" id="aideG">Dix termes tirés chaque jour parmi les moins notés. Cliquez, notez quelques résultats : le terme est remplacé.</p>
   <div id="nuageG" class="nuage"></div>
  </aside>
+
+ <details id="bilan" class="cote" hidden>
+  <summary><h2 style="display:inline">Ce que disent tes notes</h2></summary>
+  <div id="bilanC" class="bilan"></div>
+ </details>
 
  <aside id="droite" class="cote" hidden>
   <h2>Thèmes des questions Metaculus</h2>
@@ -200,6 +212,24 @@ document.querySelectorAll(".espaces button").forEach(b => b.addEventListener("cl
   if (derniere) lancer(derniere, "libre");
 }));
 
+async function chargerBilan() {
+  let b;
+  try { b = await appeler("/api/bilan"); } catch (err) { return; }
+  const pc = x => Math.round(x * 100) + " %";
+  const liste = (titre, L, f) => L.length ? `<h3>${titre}</h3><ul>${L.map(x => `<li>${f(x)}</li>`).join("")}</ul>` : "";
+  const ORI = {libre: "recherches libres", nuage: "nuage", metaculus: "thèmes Metaculus"};
+  const SIG = {bruit: "bruit", doublon: "doublon", mots_faux: "mots-clés faux", traduction_fausse: "traduction fausse"};
+  $("bilanC").innerHTML = `<p><b>${b.notes}</b> notes, dont <b>${b.oui}</b> oui (${b.notes ? pc(b.oui / b.notes) : "—"}).
+      ${Object.entries(b.par_origine || {}).map(([k, v]) => `${ORI[k] || k} : ${v}`).join(" · ")}</p>`
+    + (Object.keys(b.signaux || {}).length ? `<p>Signaux : ${Object.entries(b.signaux).map(([k, v]) => `${SIG[k] || k} ${v}`).join(" · ")}</p>` : "")
+    + liste("Sources les plus utiles", b.sources_utiles || [], x => `${esc(x.nom)} : ${x.oui}/${x.notes}`)
+    + liste("Sources les plus décevantes", b.sources_decevantes || [], x => `${esc(x.nom)} : ${x.oui}/${x.notes}`)
+    + liste("Marquées « bruit »", b.sources_bruit || [], x => `${esc(x.nom)} : ${x.n}`)
+    + liste("Recherches sans aucun oui (trous de couverture ?)", b.recherches_sans_oui || [], x => esc(x))
+    + `<p class="aide">${esc(b.avertissement || "")}. Visible ici seulement, jamais publié.</p>`;
+  $("bilan").hidden = false;
+}
+
 function taille(n) { return (12 + Math.min(6, Math.round(Math.log2(1 + n) * 1.6))) + "px"; }
 
 async function chargerNuages() {
@@ -224,6 +254,7 @@ async function chargerNuages() {
           + q.termes.map(t => puce({terme: t, resultats: 0, notes: 0, question: q.question}, "metaculus")).join("")).join("")
         + `</div>`).join("") + `</details>` : "");
   $("gauche").hidden = false; $("droite").hidden = false;
+  chargerBilan();
   document.querySelectorAll(".nuage button[data-terme]").forEach(b => b.addEventListener("click", () => {
     $("q").value = b.dataset.terme;
     if (b.dataset.orig === "metaculus" && espace !== "actualite") { choisirEspace("actualite"); chargerNuages(); }
@@ -274,6 +305,7 @@ function afficher() {
         div.removeAttribute("data-i");
         div.textContent = "Noté : " + (x.note === 1 ? "pertinent" : "pas pertinent");
         if (origine !== "libre") chargerNuages();    // un terme traité est aussitôt remplacé
+        else chargerBilan();
       } catch (err) {
         div.querySelectorAll("button").forEach(o => o.disabled = false);
         div.querySelector(".ok").textContent = err.message;
