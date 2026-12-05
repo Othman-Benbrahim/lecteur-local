@@ -52,11 +52,27 @@ nav.pages button:disabled{opacity:.35;cursor:default}
 #reglages h2{font-size:15px;margin:0 0 8px}
 #reglages form{display:flex;flex-direction:column;gap:8px}
 #reglages p{font-size:12.5px;color:var(--doux);margin:8px 0 0}
+.cote{margin:18px 0 0;padding:12px 14px;border:1px solid var(--trait);border-radius:12px;background:var(--panneau)}
+.cote h2{font-size:14px;margin:0 0 4px}
+.cote .aide{font-size:12px;color:var(--doux);margin:0 0 10px}
+.nuage{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
+.nuage button{background:transparent;color:var(--accent);border:1px solid var(--trait);border-radius:14px;padding:3px 10px;line-height:1.3;text-align:left}
+.nuage button:hover{border-color:var(--accent)}
+.nuage button.vide{color:var(--doux);border-style:dashed}
+.nuage .vide-titre{width:100%;font-size:11.5px;color:var(--doux);margin:6px 0 0}
+@media (min-width:1180px){
+  main{max-width:1260px;display:grid;grid-template-columns:220px minmax(0,1fr) 240px;grid-template-rows:auto auto 1fr;column-gap:24px}
+  .haut{grid-column:2;grid-row:1}
+  .bas{grid-column:2;grid-row:2}
+  #gauche{grid-column:1;grid-row:1 / 4;align-self:start;margin-top:60px}
+  #droite{grid-column:3;grid-row:1 / 4;align-self:start;margin-top:60px}
+}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main>
+ <div class="haut">
   <p class="retour"><a href="index.html">← Retour à la carte des écosystèmes</a></p>
 
   <div class="accueil">
@@ -94,6 +110,21 @@ nav.pages button:disabled{opacity:.35;cursor:default}
     <input id="q" type="search" placeholder="Rechercher, par exemple : drones mer Noire" aria-label="Recherche" autocomplete="off">
     <button type="submit">Chercher</button>
   </form>
+ </div>
+
+ <aside id="gauche" class="cote" hidden>
+  <h2>À noter aujourd'hui</h2>
+  <p class="aide">Dix termes tirés chaque jour parmi les moins notés. Cliquez, notez quelques résultats : le terme est remplacé.</p>
+  <div id="nuageG" class="nuage"></div>
+ </aside>
+
+ <aside id="droite" class="cote" hidden>
+  <h2>Thèmes des questions Metaculus</h2>
+  <p class="aide">Mots de recherche des questions du bot, tels quels. En pointillé : aucun résultat dans nos sources (trou de couverture).</p>
+  <div id="nuageD" class="nuage"></div>
+ </aside>
+
+ <div class="bas">
   <div id="etat" class="etat" role="status"></div>
   <ul id="res" class="res"></ul>
   <nav id="pages" class="pages" aria-label="Pages de résultats"></nav>
@@ -107,6 +138,7 @@ nav.pages button:disabled{opacity:.35;cursor:default}
     </form>
     <p>Gardés dans ce navigateur seulement. Ce cadre disparaît une fois les réglages enregistrés, et revient si la clé est refusée.</p>
   </section>
+ </div>
 </main>
 <script>
 const $ = id => document.getElementById(id);
@@ -115,6 +147,7 @@ const lire = k => { try { return localStorage.getItem(k) || ""; } catch (e) { re
 const ecrire = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
 const PAR_PAGE = 10;
 let cle = lire("recherche_cle"), base = lire("recherche_base"), derniere = "", moteur = "", tout = [], page = 1;
+let origine = "libre";      // d'où vient la recherche : « libre », « nuage » ou « metaculus » (enregistré avec chaque note)
 
 function majReglages() {
   $("reglages").hidden = Boolean(cle && base);
@@ -128,7 +161,32 @@ $("fr").addEventListener("submit", e => {
   ecrire("recherche_cle", cle); ecrire("recherche_base", base);
   majReglages();
   $("etat").textContent = cle && base ? "Réglages enregistrés." : "Il manque la clé ou l'adresse.";
+  chargerNuages();
 });
+
+function taille(n) { return (12 + Math.min(6, Math.round(Math.log2(1 + n) * 1.6))) + "px"; }
+
+async function chargerNuages() {
+  if (!cle || !base) return;
+  let d;
+  try { d = await appeler("/api/nuages"); } catch (err) { return; }
+  const puce = (e, orig) => `<button type="button" class="${e.resultats ? "" : "vide"}" data-terme="${esc(e.terme)}"
+      data-orig="${orig}" style="font-size:${taille(e.resultats)}" title="${esc((e.question ? e.question + " · " : "")
+      + (e.resultats ? e.resultats + " résultat(s), " + e.notes + " noté(s)" : "aucun résultat dans nos sources"))}">${esc(e.terme)}</button>`;
+  const g = d.gauche || [], dr = d.droite || [];
+  $("nuageG").innerHTML = g.length ? g.map(e => puce(e, "nuage")).join("") : `<span class="aide">Tout est noté pour aujourd'hui.</span>`;
+  const pleins = dr.filter(e => e.resultats), vides = dr.filter(e => !e.resultats);
+  $("nuageD").innerHTML = pleins.map(e => puce(e, "metaculus")).join("")
+    + (vides.length ? `<div class="vide-titre">Sans résultat (${vides.length}) :</div>` + vides.map(e => puce(e, "metaculus")).join("") : "")
+    || `<span class="aide">Aucun thème pour l'instant.</span>`;
+  $("gauche").hidden = false; $("droite").hidden = false;
+  document.querySelectorAll(".nuage button[data-terme]").forEach(b => b.addEventListener("click", () => {
+    $("q").value = b.dataset.terme;
+    lancer(b.dataset.terme, b.dataset.orig);
+    window.scrollTo({top: 0, behavior: "smooth"});
+  }));
+}
+chargerNuages();
 
 async function appeler(chemin, options = {}) {
   if (!base || !cle) { majReglages(); throw new Error("Renseignez la clé et l'adresse du serveur."); }
@@ -163,10 +221,11 @@ function afficher() {
       div.querySelectorAll("button").forEach(o => o.disabled = true);
       try {
         await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
-          body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur})});
+          body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur, origine})});
         x.note = +b.dataset.note;           // la note reste, et le serveur la rendra aux prochaines recherches
         div.removeAttribute("data-i");
         div.textContent = "Noté : " + (x.note === 1 ? "pertinent" : "pas pertinent");
+        if (origine !== "libre") chargerNuages();    // un terme traité est aussitôt remplacé
       } catch (err) {
         div.querySelectorAll("button").forEach(o => o.disabled = false);
         div.querySelector(".ok").textContent = err.message;
@@ -186,11 +245,8 @@ function afficher() {
   }));
 }
 
-$("f").addEventListener("submit", async e => {
-  e.preventDefault();
-  const q = $("q").value.trim();
-  if (!q) return;
-  derniere = q; tout = []; page = 1;
+async function lancer(q, orig) {
+  derniere = q; origine = orig; tout = []; page = 1;
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = "Recherche…";
   document.body.classList.add("resultats");
   try {
@@ -199,6 +255,12 @@ $("f").addEventListener("submit", async e => {
     tout = (d.resultats || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
     afficher();
   } catch (err) { $("etat").textContent = err.message; }
+}
+
+$("f").addEventListener("submit", e => {
+  e.preventDefault();
+  const q = $("q").value.trim();
+  if (q) lancer(q, "libre");
 });
 </script>
 </body>
