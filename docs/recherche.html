@@ -65,6 +65,11 @@ nav.pages button:disabled{opacity:.35;cursor:default}
 body.question #choixEspace, body.question #choixTri{display:none}
 .res .raisons{color:var(--doux);font-size:12px;margin-top:3px}
 .decoupage{font-size:12.5px;color:var(--doux);margin:6px 4px 0}
+.listeQ li{padding:10px 4px}
+.listeQ button.qt{all:unset;cursor:pointer;color:var(--accent);font-size:16px;line-height:1.4;display:block}
+.listeQ button.qt:hover{text-decoration:underline}
+.listeQ button.qt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;font-size:12.5px;cursor:pointer;text-decoration:underline}
 .tris button{font-size:12px;padding:2px 12px}
 .res li.bruit{opacity:.45}
 .res li.bruit:hover{opacity:1}
@@ -174,6 +179,11 @@ body.question #choixEspace, body.question #choixTri{display:none}
  <div class="bas">
   <div id="etat" class="etat" role="status"></div>
   <div id="decoupage" class="decoupage"></div>
+  <section id="questions" hidden>
+    <p class="decoupage">Questions ouvertes du bot, échéance la plus proche d'abord. Cliquez sur une question pour lancer la recherche, ou collez-en une autre dans la barre.</p>
+    <ul id="listeQ" class="res listeQ"></ul>
+    <nav id="pagesQ" class="pages" aria-label="Pages de questions"></nav>
+  </section>
   <ul id="res" class="res"></ul>
   <nav id="pages" class="pages" aria-label="Pages de résultats"></nav>
 
@@ -258,6 +268,43 @@ document.querySelectorAll(".tris button").forEach(b => b.addEventListener("click
   if (derniere) lancer(derniere, origine);
 }));
 
+let questionsListe = [], pageQ = 1;
+
+function pagination(nav, pages, courante, aller) {     // même pagination numérotée que les résultats
+  if (pages <= 1) { nav.innerHTML = ""; return; }
+  const deb = Math.max(1, Math.min(courante - 4, pages - 9)), fin = Math.min(pages, deb + 9);
+  let h = `<button type="button" data-p="${courante - 1}" ${courante === 1 ? "disabled" : ""}>‹ Précédente</button>`;
+  for (let p = deb; p <= fin; p++) h += `<button type="button" data-p="${p}" ${p === courante ? 'aria-current="page"' : ""}>${p}</button>`;
+  h += `<button type="button" data-p="${courante + 1}" ${courante === pages ? "disabled" : ""}>Suivante ›</button>`;
+  nav.innerHTML = h;
+  nav.querySelectorAll("button[data-p]").forEach(b => b.addEventListener("click", () => aller(+b.dataset.p)));
+}
+
+function afficherQuestions() {
+  const n = questionsListe.length, pages = Math.max(1, Math.ceil(n / PAR_PAGE));
+  pageQ = Math.min(Math.max(1, pageQ), pages);
+  const L = questionsListe.slice((pageQ - 1) * PAR_PAGE, pageQ * PAR_PAGE);
+  $("listeQ").innerHTML = n ? L.map((x, i) => `<li>
+      <button type="button" class="qt" data-i="${(pageQ - 1) * PAR_PAGE + i}">${esc(x.titre)}</button>
+      <div class="meta">${esc(x.famille)}${x.fin ? " · échéance " + esc(x.fin) : ""}${x.notes ? " · " + x.notes + " noté(s)" : ""}</div></li>`).join("")
+    : `<li class="aide">Aucune question ouverte pour l'instant.</li>`;
+  $("listeQ").querySelectorAll("button.qt").forEach(b => b.addEventListener("click", () => {
+    const x = questionsListe[+b.dataset.i];
+    $("q").value = x.titre;
+    lancer(x.titre, "metaculus");
+    window.scrollTo({top: 0, behavior: "smooth"});
+  }));
+  pagination($("pagesQ"), pages, pageQ, p => { pageQ = p; afficherQuestions(); window.scrollTo({top: 0, behavior: "smooth"}); });
+}
+
+async function montrerQuestions() {
+  $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = ""; $("decoupage").textContent = "";
+  $("questions").hidden = false;
+  try { questionsListe = (await appeler("/api/questions")).questions || []; }
+  catch (err) { $("etat").textContent = err.message; questionsListe = []; }
+  afficherQuestions();
+}
+
 function choisirMode(m) {
   mode = m;
   document.querySelectorAll(".modes button").forEach(b => b.setAttribute("aria-checked", String(b.dataset.mode === m)));
@@ -270,6 +317,7 @@ document.querySelectorAll(".modes button").forEach(b => b.addEventListener("clic
   if (b.dataset.mode === mode) return;
   choisirMode(b.dataset.mode);
   $("decoupage").textContent = "";
+  if (mode === "question") montrerQuestions(); else $("questions").hidden = true;
 }));
 
 function taille(n) { return (12 + Math.min(6, Math.round(Math.log2(1 + n) * 1.6))) + "px"; }
@@ -407,6 +455,7 @@ function afficher() {
 
 async function lancer(q, orig) {
   derniere = q; origine = orig; tout = []; page = 1;
+  $("questions").hidden = true;
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = "Recherche…";
   document.body.classList.add("resultats");
   try {
@@ -414,8 +463,10 @@ async function lancer(q, orig) {
                                   : await appeler("/api/recherche?n=200&espace=" + espace + "&tri=" + tri + "&q=" + encodeURIComponent(q));
     moteur = d.moteur || "";
     const dec = d.decoupage;
-    $("decoupage").textContent = dec ? `Question lue : noms ${dec.objets.join(", ") || "aucun"} · famille ${(dec.familles || [])[0] || "aucune"}`
-      + `${dec.echeance ? " · échéance " + dec.echeance : ""}${d.sens === false ? " · (proximité de sens indisponible)" : ""}` : "";
+    $("decoupage").innerHTML = dec ? esc(`Question lue : noms ${dec.objets.join(", ") || "aucun"} · famille ${(dec.familles || [])[0] || "aucune"}`
+      + `${dec.echeance ? " · échéance " + dec.echeance : ""}${d.sens === false ? " · (proximité de sens indisponible)" : ""}`)
+      + ` · <button type="button" class="retourQ" id="retourQ">← liste des questions</button>` : "";
+    $("retourQ")?.addEventListener("click", () => { montrerQuestions(); window.scrollTo({top: 0, behavior: "smooth"}); });
     tout = (d.resultats || []).slice();        // l'ordre vient du serveur (tri choisi ; « bruit » en fin de liste)
     afficher();
   } catch (err) { $("etat").textContent = err.message; }
