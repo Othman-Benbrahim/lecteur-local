@@ -42,8 +42,7 @@ button.leger{background:transparent;color:var(--accent);padding:3px 11px;font-si
 .res .t{display:block;font-size:17px;text-decoration:none;margin-top:1px}
 .res .t:hover{text-decoration:underline}
 .juge{margin-top:6px;display:flex;gap:6px;align-items:center;font-size:12.5px;color:var(--doux)}
-.juge button[aria-pressed=true].p{background:var(--oui);border-color:var(--oui);color:#fff}
-.juge button[aria-pressed=true].n{background:var(--non);border-color:var(--non);color:#fff}
+.res .mots{color:var(--doux);font-size:12.5px;margin-top:3px}
 nav.pages{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:22px 0 0}
 nav.pages button{background:transparent;color:var(--accent);border:1px solid transparent;border-radius:8px;min-width:36px;padding:6px 10px}
 nav.pages button[aria-current=page]{border-color:var(--accent);font-weight:600;color:var(--texte)}
@@ -87,7 +86,7 @@ nav.pages button:disabled{opacity:.35;cursor:default}
       </g>
     </svg>
     <h1>Recherche dans nos sources</h1>
-    <p>Flux de la carte, briefs et veille · notez chaque résultat pour régler le moteur</p>
+    <p>Flux de la carte, briefs et veille · titres et mots-clés · notez chaque résultat pour régler le moteur</p>
   </div>
 
   <form id="f" role="search">
@@ -148,20 +147,27 @@ function afficher() {
       <div class="meta">${esc(x.source)} · ${esc((x.date || "").slice(0, 10))} · ${esc(x.genre)}</div>
       <a class="t" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre)}</a>
       <div class="meta">${esc(x.lien)}</div>
-      <div class="juge" data-i="${debut + i}">Pertinent ?
-        <button type="button" class="leger p" aria-pressed="${x._note === 1}" data-note="1">oui</button>
-        <button type="button" class="leger n" aria-pressed="${x._note === 0}" data-note="0">non</button>
-        <span class="ok">${x._note === undefined ? "" : "noté"}</span></div></li>`).join("");
-  $("res").querySelectorAll(".juge").forEach(div => {
+      ${x.mots ? `<div class="mots">Mots-clés : ${esc(x.mots)}</div>` : ""}
+      ${x.note === 0 || x.note === 1
+        ? `<div class="juge">Noté : ${x.note === 1 ? "pertinent" : "pas pertinent"}</div>`
+        : `<div class="juge" data-i="${debut + i}">Pertinent ?
+        <button type="button" class="leger p" data-note="1">oui</button>
+        <button type="button" class="leger n" data-note="0">non</button>
+        <span class="ok"></span></div>`}</li>`).join("");
+  $("res").querySelectorAll(".juge[data-i]").forEach(div => {
     const x = tout[+div.dataset.i];
     div.querySelectorAll("button").forEach(b => b.addEventListener("click", async () => {
+      div.querySelectorAll("button").forEach(o => o.disabled = true);
       try {
         await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
           body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur})});
-        x._note = +b.dataset.note;
-        div.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
-        div.querySelector(".ok").textContent = "noté";
-      } catch (err) { div.querySelector(".ok").textContent = err.message; }
+        x.note = +b.dataset.note;           // la note reste, et le serveur la rendra aux prochaines recherches
+        div.removeAttribute("data-i");
+        div.textContent = "Noté : " + (x.note === 1 ? "pertinent" : "pas pertinent");
+      } catch (err) {
+        div.querySelectorAll("button").forEach(o => o.disabled = false);
+        div.querySelector(".ok").textContent = err.message;
+      }
     }));
   });
   // pagination numérotée : Précédente, 1 … 10 (fenêtre autour de la page), Suivante
