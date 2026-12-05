@@ -149,7 +149,14 @@ def construire(bot: Path) -> dict:
             q["briefs"] = [{"jour": b.get("jour"), "titre": b.get("titre"), "url": b.get("url")} for b in x.get("briefs", [])]
             q["briefs_compartiments"] = x.get("compartiments", [])
     return {"genere_le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "stats": stats, "questions": L,
-            "cheminement": cheminement(reg), "sante_collectes": sante(reg)}
+            "cheminement": cheminement(reg), "sante_collectes": sante(reg), "suivi": suivi(reg)}
+
+
+def suivi(reg: Path) -> dict | None:
+    """2026-12-05 : suivi valide à tout moment des prévisions publiées (registre/suivi-sequentiel.json, écrit par
+    suivi_sequentiel.py sur le serveur avec le contrôle de santé) ; recopié tel quel."""
+    f = reg / "suivi-sequentiel.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
 
 
 def sante(reg: Path) -> dict | None:

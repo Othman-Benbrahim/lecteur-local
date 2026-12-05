@@ -86,6 +86,7 @@ td a:hover{color:var(--accent);text-decoration:underline}
 </header>
 <main>
   <div class="tuiles" id="tuiles"></div>
+  <p class="note" id="suivi"></p>
   <p class="note">Réussite : prévision du bon côté de 50 % sur les questions binaires résolues. Score de référence : règle de
   Metaculus, 100 × (log₂ p + 1) ; 0 = pile ou face, 100 = certitude juste, négatif = pire que pile ou face. Brier : plus bas
   = mieux. Les issues sont relevées chaque lundi sur Metaculus ; les autres types de questions gardent le score de Metaculus.</p>
@@ -129,6 +130,18 @@ function tuiles(s) {
     [s.prochaine_echeance || "—", "prochaine échéance", "date"]];
   if (s.a_relever) t.splice(3, 0, [s.a_relever, "issues à relever"]);
   document.getElementById("tuiles").innerHTML = t.map(([v, l, c]) => `<div class="tuile"><div class="v ${c || ""}">${esc(v)}</div><div class="l">${l}</div></div>`).join("");
+}
+// 2026-12-05 : suivi valide à tout moment (anywatch) : se relit après chaque résolution sans fausse alerte en plus
+function suivi(v) {
+  const e = document.getElementById("suivi");
+  if (!v) { e.textContent = ""; return; }
+  const t = v.taux_reussite || {}, b = v.brier_contre_50 || {}, m = v.M_contre_A || {};
+  const iv = t.intervalle_95_tout_moment;
+  const parts = [];
+  if (t.n) parts.push(`Taux de réussite ${pc(t.taux)} sur ${t.n} : plage plausible ${iv ? pc(iv[0]) + " à " + pc(iv[1]) : "—"} (95 %, valable à chaque relecture)`);
+  if (b.n) parts.push(`Brier ${b.brier_moyen.toFixed(3).replace(".", ",")} contre 0,250 pour « toujours 50 % » : ${esc(b.verdict)}`);
+  if (m.n) parts.push(`bras M contre modèle seul (${m.n} paire${m.n > 1 ? "s" : ""}) : ${esc(m.verdict)}`);
+  e.innerHTML = parts.length ? parts.join(" · ") + "." : "";
 }
 function blocs(s) {
   const cal = document.getElementById("calibration");
@@ -228,7 +241,7 @@ function rendre() {
 fetch("metaculus.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   D = d;
   document.getElementById("meta").textContent = `mis à jour le ${d.genere_le.replace("T", " à ").replace("+00:00", " UTC")}`;
-  tuiles(d.stats); blocs(d.stats); sante(d.sante_collectes); cheminement(d.cheminement);
+  tuiles(d.stats); suivi(d.suivi); blocs(d.stats); sante(d.sante_collectes); cheminement(d.cheminement);
   const types = [...new Set(d.questions.map(q => q.type))].sort();
   document.getElementById("type").insertAdjacentHTML("beforeend", types.map(t => `<option>${esc(t)}</option>`).join(""));
   ["cherche", "statut", "type"].forEach(i => document.getElementById(i).addEventListener("input", rendre));
