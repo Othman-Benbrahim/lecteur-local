@@ -41,6 +41,18 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <input id="depot" placeholder="compte/nom" autocomplete="off" autocapitalize="off" spellcheck="false">
 <div class="cmd"><code id="dl">source ~/.secrets/hf && huggingface-cli download COMPTE/NOM --repo-type dataset --local-dir ~/sauvegarde</code><button>Copier</button></div>
 <p class="doux">Le téléchargement peut prendre quelques minutes. Note les dernières lignes affichées pour Claude (jamais la clé).</p>
+
+<h2>Dépannage de la clé</h2>
+<p>1. Retirer les espaces parasites autour de la clé (le nombre affiché doit être proche de 54) :</p>
+<div class="cmd"><code>sed -i 's/[[:space:]]*$//; s/= */=/' ~/.secrets/hf && cat ~/.secrets/hf | wc -c</code><button>Copier</button></div>
+<p>2. Tester la clé sans l'afficher (doit afficher <b>othman-benbrahim</b>) :</p>
+<div class="cmd"><code>source ~/.secrets/hf && python -c "from huggingface_hub import whoami; print(whoami()['name'])"</code><button>Copier</button></div>
+<p class="doux">Erreur « 401 » ou « Invalid token » : crée une nouvelle clé (type Read) et range-la avec la méthode ci-dessous.</p>
+<p>3. Ranger la clé autrement (sans guillemets) : la commande, Entrée, puis taper <code>export HF_TOKEN=</code> et coller la clé juste après, sans espace, Entrée, puis CTRL + D :</p>
+<div class="cmd"><code>cat > ~/.secrets/hf</code><button>Copier</button></div>
+<div class="cmd"><code>chmod 600 ~/.secrets/hf</code><button>Copier</button></div>
+<p>4. Si « huggingface-cli » est introuvable, téléchargement par Python :</p>
+<div class="cmd"><code>source ~/.secrets/hf && python -c "from huggingface_hub import snapshot_download as s; s('othman-benbrahim/alphabet-sauvegarde', repo_type='dataset', local_dir='/data/data/com.termux/files/home/sauvegarde')"</code><button>Copier</button></div>
 </main>
 <script>
 const modele = document.getElementById("dl").textContent;
