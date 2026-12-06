@@ -79,7 +79,7 @@ function contenu(c) {
     const s = c.source;
     return `<p class="genre">Source proposée</p>
       <a class="titre" href="${esc(s.flux)}" target="_blank" rel="noopener noreferrer">${esc(s.domaine)}</a>
-      <p class="meta">${esc(s.pourquoi)} · couvre ${s.questions_couvertes || 0} question(s) · ${s.parlants || 0} titre(s) sur le sujet</p>
+      <p class="meta">${esc(s.pourquoi)} · ${s.parlants != null ? "couvre " + (s.questions_couvertes || 0) + " question(s) · " + s.parlants + " titre(s) sur le sujet" : (s.recents || 0) + " titre(s) récent(s)"}</p>
       <p class="question">Trouvée pour : ${esc(s.question)}</p>
       <ul class="exemples">${(s.exemples || []).slice(0, 4).map(e => `<li><a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">${esc(e.titre)}</a></li>`).join("")}</ul>
       <div class="gestes"><button class="n" data-g="non">Refuser</button><button data-g="passer">Plus tard</button><button class="o" data-g="oui">Ajouter</button></div>`;

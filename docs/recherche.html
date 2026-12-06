@@ -328,7 +328,7 @@ function afficherSources() {
   const L = sourcesListe.slice((pageS - 1) * PAR_PAGE, pageS * PAR_PAGE);
   $("etat").textContent = n ? `${n} source${n > 1 ? "s" : ""} en attente de ta décision` : "";
   $("listeS").innerHTML = n ? L.map(x => `<li data-id="${esc(x.id)}">
-      <div class="meta">${esc(x.pourquoi)} · trouvée le ${esc(x.date)} · ${x.recents} titre(s) récent(s), dont ${x.parlants} sur le sujet</div>
+      <div class="meta">${esc(x.pourquoi)} · trouvée le ${esc(x.date)} · ${x.recents} titre(s) récent(s)${x.parlants != null ? ", dont " + x.parlants + " sur le sujet" : ""}</div>
       <a class="t" href="${esc(x.flux)}" target="_blank" rel="noopener noreferrer">${esc(x.domaine)}</a>
       <div class="raisons">Pour la question : ${esc(x.question)}</div>
       <ul class="listeS-ex">${(x.exemples || []).map(e => `<li><a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">${esc(e.titre)}</a> <span class="meta">${esc(e.jour || "")}</span></li>`).join("")}</ul>
