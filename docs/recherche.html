@@ -73,6 +73,7 @@ body.question #choixEspace, body.question #choixTri{display:none}
 .pastille button{background:transparent;border:none;color:var(--doux);padding:0 4px;font-size:14px;line-height:1;cursor:pointer}
 .pastille button:hover{color:var(--non)}
 form.ajout{display:inline}
+.force{color:var(--i3, #b5651d);letter-spacing:1px;font-size:11px}
 form.ajout input{flex:none;width:150px;padding:2px 10px;font-size:12.5px;border-radius:12px;box-shadow:none}
 .res .raisons.explo{color:var(--i3, #b5651d)}
 button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;font-size:12.5px;cursor:pointer;text-decoration:underline}
@@ -492,6 +493,8 @@ async function lancer(q, orig, corrige = false) {
       $("decoupage").innerHTML = `Noms cherchés : ${dec.objets.map((o, i) =>
           `<span class="pastille">${esc(o)}<button type="button" data-retire="${i}" title="Retirer ce nom" aria-label="Retirer ${esc(o)}">×</button></span>`).join(" ")}
         <form id="ajoutNom" class="ajout"><input id="nomAjoute" placeholder="+ ajouter un nom" aria-label="Ajouter un nom" autocomplete="off"></form>
+        ${(dec.priorites || []).length ? `<br>Force de ciblage : ${dec.priorites.map(p =>
+            `<b>${esc(p.nom)}</b> <span class="force" title="${esc(p.categorie)} · dans ${p.articles} article(s) de l'index">${"★".repeat(Math.max(1, Math.min(5, Math.round(p.poids / 2))))}</span>`).join(" · ")}` : ""}
         <br>${esc(`Famille ${(dec.familles || [])[0] || "aucune"}${dec.echeance ? " · échéance " + dec.echeance : ""}`
           + `${d.sens === false ? " · (proximité de sens indisponible)" : ""}${d.exclus ? " · " + d.exclus + " article(s) écartés par les filtres" : ""}`)}
         · <button type="button" class="retourQ" id="retourQ">← liste des questions</button>`;
