@@ -73,6 +73,22 @@ body.question #choixEspace, body.question #choixTri{display:none}
 .decide{display:flex;gap:8px;margin-top:8px}
 .decide button{padding:4px 14px;font-size:13px}
 .decide button.refuser{background:transparent;color:var(--non);border-color:var(--non)}
+.sousBriques{display:flex;justify-content:center;gap:6px;margin:4px 0 6px;flex-wrap:wrap}
+.sousBriques button{background:transparent;color:var(--accent);border:1px solid var(--trait);padding:4px 12px;font-size:13px}
+.sousBriques button[aria-checked=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+#filtreB{width:100%;margin:6px 0 4px;padding:8px 10px;font-size:14px;border:1px solid var(--bord,#ccc);border-radius:8px;background:transparent;color:inherit;box-sizing:border-box}
+.puces{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.puces span{font-size:12px;padding:1px 8px;border:1px solid var(--bord,#ccc);border-radius:10px}
+.mecas{margin:6px 0 0;padding-left:18px;font-size:12.5px;color:var(--doux)}
+.propB{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.propB input{flex:1 1 180px;min-width:0;padding:6px 8px;font-size:13px;border:1px solid var(--bord,#ccc);border-radius:6px;background:transparent;color:inherit}
+.propB button,.liensB a.bouton{padding:4px 12px;font-size:13px}
+.liensB button{padding:2px 10px;font-size:12.5px} .adresse .copier{font-family:inherit;font-size:12px;padding:2px 10px;vertical-align:middle}
+.liensB{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;font-size:13px}
+.statuts{margin:6px 0 0;padding-left:18px;font-size:12.5px}
+.st-ajoutee{color:var(--oui,#2f855a)} .st-refusee{color:var(--non,#c53030)} .st-sans_flux{color:#b7791f} .st-en_attente{color:var(--doux)}
+.adresse{font-family:ui-monospace,monospace;font-size:13px;overflow-wrap:anywhere}
+.secret{font-family:ui-monospace,monospace;font-size:12px;overflow-wrap:anywhere;padding:6px;border:1px dashed var(--bord,#ccc);border-radius:6px}
 .listeQ button.qt{all:unset;cursor:pointer;color:var(--accent);font-size:16px;line-height:1.4;display:block}
 .listeQ button.qt:hover{text-decoration:underline}
 .listeQ button.qt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -163,6 +179,7 @@ button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;
     <button type="button" role="radio" aria-checked="true" data-mode="mots">Par mots</button>
     <button type="button" role="radio" aria-checked="false" data-mode="question" title="Collez une question entière : le moteur garde ce qui aide à la trancher">Par question</button>
     <button type="button" id="ongletSources" class="onglet" title="Sources trouvées par le serveur pour les questions du bot : à ajouter ou refuser">Sources proposées</button>
+    <button type="button" id="ongletBriques" class="onglet" title="Catégories à couvrir : cherche toi-même des sources sur le web et propose-les ; lettres d'information pour les sites sans flux">Briques</button>
   </div>
   <div class="espaces" id="choixEspace" role="radiogroup" aria-label="Où chercher">
     <button type="button" role="radio" aria-checked="true" data-espace="actualite">Actualité</button>
@@ -198,6 +215,18 @@ button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;
     <p class="decoupage">Sources trouvées chaque matin par le serveur pour les questions du bot (site officiel d'un acteur, ou média qui couvre le sujet), déjà filtrées : robots.txt respecté, flux lisible, titres récents. Une source ajoutée entre dans l'index à l'heure suivante ; une source refusée n'est jamais reproposée.</p>
     <ul id="listeS" class="res listeQ"></ul>
     <nav id="pagesS" class="pages" aria-label="Pages de sources"></nav>
+  </section>
+  <section id="briques" hidden>
+    <div class="sousBriques" role="radiogroup" aria-label="Catégories">
+      <button type="button" role="radio" aria-checked="true" data-b="entites">Entités peu couvertes</button>
+      <button type="button" role="radio" aria-checked="false" data-b="themes">Thèmes de la carte</button>
+      <button type="button" role="radio" aria-checked="false" data-b="familles">Familles de questions</button>
+      <button type="button" role="radio" aria-checked="false" data-b="lettres">Lettres d'information</button>
+    </div>
+    <p class="decoupage" id="aideB"></p>
+    <input id="filtreB" type="search" placeholder="Filtrer (nom, pays, thème…)" aria-label="Filtrer les catégories" autocomplete="off">
+    <ul id="listeB" class="res listeQ"></ul>
+    <nav id="pagesB" class="pages" aria-label="Pages de catégories"></nav>
   </section>
   <section id="questions" hidden>
     <p class="decoupage">Questions ouvertes du bot, échéance la plus proche d'abord. Cliquez sur une question pour lancer la recherche, ou collez-en une autre dans la barre.</p>
@@ -254,10 +283,10 @@ $("fr").addEventListener("submit", e => {
 
 function choisirEspace(e) {
   espace = e;
-  document.querySelectorAll(".espaces button").forEach(b => b.setAttribute("aria-checked", String(b.dataset.espace === e)));
+  document.querySelectorAll(".espaces button[data-espace]").forEach(b => b.setAttribute("aria-checked", String(b.dataset.espace === e)));
 }
 document.querySelectorAll(".espaces button").forEach(b => b.addEventListener("click", () => {
-  if (b.dataset.espace === espace) return;
+  if (!b.dataset.espace || b.dataset.espace === espace) return;   // onglets (Sources, Briques) : pas un espace
   choisirEspace(b.dataset.espace);
   chargerNuages();                                   // le nuage de gauche suit l'espace choisi
   if (derniere) lancer(derniere, "libre");
@@ -352,15 +381,167 @@ function afficherSources() {
 
 async function montrerSources() {
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("decoupage").textContent = ""; $("questions").hidden = true;
-  $("sourcesProp").hidden = false;
+  $("sourcesProp").hidden = false; $("briques").hidden = true;
   try { sourcesListe = (await appeler("/api/sources-proposees")).sources || []; }
   catch (err) { $("etat").textContent = err.message; $("sourcesProp").hidden = true; return; }
   afficherSources();
 }
 $("ongletSources").addEventListener("click", montrerSources);
+// Section « Briques » (2026-12-06, 13 h 12) : catégories à couvrir ; l'auteur cherche des sources sur le web et les
+// propose ; le serveur les vérifie chaque matin (flux, robots.txt, titres récents) et les ajoute si tout passe.
+let briquesDonnees = null, sousB = "entites", pageB = 1, lettresDonnees = null;
+const AIDES_B = {
+  entites: "Entités de la carte (chefs d'État et de gouvernement, banques centrales, organisations, entreprises) que notre index cite 2 fois ou moins en 60 jours : l'angle mort de la carte. Cherche des sources qui en parlent régulièrement et propose-les.",
+  themes: "Thèmes de la carte des écosystèmes, les moins couverts d'abord (« à trouver » sur la carte, puis le moins d'articles). Les mécanismes déjà notés sur la carte sont rappelés.",
+  familles: "Familles de questions et leurs tournures. Une source proposée ici entre dans la brique de la famille (sources ciblées d'abord à la recherche).",
+  lettres: "Pour un site sans flux RSS : crée une adresse, inscris-la à sa newsletter. Chaque courriel devient un article de l'index (sujet et liens seulement)."};
+const LIB_ST = {en_attente: "en attente (vérifiée demain matin)", ajoutee: "ajoutée", refusee: "refusée", sans_flux: "sans flux"};
+const LIB_STATUT_CARTE = {a_trouver: "à trouver sur la carte", ancienne: "couverture ancienne", fraiche: "couverture fraîche"};
+
+function categoriesB() {
+  const d = briquesDonnees || {}, f = $("filtreB").value.trim().toLowerCase();
+  const L = (d[sousB] || []);
+  return f ? L.filter(x => JSON.stringify(x).toLowerCase().includes(f)) : L;
+}
+
+function propsDe(id) { return ((briquesDonnees || {}).propositions || []).filter(p => p.categorie === id).slice(-5); }
+
+function carteB(x, i) {
+  let meta = "";
+  if (x.type === "entite") meta = [x.sorte, (x.pays || []).join(", "), x.org && x.org !== "gouvernement" ? x.org : x.poste,
+                                   x.articles_60j + " article(s) en 60 j"].filter(Boolean).join(" · ");
+  if (x.type === "theme") meta = [x.fiche, LIB_STATUT_CARTE[x.statut_carte] || "", x.articles_60j + " article(s) en 60 j"].filter(Boolean).join(" · ");
+  if (x.type === "famille") meta = x.sources_brique + " source(s) dans sa brique";
+  const q = (x.mots || []).slice(0, 4).map(m => `"${m}"`).join(" OR ");
+  return `<li data-i="${i}">
+    <div class="meta">${esc(meta)}</div>
+    <div class="t">${esc(x.nom)}</div>
+    ${x.themes && x.themes.length ? `<div class="raisons">Thèmes : ${esc(x.themes.join(" · "))}</div>` : ""}
+    <div class="puces">${(x.mots || []).map(m => `<span>${esc(m)}</span>`).join("")}</div>
+    ${x.mecanismes && x.mecanismes.length ? `<ul class="mecas">${x.mecanismes.map(m => `<li>Mécanisme : ${esc(m)}</li>`).join("")}</ul>` : ""}
+    <div class="liensB">${q ? `<a href="https://duckduckgo.com/?q=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">Chercher sur le web ↗</a>
+      <a href="https://duckduckgo.com/?q=${encodeURIComponent(q + " RSS OR newsletter")}" target="_blank" rel="noopener noreferrer">Flux ou newsletter ↗</a>
+      <button type="button" class="dansIndex">Voir dans l'index</button>` : ""}</div>
+    ${propsDe(x.id).length ? `<ul class="statuts">${propsDe(x.id).map(p => `<li class="st-${esc(p.statut)}">${esc(p.url)} — ${esc(LIB_ST[p.statut] || p.statut)}${p.raison ? " : " + esc(p.raison) : ""}</li>`).join("")}</ul>` : ""}
+    <form class="propB"><input name="url" type="text" placeholder="Adresse d'une source (site ou flux)" aria-label="Adresse de la source">
+      <input name="note" type="text" placeholder="Pourquoi (facultatif)" aria-label="Pourquoi">
+      <button type="submit">Proposer</button><button type="button" class="lettreB" title="Pour un site sans flux : une adresse à inscrire à sa newsletter">Adresse de lettre</button>
+      <span class="ok"></span></form>
+  </li>`;
+}
+
+function afficherBriques() {
+  document.querySelectorAll(".sousBriques button").forEach(b => b.setAttribute("aria-checked", String(b.dataset.b === sousB)));
+  $("aideB").textContent = AIDES_B[sousB] + (briquesDonnees && briquesDonnees.date && sousB !== "lettres" ? ` (calculé le ${briquesDonnees.date})` : "");
+  $("filtreB").hidden = sousB === "lettres";
+  if (sousB === "lettres") return afficherLettres();
+  if (!briquesDonnees || !briquesDonnees.date) {
+    $("listeB").innerHTML = `<li class="aide">Les catégories sont calculées chaque nuit sur le serveur ; elles apparaîtront après le prochain passage de la tâche « briques_recherche ».</li>`;
+    $("pagesB").innerHTML = ""; return;
+  }
+  const L = categoriesB(), n = L.length, pages = Math.max(1, Math.ceil(n / PAR_PAGE));
+  pageB = Math.min(Math.max(1, pageB), pages);
+  const P = L.slice((pageB - 1) * PAR_PAGE, pageB * PAR_PAGE);
+  $("etat").textContent = `${n} catégorie${n > 1 ? "s" : ""}`;
+  $("listeB").innerHTML = n ? P.map((x, i) => carteB(x, (pageB - 1) * PAR_PAGE + i)).join("") : `<li class="aide">Aucune catégorie ne correspond.</li>`;
+  $("listeB").querySelectorAll("li[data-i]").forEach(li => {
+    const x = L[+li.dataset.i], f = li.querySelector("form.propB"), ok = f.querySelector(".ok");
+    const bi = li.querySelector(".dansIndex");
+    if (bi) bi.addEventListener("click", () => { $("q").value = (x.mots || []).slice(0, 3).join(" "); choisirMode("mots"); lancer($("q").value, "libre"); });
+    f.addEventListener("submit", async e => {
+      e.preventDefault();
+      const url = f.url.value.trim();
+      if (!url) { ok.textContent = "Colle d'abord une adresse."; return; }
+      ok.textContent = "…";
+      try {
+        const r = await appeler("/api/proposition", {method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({url, note: f.note.value.trim(), categorie: x.id, categorie_nom: x.nom, mots: x.mots || []})});
+        briquesDonnees.propositions = [...(briquesDonnees.propositions || []), r.proposition];
+        afficherBriques();
+      } catch (err) { ok.textContent = err.message; }
+    });
+    f.querySelector(".lettreB").addEventListener("click", async () => {
+      const site = f.url.value.trim();
+      ok.textContent = "…";
+      try {
+        const r = await appeler("/api/lettre", {method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({action: "creer", nom: site ? site.replace(/^https?:\/\//, "").split("/")[0] : x.nom, categorie: x.id, site})});
+        ok.innerHTML = `Adresse créée : <span class="adresse">${esc(r.adresse.adresse)}</span> — inscris-la à la newsletter (onglet « Lettres d'information » pour suivre).`;
+        lettresDonnees = null;
+      } catch (err) { ok.textContent = err.message; }
+    });
+  });
+  pagination($("pagesB"), pages, pageB, p => { pageB = p; afficherBriques(); window.scrollTo({top: 0, behavior: "smooth"}); });
+}
+
+async function afficherLettres() {
+  $("pagesB").innerHTML = "";
+  if (!lettresDonnees) {
+    $("listeB").innerHTML = `<li class="aide">Chargement…</li>`;
+    try { lettresDonnees = await appeler("/api/lettres"); }
+    catch (err) { $("listeB").innerHTML = `<li class="aide">${esc(err.message)}</li>`; return; }
+  }
+  const d = lettresDonnees, A = d.adresses || [];
+  $("etat").textContent = `${A.length} adresse${A.length > 1 ? "s" : ""} de lettre`;
+  $("listeB").innerHTML = `<li>
+      <div class="t">Créer une adresse</div>
+      <form class="propB" id="nouvelleLettre"><input name="nom" type="text" placeholder="Nom de la lettre ou du site" aria-label="Nom">
+        <button type="submit">Créer</button><span class="ok"></span></form>
+      <details style="margin-top:8px"><summary class="meta">Mise en place Cloudflare (une seule fois)${d.secret_pret ? " · mot de passe déjà créé" : ""}</summary>
+        <p class="meta">Domaine des adresses : <span class="adresse">${esc(d.domaine)}</span>. Le programme Cloudflare a besoin de deux variables : SERVEUR = l'adresse de ce serveur, SECRET = le mot de passe ci-dessous.</p>
+        <button type="button" id="voirSecret">Afficher le mot de passe pour Cloudflare</button> <div id="secretB" class="secret" hidden></div>
+      </details></li>` + A.map(x => `<li data-local="${esc(x.local)}">
+      <div class="meta">${esc(x.nom)}${x.categorie ? " · " + esc(x.categorie) : ""} · créée le ${esc((x.cree_le || "").slice(0, 10))} · ${x.recus} courriel(s) reçu(s)</div>
+      <div class="t adresse">${esc(x.adresse)} <button type="button" class="copier">Copier</button></div>
+      ${x.dernier ? `<div class="raisons">Dernier : « ${esc(x.dernier.sujet)} » de ${esc(x.dernier.expediteur)}, le ${esc((x.dernier.recu_le || "").slice(0, 16).replace("T", " "))}</div>
+        <ul class="listeS-ex">${(x.dernier.liens || []).map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.texte || l.url)}</a>${l.bruit ? ' <span class="meta">(désabonnement, réseaux…)</span>' : ""}</li>`).join("")}</ul>`
+        : `<div class="raisons">Aucun courriel reçu : inscris cette adresse à la newsletter, puis reviens ici cliquer le lien de confirmation.</div>`}
+      <div class="decide"><button type="button" class="refuser supprimer">Supprimer</button><span class="ok"></span></div>
+    </li>`).join("");
+  $("nouvelleLettre").addEventListener("submit", async e => {
+    e.preventDefault();
+    const f = e.target, ok = f.querySelector(".ok");
+    try {
+      await appeler("/api/lettre", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({action: "creer", nom: f.nom.value.trim()})});
+      lettresDonnees = null; afficherLettres();
+    } catch (err) { ok.textContent = err.message; }
+  });
+  $("voirSecret").addEventListener("click", async () => {
+    try { const r = await appeler("/api/lettres/secret"); $("secretB").textContent = r.secret; $("secretB").hidden = false; }
+    catch (err) { $("secretB").textContent = err.message; $("secretB").hidden = false; }
+  });
+  $("listeB").querySelectorAll("li[data-local]").forEach(li => {
+    const x = A.find(a => a.local === li.dataset.local);
+    li.querySelector(".copier").addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(x.adresse); li.querySelector(".copier").textContent = "Copiée"; } catch (e) {}
+    });
+    li.querySelector(".supprimer").addEventListener("click", async () => {
+      li.querySelector(".supprimer").disabled = true;
+      try {
+        await appeler("/api/lettre", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({action: "supprimer", local: x.local})});
+        lettresDonnees = null; afficherLettres();
+      } catch (err) { li.querySelector(".ok").textContent = err.message; }
+    });
+  });
+}
+
+async function montrerBriques() {
+  $("res").innerHTML = ""; $("pages").innerHTML = ""; $("decoupage").textContent = "";
+  $("questions").hidden = true; $("sourcesProp").hidden = true; $("briques").hidden = false;
+  if (!briquesDonnees) {
+    $("listeB").innerHTML = `<li class="aide">Chargement…</li>`;
+    try { briquesDonnees = await appeler("/api/briques"); }
+    catch (err) { $("etat").textContent = err.message; $("briques").hidden = true; return; }
+  }
+  afficherBriques();
+}
+$("ongletBriques").addEventListener("click", montrerBriques);
+document.querySelectorAll(".sousBriques button").forEach(b => b.addEventListener("click", () => { sousB = b.dataset.b; pageB = 1; afficherBriques(); }));
+$("filtreB").addEventListener("input", () => { pageB = 1; afficherBriques(); });
+
 
 async function montrerQuestions() {
-  $("sourcesProp").hidden = true;
+  $("sourcesProp").hidden = true; $("briques").hidden = true;
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = ""; $("decoupage").textContent = "";
   $("questions").hidden = false;
   try { questionsListe = (await appeler("/api/questions")).questions || []; }
@@ -377,7 +558,7 @@ function choisirMode(m) {
   if (m === "question" && espace !== "actualite") choisirEspace("actualite");
 }
 document.querySelectorAll(".modes button").forEach(b => b.addEventListener("click", () => {
-  if (b.dataset.mode === mode) return;
+  if (!b.dataset.mode || b.dataset.mode === mode) return;         // onglets (Sources, Briques) : pas un mode
   choisirMode(b.dataset.mode);
   $("decoupage").textContent = "";
   if (mode === "question") montrerQuestions(); else $("questions").hidden = true;
@@ -531,7 +712,7 @@ async function corriger(objets) {        // l'auteur retire ou ajoute un nom : e
 async function lancer(q, orig, corrige = false) {
   if (!corrige) objetsCourants = null;
   derniere = q; origine = orig; tout = []; page = 1;
-  $("questions").hidden = true; $("sourcesProp").hidden = true;
+  $("questions").hidden = true; $("sourcesProp").hidden = true; $("briques").hidden = true;
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = "Recherche…";
   document.body.classList.add("resultats");
   try {
