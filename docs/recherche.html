@@ -39,6 +39,7 @@ button.leger{background:transparent;color:var(--accent);padding:3px 11px;font-si
 .res{list-style:none;padding:0;margin:6px 0 0}
 .res li{padding:14px 4px;border-bottom:1px solid var(--trait)}
 .res .meta{color:var(--doux);font-size:12.5px;overflow-wrap:anywhere}
+.cible{display:inline-block;font-size:11px;padding:0 6px;border-radius:9px;border:1px solid currentColor;color:var(--accent,#2b6cb0);margin-right:2px}
 .res .t{display:block;font-size:17px;text-decoration:none;margin-top:1px}
 .res .t:hover{text-decoration:underline}
 .juge{margin-top:6px;display:flex;gap:6px;align-items:center;font-size:12.5px;color:var(--doux)}
@@ -442,7 +443,7 @@ function afficher() {
     ? (n ? `${n} résultat${n > 1 ? "s" : ""}, les plus utiles pour trancher d'abord · page ${page} sur ${pages}` : "Aucun résultat dans nos sources pour cette question.")
     : (n ? `${n} résultat${n > 1 ? "s" : ""} (${espace === "veille" ? "veille" : "actualité"}), ${tri === "utiles" ? "les plus utiles d'abord" : "les plus récents d'abord"} · page ${page} sur ${pages}` : `Aucun résultat (${espace === "veille" ? "veille" : "actualité"}).`);
   $("res").innerHTML = L.map((x, i) => `<li class="${(x.signaux || []).includes("bruit") ? "bruit" : ""}">
-      <div class="meta">${esc(x.source)} · ${esc((x.date || "").slice(0, 10))} · ${esc(x.genre)}</div>
+      <div class="meta">${x.ciblee ? `<span class="cible" title="Source jugée pertinente pour ${esc((x.brique || []).join(", "))}">ciblée</span> ` : ""}${esc(x.source)} · ${esc((x.date || "").slice(0, 10))} · ${esc(x.genre)}</div>
       <a class="t" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre_fr || x.titre)}</a>
       ${x.titre_fr ? `<div class="orig">Titre d'origine : ${esc(x.titre)}</div>` : ""}
       <div class="meta">${esc(x.lien)}</div>
@@ -467,7 +468,7 @@ function afficher() {
       try {
         await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
           body: JSON.stringify({q: derniere, lien: x.lien, titre: x.titre, note: +b.dataset.note, moteur, origine, espace,
-                                tri, page, rang: +div.dataset.i + 1, score: mode === "question" ? x.score_question : x.score, champ: x.champ, mode,
+                                tri, page, rang: +div.dataset.i + 1, score: mode === "question" ? x.score_question : x.score, champ: x.champ, mode, ciblee: !!x.ciblee,
                                 raisons: mode === "question" ? {...(x.raisons || {}), objets_trouves: x.objets_trouves,
                                   mots_famille: x.mots_famille_trouves, exploration: !!x.exploration,
                                   motif_exclusion: x.motif_exclusion} : undefined})});

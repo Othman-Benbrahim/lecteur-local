@@ -29,6 +29,7 @@ header b{color:var(--texte)}
   transition:transform .25s ease,opacity .25s ease;touch-action:pan-y}
 .genre{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--doux);margin:0 0 8px}
 .genre .hes{color:var(--hes);text-transform:none;letter-spacing:0}
+.genre .cible{color:var(--accent,#7fb0de);text-transform:none;letter-spacing:0}
 .question{font-size:14px;color:var(--doux);margin:0 0 12px;border-left:3px solid var(--trait);padding-left:10px}
 .titre{font-size:21px;line-height:1.3;font-weight:600;margin:0 0 6px;color:var(--texte);text-decoration:none;display:block}
 .orig{font-size:13px;color:var(--doux);font-style:italic;margin:0 0 6px}
@@ -86,6 +87,7 @@ function contenu(c) {
   const x = c.resultat;
   const prio = (c.decoupage && c.decoupage.priorites || []).map(p => esc(p.nom)).join(", ");
   return `<p class="genre">${c.genre === "question" ? "Utile pour trancher ?" : "Pertinent pour « " + esc(c.q) + " » ?"}
+      ${x.ciblee ? `<span class="cible" title="Source jugée pertinente pour ${esc((x.brique || []).join(", "))}">· ciblée</span>` : ""}
       ${c.hesitation ? `<span class="hes">· le moteur hésite ici${x.exploration ? " (écarté par les filtres)" : ""}</span>` : ""}</p>
     ${c.genre === "question" ? `<p class="question">${esc(c.q)}</p>` : ""}
     <a class="titre" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre_fr || x.titre)}</a>
@@ -105,7 +107,7 @@ async function noter(c, geste) {
   const x = c.resultat, note = geste === "oui" ? 1 : geste === "non" ? 0 : -1;
   await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
     body: JSON.stringify({q: c.q, lien: x.lien, titre: x.titre, note, origine: "fil", espace: "actualite",
-      mode: c.genre === "question" ? "question" : undefined, score: x.score_question ?? x.score, champ: x.champ,
+      mode: c.genre === "question" ? "question" : undefined, score: x.score_question ?? x.score, champ: x.champ, ciblee: !!x.ciblee,
       raisons: c.genre === "question" ? {...(x.raisons || {}), objets_trouves: x.objets_trouves,
         mots_famille: x.mots_famille_trouves, exploration: !!x.exploration, motif_exclusion: x.motif_exclusion} : undefined,
       moteur: "fil de notation"})});
