@@ -66,6 +66,12 @@ body.question #choixEspace, body.question #choixTri{display:none}
 .res .raisons{color:var(--doux);font-size:12px;margin-top:3px}
 .decoupage{font-size:12.5px;color:var(--doux);margin:6px 4px 0}
 .listeQ li{padding:10px 4px}
+.modes button.onglet{font-weight:600;border-style:dashed}
+.listeS-ex{margin:6px 0 0 0;padding-left:18px;font-size:13px}
+.listeS-ex a{color:var(--texte)}
+.decide{display:flex;gap:8px;margin-top:8px}
+.decide button{padding:4px 14px;font-size:13px}
+.decide button.refuser{background:transparent;color:var(--non);border-color:var(--non)}
 .listeQ button.qt{all:unset;cursor:pointer;color:var(--accent);font-size:16px;line-height:1.4;display:block}
 .listeQ button.qt:hover{text-decoration:underline}
 .listeQ button.qt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -155,6 +161,7 @@ button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;
   <div class="espaces modes" role="radiogroup" aria-label="Façon de chercher">
     <button type="button" role="radio" aria-checked="true" data-mode="mots">Par mots</button>
     <button type="button" role="radio" aria-checked="false" data-mode="question" title="Collez une question entière : le moteur garde ce qui aide à la trancher">Par question</button>
+    <button type="button" id="ongletSources" class="onglet" title="Sources trouvées par le serveur pour les questions du bot : à ajouter ou refuser">Sources proposées</button>
   </div>
   <div class="espaces" id="choixEspace" role="radiogroup" aria-label="Où chercher">
     <button type="button" role="radio" aria-checked="true" data-espace="actualite">Actualité</button>
@@ -186,6 +193,11 @@ button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;
  <div class="bas">
   <div id="etat" class="etat" role="status"></div>
   <div id="decoupage" class="decoupage"></div>
+  <section id="sourcesProp" hidden>
+    <p class="decoupage">Sources trouvées chaque matin par le serveur pour les questions du bot (site officiel d'un acteur, ou média qui couvre le sujet), déjà filtrées : robots.txt respecté, flux lisible, titres récents. Une source ajoutée entre dans l'index à l'heure suivante ; une source refusée n'est jamais reproposée.</p>
+    <ul id="listeS" class="res listeQ"></ul>
+    <nav id="pagesS" class="pages" aria-label="Pages de sources"></nav>
+  </section>
   <section id="questions" hidden>
     <p class="decoupage">Questions ouvertes du bot, échéance la plus proche d'abord. Cliquez sur une question pour lancer la recherche, ou collez-en une autre dans la barre.</p>
     <ul id="listeQ" class="res listeQ"></ul>
@@ -307,7 +319,47 @@ function afficherQuestions() {
   pagination($("pagesQ"), pages, pageQ, p => { pageQ = p; afficherQuestions(); window.scrollTo({top: 0, behavior: "smooth"}); });
 }
 
+let sourcesListe = [], pageS = 1;
+
+function afficherSources() {
+  const n = sourcesListe.length, pages = Math.max(1, Math.ceil(n / PAR_PAGE));
+  pageS = Math.min(Math.max(1, pageS), pages);
+  const L = sourcesListe.slice((pageS - 1) * PAR_PAGE, pageS * PAR_PAGE);
+  $("etat").textContent = n ? `${n} source${n > 1 ? "s" : ""} en attente de ta décision` : "";
+  $("listeS").innerHTML = n ? L.map(x => `<li data-id="${esc(x.id)}">
+      <div class="meta">${esc(x.pourquoi)} · trouvée le ${esc(x.date)} · ${x.recents} titre(s) récent(s), dont ${x.parlants} sur le sujet</div>
+      <a class="t" href="${esc(x.flux)}" target="_blank" rel="noopener noreferrer">${esc(x.domaine)}</a>
+      <div class="raisons">Pour la question : ${esc(x.question)}</div>
+      <ul class="listeS-ex">${(x.exemples || []).map(e => `<li><a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">${esc(e.titre)}</a> <span class="meta">${esc(e.jour || "")}</span></li>`).join("")}</ul>
+      <div class="decide"><button type="button" data-d="ajouter">Ajouter</button><button type="button" class="refuser" data-d="refuser">Refuser</button><span class="ok"></span></div>
+    </li>`).join("") : `<li class="aide">Aucune source en attente. Le serveur en cherche de nouvelles chaque matin.</li>`;
+  $("listeS").querySelectorAll(".decide button").forEach(b => b.addEventListener("click", async () => {
+    const li = b.closest("li[data-id]"), id = li.dataset.id;
+    li.querySelectorAll(".decide button").forEach(o => o.disabled = true);
+    try {
+      await appeler("/api/source", {method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({id, decision: b.dataset.d})});
+      sourcesListe = sourcesListe.filter(x => x.id !== id);
+      afficherSources();
+    } catch (err) {
+      li.querySelector(".ok").textContent = err.message;
+      li.querySelectorAll(".decide button").forEach(o => o.disabled = false);
+    }
+  }));
+  pagination($("pagesS"), pages, pageS, p => { pageS = p; afficherSources(); window.scrollTo({top: 0, behavior: "smooth"}); });
+}
+
+async function montrerSources() {
+  $("res").innerHTML = ""; $("pages").innerHTML = ""; $("decoupage").textContent = ""; $("questions").hidden = true;
+  $("sourcesProp").hidden = false;
+  try { sourcesListe = (await appeler("/api/sources-proposees")).sources || []; }
+  catch (err) { $("etat").textContent = err.message; $("sourcesProp").hidden = true; return; }
+  afficherSources();
+}
+$("ongletSources").addEventListener("click", montrerSources);
+
 async function montrerQuestions() {
+  $("sourcesProp").hidden = true;
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = ""; $("decoupage").textContent = "";
   $("questions").hidden = false;
   try { questionsListe = (await appeler("/api/questions")).questions || []; }
@@ -478,7 +530,7 @@ async function corriger(objets) {        // l'auteur retire ou ajoute un nom : e
 async function lancer(q, orig, corrige = false) {
   if (!corrige) objetsCourants = null;
   derniere = q; origine = orig; tout = []; page = 1;
-  $("questions").hidden = true;
+  $("questions").hidden = true; $("sourcesProp").hidden = true;
   $("res").innerHTML = ""; $("pages").innerHTML = ""; $("etat").textContent = "Recherche…";
   document.body.classList.add("resultats");
   try {
