@@ -45,7 +45,8 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <script>
 const modele = document.getElementById("dl").textContent;
 const champ = document.getElementById("depot");
-try { champ.value = localStorage.getItem("tel_depot") || ""; } catch (e) {}
+champ.value = "othman-benbrahim/alphabet-sauvegarde";   // nom du dépôt (pas un secret)
+try { champ.value = localStorage.getItem("tel_depot") || champ.value; } catch (e) {}
 function maj() {
   const v = champ.value.trim().replace(/^https?:\/\/huggingface\.co\/datasets\//, "").replace(/[^\w.\/-]/g, "");
   document.getElementById("dl").textContent = modele.replace("COMPTE/NOM", v || "COMPTE/NOM");
