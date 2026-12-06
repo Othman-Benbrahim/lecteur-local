@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-05T16:25+00:00",
+ "genere_le": "2026-12-06T01:00+00:00",
  "stats": {
   "questions": 140,
   "binaires": 53,
@@ -3719,14 +3719,14 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-05T07:01Z",
+  "date": "2026-12-05T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
    "retard": 0,
    "partiel": 3,
-   "attente": 1,
-   "ok": 52
+   "attente": 0,
+   "ok": 54
   },
   "alertes_bot": [],
   "serveur": {
@@ -3761,10 +3761,10 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
-  "total": 56,
+  "total": 57,
   "bot": [
    {
     "nom": "collecte_elections",
@@ -3829,7 +3829,7 @@
      {
       "fichier": "registre/publications-nbs.csv",
       "etat": "retard",
-      "age_jours": 3.3
+      "age_jours": 3.8
      }
     ]
    },
@@ -3843,7 +3843,7 @@
      {
       "fichier": "registre/portwatch-detroits.csv",
       "etat": "retard",
-      "age_jours": 3.3
+      "age_jours": 3.8
      }
     ]
    },
@@ -3857,32 +3857,20 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 3.3
+      "age_jours": 3.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 3.3
+      "age_jours": 3.8
      }
     ]
    }
   ],
-  "attente": [
-   {
-    "nom": "donnees_gjp",
-    "lieu": "serveur",
-    "fichiers": [
-     "donnees/gjp-revisions/CITATION.cff",
-     "donnees/gjp-revisions/LICENSE.md",
-     "donnees/gjp-revisions/README.md",
-     "donnees/gjp-revisions/data_dictionary.csv",
-     "registre/gjp-schema.json"
-    ]
-   }
-  ]
+  "attente": []
  },
  "suivi": {
-  "date": "2026-12-05T07:01Z",
+  "date": "2026-12-05T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 9,
