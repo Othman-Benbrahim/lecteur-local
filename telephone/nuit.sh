@@ -33,7 +33,7 @@ travail() {
   bash "$NOEUD/telephone/taches.sh"
 }
 # JOURNAL=- : affichage à l'écran (installation) ; Android interdit d'écrire dans /dev/stdout.
-if [ "$JOURNAL" = "-" ]; then
+if [ "$JOURNAL" = "-" ] || [ "$JOURNAL" = /dev/stdout ]; then
   travail 2>&1
 else
   travail >> "$JOURNAL" 2>&1
