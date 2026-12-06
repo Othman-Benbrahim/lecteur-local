@@ -70,6 +70,7 @@ summary:hover{background:color-mix(in srgb,var(--accent) 7%,transparent)}
   <h1>Carte des mécanismes</h1>
   <p class="sous" id="meta">Chargement…</p>
   <p class="aide">Ce qu'on a testé, ce qui marche, ce qui reste à vérifier, accroché à la carte. Tu peux commenter, juger, donner un chiffre daté, proposer un mécanisme ou une hypothèse. Le <b>statut</b> d'une hypothèse ne change pas d'un clic : une proposition de statut est relevée deux fois par semaine, et vérifiée avant toute correction.</p>
+  <div id="releves" class="panneau cache" style="margin:0 0 12px"></div>
   <div class="barre">
     <input id="cherche" type="search" placeholder="Chercher (nom, hypothèse, mécanisme…)" autocomplete="off">
     <select id="filtre" aria-label="Filtrer">
@@ -276,6 +277,26 @@ function rendre() {
   brancher($("arbre"));
 }
 
+async function releves() {
+  // 2026-12-06 : relevés du lundi et du jeudi (fichier à transmettre à Claude)
+  if (!cle || !base) return;
+  let L = [];
+  try { L = (await appeler("/api/releves")).releves || []; } catch (e) { return; }
+  const z = $("releves");
+  z.classList.remove("cache");
+  z.innerHTML = `<b>Relevés</b> <span class="aide">(lundi et jeudi, 18 h 12 : à télécharger et à transmettre à Claude)</span>` +
+    (L.length ? `<ul class="apports">${L.slice(0, 6).map(r => `<li><button type="button" data-date="${esc(r.date)}">Télécharger</button> ${esc(r.date)} — ${r.apports} apport(s), ${r.echus} échu(s), ${r.autopsies} autopsie(s)${r.resume ? `<br><span class="aide">${esc(r.resume)}</span>` : ""}</li>`).join("")}</ul>`
+      : `<div class="aide">Pas encore de relevé : le premier passera lundi à 18 h 12.</div>`);
+  z.querySelectorAll("button[data-date]").forEach(b => b.addEventListener("click", async () => {
+    try {
+      const r = await appeler("/api/releve?date=" + encodeURIComponent(b.dataset.date));
+      const url = URL.createObjectURL(new Blob([r.markdown], {type: "text/markdown;charset=utf-8"}));
+      const a = document.createElement("a"); a.href = url; a.download = r.nom; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    } catch (err) { b.textContent = err.message; }
+  }));
+}
+
 async function demarrer() {
   try { D = await (await fetch("mecanismes.json", {cache: "no-store"})).json(); }
   catch (e) { $("meta").textContent = "Données introuvables."; return; }
@@ -285,6 +306,7 @@ async function demarrer() {
     (cle && base ? ` · ${A.length} apport(s)` : " · lecture seule (clé de la page de recherche absente)");
   $("legende").innerHTML = ORDRE.map(s => `<span class="pill s-${s}">${STATUTS[s]}</span>`).join("") + ' <span class="pill service">en service sur Metaculus</span>';
   rendre();
+  releves();
 }
 let minuterie;
 $("cherche").addEventListener("input", () => { clearTimeout(minuterie); minuterie = setTimeout(rendre, 200); });
