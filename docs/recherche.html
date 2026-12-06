@@ -221,6 +221,7 @@ button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;
       <button type="button" role="radio" aria-checked="true" data-b="entites">Entités peu couvertes</button>
       <button type="button" role="radio" aria-checked="false" data-b="themes">Thèmes de la carte</button>
       <button type="button" role="radio" aria-checked="false" data-b="familles">Familles de questions</button>
+      <button type="button" role="radio" aria-checked="false" data-b="probables">Questions probables</button>
       <button type="button" role="radio" aria-checked="false" data-b="calendrier">Calendrier des décisions</button>
       <button type="button" role="radio" aria-checked="false" data-b="lettres">Lettres d'information</button>
     </div>
@@ -395,6 +396,7 @@ const AIDES_B = {
   entites: "Entités de la carte (chefs d'État et de gouvernement, banques centrales, organisations, entreprises) que notre index cite 2 fois ou moins en 60 jours : l'angle mort de la carte. Cherche des sources qui en parlent régulièrement et propose-les.",
   themes: "Thèmes de la carte des écosystèmes, les moins couverts d'abord (« à trouver » sur la carte, puis le moins d'articles). Les mécanismes déjà notés sur la carte sont rappelés.",
   familles: "Familles de questions et leurs tournures. Une source proposée ici entre dans la brique de la famille (sources ciblées d'abord à la recherche).",
+  probables: "Chaque nuit : les sujets qui ont déjà l'allure d'une question (moment daté dans les 30 jours, ou sujet en forte hausse dans nos sources), avec des tournures possibles et les angles morts (sujet peu couvert : la recherche n'est pas prête). Sans modèle ; mesure prospective préenregistrée sur les futurs jeux ForecastBench.",
   calendrier: "Moments de décision des 4 mois à venir (élections, banques centrales, statistiques, sommets, justice) et la source qui tranchera : une question presque écrite. Prépare la recherche avant qu'elle n'arrive ; propose ce que le calendrier ne voit pas (lancement, date butoir…).",
   lettres: "Pour un site sans flux RSS : crée une adresse, inscris-la à sa newsletter. Chaque courriel devient un article de l'index (sujet et liens seulement)."};
 const LIB_ST = {en_attente: "en attente (vérifiée demain matin)", ajoutee: "ajoutée", refusee: "refusée", sans_flux: "sans flux"};
@@ -438,6 +440,7 @@ function afficherBriques() {
   $("filtreB").hidden = sousB === "lettres";
   if (sousB === "lettres") return afficherLettres();
   if (sousB === "calendrier") return afficherCalendrier();
+  if (sousB === "probables") return afficherProbables();
   if (!briquesDonnees || !briquesDonnees.date) {
     $("listeB").innerHTML = `<li class="aide">Les catégories sont calculées chaque nuit sur le serveur ; elles apparaîtront après le prochain passage de la tâche « briques_recherche ».</li>`;
     $("pagesB").innerHTML = ""; return;
@@ -514,7 +517,7 @@ async function afficherCalendrier() {
     }).join("") : `<li class="aide">Aucun moment ne correspond.</li>`);
   $("listeB").querySelectorAll("li[data-m]").forEach(li => {
     const m = M[+li.dataset.m], b = li.querySelector(".dansIndex");
-    if (b) b.addEventListener("click", () => { $("q").value = (m.mots || "").split("/").slice(0, 3).join(" "); choisirMode("mots"); lancer($("q").value, "libre"); });
+    if (b) b.addEventListener("click", () => { $("q").value = (m.mots || "").split("/")[0]; choisirMode("mots"); lancer($("q").value, "libre"); });
   });
   $("nouveauMoment").addEventListener("submit", async e => {
     e.preventDefault();
@@ -529,6 +532,42 @@ async function afficherCalendrier() {
     } catch (err) { ok.textContent = err.message; }
   });
   pagination($("pagesB"), pages, pageB, p => { pageB = p; afficherCalendrier(); window.scrollTo({top: 0, behavior: "smooth"}); });
+}
+
+// 2026-12-06, 20 h 06 : pistes 1 et 3 (liste quotidienne des questions probables, pics d'attention).
+let probablesDonnees = null;
+async function afficherProbables() {
+  $("pagesB").innerHTML = "";
+  if (!probablesDonnees) {
+    $("listeB").innerHTML = `<li class="aide">Chargement…</li>`;
+    try { probablesDonnees = await appeler("/api/probables"); }
+    catch (err) { $("listeB").innerHTML = `<li class="aide">${esc(err.message)}</li>`; return; }
+  }
+  const L = (probablesDonnees.liste || {}), A = probablesDonnees.attention || {}, f = $("filtreB").value.trim().toLowerCase();
+  if (!L.sujets) { $("listeB").innerHTML = `<li class="aide">La première liste sera calculée cette nuit (tâche « briques_recherche »).</li>`; return; }
+  const S = L.sujets.filter(x => !f || JSON.stringify(x).toLowerCase().includes(f));
+  const n = S.length, pages = Math.max(1, Math.ceil(n / PAR_PAGE));
+  pageB = Math.min(Math.max(1, pageB), pages);
+  $("etat").textContent = `${n} sujet${n > 1 ? "s" : ""} · liste du ${L.date} · ${(A.pics || []).length} pic(s) sur ${A.sujets_suivis || 0} sujets suivis`;
+  $("listeB").innerHTML = S.slice((pageB - 1) * PAR_PAGE, pageB * PAR_PAGE).map((x, i) => {
+    const q = (x.mots || []).slice(0, 4).map(m => `"${m}"`).join(" OR ");
+    const pic = (A.pics || []).find(p => p.id === x.id);
+    return `<li data-p="${(pageB - 1) * PAR_PAGE + i}">
+      <div class="meta">${esc(x.raisons.join(" · "))} · ${esc(x.famille || x.type)} · ${x.articles_17j} article(s) en 17 j${x.angle_mort ? ' · <b>angle mort</b>' : ""}</div>
+      <div class="t">${esc(x.nom)}</div>
+      <div class="raisons">Qui tranchera : ${esc(x.source_resolution)}</div>
+      <ul class="mecas">${(x.tournures || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+      ${pic && pic.articles ? `<ul class="listeS-ex">${pic.articles.map(a => `<li><a href="${esc(a.lien)}" target="_blank" rel="noopener noreferrer">${esc(a.titre)}</a> <span class="meta">${esc(a.date)}</span></li>`).join("")}</ul>` : ""}
+      <div class="puces">${(x.mots || []).map(m => `<span>${esc(m)}</span>`).join("")}</div>
+      <div class="liensB">${q ? `<a href="https://duckduckgo.com/?q=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">Chercher sur le web ↗</a>
+        ${x.angle_mort ? `<a href="https://duckduckgo.com/?q=${encodeURIComponent(q + " RSS OR newsletter")}" target="_blank" rel="noopener noreferrer">Trouver une source ↗</a>` : ""}
+        <button type="button" class="dansIndex">Voir dans l'index</button>` : ""}</div></li>`;
+  }).join("") || `<li class="aide">Aucun sujet ne correspond.</li>`;
+  $("listeB").querySelectorAll("li[data-p]").forEach(li => {
+    const x = S[+li.dataset.p], b = li.querySelector(".dansIndex");
+    if (b) b.addEventListener("click", () => { $("q").value = (x.mots || [""])[0]; choisirMode("mots"); lancer($("q").value, "libre"); });
+  });
+  pagination($("pagesB"), pages, pageB, p => { pageB = p; afficherProbables(); window.scrollTo({top: 0, behavior: "smooth"}); });
 }
 
 async function afficherLettres() {
