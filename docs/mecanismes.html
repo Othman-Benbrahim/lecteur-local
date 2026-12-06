@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Carte des mécanismes</title>
+<style>
+:root{
+  --fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;
+  --oui:#2e7d4f;--non:#b23a3a;--hes:#b5651d;--test:#6a4fa3;--gris:#8a867c;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
+  --oui:#5fbf86;--non:#e07070;--hes:#e0a060;--test:#b39ddb;--gris:#8f8b80;}}
+:root[data-theme="dark"]{
+  --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
+  --oui:#5fbf86;--non:#e07070;--hes:#e0a060;--test:#b39ddb;--gris:#8f8b80;}
+html,body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+main{max-width:980px;margin:0 auto;padding:16px 16px 60px;box-sizing:border-box}
+h1{font-size:22px;margin:4px 0 2px}
+.sous{color:var(--doux);font-size:13px;margin:0 0 12px}
+.barre{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 14px}
+.barre input[type=search]{flex:1 1 220px;min-width:0;padding:8px 10px;font-size:14px;border:1px solid var(--trait);border-radius:8px;background:var(--panneau);color:inherit}
+.barre select,button{font:inherit;font-size:13px;padding:6px 12px;border-radius:8px;border:1px solid var(--trait);background:var(--panneau);color:inherit;cursor:pointer}
+button.primaire{background:var(--accent);border-color:var(--accent);color:#fff}
+.legende{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--doux);margin-bottom:10px}
+.pill{display:inline-block;font-size:11.5px;padding:0 7px;border-radius:9px;border:1px solid currentColor;white-space:nowrap;line-height:1.6}
+.s-validee_test{color:var(--oui)} .s-validee_metaculus{color:var(--oui);background:color-mix(in srgb,var(--oui) 15%,transparent)}
+.s-en_test{color:var(--test)} .s-non_verifiee{color:var(--hes)} .s-rejetee{color:var(--non)} .s-sans_verdict,.s-regle{color:var(--gris)}
+.service{color:var(--accent)}
+/* arbre façon mindmap : traits de liaison à gauche */
+.arbre,.arbre ul{list-style:none;margin:0;padding:0}
+.arbre ul{margin-left:14px;padding-left:14px;border-left:1px solid var(--trait)}
+.arbre li{position:relative}
+.arbre ul>li::before{content:"";position:absolute;left:-14px;top:18px;width:12px;border-top:1px solid var(--trait)}
+details>summary{list-style:none;cursor:pointer;padding:6px 8px;border-radius:8px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"▸";color:var(--doux);font-size:12px;width:12px;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.racine>details>summary{font-weight:600;font-size:16px}
+.nom{flex:0 1 auto}
+.compte{font-size:12px;color:var(--doux)}
+.actif{background:color-mix(in srgb,var(--accent) 6%,transparent)}
+.panneau{margin:2px 0 10px 20px;padding:10px 12px;background:var(--panneau);border:1px solid var(--trait);border-radius:10px;font-size:14px}
+.hyp{padding:8px 0;border-top:1px solid var(--trait)}
+.hyp:first-child{border-top:0}
+.hyp .t{font-weight:500}
+.hyp .d{font-size:12.5px;color:var(--doux)}
+.meca{font-size:13px;color:var(--doux);margin:4px 0 8px;padding-left:18px}
+.apports{font-size:13px;margin:6px 0 0;padding-left:18px}
+.apports li{margin:2px 0}
+.apports .quand{color:var(--doux);font-size:11.5px}
+.formes{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.formes button{font-size:12.5px;padding:3px 10px}
+.saisie{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.saisie textarea,.saisie input,.saisie select{font:inherit;font-size:13px;padding:6px 8px;border:1px solid var(--trait);border-radius:6px;background:var(--fond);color:inherit;box-sizing:border-box}
+.saisie textarea{flex:1 1 100%;min-height:54px}
+.saisie input[type=number]{width:80px}
+.ok{font-size:12.5px;color:var(--doux)}
+.aide{font-size:12.5px;color:var(--doux)}
+.cache{display:none}
+</style>
+</head>
+<body>
+<main>
+  <a href="index.html" style="font-size:13px">← Carte des écosystèmes</a>
+  <h1>Carte des mécanismes</h1>
+  <p class="sous" id="meta">Chargement…</p>
+  <p class="aide">Ce qu'on a testé, ce qui marche, ce qui reste à vérifier, accroché à la carte. Tu peux commenter, juger, donner un chiffre daté, proposer un mécanisme ou une hypothèse. Le <b>statut</b> d'une hypothèse ne change pas d'un clic : une proposition de statut est relevée deux fois par semaine, et vérifiée avant toute correction.</p>
+  <div class="barre">
+    <input id="cherche" type="search" placeholder="Chercher (nom, hypothèse, mécanisme…)" autocomplete="off">
+    <select id="filtre" aria-label="Filtrer">
+      <option value="">tout</option>
+      <option value="actif">branches avec hypothèses ou apports</option>
+      <option value="validee_test">avec des hypothèses validées</option>
+      <option value="en_test">avec des hypothèses en test</option>
+      <option value="non_verifiee">avec des hypothèses non vérifiées</option>
+      <option value="service">avec des mécanismes en service</option>
+      <option value="a_trouver">compartiments « à trouver »</option>
+    </select>
+    <button type="button" id="deplier">Tout déplier</button>
+    <button type="button" id="replier">Tout replier</button>
+  </div>
+  <div class="legende" id="legende"></div>
+  <ul class="arbre" id="arbre"></ul>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const lire = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
+const cle = lire("recherche_cle"), base = lire("recherche_base");
+const STATUTS = {validee_test: "validée en test", validee_metaculus: "validée sur Metaculus", en_test: "en test",
+  non_verifiee: "non vérifiée", sans_verdict: "close sans verdict", rejetee: "rejetée", regle: "règle ou mesure"};
+const ORDRE = ["validee_metaculus", "validee_test", "en_test", "non_verifiee", "sans_verdict", "rejetee", "regle"];
+const EVOL = {s_intensifie: "s'intensifie", stable: "stable", s_apaise: "s'apaise"};
+const PLAUS = {plausible: "plausible", douteuse: "douteuse", ne_sais_pas: "je ne sais pas"};
+const TYPES = {commentaire: "commentaire", evolution: "évolution à 30 jours", chiffre: "chiffre daté", plausibilite: "jugement",
+  mecanisme: "mécanisme proposé", hypothese: "hypothèse proposée", statut: "statut proposé"};
+const DEPOT = "https://github.com/Othman-Benbrahim/metac-bot-template/blob/main/";
+let D = null, A = [];
+
+async function appeler(chemin, options = {}) {
+  const r = await fetch(base + chemin, {...options, headers: {"X-Cle": cle, ...(options.headers || {})}});
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.erreur || ("erreur " + r.status));
+  return j;
+}
+const apportsDe = cible => A.filter(a => a.cible === cible);
+
+function comptes(ids) {
+  const c = {};
+  ids.forEach(id => { const h = D.hypotheses[id]; if (h) c[h.statut] = (c[h.statut] || 0) + 1; });
+  return ORDRE.filter(s => c[s]).map(s => `<span class="pill s-${s}">${c[s]} ${esc(STATUTS[s])}</span>`).join(" ");
+}
+
+function ligneHyp(id) {
+  const h = D.hypotheses[id];
+  if (!h) return "";
+  const ap = apportsDe("hyp:" + id);
+  return `<div class="hyp" data-hyp="${esc(id)}">
+    <div><span class="t">${esc(h.titre)}</span> <span class="pill s-${esc(h.statut)}">${esc(h.libelle)}</span>
+      ${h.en_service ? '<span class="pill service" title="Mécanisme posté sur Metaculus">en service</span>' : ""}
+      ${h.a_verifier ? '<span class="pill s-non_verifiee" title="Aucun verdict trouvé : statut provisoire">à vérifier</span>' : ""}</div>
+    ${h.detail ? `<div class="d">${esc(h.detail)}</div>` : ""}
+    <div class="d"><a href="${DEPOT + esc(h.doc)}" target="_blank" rel="noopener">préenregistrement</a> · ${esc(h.source)}${h.date ? " · " + esc(h.date) : ""}</div>
+    ${listeApports(ap)}
+    ${formes("hyp:" + id, h.titre, "hyp")}
+  </div>`;
+}
+
+function listeApports(ap) {
+  if (!ap.length) return "";
+  return `<ul class="apports">${ap.slice(-8).map(a => {
+    let v = a.texte ? esc(a.texte) : "";
+    if (a.type === "evolution") v = `<b>${esc(EVOL[a.valeur] || a.valeur)}</b> d'ici le ${esc(a.echeance)}${v ? " — " + v : ""}`;
+    if (a.type === "plausibilite") v = `<b>${esc(PLAUS[a.valeur] || a.valeur)}</b>${v ? " — " + v : ""}`;
+    if (a.type === "chiffre") v = `<b>${esc(a.valeur)} %</b> que « ${esc(a.texte)} » d'ici le ${esc(a.echeance)}`;
+    if (a.type === "statut") v = `<b>→ ${esc(STATUTS[a.statut_propose] || a.statut_propose)}</b> : ${esc(a.texte)}`;
+    return `<li><span class="pill">${esc(TYPES[a.type] || a.type)}</span> ${v} <span class="quand">${esc((a.le || "").slice(0, 10))}</span></li>`;
+  }).join("")}</ul>`;
+}
+
+function formes(cible, nom, sorte) {
+  if (!cle || !base) return "";
+  const b = [["commentaire", "Commenter"], ["chiffre", "Chiffre daté"]];
+  if (sorte === "hyp") b.splice(1, 0, ["plausibilite", "Juger"], ["statut", "Proposer un statut"]);
+  if (sorte === "comp") b.splice(1, 0, ["evolution", "Évolution à 30 jours"]);
+  b.push(["mecanisme", "Proposer un mécanisme"], ["hypothese", "Proposer une hypothèse"]);
+  return `<div class="formes" data-cible="${esc(cible)}" data-nom="${esc(nom)}">${b.map(([t, l]) => `<button type="button" data-t="${t}">${l}</button>`).join("")}</div><div class="zone"></div>`;
+}
+
+function saisie(t) {
+  const txt = (ph, req) => `<textarea name="texte" placeholder="${ph}"${req ? " required" : ""}></textarea>`;
+  if (t === "commentaire") return txt("Ton commentaire", true);
+  if (t === "mecanisme") return txt("Le mécanisme : « quand X arrive, Y suit », et pourquoi", true);
+  if (t === "hypothese") return txt("L'hypothèse à tester, et ce qui la trancherait", true);
+  if (t === "evolution") return `<select name="valeur">${Object.entries(EVOL).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select>` + txt("Pourquoi (facultatif)");
+  if (t === "plausibilite") return `<select name="valeur">${Object.entries(PLAUS).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select>` + txt("Pourquoi (facultatif)");
+  if (t === "statut") return `<select name="statut_propose">${ORDRE.map(s => `<option value="${s}">${STATUTS[s]}</option>`).join("")}</select>` + txt("La raison (un test, un fait, une décision)", true);
+  if (t === "chiffre") {
+    const d = new Date(Date.now() + 30 * 864e5).toISOString().slice(0, 10);
+    return txt("L'énoncé, vérifiable à la date (ex. : « la Fed baisse ses taux »)", true) +
+      `<input name="valeur" type="number" min="0" max="100" step="1" placeholder="%" required> % d'ici le <input name="echeance" type="date" value="${d}" required>`;
+  }
+  return "";
+}
+
+function brancher(racine) {
+  racine.querySelectorAll(".formes").forEach(f => f.addEventListener("click", e => {
+    const b = e.target.closest("button[data-t]");
+    if (!b) return;
+    const zone = f.nextElementSibling, t = b.dataset.t;
+    zone.innerHTML = `<form class="saisie">${saisie(t)}<button type="submit" class="primaire">Envoyer</button><button type="button" class="annuler">Annuler</button><span class="ok"></span></form>`;
+    const form = zone.querySelector("form");
+    form.querySelector(".annuler").addEventListener("click", () => zone.innerHTML = "");
+    form.addEventListener("submit", async ev => {
+      ev.preventDefault();
+      const fd = Object.fromEntries(new FormData(form).entries());
+      form.querySelector(".ok").textContent = "…";
+      try {
+        const r = await appeler("/api/apport", {method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({cible: f.dataset.cible, cible_nom: f.dataset.nom, type: t, ...fd})});
+        A.push(r.apport);
+        $("meta").textContent = $("meta").textContent.replace(/\d+ apport\(s\)/, A.length + " apport(s)");
+        const hote = f.closest("[data-hyp]") || f.closest(".panneau");
+        rafraichir(hote);
+      } catch (err) { form.querySelector(".ok").textContent = err.message; }
+    });
+  }));
+}
+
+function rafraichir(hote) {
+  if (!hote) return;
+  if (hote.dataset.hyp) { hote.outerHTML = ligneHyp(hote.dataset.hyp); brancher(document); return; }
+  const li = hote.closest("li[data-noeud]");
+  if (li) { ouvrirPanneau(li, true); }
+}
+
+function panneauNoeud(n) {
+  const cible = "noeud:" + n.id, ap = apportsDe(cible);
+  let h = "";
+  if (n.sorte === "comp") {
+    h += `<div class="d aide">${n.couverture === "a_trouver" ? "Sources « à trouver » sur la carte" : n.couverture ? "Couverture : " + esc(n.couverture) : ""}${n.acteurs ? " · " + n.acteurs + " acteur(s)" : ""}</div>`;
+    if (n.mecanismes.length) h += `<ul class="meca">${n.mecanismes.map(m => `<li>Mécanisme noté sur la carte : ${esc(m)}</li>`).join("")}</ul>`;
+  }
+  if (n.sorte === "fiche" && n.domaines.length) {
+    h += `<div class="aide">Hypothèses de domaine : ${n.domaines.map(d => `<a href="#" data-aller="${esc(d)}">${esc((D.domaines.find(x => x.id === d) || {}).nom || d)}</a>`).join(" · ")}</div>`;
+  }
+  h += listeApports(ap) + formes(cible, n.nom, n.sorte);
+  return `<div class="panneau">${h || '<span class="aide">Rien pour l\'instant.</span>'}</div>`;
+}
+
+function ouvrirPanneau(li, forcer) {
+  const ex = li.querySelector(":scope > details > .panneau-hote");
+  if (ex && !forcer) { ex.remove(); return; }
+  const n = JSON.parse(li.dataset.noeud);
+  const div = document.createElement("div");
+  div.className = "panneau-hote";
+  div.innerHTML = panneauNoeud(n);
+  if (ex) ex.replaceWith(div); else li.querySelector(":scope > details > summary").after(div);
+  brancher(div);
+  div.querySelectorAll("[data-aller]").forEach(a => a.addEventListener("click", e => {
+    e.preventDefault();
+    const cible = document.querySelector(`li[data-branche="${a.dataset.aller}"]`);
+    if (cible) { cible.closest(".racine").querySelector("details").open = true; cible.querySelector("details").open = true; cible.scrollIntoView({behavior: "smooth", block: "center"}); }
+  }));
+}
+
+function branche(b, sorte) {
+  const ap = A.filter(a => b.hypotheses.some(id => a.cible === "hyp:" + id)).length;
+  return `<li data-branche="${esc(b.id)}" data-texte="${esc((b.nom + " " + b.hypotheses.map(id => (D.hypotheses[id] || {}).titre).join(" ")).toLowerCase())}">
+    <details><summary><span class="nom">${esc(b.nom)}</span> ${comptes(b.hypotheses)}${ap ? ` <span class="compte">${ap} apport(s)</span>` : ""}</summary>
+      <div class="panneau">${b.hypotheses.slice().sort((x, y) => ORDRE.indexOf(D.hypotheses[x].statut) - ORDRE.indexOf(D.hypotheses[y].statut)).map(ligneHyp).join("")}</div>
+    </details></li>`;
+}
+
+function rendre() {
+  const q = $("cherche").value.trim().toLowerCase(), f = $("filtre").value;
+  const passeB = b => (!q || b.nom.toLowerCase().includes(q) || b.hypotheses.some(id => ((D.hypotheses[id] || {}).titre || "").toLowerCase().includes(q))) &&
+    (!f || f === "actif" || f === "a_trouver" ? f !== "a_trouver" : f === "service" ? b.hypotheses.some(id => D.hypotheses[id].en_service) : b.hypotheses.some(id => D.hypotheses[id].statut === f));
+  const M = D.methodes.filter(passeB), Dm = D.domaines.filter(passeB);
+  const comp = (c, toutes) => {
+    const n = {id: c.id, nom: c.nom, sorte: "comp", couverture: c.couverture, mecanismes: c.mecanismes, acteurs: c.acteurs};
+    const ap = apportsDe("noeud:" + c.id).length;
+    if (q && !toutes && !(c.nom.toLowerCase().includes(q) || c.mecanismes.some(m => m.toLowerCase().includes(q)))) return "";
+    if (f === "a_trouver" && c.couverture !== "a_trouver") return "";
+    if (f === "actif" && !ap && !c.mecanismes.length) return "";
+    if (f && !["actif", "a_trouver"].includes(f)) return "";
+    return `<li data-noeud='${esc(JSON.stringify(n))}'><details><summary><span class="nom">${esc(c.nom)}</span>
+      ${c.couverture === "a_trouver" ? '<span class="pill s-non_verifiee">à trouver</span>' : ""}
+      ${c.mecanismes.length ? `<span class="compte">${c.mecanismes.length} mécanisme(s)</span>` : ""}${ap ? ` <span class="compte">${ap} apport(s)</span>` : ""}</summary></details></li>`;
+  };
+  const fiches = D.fiches.map(fi => {
+    const cs = fi.compartiments.map(c => comp(c)).join("");
+    const nf = {id: fi.id, nom: fi.nom, sorte: "fiche", domaines: fi.domaines};
+    const ap = apportsDe("noeud:" + fi.id).length;
+    const passeF = (!q || fi.nom.toLowerCase().includes(q) || cs) && (!f || cs || (f === "actif" && (ap || fi.domaines.length)) ||
+      (!["actif", "a_trouver"].includes(f) && fi.domaines.some(d => (D.domaines.find(x => x.id === d) || {hypotheses: []}).hypotheses.some(id => f === "service" ? D.hypotheses[id].en_service : D.hypotheses[id].statut === f))));
+    if (!passeF) return "";
+    return `<li data-noeud='${esc(JSON.stringify(nf))}'><details${q ? " open" : ""}><summary><span class="nom">${esc(fi.nom)}</span>
+      <span class="compte">${fi.compartiments.length} compartiments</span>${fi.domaines.length ? ' <span class="pill service">hypothèses de domaine</span>' : ""}${ap ? ` <span class="compte">${ap} apport(s)</span>` : ""}</summary>
+      <ul>${cs || fi.compartiments.map(c => comp(c, true)).join("")}</ul></details></li>`;
+  }).join("");
+  const ids = o => o.flatMap(b => b.hypotheses);
+  $("arbre").innerHTML =
+    `<li class="racine"><details${q || f ? " open" : ""}><summary><span class="nom">Méthodes du bot</span> ${comptes(ids(D.methodes))}</summary><ul>${M.map(b => branche(b)).join("") || '<li class="aide">Rien ne correspond.</li>'}</ul></details></li>` +
+    `<li class="racine"><details${q || f ? " open" : ""}><summary><span class="nom">Domaines testés</span> ${comptes(ids(D.domaines))}</summary><ul>${Dm.map(b => branche(b)).join("") || '<li class="aide">Rien ne correspond.</li>'}</ul></details></li>` +
+    `<li class="racine"><details${q || f ? " open" : ""}><summary><span class="nom">Carte des écosystèmes</span> <span class="compte">${D.fiches.length} fiches</span></summary><ul>${fiches || '<li class="aide">Rien ne correspond.</li>'}</ul></details></li>`;
+  $("arbre").querySelectorAll("li[data-noeud] > details > summary").forEach(s => s.addEventListener("click", () => {
+    const li = s.closest("li");
+    setTimeout(() => { if (li.querySelector(":scope > details").open) ouvrirPanneau(li, true); else { const p = li.querySelector(":scope > details > .panneau-hote"); if (p) p.remove(); } }, 0);
+  }));
+  brancher($("arbre"));
+}
+
+async function demarrer() {
+  try { D = await (await fetch("mecanismes.json", {cache: "no-store"})).json(); }
+  catch (e) { $("meta").textContent = "Données introuvables."; return; }
+  if (cle && base) { try { A = (await appeler("/api/apports")).apports || []; } catch (e) { A = []; } }
+  const tot = Object.values(D.statuts || {}).reduce((a, b) => a + b, 0);
+  $("meta").textContent = `${tot} hypothèses inventoriées · ${D.fiches.length} fiches, ${D.fiches.reduce((a, f) => a + f.compartiments.length, 0)} compartiments · mis à jour le ${(D.genere_le || "").slice(0, 16).replace("T", " à ")}` +
+    (cle && base ? ` · ${A.length} apport(s)` : " · lecture seule (clé de la page de recherche absente)");
+  $("legende").innerHTML = ORDRE.map(s => `<span class="pill s-${s}">${STATUTS[s]}</span>`).join("") + ' <span class="pill service">en service sur Metaculus</span>';
+  rendre();
+}
+let minuterie;
+$("cherche").addEventListener("input", () => { clearTimeout(minuterie); minuterie = setTimeout(rendre, 200); });
+$("filtre").addEventListener("change", rendre);
+$("deplier").addEventListener("click", () => document.querySelectorAll("#arbre details").forEach(d => d.open = true));
+$("replier").addEventListener("click", () => { document.querySelectorAll("#arbre details").forEach(d => d.open = false); document.querySelectorAll(".panneau-hote").forEach(p => p.remove()); });
+demarrer();
+</script>
+</body>
+</html>
