@@ -27,6 +27,16 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <h1>Téléphone serveur : commandes</h1>
 <p class="doux">Touche « Copier », puis dans Termux : appui long → Coller → Entrée. Une commande à la fois ; attends l'invite <code>$</code> avant la suivante. Aucune clé ni aucun secret sur cette page.</p>
 
+<h2>Installation complète en une commande</h2>
+<p class="alerte">Avant : crée une <b>nouvelle clé de lecture</b> sur huggingface.co (Settings → Access Tokens → Create new token → type <b>Read</b>) et copie-la avec son bouton Copier. Le script te la demandera.</p>
+<div class="cmd"><code>curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/installer.sh | bash</code><button>Copier</button></div>
+<p class="doux">Le script installe les outils, récupère ses scripts, demande la clé (colle-la quand « Clé : » apparaît ; rien ne s'affiche, c'est normal), programme le réveil, puis fait la première sauvegarde (environ 500 Mo). À la fin, il affiche l'état. Relançable sans risque. En cas d'erreur : photo de l'écran pour Claude.</p>
+<p>Voir l'état plus tard :</p>
+<div class="cmd"><code>cat ~/noeud-etat.txt</code><button>Copier</button></div>
+<p>Voir le journal des dernières nuits :</p>
+<div class="cmd"><code>tail -n 30 ~/noeud-journal.txt</code><button>Copier</button></div>
+
+<h2 style="margin-top:40px;color:var(--doux)">Ancienne méthode, pas à pas (inutile si la commande ci-dessus a marché)</h2>
 <h2>Étape 5b — ranger la clé Hugging Face</h2>
 <p class="alerte">Crée d'abord la clé de lecture sur huggingface.co (dans le navigateur de ce téléphone : Settings → Access Tokens → Create new token → type <b>Read</b>), et copie-la.</p>
 <div class="cmd"><code>mkdir -p ~/.secrets && chmod 700 ~/.secrets</code><button>Copier</button></div>
