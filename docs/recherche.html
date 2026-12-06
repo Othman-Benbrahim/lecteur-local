@@ -221,6 +221,7 @@ button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;
       <button type="button" role="radio" aria-checked="true" data-b="entites">Entités peu couvertes</button>
       <button type="button" role="radio" aria-checked="false" data-b="themes">Thèmes de la carte</button>
       <button type="button" role="radio" aria-checked="false" data-b="familles">Familles de questions</button>
+      <button type="button" role="radio" aria-checked="false" data-b="calendrier">Calendrier des décisions</button>
       <button type="button" role="radio" aria-checked="false" data-b="lettres">Lettres d'information</button>
     </div>
     <p class="decoupage" id="aideB"></p>
@@ -394,6 +395,7 @@ const AIDES_B = {
   entites: "Entités de la carte (chefs d'État et de gouvernement, banques centrales, organisations, entreprises) que notre index cite 2 fois ou moins en 60 jours : l'angle mort de la carte. Cherche des sources qui en parlent régulièrement et propose-les.",
   themes: "Thèmes de la carte des écosystèmes, les moins couverts d'abord (« à trouver » sur la carte, puis le moins d'articles). Les mécanismes déjà notés sur la carte sont rappelés.",
   familles: "Familles de questions et leurs tournures. Une source proposée ici entre dans la brique de la famille (sources ciblées d'abord à la recherche).",
+  calendrier: "Moments de décision des 4 mois à venir (élections, banques centrales, statistiques, sommets, justice) et la source qui tranchera : une question presque écrite. Prépare la recherche avant qu'elle n'arrive ; propose ce que le calendrier ne voit pas (lancement, date butoir…).",
   lettres: "Pour un site sans flux RSS : crée une adresse, inscris-la à sa newsletter. Chaque courriel devient un article de l'index (sujet et liens seulement)."};
 const LIB_ST = {en_attente: "en attente (vérifiée demain matin)", ajoutee: "ajoutée", refusee: "refusée", sans_flux: "sans flux"};
 const LIB_STATUT_CARTE = {a_trouver: "à trouver sur la carte", ancienne: "couverture ancienne", fraiche: "couverture fraîche"};
@@ -435,6 +437,7 @@ function afficherBriques() {
   $("aideB").textContent = AIDES_B[sousB] + (briquesDonnees && briquesDonnees.date && sousB !== "lettres" ? ` (calculé le ${briquesDonnees.date})` : "");
   $("filtreB").hidden = sousB === "lettres";
   if (sousB === "lettres") return afficherLettres();
+  if (sousB === "calendrier") return afficherCalendrier();
   if (!briquesDonnees || !briquesDonnees.date) {
     $("listeB").innerHTML = `<li class="aide">Les catégories sont calculées chaque nuit sur le serveur ; elles apparaîtront après le prochain passage de la tâche « briques_recherche ».</li>`;
     $("pagesB").innerHTML = ""; return;
@@ -472,6 +475,60 @@ function afficherBriques() {
     });
   });
   pagination($("pagesB"), pages, pageB, p => { pageB = p; afficherBriques(); window.scrollTo({top: 0, behavior: "smooth"}); });
+}
+
+// 2026-12-06, 18 h 29 : registre des moments de décision (pistes 2 et 4). Les moments proposés restent privés.
+let momentsDonnees = null;
+const LIB_CERT = {fixe: "date fixe", prévue: "date prévue", estimée: "date estimée", proposée: "proposé par toi"};
+async function afficherCalendrier() {
+  if (!momentsDonnees) {
+    $("listeB").innerHTML = `<li class="aide">Chargement…</li>`; $("pagesB").innerHTML = "";
+    try { momentsDonnees = await appeler("/api/moments"); }
+    catch (err) { $("listeB").innerHTML = `<li class="aide">${esc(err.message)}</li>`; return; }
+  }
+  const f = $("filtreB").value.trim().toLowerCase(), auj = new Date().toISOString().slice(0, 10);
+  const M = (momentsDonnees.moments || []).filter(m => !f || JSON.stringify(m).toLowerCase().includes(f));
+  const n = M.length, pages = Math.max(1, Math.ceil(n / PAR_PAGE));
+  pageB = Math.min(Math.max(1, pageB), pages);
+  const P = M.slice((pageB - 1) * PAR_PAGE, pageB * PAR_PAGE);
+  $("etat").textContent = `${n} moment${n > 1 ? "s" : ""}`;
+  const fams = (momentsDonnees.familles || []).map(x => `<option>${esc(x)}</option>`).join("");
+  $("listeB").innerHTML = `<li>
+      <div class="t">Proposer un moment</div>
+      <form class="propB" id="nouveauMoment"><input name="date" type="date" aria-label="Date" required>
+        <input name="evenement" type="text" placeholder="Événement (ex. sortie annoncée de…, date butoir de…)" aria-label="Événement" required>
+        <select name="famille" aria-label="Famille">${fams}</select>
+        <input name="source" type="text" placeholder="Lien de la source qui tranchera" aria-label="Source">
+        <input name="mots" type="text" placeholder="Mots-clés, séparés par des virgules" aria-label="Mots-clés">
+        <button type="submit">Proposer</button><span class="ok"></span></form></li>`
+    + (P.length ? P.map((m, i) => {
+      const mots = (m.mots || "").split("/").filter(Boolean), q = mots.slice(0, 4).map(x => `"${x}"`).join(" OR ");
+      return `<li data-m="${(pageB - 1) * PAR_PAGE + i}">
+        <div class="meta">${esc(m.date)}${m.date < auj ? " (passé)" : ""} · ${esc(m.famille)}${m.pays ? " · " + esc(m.pays) : ""} · ${esc(LIB_CERT[m.certitude] || m.certitude)}</div>
+        <div class="t">${esc(m.evenement)}</div>
+        ${m.source_resolution ? `<div class="raisons">Qui tranchera : ${esc(m.source_resolution)}</div>` : ""}
+        <div class="puces">${mots.map(x => `<span>${esc(x)}</span>`).join("")}</div>
+        <div class="liensB">${m.page ? `<a href="${esc(m.page)}" target="_blank" rel="noopener noreferrer">Page source ↗</a>` : ""}
+          ${q ? `<a href="https://duckduckgo.com/?q=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">Chercher sur le web ↗</a>
+          <button type="button" class="dansIndex">Voir dans l'index</button>` : ""}</div></li>`;
+    }).join("") : `<li class="aide">Aucun moment ne correspond.</li>`);
+  $("listeB").querySelectorAll("li[data-m]").forEach(li => {
+    const m = M[+li.dataset.m], b = li.querySelector(".dansIndex");
+    if (b) b.addEventListener("click", () => { $("q").value = (m.mots || "").split("/").slice(0, 3).join(" "); choisirMode("mots"); lancer($("q").value, "libre"); });
+  });
+  $("nouveauMoment").addEventListener("submit", async e => {
+    e.preventDefault();
+    const fo = e.target, ok = fo.querySelector(".ok");
+    ok.textContent = "…";
+    try {
+      const r = await appeler("/api/moment", {method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({date: fo.date.value, evenement: fo.evenement.value.trim(), famille: fo.famille.value,
+          source: fo.source.value.trim(), mots: fo.mots.value.split(",").map(x => x.trim()).filter(Boolean)})});
+      momentsDonnees.moments = [...momentsDonnees.moments, r.moment].sort((a, b) => a.date < b.date ? -1 : 1);
+      afficherCalendrier();
+    } catch (err) { ok.textContent = err.message; }
+  });
+  pagination($("pagesB"), pages, pageB, p => { pageB = p; afficherCalendrier(); window.scrollTo({top: 0, behavior: "smooth"}); });
 }
 
 async function afficherLettres() {
