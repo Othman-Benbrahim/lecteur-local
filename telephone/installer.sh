@@ -63,7 +63,10 @@ else
 fi
 
 dire "5/5 Première sauvegarde (environ 500 Mo, quelques minutes)"
-FORCER=1 JOURNAL=/dev/stdout bash "$NOEUD/telephone/nuit.sh"
-echo
-cat "$HOME/noeud-etat.txt" 2>/dev/null
-dire "Terminé. Le téléphone se débrouille seul désormais."
+if FORCER=1 JOURNAL=- bash "$NOEUD/telephone/nuit.sh"; then
+  echo
+  cat "$HOME/noeud-etat.txt" 2>/dev/null
+  dire "Terminé. Le téléphone se débrouille seul désormais."
+else
+  dire "La première sauvegarde a échoué : envoie une photo de l'écran à Claude (relancer cette commande ne pose aucun problème)."
+fi

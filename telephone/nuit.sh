@@ -25,13 +25,19 @@ trap 'rmdir "$VERROU" 2>/dev/null' EXIT
 termux-wake-lock 2>/dev/null || true                  # garder le téléphone éveillé pendant le travail
 trap 'termux-wake-unlock 2>/dev/null; rmdir "$VERROU" 2>/dev/null' EXIT
 
-{
+travail() {
   echo "=== $(date '+%Y-%m-%d %H:%M:%S') ==="
   if [ -d "$NOEUD/.git" ] && [ "${SANS_MAJ:-0}" != 1 ]; then
     git -C "$NOEUD" pull -q --ff-only && echo "scripts à jour ($(git -C "$NOEUD" log -1 --format=%h))" || echo "mise à jour des scripts impossible (on garde l'ancienne version)"
   fi
   bash "$NOEUD/telephone/taches.sh"
-} >> "$JOURNAL" 2>&1
+}
+# JOURNAL=- : affichage à l'écran (installation) ; Android interdit d'écrire dans /dev/stdout.
+if [ "$JOURNAL" = "-" ]; then
+  travail 2>&1
+else
+  travail >> "$JOURNAL" 2>&1
+fi
 code=$?
 [ -f "$JOURNAL" ] && tail -c 200000 "$JOURNAL" > "$JOURNAL.tmp" 2>/dev/null && mv "$JOURNAL.tmp" "$JOURNAL"
 exit $code
