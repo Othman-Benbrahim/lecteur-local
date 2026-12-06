@@ -257,7 +257,9 @@ async function chargerBilan() {
   const ORI = {libre: "recherches libres", nuage: "nuage", metaculus: "thèmes Metaculus"};
   const SIG = {bruit: "bruit", doublon: "doublon", mots_faux: "mots-clés faux", traduction_fausse: "traduction fausse"};
   $("bilanC").innerHTML = `<p><b>${b.notes}</b> notes, dont <b>${b.oui}</b> oui (${b.notes ? pc(b.oui / b.notes) : "—"}).
-      ${Object.entries(b.par_origine || {}).map(([k, v]) => `${ORI[k] || k} : ${v}`).join(" · ")}</p>`
+      ${Object.entries(b.par_origine || {}).map(([k, v]) => `${ORI[k] || k} : ${v}`).join(" · ")}</p>
+      <p>Recherches avec au moins un oui <b>et</b> un non : <b>${b.recherches_mesurables ?? 0}</b> sur ${b.recherches_notees ?? 0}
+      (il en faut environ 100 pour mesurer un classement : notez aussi « non » sur les résultats hors sujet).</p>`
     + (Object.keys(b.signaux || {}).length ? `<p>Signaux : ${Object.entries(b.signaux).map(([k, v]) => `${SIG[k] || k} ${v}`).join(" · ")}</p>` : "")
     + liste("Sources les plus utiles", b.sources_utiles || [], x => `${esc(x.nom)} : ${x.oui}/${x.notes}`)
     + liste("Sources les plus décevantes", b.sources_decevantes || [], x => `${esc(x.nom)} : ${x.oui}/${x.notes}`)
