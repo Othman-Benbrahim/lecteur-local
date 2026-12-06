@@ -76,6 +76,7 @@ td a:hover{color:var(--accent);text-decoration:underline}
 .alerte{border-left:3px solid var(--attente);padding:6px 10px;background:var(--panneau);font-size:12.5px;margin:8px 0;border-radius:4px}
 @media (max-width:640px){#questions th:nth-child(3),#questions td:nth-child(3),#questions th:nth-child(5),#questions td:nth-child(5),#questions th:nth-child(7),#questions td:nth-child(7){display:none}
   th,td{padding:6px 5px}#questions th{white-space:normal;font-size:10.5px;letter-spacing:0}#questions{font-size:12px}#questions td.titre{min-width:120px}#questions td.prev{min-width:70px}#questions td.prev.bin{white-space:normal}#questions td.statut{min-width:62px}#questions td{overflow-wrap:anywhere}#questions td.titre{min-width:110px}#questions td.num:first-child{white-space:normal;min-width:72px}.barre-p{display:none}}
+.autopsie{margin-top:4px;font-size:12.5px}.autopsie summary{cursor:pointer;list-style:none}.autopsie div,.autopsie ul{margin:4px 0 0;color:var(--texte,inherit)}.autopsie ul{padding-left:18px}
 </style>
 </head>
 <body>
@@ -101,6 +102,7 @@ td a:hover{color:var(--accent);text-decoration:underline}
   <div class="cartes">
     <div class="bloc"><div style="font-size:12.5px;margin-bottom:6px">Calibration (binaires résolues) — trait : prévision moyenne ; barre : part de oui réelle</div><div id="calibration"></div></div>
     <div class="bloc"><div style="font-size:12.5px;margin-bottom:6px">Par brique mesurée (binaires résolues)</div><div id="briques"></div></div>
+    <div class="bloc"><div style="font-size:12.5px;margin-bottom:6px">Autopsies des prévisions résolues — ce qui a joué (descriptif ; une piste n'est testée que si elle revient)</div><div id="autopsies"></div></div>
   </div>
 
   <h2>Questions</h2>
@@ -152,6 +154,27 @@ function blocs(s) {
   document.getElementById("briques").innerHTML = b.length ? `<table><thead><tr><th>Brique</th><th>n</th><th>Réussite</th><th>Score réf.</th></tr></thead><tbody>` +
     b.sort((x, y) => y[1].n - x[1].n).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${v.n}</td><td class="num">${pc(v.taux_reussite)}</td><td class="num">${v.score_reference_moyen == null ? "—" : v.score_reference_moyen.toFixed(1)}</td></tr>`).join("") + `</tbody></table>`
     : `<div class="vide">Aucune question résolue avec brique pour l'instant.</div>`;
+}
+const LIB_CAUSE = {information_manquante: "information manquante", mauvaise_lecture: "mauvaise lecture",
+  question_mal_comprise: "question mal comprise", malchance: "malchance", bonne_prevision: "bonne prévision", inconnu: "inconnu"};
+const LIB_PISTE = {recherche: "recherche", lecture: "lecture", calibration: "calibration", question: "question", autre: "autre"};
+function autopsies(a) {
+  const z = document.getElementById("autopsies");
+  if (!a || !a.autopsies) { z.innerHTML = `<div class="vide">Pas encore d'autopsie.</div>`; return; }
+  const c = Object.entries(a.causes || {}).sort((x, y) => y[1].n - x[1].n);
+  z.innerHTML = `<table><thead><tr><th>Cause</th><th>n</th><th>Gain sur la référence</th></tr></thead><tbody>` +
+    c.map(([k, v]) => `<tr><td>${esc(LIB_CAUSE[k] || k)}</td><td class="num">${v.n}</td><td class="num">${v.gain_moyen > 0 ? "+" : ""}${v.gain_moyen}</td></tr>`).join("") +
+    `</tbody></table><div style="font-size:12px;color:var(--doux);margin-top:6px">Pistes : ` +
+    Object.entries(a.types_de_pistes || {}).map(([k, n]) => `${esc(LIB_PISTE[k] || k)} ${n}`).join(" · ") + ` — ${a.autopsies} autopsie(s)</div>`;
+}
+function detailAutopsie(q) {
+  const a = q.autopsie;
+  if (!a) return "";
+  return `<details class="autopsie"><summary><span class="pastille ${a.cause === "bonne_prevision" || a.cause === "malchance" ? "oui" : "attente"}">autopsie : ${esc(LIB_CAUSE[a.cause] || a.cause)}</span></summary>
+    <div>${esc(a.explication)}</div>
+    ${a.fait_decisif ? `<div><b>Fait décisif :</b> ${esc(a.fait_decisif)} (dans la justification : ${esc(a.fait_dans_la_justification)})</div>` : ""}
+    <div>Raisonnement : ${esc(a.qualite_raisonnement)} · référence ${pc(a.reference)} (${esc(a.reference_origine)}) · gain ${a.gain_sur_reference > 0 ? "+" : ""}${a.gain_sur_reference} points</div>
+    ${(a.pistes || []).length ? `<ul>${a.pistes.map(p => `<li>[${esc(LIB_PISTE[p.type] || p.type)}] ${esc(p.piste)}</li>`).join("")}</ul>` : ""}</details>`;
 }
 function cheminement(c) {
   const z = document.getElementById("chemin");
@@ -234,14 +257,14 @@ function rendre() {
     if (q.statut === "résolue") { cl = q.type !== "binaire" ? "ouverte" : (q.reussite ? "oui" : "non"); lib = "résolue : " + q.issue + (q.type === "binaire" ? (q.reussite ? " ✓" : " ✗") : ""); }
     else if (q.statut.startsWith("échéance")) cl = "attente";
     const br = q.brique ? `${esc(q.brique.brique)}<br><span style="color:var(--doux);font-size:11.5px">bot ${pc(q.brique.p_bot)} → posté ${pc(q.brique.p_poste)}</span>` : `<span style="color:var(--doux)">—</span>`;
-    return `<tr><td class="num">${esc(q.echeance || "—")}</td><td class="titre"><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.titre)}</a>${(q.briefs||[]).length ? `<br><span class="pastille attente" title="${esc(q.briefs.map(b => b.jour + " : " + (b.titre || "")).join("\n"))}">fait nouveau possible : ${q.briefs.length} brief${q.briefs.length > 1 ? "s" : ""}</span> <a href="briefs.html" style="font-size:11.5px">voir</a>` : ""}${q.mises_a_jour > 1 ? `<br><span style="color:var(--doux);font-size:11.5px">${q.mises_a_jour} prévisions, dernière le ${esc(q.date_prevision)}</span>` : ""}</td>` +
+    return `<tr><td class="num">${esc(q.echeance || "—")}</td><td class="titre"><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.titre)}</a>${(q.briefs||[]).length ? `<br><span class="pastille attente" title="${esc(q.briefs.map(b => b.jour + " : " + (b.titre || "")).join("\n"))}">fait nouveau possible : ${q.briefs.length} brief${q.briefs.length > 1 ? "s" : ""}</span> <a href="briefs.html" style="font-size:11.5px">voir</a>` : ""}${q.mises_a_jour > 1 ? `<br><span style="color:var(--doux);font-size:11.5px">${q.mises_a_jour} prévisions, dernière le ${esc(q.date_prevision)}</span>` : ""}${detailAutopsie(q)}</td>` +
       `<td>${esc(q.type)}</td><td class="prev${q.type === "binaire" ? " bin num" : ""}">${prev}</td><td class="brique">${br}</td><td class="statut"><span class="pastille ${cl}">${esc(lib)}</span></td><td class="num">${q.score_reference == null ? "—" : q.score_reference.toFixed(1)}</td></tr>`;
   }).join("") : `<tr><td colspan="7" class="vide">Aucune question ne correspond.</td></tr>`;
 }
 fetch("metaculus.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   D = d;
   document.getElementById("meta").textContent = `mis à jour le ${d.genere_le.replace("T", " à ").replace("+00:00", " UTC")}`;
-  tuiles(d.stats); suivi(d.suivi); blocs(d.stats); sante(d.sante_collectes); cheminement(d.cheminement);
+  tuiles(d.stats); suivi(d.suivi); blocs(d.stats); autopsies(d.stats.autopsies); sante(d.sante_collectes); cheminement(d.cheminement);
   const types = [...new Set(d.questions.map(q => q.type))].sort();
   document.getElementById("type").insertAdjacentHTML("beforeend", types.map(t => `<option>${esc(t)}</option>`).join(""));
   ["cherche", "statut", "type"].forEach(i => document.getElementById(i).addEventListener("input", rendre));

@@ -79,6 +79,11 @@ def construire(bot: Path) -> dict:
             briques[q] = {"brique": nom, "p_bot": x.get("p_pipeline"), "p_poste": x.get("p_poste"),
                           "le": x.get("date_information")}
     Q: dict[str, dict] = {}
+    autopsies = {str(x["question_id"]): {k: x.get(k) for k in ("cause", "explication", "fait_decisif",
+                                                                 "fait_dans_la_justification", "qualite_raisonnement",
+                                                                 "pistes", "reference", "reference_origine",
+                                                                 "gain_sur_reference", "autopsie_le")}
+                 for x in _jsonl(reg / "autopsies.jsonl")}
     for x in _jsonl(reg / "journal-bot.jsonl"):
         if _essai(x):
             continue
@@ -111,6 +116,8 @@ def construire(bot: Path) -> dict:
             e["statut"] = "ouverte"
         if q in briques:
             e["brique"] = briques[q]
+        if q in autopsies:                            # 2026-12-06 : autopsie de la prévision résolue (registre du bot)
+            e["autopsie"] = autopsies[q]
     L = sorted(Q.values(), key=lambda z: (z.get("echeance") or "9999", z["id"]))
     R = [e for e in L if e["type"] == "binaire" and e.get("statut") == "résolue"]
     moy = lambda v: round(sum(v) / len(v), 3) if v else None
@@ -130,6 +137,10 @@ def construire(bot: Path) -> dict:
             cal.append({"tranche": f"{lo}-{lo + 20} %", "n": len(T), "prevision_moyenne": moy([e["prevision"] for e in T]),
                         "part_oui": moy([1.0 if e["issue"] == "oui" else 0.0 for e in T])})
     stats["calibration"] = cal
+    try:                                              # 2026-12-06 : ce qui revient dans les autopsies (descriptif)
+        stats["autopsies"] = json.loads((reg / "autopsies-bilan.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        stats["autopsies"] = None
     par_brique = {}
     for e in R:
         b = (e.get("brique") or {}).get("brique", "sans brique (prévision du bot)")
