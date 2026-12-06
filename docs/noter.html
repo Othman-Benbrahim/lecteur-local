@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Fil de notation</title>
+<style>
+:root{
+  --fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;
+  --oui:#2e7d4f;--non:#b23a3a;--hes:#b5651d;--ombre:rgba(0,0,0,.08);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
+  --oui:#5fbf86;--non:#e07070;--hes:#e0a060;--ombre:rgba(0,0,0,.35);}}
+:root[data-theme="dark"]{
+  --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
+  --oui:#5fbf86;--non:#e07070;--hes:#e0a060;--ombre:rgba(0,0,0,.35);}
+html,body{margin:0;height:100%;background:var(--fond);color:var(--texte);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+header{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;
+  padding:10px 16px;background:linear-gradient(var(--fond) 70%,transparent);font-size:13px;color:var(--doux)}
+header b{color:var(--texte)}
+#fil{height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain}
+.carte{height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center;
+  padding:56px 16px 24px;box-sizing:border-box}
+.boite{width:100%;max-width:560px;max-height:100%;overflow-y:auto;background:var(--panneau);border:1px solid var(--trait);
+  border-radius:18px;padding:20px 18px;box-shadow:0 6px 24px var(--ombre);box-sizing:border-box;
+  transition:transform .25s ease,opacity .25s ease;touch-action:pan-y}
+.genre{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--doux);margin:0 0 8px}
+.genre .hes{color:var(--hes);text-transform:none;letter-spacing:0}
+.question{font-size:14px;color:var(--doux);margin:0 0 12px;border-left:3px solid var(--trait);padding-left:10px}
+.titre{font-size:21px;line-height:1.3;font-weight:600;margin:0 0 6px;color:var(--texte);text-decoration:none;display:block}
+.orig{font-size:13px;color:var(--doux);font-style:italic;margin:0 0 6px}
+.meta{font-size:13px;color:var(--doux);margin:4px 0 0}
+.pourquoi{font-size:13px;color:var(--doux);margin:10px 0 0}
+.exemples{margin:10px 0 0;padding-left:18px;font-size:14px}
+.gestes{display:flex;gap:10px;margin-top:18px}
+.gestes button{flex:1;padding:14px 0;border-radius:14px;border:1px solid var(--trait);background:transparent;color:var(--texte);
+  font:inherit;font-weight:600;cursor:pointer}
+.gestes button.o{border-color:var(--oui);color:var(--oui)}
+.gestes button.n{border-color:var(--non);color:var(--non)}
+.gestes button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.aide{font-size:12px;color:var(--doux);text-align:center;margin-top:10px}
+.fait .boite{opacity:.35}
+.vers-droite{transform:translateX(120%) rotate(8deg);opacity:0}
+.vers-gauche{transform:translateX(-120%) rotate(-8deg);opacity:0}
+.message{text-align:center;color:var(--doux);padding:0 24px}
+</style>
+</head>
+<body>
+<header><a href="recherche.html">← Recherche</a><span>Notées aujourd'hui : <b id="compte">0</b></span></header>
+<main id="fil" aria-live="polite"></main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const lire = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
+const ecrire = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const cle = lire("recherche_cle"), base = lire("recherche_base");
+const vus = new Set(), cartes = [];
+let charge = false;
+const jour = new Date().toISOString().slice(0, 10);
+let compte = +(lire("fil_compte_" + jour) || 0);
+$("compte").textContent = compte;
+
+async function appeler(chemin, options = {}) {
+  const r = await fetch(base + chemin, {...options, headers: {"X-Cle": cle, ...(options.headers || {})}});
+  const d = await r.json().catch(() => ({}));
+  if (r.status === 404) throw new Error("Le serveur n'a pas encore le fil de notation : réessaie dans quelques minutes.");
+  if (!r.ok) throw new Error(d.erreur || ("erreur " + r.status));
+  return d;
+}
+
+function message(t) { $("fil").insertAdjacentHTML("beforeend", `<section class="carte"><p class="message">${t}</p></section>`); }
+
+function contenu(c) {
+  if (c.genre === "source") {
+    const s = c.source;
+    return `<p class="genre">Source proposée</p>
+      <a class="titre" href="${esc(s.flux)}" target="_blank" rel="noopener noreferrer">${esc(s.domaine)}</a>
+      <p class="meta">${esc(s.pourquoi)} · couvre ${s.questions_couvertes || 0} question(s) · ${s.parlants || 0} titre(s) sur le sujet</p>
+      <p class="question">Trouvée pour : ${esc(s.question)}</p>
+      <ul class="exemples">${(s.exemples || []).slice(0, 4).map(e => `<li><a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">${esc(e.titre)}</a></li>`).join("")}</ul>
+      <div class="gestes"><button class="n" data-g="non">Refuser</button><button data-g="passer">Plus tard</button><button class="o" data-g="oui">Ajouter</button></div>`;
+  }
+  const x = c.resultat;
+  const prio = (c.decoupage && c.decoupage.priorites || []).map(p => esc(p.nom)).join(", ");
+  return `<p class="genre">${c.genre === "question" ? "Utile pour trancher ?" : "Pertinent pour « " + esc(c.q) + " » ?"}
+      ${c.hesitation ? `<span class="hes">· le moteur hésite ici${x.exploration ? " (écarté par les filtres)" : ""}</span>` : ""}</p>
+    ${c.genre === "question" ? `<p class="question">${esc(c.q)}</p>` : ""}
+    <a class="titre" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre_fr || x.titre)}</a>
+    ${x.titre_fr ? `<p class="orig">${esc(x.titre)}</p>` : ""}
+    <p class="meta">${esc(x.source)} · ${esc((x.date || "").slice(0, 10))}</p>
+    ${c.genre === "question" && prio ? `<p class="pourquoi">Noms cherchés : ${prio}${(x.objets_trouves || []).length ? " · trouvés : " + esc(x.objets_trouves.join(", ")) : ""}</p>` : ""}
+    <div class="gestes"><button class="n" data-g="non">Non</button><button data-g="nsp">Je ne sais pas</button><button class="o" data-g="oui">Oui</button></div>`;
+}
+
+async function noter(c, geste) {
+  if (c.genre === "source") {
+    if (geste === "passer") return;
+    await appeler("/api/source", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({id: c.source.id, decision: geste === "oui" ? "ajouter" : "refuser"})});
+    return;
+  }
+  const x = c.resultat, note = geste === "oui" ? 1 : geste === "non" ? 0 : -1;
+  await appeler("/api/jugement", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({q: c.q, lien: x.lien, titre: x.titre, note, origine: "fil", espace: "actualite",
+      mode: c.genre === "question" ? "question" : undefined, score: x.score_question ?? x.score, champ: x.champ,
+      raisons: c.genre === "question" ? {...(x.raisons || {}), objets_trouves: x.objets_trouves,
+        mots_famille: x.mots_famille_trouves, exploration: !!x.exploration, motif_exclusion: x.motif_exclusion} : undefined,
+      moteur: "fil de notation"})});
+}
+
+function ajouter(liste) {
+  for (const c of liste) {
+    if (vus.has(c.id)) continue;
+    vus.add(c.id); cartes.push(c);
+    const sec = document.createElement("section");
+    sec.className = "carte"; sec.dataset.id = c.id;
+    sec.innerHTML = `<div class="boite">${contenu(c)}<p class="aide">Glisse à droite pour oui, à gauche pour non.</p></div>`;
+    $("fil").appendChild(sec);
+    brancher(sec, c);
+  }
+}
+
+function suivante(sec) {
+  const n = sec.nextElementSibling;
+  if (n) n.scrollIntoView({behavior: "smooth"});
+  const restantes = [...document.querySelectorAll(".carte:not(.fait)")].length;
+  if (restantes < 4) charger();
+}
+
+function brancher(sec, c) {
+  const boite = sec.querySelector(".boite");
+  let fini = false;
+  const agir = async geste => {
+    if (fini) return;
+    fini = true;
+    sec.querySelectorAll(".gestes button").forEach(b => b.disabled = true);
+    boite.classList.add(geste === "oui" ? "vers-droite" : geste === "non" ? "vers-gauche" : "");
+    try {
+      await noter(c, geste);
+      if (geste !== "passer") { compte++; ecrire("fil_compte_" + jour, String(compte)); $("compte").textContent = compte; }
+      sec.classList.add("fait");
+      setTimeout(() => suivante(sec), 220);
+    } catch (err) {
+      fini = false; boite.classList.remove("vers-droite", "vers-gauche");
+      sec.querySelectorAll(".gestes button").forEach(b => b.disabled = false);
+      boite.insertAdjacentHTML("beforeend", `<p class="aide" style="color:var(--non)">${esc(err.message)}</p>`);
+    }
+  };
+  sec.querySelectorAll(".gestes button").forEach(b => b.addEventListener("click", () => agir(b.dataset.g)));
+  let x0 = null, y0 = null;
+  boite.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, {passive: true});
+  boite.addEventListener("touchmove", e => {
+    if (x0 === null) return;
+    const dx = e.touches[0].clientX - x0, dy = e.touches[0].clientY - y0;
+    if (Math.abs(dx) > Math.abs(dy)) boite.style.transform = `translateX(${dx}px) rotate(${dx / 30}deg)`;
+  }, {passive: true});
+  boite.addEventListener("touchend", e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    boite.style.transform = "";
+    x0 = null;
+    if (Math.abs(dx) > 90 && Math.abs(dx) > 1.5 * Math.abs(dy)) agir(dx > 0 ? "oui" : "non");
+  });
+}
+
+document.addEventListener("keydown", e => {        // au clavier : flèche droite = oui, gauche = non, bas = je ne sais pas
+  const sec = [...document.querySelectorAll(".carte[data-id]:not(.fait)")].find(s => {
+    const r = s.getBoundingClientRect(); return r.top > -innerHeight / 2 && r.top < innerHeight / 2; });
+  if (!sec) return;
+  const g = {ArrowRight: "oui", ArrowLeft: "non", ArrowDown: null}[e.key];
+  const b = g ? sec.querySelector(`button[data-g="${g}"]`) : null;
+  if (b) { e.preventDefault(); b.click(); }
+});
+
+async function charger() {
+  if (charge) return;
+  charge = true;
+  try {
+    const d = await appeler("/api/fil?vus=" + encodeURIComponent([...vus].slice(-300).join(",")));
+    if (!(d.cartes || []).length && !cartes.length) message("Rien à noter pour l'instant. Reviens plus tard.");
+    ajouter(d.cartes || []);
+  } catch (err) { message(esc(err.message)); }
+  charge = false;
+}
+
+if (!cle || !base) message(`Réglages manquants : ouvre d'abord la <a href="recherche.html">page de recherche</a> pour enregistrer la clé.`);
+else charger();
+</script>
+</body>
+</html>
