@@ -1,19 +1,1034 @@
 {
- "genere_le": "2026-12-06T01:00:36+00:00",
+ "genere_le": "2026-12-06T10:56:07+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 80,
-  "jours": 4,
-  "dernier": "2026-12-05",
+  "briefs": 96,
+  "jours": 5,
+  "dernier": "2026-12-06",
   "faits": {
-   "vérifié dans la source": 47,
-   "relayé": 113,
-   "affirmé par un média d'État": 14,
-   "affirmé par le média": 30,
-   "chiffre non retrouvé dans la source": 4
+   "relayé": 135,
+   "chiffre non retrouvé dans la source": 6,
+   "affirmé par un média d'État": 17,
+   "vérifié dans la source": 54,
+   "affirmé par le média": 36
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-03",
+   "url": "https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/",
+   "media": "insightcrime.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Wilmer Geovanny Chavarría Barré, alias ‘Pipo’, leader des Lobos en Équateur",
+   "faits": [
+    {
+     "fait": "Pipo dirige le groupe criminel équatorien Lobos, classé organisation terroriste par les États-Unis.",
+     "chiffre": "",
+     "origine": "États-Unis",
+     "statut": "relayé (attribué à États-Unis)"
+    },
+    {
+     "fait": "En 2025, Pipo a été arrêté en Espagne et risque une extradition vers l’Équateur pour trafic de drogue et meurtre.",
+     "chiffre": "",
+     "origine": "Autorités espagnoles et équatoriennes",
+     "statut": "relayé (attribué à Autorités espagnoles et équatoriennes)"
+    },
+    {
+     "fait": "Un réseau lié à Pipo a été démantelé en 2026, avec 21 arrestations et 42,5 tonnes de cocaïne saisies, d’une valeur de 1,68 milliard de dollars.",
+     "chiffre": "21, 42,5, 1,68",
+     "origine": "Autorités équatoriennes, espagnoles et Europol",
+     "statut": "chiffre non retrouvé dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document détaille l’ascension criminelle de Pipo et l’influence des Lobos en Équateur et à l’international. Il souligne les liens entre criminalité organisée, trafic de drogue et violence politique, ainsi que l’implication d’acteurs étrangers.",
+   "compartiments": [
+    "politique-americaine:sanctions"
+   ],
+   "limites": [
+    "Le document ne précise pas l’issue actuelle de la procédure d’extradition de Pipo.",
+    "Aucune preuve directe n’est fournie sur l’implication de Pipo dans l’assassinat de Fernando Villavicencio."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions:IR",
+        "source": "listes de sanctions (désignations visant l'Iran)",
+        "date": "2026-12-02",
+        "valeur": 1.0,
+        "age_jours": 4,
+        "variation": -29.0,
+        "z": -3.26,
+        "anormal": true
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "listes de sanctions (désignations visant la Russie)",
+        "date": "2026-12-02",
+        "valeur": 17.0,
+        "age_jours": 4,
+        "variation": 6.0,
+        "z": 0.19,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register:tous:Treasury",
+        "source": "textes du Trésor déposés au Federal Register",
+        "date": "2026-11-27",
+        "valeur": 3.0,
+        "age_jours": 9,
+        "variation": 3.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "21, 42,5, 1,68",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-06",
+   "url": "https://tass.com/science/2230231",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "SpaceX lance une fusée transportant des satellites pour une reconnaissance spatiale militaire américaine",
+   "faits": [
+    {
+     "fait": "SpaceX a lancé une fusée Falcon 9 le 5 décembre à 21h00 GMT depuis la base spatiale de Vandenberg en Californie pour le compte du NRO.",
+     "chiffre": "5 décembre",
+     "origine": "SpaceX",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le NRO, dont les activités sont classifiées, a confirmé le lancement mais n'a pas révélé les caractéristiques des satellites déployés.",
+     "chiffre": "",
+     "origine": "NRO",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Des responsables américains ont évoqué publiquement l'existence d'armes orbitales pour contrôler l'espace, suscitant des réactions russes.",
+     "chiffre": "",
+     "origine": "Air Force Secretary Troy Meink et Donald Trump",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme le déploiement de satellites militaires américains par SpaceX pour le NRO, sans préciser leur usage. Il révèle aussi des déclarations américaines sur des armes orbitales, alimentant les tensions spatiales évoquées par la Russie.",
+   "compartiments": [
+    "soleil-espace:satellites"
+   ],
+   "limites": [
+    "Aucun détail technique ou fonctionnel des satellites n'est disclosed.",
+    "Les affirmations russes sur les armes orbitales américaines ne sont pas étayées par des preuves dans le document."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://tass.com/science/2230231",
+    "compartiments": [
+     {
+      "compartiment": "soleil-espace:satellites",
+      "series": [
+       {
+        "adaptateur": "tfr:SPACE OPERATIONS",
+        "source": "interdictions de survol pour opérations spatiales (FAA)",
+        "date": "2026-12-05",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5 décembre",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-06",
+   "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Renouveau des combats dans l'est de la RDC près d'Uvira et craintes d'une reprise par les rebelles",
+   "faits": [
+    {
+     "fait": "Les combats entre l'armée congolaise et les rebelles du FRN, dirigé par l'ex-président Joseph Kabila, s'intensifient près d'Uvira dans la province du Sud-Kivu.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le FRN a capturé plusieurs localités dont Luvungi, à 65 km au nord d'Uvira, avant de marquer une pause dans son avancée vers la ville.",
+     "chiffre": "65 km",
+     "origine": "Al Jazeera et agences de presse (AP, Reuters)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Plus de 1 725 Congolais, majoritairement des enfants, ont fui vers le Burundi depuis le début des combats près d'Uvira.",
+     "chiffre": "1 725",
+     "origine": "International Rescue Committee (IRC)",
+     "statut": "relayé (attribué à International Rescue Committee (IRC))"
+    }
+   ],
+   "ce_que_ca_change": "Le document décrit une escalade des violences dans l'est de la RDC, menaçant la stabilité d'Uvira, une ville stratégique. Il souligne aussi l'impact humanitaire croissant avec des déplacements massifs de populations vers le Burundi et des accusations mutuelles entre belligérants.",
+   "compartiments": [
+    "militaire:forces"
+   ],
+   "limites": [
+    "Les informations sur les pertes civiles et militaires ne sont pas vérifiées de manière indépendante.",
+    "L'ampleur réelle des gains territoriaux du FRN et la situation opérationnelle de l'armée congolaise restent contestées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "65 km",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "1 725",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-05",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Marche à New York pour un chef chinois battu à mort dans le métro",
+   "faits": [
+    {
+     "fait": "Des New-Yorkais ont manifesté pour réclamer justice après la mort d'un chef chinois battu par des adolescents dans le métro.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Une élue municipale chinoise-américaine organise la marche et dénonce l'échec de la ville à protéger Liang Jiecai.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document relate une mobilisation citoyenne et politique pour une affaire de violence dans les transports en commun, soulignant des tensions autour de la sécurité et des crimes haineux.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne précise pas les circonstances exactes du décès ou les preuves de l'acte haineux.",
+    "Aucun détail n'est donné sur l'enquête en cours ou les responsabilités des adolescents."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-05",
+   "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Le tournoi de football de l'Atush Cup 2026 instrumentalisé par les médias d'État chinois",
+   "faits": [
+    {
+     "fait": "Le quatrième Atush Cup 2026 a réuni 8 000 spectateurs et 15 équipes pour 38 matchs sur 16 jours dans la préfecture autonome kirghize de Kizilsu.",
+     "chiffre": "8 000",
+     "origine": "médias d'État chinois (China National Radio)",
+     "statut": "relayé (attribué à médias d'État chinois (China National Radio))"
+    },
+    {
+     "fait": "Les organisateurs imposent des éléments patriotiques obligatoires lors des matchs, comme hisser le drapeau chinois et chanter l'hymne national.",
+     "chiffre": "",
+     "origine": "bureau régional des sports d'Atush",
+     "statut": "relayé (attribué à bureau régional des sports d'Atush)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre comment un tournoi sportif est utilisé pour promouvoir une image officielle de la région, tout en occultant les allégations de répression et les parcours de joueurs ou entrepreneurs uyghours exclus ou détenus. Il interroge la représentativité des participants mis en avant.",
+   "compartiments": [
+    "competitions-culture:forme"
+   ],
+   "limites": [
+    "Le rôle exact de l'entreprise Abu Sahiy dans le financement du tournoi n'est pas confirmé.",
+    "Les conditions de détention ou de libération de certains joueurs mentionnés restent non vérifiées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
+    "compartiments": [
+     {
+      "compartiment": "competitions-culture:forme",
+      "series": [
+       {
+        "adaptateur": "elo:selections:forme",
+        "source": "variation mensuelle moyenne de l’Elo des 30 meilleures sélections nationales (forme), calculée sur les résultats internationaux (martj42/international_results, ",
+        "date": "2026-11-01",
+        "valeur": 16.21,
+        "age_jours": 35,
+        "variation": 5.3100000000000005,
+        "z": 0.63,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "8 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-04",
+   "url": "https://fr.allafrica.com/stories/202612040533.html",
+   "media": "allafrica.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Le Sénégal réitère son appui à la CPI face aux sanctions",
+   "faits": [
+    {
+     "fait": "Le ministre de la Justice sénégalais a réaffirmé l'engagement de son pays envers la Cour pénale internationale lors d'une réunion à La Haye.",
+     "chiffre": "25e",
+     "origine": "Me Moussa Sarr",
+     "statut": "relayé (attribué à Me Moussa Sarr)"
+    },
+    {
+     "fait": "Le représentant du Sénégal a exigé la suppression sans délai des sanctions et mesures coercitives ciblant l'institution et ses collaborateurs.",
+     "chiffre": "",
+     "origine": "Me Moussa Sarr",
+     "statut": "relayé (attribué à Me Moussa Sarr)"
+    },
+    {
+     "fait": "Dakar plaide pour la poursuite d'un échange constructif entre la juridiction et le continent africain afin d'éviter une rupture prolongée.",
+     "chiffre": "",
+     "origine": "Me Moussa Sarr",
+     "statut": "relayé (attribué à Me Moussa Sarr)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, Dakar exhorte les pays partenaires à renforcer leur coopération avec la Cour et à préserver les fonds destinés aux victimes pour garantir l'efficacité judiciaire.",
+   "compartiments": [
+    "organisations-internationales:justice_internationale"
+   ],
+   "limites": [
+    "Le texte n'identifie pas les États responsables des sanctions et mesures coercitives mentionnées.",
+    "Les moyens précis pour résoudre les tensions entre la juridiction et certains États africains ne sont pas spécifiés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://fr.allafrica.com/stories/202612040533.html",
+    "compartiments": [
+     {
+      "compartiment": "organisations-internationales:justice_internationale",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "25e",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-05",
+   "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
+   "faits": [
+    {
+     "fait": "Les dirigeants du Mercosur expriment leur préoccupation face aux mesures commerciales restrictives de l'UE, déjà en place ou envisagées.",
+     "chiffre": "",
+     "origine": "Déclaration conjointe des présidents du Mercosur",
+     "statut": "relayé (attribué à Déclaration conjointe des présidents du Mercosur)"
+    },
+    {
+     "fait": "L'UE a exclu le Brésil de sa liste d'exportateurs de viande et produits animaux depuis le 3 septembre 2026 pour des raisons liées aux antimicrobiens.",
+     "chiffre": "3 septembre 2026",
+     "origine": "Document du Mercosur",
+     "statut": "relayé (attribué à Document du Mercosur)"
+    },
+    {
+     "fait": "Les exportations du Mercosur vers l'UE ont augmenté de 27 % durant les premiers mois de l'accord commercial en vigueur.",
+     "chiffre": "27 %",
+     "origine": "Commissaire européen au Commerce Maroš Šefčovič",
+     "statut": "relayé (attribué à Commissaire européen au Commerce Maroš Šefčovič)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle une tension entre le Mercosur et l'UE sur les restrictions commerciales, malgré des résultats positifs initiaux de l'accord. Il souligne aussi l'urgence de renforcer la coopération policière et migratoire face à la criminalité transnationale.",
+   "compartiments": [
+    "dirigeants-elus:diplomatie_personnelle"
+   ],
+   "limites": [
+    "Les mesures spécifiques de l'UE critiquées par le Mercosur ne sont pas détaillées dans le document.",
+    "Aucun mécanisme précis n'est proposé pour résoudre les désaccords commerciaux."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:diplomatie_personnelle",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "3 septembre 2026",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "27 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-05",
+   "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+   "media": "eff.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
+   "faits": [
+    {
+     "fait": "Le projet de loi STOP CSAM, déjà critiqué en juillet 2026, pourrait être adopté dans le cadre du budget de défense (NDAA) sans débat approfondi.",
+     "chiffre": "",
+     "origine": "Electronic Frontier Foundation (EFF)",
+     "statut": "relayé (attribué à Electronic Frontier Foundation (EFF))"
+    },
+    {
+     "fait": "Le texte prévoit des poursuites privées contre les plateformes accusées de faciliter l'exploitation sexuelle d'enfants, même sans connaissance des contenus.",
+     "chiffre": "",
+     "origine": "Electronic Frontier Foundation (EFF)",
+     "statut": "relayé (attribué à Electronic Frontier Foundation (EFF))"
+    },
+    {
+     "fait": "Les applications de messagerie chiffrée pourraient être contraintes de scanner les messages privés ou d'abandonner le chiffrement pour éviter des poursuites.",
+     "chiffre": "",
+     "origine": "Electronic Frontier Foundation (EFF)",
+     "statut": "relayé (attribué à Electronic Frontier Foundation (EFF))"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que l'adoption du STOP CSAM Act dans le NDAA pourrait affaiblir le chiffrement des messageries, limitant ainsi la protection des utilisateurs. Il souligne aussi que les petites plateformes seraient particulièrement vulnérables aux pressions juridiques.",
+   "compartiments": [
+    "politique-americaine:congres"
+   ],
+   "limites": [
+    "Le document ne précise pas si le STOP CSAM Act sera effectivement intégré au NDAA final.",
+    "Il n'indique pas non plus les positions des autres acteurs politiques ou des plateformes concernées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:congres",
+      "series": [
+       {
+        "adaptateur": "congres",
+        "source": "réunions de commission du Congrès par date prévue",
+        "date": "2026-12-06",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-06",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Incidents en mer et tensions au Liban liés au conflit Iran-Israël",
+   "faits": [
+    {
+     "fait": "L’IRGC affirme que cinq pétroliers sont en feu après des attaques en mer, sans préciser leur localisation.",
+     "chiffre": "5",
+     "origine": "IRGC (Iran)",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Des manifestations de Hezbollah ont eu lieu à Beyrouth contre les frappes israéliennes.",
+     "chiffre": "",
+     "origine": "Média (Al Jazeera)",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte des déclarations de l’IRGC sur des attaques en mer et des protestations au Liban, sans établir de lien direct entre ces événements. Il documente des affirmations en temps réel sans vérification indépendante.",
+   "compartiments": [
+    "guerre-levant:iran",
+    "guerre-levant:liban"
+   ],
+   "limites": [
+    "Aucune preuve indépendante des attaques ou de leur origine.",
+    "Les conséquences sur le fret maritime ou les détroits ne sont pas évoquées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:iran",
+      "series": [
+       {
+        "adaptateur": "gestes:IRN:ISR",
+        "source": "nombre de gestes de l'Iran envers Israël (GDELT)",
+        "date": "2026-11-23",
+        "valeur": 2.0,
+        "age_jours": 13,
+        "variation": -3.0,
+        "z": -0.51,
+        "anormal": false
+       },
+       {
+        "adaptateur": "ooni:IR",
+        "source": "coupures et censure d'internet en Iran (OONI)",
+        "date": "2026-12-04",
+        "valeur": 0.21337579617834396,
+        "age_jours": 2,
+        "variation": 0.04813363093617873,
+        "z": 2.58,
+        "anormal": true
+       },
+       {
+        "adaptateur": "paire:IL:IR:force",
+        "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "guerre-levant:liban",
+      "series": [
+       {
+        "adaptateur": "feux:LB",
+        "source": "feux actifs au Liban (FIRMS)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire:IL:LB:force",
+        "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "gestes:IRN:ISR",
+      "source": "nombre de gestes de l'Iran envers Israël (GDELT)",
+      "date": "2026-11-16",
+      "valeur": 5.0
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-06",
+   "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Exécution par peloton de l'ancien commandant Nidal Hasan à Fort Hood",
+   "faits": [
+    {
+     "fait": "L'ancien commandant de l'armée américaine Nidal Hasan a été exécuté par un peloton d'exécution à Fort Hood.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "La Cour suprême américaine a rejeté une demande d'appel environ dix minutes avant le moment prévu pour la mise à mort.",
+     "chiffre": "10",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document relate l'application effective de la sentence de mort contre Nidal Hasan après le rejet de ses recours finaux par la plus haute juridiction américaine.",
+   "compartiments": [
+    "politique-americaine:tribunaux",
+    "societe-droits:droits_humains"
+   ],
+   "limites": [
+    "Le document ne précise pas les motifs ou faits ayant entraîné la condamnation à mort.",
+    "La date de l'exécution n'est pas indiquée dans l'extrait."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:tribunaux",
+      "series": [
+       {
+        "adaptateur": "tribunaux:scotus",
+        "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+        "date": "2026-12-04",
+        "valeur": 11.0,
+        "age_jours": 2,
+        "variation": 11.0
+       },
+       {
+        "adaptateur": "tribunaux:cadc",
+        "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+        "date": "2026-12-04",
+        "valeur": 1.0,
+        "age_jours": 2,
+        "variation": 1.0
+       },
+       {
+        "adaptateur": "proces",
+        "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+        "date": "2026-11-01",
+        "valeur": 7.0,
+        "age_jours": 35,
+        "variation": -17.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "societe-droits:droits_humains",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "10",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-04",
+   "url": "https://meduza.io/en/feature/2026/12/04/open-source-analysts-have-found-that-russia-is-building-roads-and-clearing-forests-and-old-airfields-near-its-borders-with-estonia-and-finland-here-s-what-satellite-images-can-and-can-t-tell-us",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Développement d'infrastructures militaires russes près des frontières estonienne et finlandaise",
+   "faits": [
+    {
+     "fait": "Des analyses d'images satellitaires révèlent des déboisements et la construction de routes larges de 40 à 120 mètres près de l'Estonie.",
+     "chiffre": "40 to 120 meters",
+     "origine": "Shells and Steel",
+     "statut": "relayé (attribué à Shells and Steel)"
+    },
+    {
+     "fait": "Cinq sites militaires situés à proximité de la frontière avec la Finlande font actuellement l'objet de travaux d'agrandissement ou de construction.",
+     "chiffre": "5",
+     "origine": "Reuters",
+     "statut": "relayé (attribué à Reuters)"
+    },
+    {
+     "fait": "Aucun rassemblement massif de troupes n'est constaté sur place, la majorité des unités locales combattant en Ukraine.",
+     "chiffre": "",
+     "origine": "meduza.io",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Selon le média, ces chantiers ne prouvent pas une offensive imminente contre les pays baltes ou la Finlande. Ces aménagements peuvent tout aussi bien servir à des manœuvres défensives ou logistiques régulières face à l'Otan.",
+   "compartiments": [],
+   "limites": [
+    "Les images satellitaires analysées ne permettent pas d'identifier avec certitude la finalité offensive ou défensive des sites.",
+    "Le document ne fournit aucune preuve d'une mobilisation ou d'un redéploiement de troupes vers ces zones frontalières."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://meduza.io/en/feature/2026/12/04/open-source-analysts-have-found-that-russia-is-building-roads-and-clearing-forests-and-old-airfields-near-its-borders-with-estonia-and-finland-here-s-what-satellite-images-can-and-can-t-tell-us",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "40 to 120 meters",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "5",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-04",
+   "url": "https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/",
+   "media": "opex360.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Débat sur le développement d'un missile balistique sol-sol de 2 500 km en Europe",
+   "faits": [
+    {
+     "fait": "L’Allemagne et le Royaume-Uni mènent déjà le programme *Deep Precision Strike*, incluant un planeur hypersonique, avec un déploiement prévu dans les années 2030.",
+     "chiffre": "2030",
+     "origine": "ministère britannique de la Défense",
+     "statut": "relayé (attribué à ministère britannique de la Défense)"
+    },
+    {
+     "fait": "La France hésite à partager des technologies sensibles avec ses partenaires, notamment sur le planeur hypersonique, ce qui ralentit les négociations industrielles.",
+     "chiffre": "",
+     "origine": "note interne citée par Politico",
+     "statut": "relayé (attribué à note interne citée par Politico)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle des tensions industrielles et stratégiques autour du développement de missiles à très longue portée en Europe. Il souligne des divergences sur les priorités technologiques et les modalités de coopération, ainsi que des réticences françaises à partager des savoir-faire critiques.",
+   "compartiments": [
+    "union-europeenne:politiques_communes",
+    "militaire:technologies"
+   ],
+   "limites": [
+    "Le document ne précise pas si les projets mentionnés aboutiront ni leur calendrier exact.",
+    "Il n’indique pas les positions officielles des autres pays européens non cités (Italie, Pologne, Suède)."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/",
+    "compartiments": [
+     {
+      "compartiment": "union-europeenne:politiques_communes",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:technologies",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2030",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-05",
+   "url": "https://legrandcontinent.eu/fr/2026/12/05/lexplosion-de-la-coalition-macron-est-en-cours/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Dislocation de la coalition politique centristes autour de Macron",
+   "faits": [
+    {
+     "fait": "La coalition politique de Macron montre des signes de fragmentation avec le retrait d'Édouard Philippe",
+     "chiffre": "",
+     "origine": "legrandcontinent.eu",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "La dislocation touche l'espace central regroupant les soutiens modérés et centristes du président",
+     "chiffre": "",
+     "origine": "legrandcontinent.eu",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne une fragilité croissante de l'alliance politique construite par Macron, sans préciser les conséquences immédiates ni les acteurs impliqués dans cette fragmentation.",
+   "compartiments": [
+    "politique-interieure:partis"
+   ],
+   "limites": [
+    "Aucun détail sur les causes exactes de la dislocation",
+    "Aucune indication sur l'impact potentiel sur les prochaines élections"
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://legrandcontinent.eu/fr/2026/12/05/lexplosion-de-la-coalition-macron-est-en-cours/",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:partis",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-06",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Blessures parmi les forces de l'ordre libanaises lors de manifestations du Hezbollah",
+   "faits": [
+    {
+     "fait": "Plus de 80 militaires et membres des forces de sécurité libanaises ont été blessés dans des heurts.",
+     "chiffre": "80",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les partisans du Hezbollah protestaient contre le transfert au Conseil judiciaire d'une affaire de trafic d'explosifs.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte une détérioration sécuritaire au Liban liée à des contestations politiques et judiciaires visant le gouvernement.",
+   "compartiments": [
+    "guerre-levant:liban",
+    "politique-interieure:contestation"
+   ],
+   "limites": [
+    "Le document ne précise pas le nombre exact de blessés ni leur état de santé.",
+    "L'auteur du jet de grenade n'est pas identifié."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:liban",
+      "series": [
+       {
+        "adaptateur": "feux:LB",
+        "source": "feux actifs au Liban (FIRMS)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire:IL:LB:force",
+        "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "80",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-06",
+   "url": "https://www.dawn.com/news/2049359/2050-master-plan-of-lahore-division-gets-ldas-nod",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Approbation du schéma directeur 2050 pour la division de Lahore",
+   "faits": [
+    {
+     "fait": "L'Autorité de développement de Lahore a approuvé le schéma directeur 2050 pour encadrer l'expansion urbaine et préserver les terres agricoles.",
+     "chiffre": "2050",
+     "origine": "Autorité de développement de Lahore",
+     "statut": "relayé (attribué à Autorité de développement de Lahore)"
+    },
+    {
+     "fait": "Le dispositif intègre des propositions de l'Unicef afin de transformer l'agglomération en une cité adaptée aux enfants.",
+     "chiffre": "",
+     "origine": "responsables officiels",
+     "statut": "relayé (attribué à responsables officiels)"
+    },
+    {
+     "fait": "La justice avait suspendu en 2023 la version initiale du projet, craignant des atteintes environnementales et des faveurs aux promoteurs.",
+     "chiffre": "2023",
+     "origine": "Haute Cour de Lahore",
+     "statut": "relayé (attribué à Haute Cour de Lahore)"
+    }
+   ],
+   "ce_que_ca_change": "Ce schéma relance l'aménagement de quatre districts après des blocages judiciaires, en fixant des limites strictes à l'urbanisation et en planifiant les futurs réseaux de transport.",
+   "compartiments": [
+    "transports-villes:forme_urbaine",
+    "transports-villes:transports_publics"
+   ],
+   "limites": [
+    "Le document n'indique pas le coût financier global ni le calendrier précis d'exécution des chantiers.",
+    "Il n'est pas précisé si la justice a définitivement levé ses réserves sur cette nouvelle mouture."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://www.dawn.com/news/2049359/2050-master-plan-of-lahore-division-gets-ldas-nod",
+    "compartiments": [
+     {
+      "compartiment": "transports-villes:forme_urbaine",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "transports-villes:transports_publics",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2050",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "2023",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-06",
+   "publie": "2026-12-04",
+   "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-national-security-journal-on-bipartisan-calls-for-stricter-export-controls-following-huangs-reinstatement/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Appels bipartisans pour des contrôles à l'exportation plus stricts après la réintégration de Huang",
+   "faits": [
+    {
+     "fait": "Des élus américains des deux partis demandent un renforcement des restrictions sur les exportations de technologies sensibles.",
+     "chiffre": "",
+     "origine": "National Security Journal",
+     "statut": "relayé (attribué à National Security Journal)"
+    },
+    {
+     "fait": "La réintégration de Huang Jie, figure controversée, a relancé les débats sur les contrôles à l'exportation.",
+     "chiffre": "",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne une convergence politique aux États-Unis pour durcir les règles d'exportation, sans préciser les mesures concrètes ni leur impact sur les acteurs économiques.",
+   "compartiments": [
+    "minerais-critiques:controles_export",
+    "rivalite-sino-americaine:technologie"
+   ],
+   "limites": [
+    "Aucun détail sur les technologies ou minerais concernés.",
+    "Pas d'analyse des conséquences économiques ou géopolitiques."
+   ],
+   "recoupement": {
+    "jour": "2026-12-06",
+    "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-national-security-journal-on-bipartisan-calls-for-stricter-export-controls-following-huangs-reinstatement/",
+    "compartiments": [
+     {
+      "compartiment": "minerais-critiques:controles_export",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "rivalite-sino-americaine:technologie",
+      "series": [
+       {
+        "adaptateur": "certificats",
+        "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
+        "date": "2026-12-04",
+        "valeur": 3.0,
+        "age_jours": 2,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
   {
    "jour": "2026-12-05",
    "publie": "2026-12-04",
@@ -177,11 +1192,11 @@
        {
         "adaptateur": "recit_russe:MD",
         "source": "articles des médias d'État russes sur la Moldavie",
-        "date": "2026-12-02",
-        "valeur": 2.0,
-        "age_jours": 3,
-        "variation": -1.0,
-        "z": -0.17,
+        "date": "2026-12-05",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        }
       ]
@@ -505,7 +1520,7 @@
         "date": "2026-12-05",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -3.0
        },
        {
         "adaptateur": "cyber_kev:rancongiciel",
@@ -591,7 +1606,7 @@
         "date": "2026-12-04",
         "valeur": 3.0,
         "age_jours": 1,
-        "variation": 1.0
+        "variation": 0.0
        }
       ],
       "attention": []
@@ -790,7 +1805,7 @@
         "date": "2026-12-05",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -3.0
        },
        {
         "adaptateur": "cyber_kev:rancongiciel",
@@ -1232,10 +2247,10 @@
         "adaptateur": "federal_register",
         "source": "textes déposés en inspection publique au Federal Register par jour",
         "date": "2026-12-04",
-        "valeur": 103.0,
+        "valeur": 107.0,
         "age_jours": 0,
-        "variation": -7.0,
-        "z": -0.08,
+        "variation": -3.0,
+        "z": -0.03,
         "anormal": false
        }
       ],
@@ -1288,9 +2303,9 @@
         "adaptateur": "cyber_kev",
         "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
         "date": "2026-12-04",
-        "valeur": 0.0,
+        "valeur": 3.0,
         "age_jours": 0,
-        "variation": -1.0
+        "variation": 2.0
        },
        {
         "adaptateur": "cyber_kev:rancongiciel",
@@ -1718,9 +2733,9 @@
         "adaptateur": "cyber_kev",
         "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
         "date": "2026-12-04",
-        "valeur": 0.0,
+        "valeur": 3.0,
         "age_jours": 0,
-        "variation": -1.0
+        "variation": 2.0
        },
        {
         "adaptateur": "cyber_kev:rancongiciel",
@@ -2043,10 +3058,10 @@
         "adaptateur": "federal_register",
         "source": "textes déposés en inspection publique au Federal Register par jour",
         "date": "2026-12-04",
-        "valeur": 103.0,
+        "valeur": 107.0,
         "age_jours": 0,
-        "variation": -7.0,
-        "z": -0.08,
+        "variation": -3.0,
+        "z": -0.03,
         "anormal": false
        }
       ],
@@ -2324,9 +3339,9 @@
         "adaptateur": "cyber_kev",
         "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
         "date": "2026-12-04",
-        "valeur": 0.0,
+        "valeur": 3.0,
         "age_jours": 0,
-        "variation": -1.0
+        "variation": 2.0
        },
        {
         "adaptateur": "cyber_kev:rancongiciel",
@@ -2675,9 +3690,9 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -2685,11 +3700,11 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valeur": 0.0,
-        "age_jours": 1,
-        "variation": -1.0,
-        "z": -0.67,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        }
       ],
@@ -2802,9 +3817,9 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -2812,11 +3827,11 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valeur": 0.0,
-        "age_jours": 1,
-        "variation": -1.0,
-        "z": -0.67,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        }
       ],
@@ -2831,11 +3846,7 @@
     "chiffres": [
      {
       "chiffre": "3",
-      "verdict": "cohérent avec la série",
-      "adaptateur": "paire:IL:LB:force",
-      "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-      "date": "2026-12-01",
-      "valeur": 3.0
+      "verdict": "non recoupable"
      },
      {
       "chiffre": "13",
@@ -3085,10 +4096,10 @@
        {
         "adaptateur": "tribunaux:cadc",
         "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-        "date": "2026-11-30",
-        "valeur": 2.0,
-        "age_jours": 2,
-        "variation": 2.0
+        "date": "2026-12-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
        },
        {
         "adaptateur": "proces",
@@ -3866,10 +4877,10 @@
        {
         "adaptateur": "tribunaux:cadc",
         "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-        "date": "2026-11-30",
-        "valeur": 2.0,
-        "age_jours": 2,
-        "variation": 2.0
+        "date": "2026-12-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
        },
        {
         "adaptateur": "proces",
@@ -4602,10 +5613,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 1208.0,
+        "valeur": 1518.0,
         "age_jours": 0,
-        "variation": -8232.0,
-        "z": -2.1,
+        "variation": -7922.0,
+        "z": -2.01,
         "anormal": true
        }
       ],
