@@ -489,7 +489,7 @@ async function afficherLettres() {
         <button type="submit">Créer</button><span class="ok"></span></form>
       <details style="margin-top:8px"><summary class="meta">Mise en place Cloudflare (une seule fois)${d.secret_pret ? " · mot de passe déjà créé" : ""}</summary>
         <p class="meta">Domaine des adresses : <span class="adresse">${esc(d.domaine)}</span>. Le programme Cloudflare a besoin de deux variables : SERVEUR = l'adresse de ce serveur, SECRET = le mot de passe ci-dessous.</p>
-        <button type="button" id="voirSecret">Afficher le mot de passe pour Cloudflare</button> <div id="secretB" class="secret" hidden></div>
+        <button type="button" id="voirSecret">Afficher le mot de passe pour Cloudflare</button> <button type="button" id="copierSecret" hidden>Copier le mot de passe</button> <div id="secretB" class="secret" hidden></div>
       </details></li>` + A.map(x => `<li data-local="${esc(x.local)}">
       <div class="meta">${esc(x.nom)}${x.categorie ? " · " + esc(x.categorie) : ""} · créée le ${esc((x.cree_le || "").slice(0, 10))} · ${x.recus} courriel(s) reçu(s)</div>
       <div class="t adresse">${esc(x.adresse)} <button type="button" class="copier">Copier</button></div>
@@ -507,8 +507,12 @@ async function afficherLettres() {
     } catch (err) { ok.textContent = err.message; }
   });
   $("voirSecret").addEventListener("click", async () => {
-    try { const r = await appeler("/api/lettres/secret"); $("secretB").textContent = r.secret; $("secretB").hidden = false; }
+    try { const r = await appeler("/api/lettres/secret"); $("secretB").textContent = r.secret; $("secretB").hidden = false; $("copierSecret").hidden = false; }
     catch (err) { $("secretB").textContent = err.message; $("secretB").hidden = false; }
+  });
+  $("copierSecret").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText($("secretB").textContent.trim()); $("copierSecret").textContent = "Copié (sans espace)"; }
+    catch (e) { $("copierSecret").textContent = "Copie impossible : sélectionne le texte"; }
   });
   $("listeB").querySelectorAll("li[data-local]").forEach(li => {
     const x = A.find(a => a.local === li.dataset.local);
