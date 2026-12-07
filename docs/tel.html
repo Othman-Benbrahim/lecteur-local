@@ -27,6 +27,12 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <h1>Téléphone serveur : commandes</h1>
 <p class="doux">Touche « Copier », puis dans Termux : appui long → Coller → Entrée. Une commande à la fois ; attends l'invite <code>$</code> avant la suivante. Aucune clé ni aucun secret sur cette page.</p>
 
+<h2>Lancer une sauvegarde maintenant</h2>
+<p class="doux">Met les scripts à jour, puis sauvegarde tout de suite en affichant l'avancement (environ 500 Mo la première fois). La clé et le réveil doivent déjà être installés (commande ci-dessous).</p>
+<div class="cmd"><code>git -C ~/noeud pull -q; FORCER=1 JOURNAL=- bash ~/noeud/telephone/nuit.sh</code><button>Copier</button></div>
+<p>Puis le bilan :</p>
+<div class="cmd"><code>cat ~/noeud-etat.txt</code><button>Copier</button></div>
+
 <h2>Installation complète en une commande</h2>
 <p class="alerte">Avant : crée une <b>nouvelle clé de lecture</b> sur huggingface.co (Settings → Access Tokens → Create new token → type <b>Read</b>) et copie-la avec son bouton Copier. Le script te la demandera.</p>
 <div class="cmd"><code>curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/installer.sh | bash</code><button>Copier</button></div>
