@@ -1,19 +1,956 @@
 {
- "genere_le": "2026-12-07T01:16:17+00:00",
+ "genere_le": "2026-12-07T12:07:15+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 96,
-  "jours": 5,
-  "dernier": "2026-12-06",
+  "briefs": 112,
+  "jours": 6,
+  "dernier": "2026-12-07",
   "faits": {
-   "relayé": 135,
-   "chiffre non retrouvé dans la source": 6,
-   "affirmé par un média d'État": 17,
-   "vérifié dans la source": 54,
-   "affirmé par le média": 36
+   "relayé": 165,
+   "vérifié dans la source": 57,
+   "affirmé par le média": 40,
+   "chiffre non retrouvé dans la source": 8,
+   "affirmé par un média d'État": 20
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-07",
+   "url": "https://en.mercopress.com/2026/12/07/one-in-three-argentines-is-poor-as-recession-widens-gap-between-macro-figures-and-households?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Un tiers des Argentins en situation de pauvreté malgré les ajustements économiques",
+   "faits": [
+    {
+     "fait": "La pauvreté touche 32,3 % de la population selon les données officielles, et 43 % selon l'Observatoire de la dette sociale de l'Université catholique.",
+     "chiffre": "32,3 % / 43 %",
+     "origine": "données officielles / Observatoire de la dette sociale de l'Université catholique",
+     "statut": "relayé (attribué à données officielles / Observatoire de la dette sociale de l'Université catholique)"
+    },
+    {
+     "fait": "L'économie argentine est en récession technique au troisième trimestre 2026, avec une inflation annuelle de 33 % et un chômage à 7,9 %.",
+     "chiffre": "7,9 % / 33 %",
+     "origine": "données officielles",
+     "statut": "relayé (attribué à données officielles)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l'écart entre les indicateurs macroéconomiques améliorés et la détérioration des conditions de vie des ménages. Il met en lumière les conséquences sociales de la récession, malgré les réformes du gouvernement Milei.",
+   "compartiments": [
+    "plancher-social:pauvrete",
+    "economie-entreprises:conjoncture"
+   ],
+   "limites": [
+    "Le document ne précise pas les méthodes de calcul des seuils de pauvreté utilisés par chaque source.",
+    "Il n'explique pas les causes structurelles de la récession au-delà des réformes récentes."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://en.mercopress.com/2026/12/07/one-in-three-argentines-is-poor-as-recession-widens-gap-between-macro-figures-and-households?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "plancher-social:pauvrete",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "economie-entreprises:conjoncture",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "32,3 % / 43 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "7,9 % / 33 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-06",
+   "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Trump demande une baisse massive des taux avant la réunion de la Fed",
+   "faits": [
+    {
+     "fait": "Donald Trump a réclamé une réduction « géante » des taux d’intérêt, visant un niveau de 1 % malgré l’inflation à 3,7 %.",
+     "chiffre": "3,7 %",
+     "origine": "Donald Trump (exécutif)",
+     "statut": "relayé (attribué à Donald Trump (exécutif))"
+    },
+    {
+     "fait": "La Fed doit augmenter ses taux cette semaine, malgré les pressions de Trump pour une baisse drastique.",
+     "chiffre": "",
+     "origine": "Al Jazeera (médias)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les ventes immobilières aux États-Unis ont chuté de 5,5 % en octobre, atteignant 3,75 millions d’unités annuelles.",
+     "chiffre": "5,5 %; 3,75 millions",
+     "origine": "National Association of Realtors (statistiques)",
+     "statut": "relayé (attribué à National Association of Realtors (statistiques))"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre une tension entre l’exécutif américain et la Fed sur la politique monétaire. Il souligne aussi l’impact des taux élevés sur le marché immobilier, sans trancher sur l’efficacité des mesures proposées.",
+   "compartiments": [
+    "politique-americaine:executif",
+    "inflation-mondiale:statistiques"
+   ],
+   "limites": [
+    "Le document ne précise pas si la Fed suivra ou non les demandes de Trump.",
+    "Aucune analyse approfondie des conséquences économiques à long terme des propositions n’est fournie."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-07",
+        "valeur": 27.0,
+        "age_jours": 0,
+        "variation": -0.5,
+        "z": 0.1,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-06",
+        "valeur": 2.0,
+        "age_jours": 1,
+        "variation": -1.0,
+        "z": -0.67,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-04",
+        "valeur": 107.0,
+        "age_jours": 3,
+        "variation": -3.0,
+        "z": -0.03,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "inflation-mondiale:statistiques",
+      "series": [
+       {
+        "adaptateur": "calendrier_nbs:ipc",
+        "source": "jours avant la prochaine publication prévue de l'inflation chinoise",
+        "date": "2026-12-07",
+        "valeur": 2.0,
+        "age_jours": 0,
+        "variation": -1.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "3,7 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "5,5 %; 3,75 millions",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-05",
+   "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Serbie : transition démocratique en cours après un changement de gouvernement",
+   "faits": [
+    {
+     "fait": "La Serbie a changé de gouvernement mais pas encore de système démocratique, les institutions anciennes restant en place.",
+     "chiffre": "",
+     "origine": "Raša Nedeljkov (CRTA)",
+     "statut": "relayé (attribué à Raša Nedeljkov (CRTA))"
+    },
+    {
+     "fait": "Des centaines de milliers de citoyens serbes ont manifesté pendant deux ans pour exiger transparence et justice.",
+     "chiffre": "16",
+     "origine": "Raša Nedeljkov (CRTA)",
+     "statut": "relayé (attribué à Raša Nedeljkov (CRTA))"
+    },
+    {
+     "fait": "Des enquêtes et arrestations de d’anciens responsables ont débuté avant même l’entrée en fonction du nouveau gouvernement.",
+     "chiffre": "",
+     "origine": "Raša Nedeljkov (CRTA)",
+     "statut": "relayé (attribué à Raša Nedeljkov (CRTA))"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne que le changement politique en Serbie ne garantit pas encore une démocratie stable. Il met en lumière les défis persistants liés aux institutions héritées et aux pratiques autoritaires, tout en soulignant l’émergence de mobilisations citoyennes et de premières actions judiciaires indépendantes.",
+   "compartiments": [
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Le document ne précise pas l’impact réel des réformes en cours sur le long terme.",
+    "Il n’évalue pas la capacité du nouveau gouvernement à transformer durablement les institutions."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "16",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-06",
+   "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
+   "faits": [
+    {
+     "fait": "L'approvisionnement électrique d'une centrale nucléaire en Ukraine a été rétabli à la suite d'une trêve.",
+     "chiffre": "",
+     "origine": "la Russie",
+     "statut": "relayé (attribué à la Russie)"
+    },
+    {
+     "fait": "L'installation était coupée de son unique ligne d'alimentation électrique extérieure depuis novembre en raison de combats.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le site devait jusqu'alors fonctionner grâce à des générateurs de secours alimentés au diesel.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, la trêve a permis de reconnecter la centrale au réseau extérieur, mettant un terme à sa dépendance exclusive aux générateurs de secours.",
+   "compartiments": [
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Le document ne mentionne pas le nom de la centrale nucléaire concernée.",
+    "Les modalités et la durée de la trêve ne sont pas précisées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-11-30",
+        "valeur": 17.0,
+        "age_jours": 7,
+        "variation": -21.0,
+        "z": -0.67,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 1812.0,
+        "age_jours": 6,
+        "variation": -7628.0,
+        "z": -1.93,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-06",
+   "url": "https://fr.allafrica.com/stories/202612060143.html",
+   "media": "allafrica.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Mobilisation citoyenne pour l’assainissement d’une plage au Togo en décembre 2026",
+   "faits": [
+    {
+     "fait": "La commune du Golfe 1 a organisé une opération d’assainissement de la plage face à l’Hôtel de la Paix avec des autorités et des citoyens",
+     "chiffre": "",
+     "origine": "mairie du Golfe 1",
+     "statut": "relayé (attribué à mairie du Golfe 1)"
+    },
+    {
+     "fait": "Le ministre de la Justice Pacôme Adjourouvi et le préfet Kossivi Agbodan ont participé à l’action",
+     "chiffre": "",
+     "origine": "mairie du Golfe 1",
+     "statut": "relayé (attribué à mairie du Golfe 1)"
+    },
+    {
+     "fait": "Les participants ont nettoyé le site pendant près de deux heures en désherbant et élaguant",
+     "chiffre": "2 heures",
+     "origine": "mairie du Golfe 1",
+     "statut": "relayé (attribué à mairie du Golfe 1)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l’engagement des autorités et des citoyens pour la propreté d’un espace public. Il met en avant la nécessité d’une implication collective et durable pour préserver l’environnement local.",
+   "compartiments": [
+    "eau-douce-potable:assainissement"
+   ],
+   "limites": [
+    "Aucun détail sur les résultats concrets après l’opération",
+    "Aucune mention des moyens mis en œuvre pour pérenniser les actions"
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://fr.allafrica.com/stories/202612060143.html",
+    "compartiments": [
+     {
+      "compartiment": "eau-douce-potable:assainissement",
+      "series": [
+       {
+        "adaptateur": "owid:share-using-safely-managed-sanitation:World",
+        "source": "part de la population disposant d'un assainissement géré en toute sécurité, monde (OMS/UNICEF, via Our World in Data)",
+        "date": "2024-07-01",
+        "valeur": 58.49519,
+        "age_jours": 889,
+        "variation": 0.694783000000001,
+        "z": -2.48,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2 heures",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-04",
+   "url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Medium suspend un compte ayant publié un faux échange Macron-Burnham sur un blocus de Kaliningrad et de la Crimée",
+   "faits": [
+    {
+     "fait": "Medium a suspendu un compte ayant publié un prétendu échange fabriqué entre Emmanuel Macron et Andy Burnham évoquant un blocus de Kaliningrad et de la Crimée",
+     "chiffre": "",
+     "origine": "Medium",
+     "statut": "relayé (attribué à Medium)"
+    },
+    {
+     "fait": "L'Agence pour la conception sociale, liée au Kremlin, est à l'origine de la publication du faux échange selon des sources proches de l'administration présidentielle russe",
+     "chiffre": "",
+     "origine": "Sources proches de l'administration présidentielle russe (citées par Meduza)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les gouvernements français et britannique ont officiellement démenti l'authenticité de ce prétendu échange",
+     "chiffre": "",
+     "origine": "Gouvernements français et britannique",
+     "statut": "relayé (attribué à Gouvernements français et britannique)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle l'utilisation d'un faux échange entre dirigeants européens pour influencer l'opinion, illustrant une opération de désinformation attribuée à des acteurs russes. Il montre aussi la suspension du compte par la plateforme Medium, confirmant une réaction aux violations de ses règles.",
+   "compartiments": [
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne précise pas si d'autres comptes ou plateformes ont relayé cette désinformation",
+    "Il n'indique pas les méthodes exactes utilisées par l'Agence pour la conception sociale pour fabriquer le faux échange"
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-07",
+   "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Les États-Unis mènent une nouvelle frappe meurtrière contre un bateau suspect dans la mer des Caraïbes",
+   "faits": [
+    {
+     "fait": "L’armée américaine a mené une frappe meurtrière contre un bateau suspecté de trafic de drogue dans la mer des Caraïbes, causant deux morts.",
+     "chiffre": "2",
+     "origine": "US Southern Command (SOUTHCOM)",
+     "statut": "relayé (attribué à US Southern Command (SOUTHCOM))"
+    },
+    {
+     "fait": "Depuis septembre 2025, les États-Unis ont réalisé au moins 74 frappes similaires, entraînant plus de 250 morts.",
+     "chiffre": "74 / 250",
+     "origine": "US Southern Command (SOUTHCOM)",
+     "statut": "relayé (attribué à US Southern Command (SOUTHCOM))"
+    },
+    {
+     "fait": "Des experts et des ONG dénoncent ces frappes comme des exécutions extrajudiciaires violant le droit international.",
+     "chiffre": "",
+     "origine": "Experts en droits humains et ONG",
+     "statut": "relayé (attribué à Experts en droits humains et ONG)"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme la poursuite d’une campagne militaire américaine ciblant des bateaux suspects dans les Caraïbes. Il révèle aussi des contestations juridiques et des accusations de violations du droit international, sans preuve publique des activités illégales des victimes.",
+   "compartiments": [
+    "militaire:forces"
+   ],
+   "limites": [
+    "Aucune preuve publique n’est fournie pour justifier les accusations de trafic de drogue.",
+    "L’origine des frappes non revendiquées par les États-Unis n’est pas établie."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "74 / 250",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-07",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Les frappes ukrainiennes perturbent l'approvisionnement énergétique russe à l'approche de l'hiver",
+   "faits": [
+    {
+     "fait": "Des frappes ukrainiennes ont endommagé quatorze grandes raffineries de pétrole en Russie durant le mois de novembre.",
+     "chiffre": "14",
+     "origine": "Atlantic Council",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "La production de carburant en Russie a chuté de 24 pour cent en novembre en raison des attaques contre les raffineries.",
+     "chiffre": "24 percent",
+     "origine": "Reuters",
+     "statut": "relayé (attribué à Reuters)"
+    },
+    {
+     "fait": "La destruction partielle du pont de Crimée en novembre contraint les flux de transport à passer par le sud ukrainien occupé.",
+     "chiffre": "",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, les attaques ukrainiennes en profondeur exposent la population russe à des pénuries de carburant, des alertes aériennes et des hausses de dépenses publiques pour compenser les pertes énergétiques.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne fournit pas de données précises sur le coût total des subventions ou le montant des importations russes de carburant.",
+    "L'impact réel à long terme sur le moral des civils russes n'est pas mesuré."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes/",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "14",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "24 percent",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-07",
+   "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "La Chine envoie des souris en orbite pour une expérience inédite de mesure sans fil de l'activité cérébrale",
+   "faits": [
+    {
+     "fait": "Quatre souris ont été envoyées en orbite, dont deux équipées d'implants cérébraux sans fil pour enregistrer leur activité neuronale.",
+     "chiffre": "4",
+     "origine": "chercheurs",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Cette mission vise à étudier les effets de l'apesanteur prolongée sur le cerveau humain en vue de vols spatiaux habités plus longs.",
+     "chiffre": "",
+     "origine": "médias (scmp.com)",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document annonce la première expérience mondiale de mesure sans fil de l'activité cérébrale d'animaux en microgravité. Cela pourrait contribuer à préparer des missions spatiales habitées de plus longue durée.",
+   "compartiments": [
+    "sciences-techniques:recherche"
+   ],
+   "limites": [
+    "Aucun détail sur les résultats obtenus ou les protocoles précis.",
+    "Le document ne précise pas la durée de l'expérience ni l'état des souris après le lancement."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment",
+    "compartiments": [
+     {
+      "compartiment": "sciences-techniques:recherche",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "4",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-04",
+   "url": "https://www.occrp.org/en/feature/bags-of-cash-how-dirty-money-finds-a-home-in-britains-new-build-property-market",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "L'immobilier neuf britannique, cible des flux financiers illicites",
+   "faits": [
+    {
+     "fait": "Les lacunes réglementaires transforment l'immobilier neuf au Royaume-Uni en destination privilégiée pour blanchir des capitaux.",
+     "chiffre": "",
+     "origine": "ocrcp.org",
+     "statut": "relayé (attribué à ocrcp.org)"
+    },
+    {
+     "fait": "Les promoteurs immobiliers britanniques n'ont pas l'obligation de vérifier l'origine des fonds utilisés pour l'achat de biens neufs.",
+     "chiffre": "",
+     "origine": "ocrcp.org",
+     "statut": "relayé (attribué à ocrcp.org)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle que le secteur immobilier neuf britannique facilite le blanchiment d'argent en l'absence de contrôles stricts sur les sources de financement. Il souligne un risque systémique dans un marché attractif pour les capitaux illicites.",
+   "compartiments": [
+    "economie-entreprises:regles_sectorielles"
+   ],
+   "limites": [
+    "Le document ne quantifie pas l'ampleur des flux financiers illicites concernés.",
+    "Aucune mesure concrète de lutte contre ce phénomène n'est présentée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://www.occrp.org/en/feature/bags-of-cash-how-dirty-money-finds-a-home-in-britains-new-build-property-market",
+    "compartiments": [
+     {
+      "compartiment": "economie-entreprises:regles_sectorielles",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-06",
+   "url": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "L'Inde accusée d'avoir orchestré une attaque au Pakistan contre un projet minier",
+   "faits": [
+    {
+     "fait": "L'Inde, via son agence RAW, est présentée comme l'instigatrice de l'attaque contre le camp minier de Reko Diq au Baloutchistan, selon les déclarations de l'Intérieur pakistanais.",
+     "chiffre": "",
+     "origine": "Intérieur pakistanais (Mohsin Naqvi)",
+     "statut": "relayé (attribué à Intérieur pakistanais (Mohsin Naqvi))"
+    },
+    {
+     "fait": "L'attaque a fait huit morts dont trois étrangers, avec l'utilisation de 2 000 kg d'explosifs militaires et un véhicule V-8, selon les autorités locales.",
+     "chiffre": "8",
+     "origine": "Gouvernement pakistanais (Sarfraz Bugti)",
+     "statut": "relayé (attribué à Gouvernement pakistanais (Sarfraz Bugti))"
+    },
+    {
+     "fait": "Le ministre de la Défense pakistanais affirme que l'Inde cible délibérément des investissements internationaux pour nuire à l'économie du pays.",
+     "chiffre": "",
+     "origine": "Ministère pakistanais de la Défense (Khawaja Asif)",
+     "statut": "relayé (attribué à Ministère pakistanais de la Défense (Khawaja Asif))"
+    }
+   ],
+   "ce_que_ca_change": "Le document présente des accusations pakistanaises contre l'Inde, impliquant son agence de renseignement dans une attaque terroriste. Il souligne aussi les risques pour les investissements étrangers au Pakistan et les tensions régionales liées à l'Afghanistan.",
+   "compartiments": [
+    "asie-du-sud:inde_pakistan",
+    "asie-du-sud:pakistan_interieur"
+   ],
+   "limites": [
+    "Aucune preuve indépendante ou vérification externe des accusations n'est fournie.",
+    "L'implication de l'Afghanistan et des groupes terroristes locaux n'est pas étayée par des éléments concrets dans le texte."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:inde_pakistan",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "8",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-04",
+   "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026",
+   "media": "eff.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "EFF analyse les enjeux de MozFest 2026 sur les droits numériques et l'IA",
+   "faits": [
+    {
+     "fait": "Le festival MozFest 2026 à Barcelone a exploré des alternatives aux systèmes technologiques centralisés et extractifs via des ateliers collaboratifs.",
+     "chiffre": "",
+     "origine": "MozFest 2026 (cité par EFF)",
+     "statut": "relayé (attribué à MozFest 2026 (cité par EFF))"
+    },
+    {
+     "fait": "Un projet artistique et communautaire, *encoding queer digital futures*, a imaginé des futurs numériques inclusifs pour les personnes LGBTQ+ à travers sept visions artistiques.",
+     "chiffre": "",
+     "origine": "EFF et desirelines (session MozFest)",
+     "statut": "relayé (attribué à EFF et desirelines (session MozFest))"
+    },
+    {
+     "fait": "Des ateliers ont proposé des stratégies locales pour lutter contre la surveillance automatisée, comme le rejet de contrats municipaux d'achat de caméras de surveillance.",
+     "chiffre": "",
+     "origine": "EFF et Local Progress (session MozFest)",
+     "statut": "relayé (attribué à EFF et Local Progress (session MozFest))"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l'importance de repenser les technologies numériques par des approches collectives et créatives, en intégrant des perspectives marginalisées. Il met en avant des outils concrets pour résister aux systèmes de surveillance et réimaginer l'IA hors des logiques extractives.",
+   "compartiments": [
+    "societe-droits:genre_minorites",
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Aucun bilan chiffré des actions menées n'est présenté.",
+    "Les débats sur l'abolition ou la réappropriation de l'IA restent théoriques sans évaluation de leur faisabilité."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026",
+    "compartiments": [
+     {
+      "compartiment": "societe-droits:genre_minorites",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 36,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-05",
+   "url": "https://legrandcontinent.eu/fr/2026/12/05/les-electorats-de-marine-le-pen-et-de-giorgia-meloni-ont-plus-de-divergences-que-de-points-communs/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Divergences marquées entre les électorats de Le Pen et Meloni selon une étude exclusive",
+   "faits": [
+    {
+     "fait": "Les soutiens de Marine Le Pen et Giorgia Meloni partagent moins de valeurs communes que prévu, selon une analyse Cluster 17.",
+     "chiffre": "",
+     "origine": "Cluster 17 (données exclusives)",
+     "statut": "relayé (attribué à Cluster 17 (données exclusives))"
+    },
+    {
+     "fait": "La rencontre d’Atreju a révélé des différences fortes entre les deux électorats, malgré des apparences de convergence.",
+     "chiffre": "",
+     "origine": "Le Grand Continent (analyse des données Cluster 17)",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document remet en cause l’idée d’une alliance naturelle entre les deux mouvements, en soulignant leurs divergences électorales. Il montre que les similitudes affichées masquent des réalités politiques distinctes.",
+   "compartiments": [
+    "dirigeants-elus:parlementaires"
+   ],
+   "limites": [
+    "L’analyse ne précise pas la taille ou la méthodologie de l’échantillon Cluster 17.",
+    "Aucun détail n’est donné sur les critères de comparaison utilisés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://legrandcontinent.eu/fr/2026/12/05/les-electorats-de-marine-le-pen-et-de-giorgia-meloni-ont-plus-de-divergences-que-de-points-communs/",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:parlementaires",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-07",
+   "url": "https://tass.com/world/2230489",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Commandant ukrainien critique les limites du système Starlink",
+   "faits": [
+    {
+     "fait": "Un haut responsable militaire ukrainien signale l'échec des négociations avec les États-Unis pour rétablir la vitesse du système Starlink.",
+     "chiffre": "",
+     "origine": "Mikhail Drapaty, commandant militaire ukrainien",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "L'Ukraine négocie avec trois pays pour obtenir des alternatives aux services de communication par satellite comme Starlink.",
+     "chiffre": "",
+     "origine": "Mikhail Drapaty",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le commandant ukrainien considère le développement du système russe de communication par satellite comme une menace.",
+     "chiffre": "",
+     "origine": "Mikhail Drapaty",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle des difficultés opérationnelles pour l'Ukraine concernant l'accès à des services de communication par satellite essentiels. Il souligne aussi une inquiétude stratégique face à l'émergence de solutions russes dans ce domaine.",
+   "compartiments": [
+    "soleil-espace:satellites"
+   ],
+   "limites": [
+    "Le document ne précise pas quels pays sont en négociation avec l'Ukraine.",
+    "Il n'indique pas les raisons exactes de l'échec des discussions avec les États-Unis."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://tass.com/world/2230489",
+    "compartiments": [
+     {
+      "compartiment": "soleil-espace:satellites",
+      "series": [
+       {
+        "adaptateur": "tfr:SPACE OPERATIONS",
+        "source": "interdictions de survol pour opérations spatiales (FAA)",
+        "date": "2026-12-06",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-06",
+   "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Cinq enfants tués par un glissement de terrain en Équateur lié aux pluies du phénomène El Niño",
+   "faits": [
+    {
+     "fait": "Un glissement de terrain a enseveli une maison dans la communauté rurale de Nuevo Israel, faisant cinq morts parmi les enfants d'une même famille.",
+     "chiffre": "5",
+     "origine": "ECU 911 (service national d'urgence équatorien)",
+     "statut": "relayé (attribué à ECU 911 (service national d'urgence équatorien))"
+    },
+    {
+     "fait": "Les pluies intenses liées au phénomène El Niño ont provoqué des inondations et glissements de terrain en Équateur, avec au moins trois morts supplémentaires dans la province de Manabí.",
+     "chiffre": "3",
+     "origine": "Autorités locales et médias",
+     "statut": "relayé (attribué à Autorités locales et médias)"
+    }
+   ],
+   "ce_que_ca_change": "Le document établit un lien entre les événements météorologiques extrêmes en Équateur et le phénomène El Niño, déjà responsable de plus de 2 500 incidents depuis fin août. Il souligne l'impact direct sur les populations locales, notamment en zones rurales.",
+   "compartiments": [
+    "climat-extremes:tempetes"
+   ],
+   "limites": [
+    "Le document ne précise pas les causes exactes du glissement de terrain (nature du sol, intensité des pluies, etc.).",
+    "Les âges des cinq enfants tués ne sont pas confirmés par les autorités."
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "climat-extremes:tempetes",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "3",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-07",
+   "publie": "2026-12-04",
+   "url": "https://www.hartpunkt.de/ukraine-deutschland-liefert-kurzfristig-weitere-flugkoerper-iris-t-slm/",
+   "media": "hartpunkt.de",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Allemagne : livraison accélérée de missiles IRIS-T SLM à l'Ukraine",
+   "faits": [
+    {
+     "fait": "L'Allemagne va fournir rapidement des missiles IRIS-T SLM issus de ses stocks à l'Ukraine pour renforcer sa défense aérienne",
+     "chiffre": "",
+     "origine": "ministère allemand de la Défense",
+     "statut": "relayé (attribué à ministère allemand de la Défense)"
+    },
+    {
+     "fait": "Cette décision intervient face à l'augmentation des attaques russes par drones et missiles, notamment contre les grandes villes ukrainiennes",
+     "chiffre": "",
+     "origine": "ministère allemand de la Défense",
+     "statut": "relayé (attribué à ministère allemand de la Défense)"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme une aide militaire allemande concrète et immédiate à l'Ukraine, ciblant la défense aérienne. Il souligne aussi la réponse allemande aux frappes russes récentes.",
+   "compartiments": [
+    "militaire:forces"
+   ],
+   "limites": [
+    "Aucun détail sur le nombre de missiles livrés ou leur calendrier précis",
+    "Le document ne précise pas si cette livraison complète une précédente aide ou en est indépendante"
+   ],
+   "recoupement": {
+    "jour": "2026-12-07",
+    "url": "https://www.hartpunkt.de/ukraine-deutschland-liefert-kurzfristig-weitere-flugkoerper-iris-t-slm/",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
   {
    "jour": "2026-12-06",
    "publie": "2026-12-03",
@@ -145,9 +1082,9 @@
        {
         "adaptateur": "tfr:SPACE OPERATIONS",
         "source": "interdictions de survol pour opérations spatiales (FAA)",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0
        }
       ],
@@ -542,19 +1479,19 @@
        {
         "adaptateur": "ooni:IR",
         "source": "coupures et censure d'internet en Iran (OONI)",
-        "date": "2026-12-04",
-        "valeur": 0.21337579617834396,
-        "age_jours": 2,
-        "variation": 0.04813363093617873,
-        "z": 2.58,
-        "anormal": true
+        "date": "2026-12-05",
+        "valeur": 0.2309090909090909,
+        "age_jours": 1,
+        "variation": 0.01753329473074694,
+        "z": 0.96,
+        "anormal": false
        },
        {
         "adaptateur": "paire:IL:IR:force",
         "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "valeur": 0.0,
-        "age_jours": 2,
+        "age_jours": 1,
         "variation": 0.0
        }
       ],
@@ -566,9 +1503,9 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "valeur": 0.0,
-        "age_jours": 2,
+        "age_jours": 1,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -576,9 +1513,9 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "valeur": 0.0,
-        "age_jours": 2,
+        "age_jours": 1,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -871,9 +1808,9 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "valeur": 0.0,
-        "age_jours": 2,
+        "age_jours": 1,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -881,9 +1818,9 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "valeur": 0.0,
-        "age_jours": 2,
+        "age_jours": 1,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -1018,9 +1955,9 @@
         "adaptateur": "certificats",
         "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
         "date": "2026-12-04",
-        "valeur": 3.0,
+        "valeur": 4.0,
         "age_jours": 2,
-        "variation": 0.0
+        "variation": 1.0
        }
       ],
       "attention": []
@@ -1604,9 +2541,9 @@
         "adaptateur": "certificats",
         "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
         "date": "2026-12-04",
-        "valeur": 3.0,
+        "valeur": 4.0,
         "age_jours": 1,
-        "variation": 0.0
+        "variation": 1.0
        }
       ],
       "attention": []
@@ -5613,11 +6550,11 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 1518.0,
+        "valeur": 1812.0,
         "age_jours": 0,
-        "variation": -7922.0,
-        "z": -2.01,
-        "anormal": true
+        "variation": -7628.0,
+        "z": -1.93,
+        "anormal": false
        }
       ],
       "attention": []

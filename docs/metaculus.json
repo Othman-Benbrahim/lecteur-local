@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-07T01:16+00:00",
+ "genere_le": "2026-12-07T12:07+00:00",
  "stats": {
   "questions": 143,
   "binaires": 55,
@@ -32,7 +32,31 @@
     "part_oui": 0.5
    }
   ],
-  "autopsies": null,
+  "autopsies": {
+   "calcule_le": "2026-12-07T10:29Z",
+   "autopsies": 9,
+   "causes": {
+    "malchance": {
+     "n": 4,
+     "gain_moyen": -35.2
+    },
+    "mauvaise_lecture": {
+     "n": 2,
+     "gain_moyen": -12.5
+    },
+    "bonne_prevision": {
+     "n": 3,
+     "gain_moyen": 42.7
+    }
+   },
+   "types_de_pistes": {
+    "recherche": 9,
+    "calibration": 9,
+    "lecture": 6,
+    "autre": 3
+   },
+   "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement."
+  },
   "par_brique": {
    "sans brique (prévision du bot)": {
     "n": 9,
@@ -74,7 +98,32 @@
    "issue": "non",
    "reussite": false,
    "brier": 0.5625,
-   "score_reference": -100.0
+   "score_reference": -100.0,
+   "autopsie": {
+    "cause": "malchance",
+    "explication": "La justification donnait un argument clair en faveur du déplacement (préférence des leaders, précédents récents) et listait explicitement les scénarios menant à un non‑départ; il n'y avait pas d'annulation publique connue au 16/11. Le refus final semble dû à un évènement de dernière minute ou décision opérationnelle imprévisible pour le modèle.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Surveiller activement sources officielles et communications de la présidence ukrainienne et du Consilium dans les jours précédant l'événement pour capter une annulation ou changement logistique imminent.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Ajuster la pondération du 'risque opérationnel' en période de guerre (évènements de haute volatilité) plutôt que compter surtout sur le statu quo pour les horizons courts.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Documenter et quantifier l'historique des annulations de dernière minute pour déplacements officiels en contexte de conflit afin d'améliorer l'estimation du tail risk.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": -69.3,
+    "autopsie_le": "2026-12-07T10:29Z"
+   }
   },
   {
    "id": "46831",
@@ -108,7 +157,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.49,
-   "score_reference": -73.7
+   "score_reference": -73.7,
+   "autopsie": {
+    "cause": "mauvaise_lecture",
+    "explication": "Le raisonnement identifiait correctement les points d'accrochage (dictamen, unité de LLA, négociations exécutives) mais a sous‑estimé la capacité du gouvernement à verrouiller les voix et à utiliser les leviers procéduraux en fin de calendrier. Le résultat reflète que ces forces ont prévalu malgré les incertitudes signalées.",
+    "fait_decisif": "Le comité a produit un dictamen favorable et l'exécutif/llA ont obtenu les soutiens nécessaires pour atteindre 37 votes lors de la session du 26 novembre.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Suivre activement les comptes rendus des comités (date et contenu du dictamen) et les déclarations publiques de sénateurs pivots dans la semaine précédant la session.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Donner plus de poids aux leviers procéduraux (calendrier, décision de la présidence du Sénat, manœuvres d'ordre) et à la capacité d'un exécutif déterminé à forcer un vote.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Ajuster la probabilité de base quand un gouvernement minoritaire montre signes clairs d'un effort de négociation intensif et que l'enjeu est prioritaire pour l'exécutif (tendance à sous‑évaluer ces efforts).",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": -51.1,
+    "autopsie_le": "2026-12-07T10:29Z"
+   }
   },
   {
    "id": "46835",
@@ -129,7 +203,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.1225,
-   "score_reference": 37.9
+   "score_reference": 37.9,
+   "autopsie": {
+    "cause": "mauvaise_lecture",
+    "explication": "La justification présente une classe de référence donnant une probabilité historique ≈72,7% de récupération complète, puis produit une prévision de 35% sans expliquer la forte déviation — l'effet de la fenêtre courte a été évoqué mais pas quantifié ni intégré correctement. Le raisonnement est donc incohérent entre les données historiques et le chiffre final.",
+    "fait_decisif": "La justification inclut la proportion historique 24/33 ≈ 0,727 mais la prévision publiée est 35%, sans calcul montrant comment la fenêtre de 11 jours réduit cette probabilité de façon convaincante.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Exposer clairement les calculs intermédiaires reliant la proportion historique à la probabilité pour la fenêtre de 11 jours (p.ex. taux d'occurrence journalier, conversion en probabilité conditionnelle), ou justifier qualitativement pourquoi la valeur historique ne s'applique pas.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Calibrer la probabilité du modèle seul à l'aide de la classe de référence : si l'on utilise 72,7% comme point de départ, appliquer un facteur explicite (avec justification) pour tenir compte de la courte échéance plutôt que choisir un chiffre nettement inférieur sans trace.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Vérifier les délais typiques des communiqués fédéraux dans des incidents passés (distribution des jours entre vol et confirmation fédérale) pour estimer quantitativement l'effet d'une fenêtre de 11 jours.",
+      "type": "recherche"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": 26.2,
+    "autopsie_le": "2026-12-07T10:29Z"
+   }
   },
   {
    "id": "46836",
@@ -163,7 +262,32 @@
    "issue": "oui",
    "reussite": true,
    "brier": 0.0625,
-   "score_reference": 58.5
+   "score_reference": 58.5,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "Le raisonnement à la date (norme US Trustee, questionnaire clos le 11/16, forte probabilité qu'un comité de 7 soit nommé rapidement) était solide et cohérent avec la pratique usuelle; l'issue (OUI) est conforme à l'évaluation des probabilités et des scénarios présentés.",
+    "fait_decisif": "Le U.S. Trustee a déposé une Notice of Appointment nommant sept (ou plus) membres avant la date limite (résolution au 27/11/2026).",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Automatiser la surveillance des dockets (PACER/RECAP/Omni) pour capter immédiatement les Notices of Appointment et réduire l'incertitude liée à l'absence d'un dépôt au moment de la prévision.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Calibrer les probabilités sur un échantillon historique de dossiers similaires (fréquence réelle de comités à 7+ membres après questionnaires) pour transformer l'appréciation qualitative en un taux fondé.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Documenter systématiquement le statut de réponses au questionnaire (nombre de créanciers acceptant de siéger) quand disponible, car c'est le facteur opérationnel le plus directement prédictif.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": 40.5,
+    "autopsie_le": "2026-12-07T10:29Z"
+   }
   },
   {
    "id": "46850",
@@ -210,7 +334,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.49,
-   "score_reference": -73.7
+   "score_reference": -73.7,
+   "autopsie": {
+    "cause": "malchance",
+    "explication": "La justification a identifié les bons catalyseurs (ventes liées à MSCI, ATM/8‑K, pression BTC) et a estimé un risque non nul; la réalisation d'un de ces scénarios d'impact avant l'échéance relève d'une issue adverse plausible mais prévue. L'événement tombé (close < $100) n'implique pas que le raisonnement était erroné.",
+    "fait_decisif": "Exécution front‑loaded de ventes indices/ATM et/ou mouvement baissier du bitcoin provoquant une baisse >9% avant le 27/11.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Mettre en place une surveillance automatisée des 8‑K/filings et des annonces MSCI entre la date de prévision et l'échéance pour capter précocement les signaux de ventes front‑loaded.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Quantifier la probabilité en se fondant sur fréquences historiques d'écarts >=9% sur horizons similaires et sur l'historique de réactions aux suppressions MSCI/ventes ATM pour rendre la probabilité moins heuristique.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Rechercher explicitement estimations publiques (ex. montants d'ETF/index trackers) et tout calendrier précis d'exécution connu au moment de la prévision pour réduire l'incertitude sur l'ampleur potentielle des ventes.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": -51.1,
+    "autopsie_le": "2026-12-07T10:29Z"
+   }
   },
   {
    "id": "46854",
@@ -322,7 +471,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.04,
-   "score_reference": 67.8
+   "score_reference": 67.8,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La prévision (20%) était cohérente avec le contexte politique et la courte fenêtre temporelle ; l'issue (pas de renvoi avant le 28/11) est compatible avec le raisonnement initial. Le verdict reflète une anticipation correcte du statu quo et des coûts politiques d'une mise à l'ordre du jour.",
+    "fait_decisif": "Le cabinet n'a pas renvoyé l'affaire Dahr al-Baidar au Conseil judiciaire avant le 28 novembre 2026.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Surveiller de près les calendriers de réunion officiels et les communiqués du palais présidentiel et du Premier ministre dans les jours immédiats qui suivent la prévision pour capter toute tentative de mise à l'ordre du jour.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Documenter et tester la calibration des probabilités pour cas similaires (dossiers sensibles et reports répétés) afin d'affiner l'échelle : par ex. mesurer combien de dossiers différés finissent par être renvoyés dans une fenêtre courte.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Préciser explicitement dans la justification quelles sources montrent des reports répétés et l'opposition des acteurs clés pour réduire l'ambiguïté sur l'information de base utilisée.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": 47.0,
+    "autopsie_le": "2026-12-07T10:29Z"
+   }
   },
   {
    "id": "46853",
@@ -356,7 +530,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0625,
-   "score_reference": 58.5
+   "score_reference": 58.5,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La prévision (25% de chance d'être >$100) était cohérente avec l'information disponible et le raisonnement pondéré vers le statu quo; le marché a effectivement réglé sous $100. Rien dans l'issue ne contredit la logique avancée (risque géopolitique reconnu mais faible probabilité à court terme).",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Surveiller et intégrer les positions d'options et l'open interest intraday avant la fenêtre de règlement pour mieux évaluer la probabilité que un mouvement de prix se matérialise en VWAP de 2 minutes.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Calibrer les probabilités à partir d'une série historique d'événements comparables (mouvements >4–5% en 10 jours) afin d'ajuster les estimations subjectives de queue risk.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Automatiser la collecte des règlements horodatés d'ICE pour pouvoir appliquer le comptage proposé et réduire la dépendance aux résumés agrégés.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": 40.5,
+    "autopsie_le": "2026-12-07T10:29Z"
+   }
   },
   {
    "id": "46868",
@@ -377,7 +576,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0625,
-   "score_reference": 58.5
+   "score_reference": 58.5,
+   "autopsie": {
+    "cause": "malchance",
+    "explication": "Le pronostic était raisonnable compte tenu de la mobilisation des autorités et de la nature détectable des sources, et il a échoué parce qu'aucune confirmation publique n'est parvenue dans la fenêtre courte. La prévision évaluait correctement les facteurs d'accélération et de freinage et la défaite tient à la distribution probabiliste (événement peu probable mais possible).",
+    "fait_decisif": "Aucune confirmation publique émise par la NNRA, le gouvernement fédéral ou les autorités de Rivers State avant le 28 novembre 2026.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Suivre systématiquement les canaux officiels NNRA, ministères fédéraux et comptes gouvernementaux d'États pour capter les confirmations rapides ou retours d'information non médiatisés.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Recaler la pondération entre probabilité de récupération physique et probabilité de confirmation publique pour courtes fenêtres, en se basant sur historique précis de communications de la NNRA.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Clarifier et citer explicitement la définition opérationnelle de « confirmation publique » utilisée (communiqué officiel, déclaration ministérielle, presse gouvernementale) pour éviter ambiguïtés d'interprétation.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": 40.5,
+    "autopsie_le": "2026-12-07T10:29Z"
+   }
   },
   {
    "id": "46880",
@@ -460,11 +684,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Une défaite de Sánchez en Espagne laisserait seulement deux dirigeants de gauche au Conseil européen",
-     "url": "https://legrandcontinent.eu/fr/2026/11/27/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux-dirigeants-de-gauche-au-conseil-europeen/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Germany’s ruling coalition may face risk of collapse in early December — Bild",
      "url": "https://tass.com/world/2226895"
@@ -483,6 +702,11 @@
      "jour": "2026-12-02",
      "titre": "Espagne : Sanchez quitte la tête du PSOE, droite et extrême droite se préparent au pouvoir",
      "url": "https://fr.hespress.com/498647-espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-droite-se-preparent-au-pouvoir.html"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "PPP dénonce la coupure du micro d’un député et l’ajournement de l’Assemblée nationale pakistanaise",
+     "url": "https://www.dawn.com/news/2049010/ppp-objects-to-naveed-qamars-remarks-being-muted-in-na-proceedings-succumb-to-lack-of-quorum"
     }
    ],
    "briefs_compartiments": [
@@ -503,24 +727,13 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Spain votes in snap election dominated by housing and immigration issues",
-     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "El peligro para la democracia no es una exageración",
-     "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
      "url": "https://fr.allafrica.com/stories/202611300178.html"
     }
    ],
    "briefs_compartiments": [
-    "calendriers-echeances:elections",
-    "politique-interieure:elections"
+    "calendriers-echeances:elections"
    ]
   },
   {
@@ -650,21 +863,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Ukrainian intelligence says North Korea has stopped sending troops and missiles to Russia",
-     "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
-     "url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
      "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece"
@@ -673,6 +871,21 @@
      "jour": "2026-12-01",
      "titre": "Pakistan sees 12% decline in terrorist attacks in November, but KP posts increase by same margin: PICSS",
      "url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "Fort Hood gunman Nidal Hasan’s execution can proceed, US appeal court rules",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "France expels two Russians who flew a drone over Les Invalides in Paris",
+     "url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Albania’s recent protests sparked misleading claims cross borders and screens",
+     "url": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/"
     }
    ],
    "briefs_compartiments": [
@@ -783,16 +996,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Ukrainian intelligence says North Korea has stopped sending troops and missiles to Russia",
-     "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
      "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece"
@@ -806,6 +1009,16 @@
      "jour": "2026-12-01",
      "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
      "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "Fort Hood gunman Nidal Hasan’s execution can proceed, US appeal court rules",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "France expels two Russians who flew a drone over Les Invalides in Paris",
+     "url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions"
     }
    ],
    "briefs_compartiments": [
@@ -897,6 +1110,16 @@
      "jour": "2026-12-06",
      "titre": "SpaceX lance une fusée transportant des satellites pour une reconnaissance spatiale militaire américaine",
      "url": "https://tass.com/science/2230231"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "La Chine envoie des souris en orbite pour une expérience inédite de mesure sans fil de l'activité cérébrale",
+     "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Commandant ukrainien critique les limites du système Starlink",
+     "url": "https://tass.com/world/2230489"
     }
    ],
    "briefs_compartiments": [
@@ -914,7 +1137,17 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 0.25",
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-07",
+     "titre": "Un tiers des Argentins en situation de pauvreté malgré les ajustements économiques",
+     "url": "https://en.mercopress.com/2026/12/07/one-in-three-argentines-is-poor-as-recession-widens-gap-between-macro-figures-and-households?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "briefs_compartiments": [
+    "economie-entreprises:conjoncture"
+   ]
   },
   {
    "id": "47127",
@@ -1040,11 +1273,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
      "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
@@ -1058,6 +1286,11 @@
      "jour": "2026-12-01",
      "titre": "Kushner interview raises questions over US role in Russia-Ukraine talks",
      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
+     "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece"
     }
    ],
    "briefs_compartiments": [
@@ -1094,11 +1327,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
      "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
@@ -1117,6 +1345,11 @@
      "jour": "2026-11-30",
      "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "Kushner interview raises questions over US role in Russia-Ukraine talks",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/"
     }
    ],
    "briefs_compartiments": [
@@ -1142,11 +1375,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Une défaite de Sánchez en Espagne laisserait seulement deux dirigeants de gauche au Conseil européen",
-     "url": "https://legrandcontinent.eu/fr/2026/11/27/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux-dirigeants-de-gauche-au-conseil-europeen/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
      "url": "https://fr.allafrica.com/stories/202611300178.html"
@@ -1165,6 +1393,11 @@
      "jour": "2026-12-01",
      "titre": "La montée des extrêmes a allongé de moitié la formation des gouvernements en Europe de l’Ouest",
      "url": "https://legrandcontinent.eu/fr/2026/11/30/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des-gouvernements-en-europe-de-louest/"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "Espagne : Sanchez quitte la tête du PSOE, droite et extrême droite se préparent au pouvoir",
+     "url": "https://fr.hespress.com/498647-espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-droite-se-preparent-au-pouvoir.html"
     }
    ],
    "briefs_compartiments": [
@@ -1294,6 +1527,16 @@
      "jour": "2026-12-06",
      "titre": "SpaceX lance une fusée transportant des satellites pour une reconnaissance spatiale militaire américaine",
      "url": "https://tass.com/science/2230231"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "La Chine envoie des souris en orbite pour une expérience inédite de mesure sans fil de l'activité cérébrale",
+     "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Commandant ukrainien critique les limites du système Starlink",
+     "url": "https://tass.com/world/2230489"
     }
    ],
    "briefs_compartiments": [
@@ -1325,11 +1568,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
      "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
@@ -1348,6 +1586,11 @@
      "jour": "2026-11-30",
      "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "Kushner interview raises questions over US role in Russia-Ukraine talks",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/"
     }
    ],
    "briefs_compartiments": [
@@ -1433,16 +1676,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Ukrainian intelligence says North Korea has stopped sending troops and missiles to Russia",
-     "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
      "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece"
@@ -1456,6 +1689,16 @@
      "jour": "2026-12-02",
      "titre": "Fort Hood gunman Nidal Hasan’s execution can proceed, US appeal court rules",
      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "France expels two Russians who flew a drone over Les Invalides in Paris",
+     "url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Russia-West tensions stronger than during Cuban Missile Crisis, senior legislator says",
+     "url": "https://tass.com/politics/2229201"
     }
    ],
    "briefs_compartiments": [
@@ -1686,11 +1929,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Myanmar nationalists protest UN court's genocide ruling",
-     "url": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "International Court of Justice rules Myanmar committed genocide against the Rohingya people",
      "url": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/"
@@ -1709,6 +1947,11 @@
      "jour": "2026-12-02",
      "titre": "Espagne : Sanchez quitte la tête du PSOE, droite et extrême droite se préparent au pouvoir",
      "url": "https://fr.hespress.com/498647-espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-droite-se-preparent-au-pouvoir.html"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Un candidat sud-coréen à un poste ministériel critiqué pour des propos sur les Singapouriens",
+     "url": "https://www.scmp.com/week-asia/politics/article/3376927/south-korean-minister-nominee-slammed-calling-singaporeans-worlds-filthiest-people"
     }
    ],
    "briefs_compartiments": [
@@ -1790,11 +2033,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "How Jensen Huang’s exit from Nvidia impacts China’s AI supply chain",
-     "url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
      "jour": "2026-12-04",
      "titre": "Hong Kong’s free AI cyber checks draw 100 applicants but others fear flaws will show",
      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show"
@@ -1813,6 +2051,11 @@
      "jour": "2026-12-04",
      "titre": "Vente de Character.AI : transfert de données utilisateurs et enjeux juridiques",
      "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-05",
+     "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
+     "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/"
     }
    ],
    "briefs_compartiments": [
@@ -1867,7 +2110,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.8464,
-   "score_reference": -264.4
+   "score_reference": -264.4,
+   "autopsie": {
+    "cause": "malchance",
+    "explication": "La prévision, au 26‑11‑2026, pesait raisonnablement les retards, inspections et l'absence de date de reprise; malgré cela l'opérateur a complété le chargement rapidement et de façon inattendue début décembre. L'élément décisif est arrivé après la date de prévision.",
+    "fait_decisif": "Le chargement du cœur a été achevé et déclaré (reports datés 1–2 décembre 2026).",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Surveiller et intégrer automatiquement annonces officielles quotidiennes de Holtec/NRC et communiqués locaux entre la prévision et l'échéance pour capter une reprise imminente.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Réserver une petite probabilité résiduelle plus élevée pour des accélérations opérationnelles imprévues quand des étapes critiques (récupération matérielle, essais) sont déjà franchies.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Documenter explicitement les signaux d'accélération (p.ex. installation de la tête du réacteur, passage en Mode 5) et leur impact sur la probabilité pour faciliter mises à jour rapides.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.147,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -60.8,
+    "autopsie_le": "2026-12-07T10:29Z"
+   }
   },
   {
    "id": "47011",
@@ -1939,11 +2207,6 @@
    "date_prevision": "2026-12-04",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-11-29",
-     "titre": "How Jensen Huang’s exit from Nvidia impacts China’s AI supply chain",
-     "url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
     {
      "jour": "2026-12-01",
      "titre": "Dangote Refinery lève 2,05 milliards de dollars lors de l'IPO la plus importante d'Afrique",
@@ -2045,11 +2308,6 @@
    "date_prevision": "2026-12-04",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-11-29",
-     "titre": "How Jensen Huang’s exit from Nvidia impacts China’s AI supply chain",
-     "url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
     {
      "jour": "2026-12-01",
      "titre": "Dangote Refinery lève 2,05 milliards de dollars lors de l'IPO la plus importante d'Afrique",
@@ -2184,24 +2442,13 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Spain votes in snap election dominated by housing and immigration issues",
-     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "El peligro para la democracia no es una exageración",
-     "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
      "url": "https://fr.allafrica.com/stories/202611300178.html"
     }
    ],
    "briefs_compartiments": [
-    "calendriers-echeances:elections",
-    "politique-interieure:elections"
+    "calendriers-echeances:elections"
    ]
   },
   {
@@ -2246,11 +2493,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "How Jensen Huang’s exit from Nvidia impacts China’s AI supply chain",
-     "url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
      "jour": "2026-12-04",
      "titre": "Hong Kong’s free AI cyber checks draw 100 applicants but others fear flaws will show",
      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show"
@@ -2269,6 +2511,11 @@
      "jour": "2026-12-04",
      "titre": "Utilisation de deepfakes de figures de confiance pour promouvoir des médicaments non approuvés au Bangladesh",
      "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Vente de Character.AI : transfert de données utilisateurs et enjeux juridiques",
+     "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
@@ -2289,11 +2536,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "How Jensen Huang’s exit from Nvidia impacts China’s AI supply chain",
-     "url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
      "jour": "2026-12-04",
      "titre": "Hong Kong’s free AI cyber checks draw 100 applicants but others fear flaws will show",
      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show"
@@ -2312,6 +2554,11 @@
      "jour": "2026-12-04",
      "titre": "Vente de Character.AI : transfert de données utilisateurs et enjeux juridiques",
      "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-05",
+     "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
+     "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/"
     }
    ],
    "briefs_compartiments": [
@@ -2355,7 +2602,17 @@
    "echeance": "2026-12-29",
    "prevision": 0.75,
    "date_prevision": "2026-12-06",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-02",
+     "titre": "Pakistan passe de faible à moyen développement humain selon le HDI 2026",
+     "url": "https://www.dawn.com/news/2048527/pakistan-promoted-to-medium-human-development-category-from-low-in-undps-hdi-ranking"
+    }
+   ],
+   "briefs_compartiments": [
+    "organisations-internationales:onu"
+   ]
   },
   {
    "id": "47080",
@@ -2372,7 +2629,17 @@
    "echeance": "2026-12-30",
    "prevision": 0.05,
    "date_prevision": "2026-12-06",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-11-30",
+     "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
+     "url": "https://fr.allafrica.com/stories/202611300178.html"
+    }
+   ],
+   "briefs_compartiments": [
+    "calendriers-echeances:elections"
+   ]
   },
   {
    "id": "47016",
@@ -2423,11 +2690,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "El peligro para la democracia no es una exageración",
-     "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss"
@@ -2446,6 +2708,11 @@
      "jour": "2026-11-30",
      "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
      "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/"
     }
    ],
    "briefs_compartiments": [
@@ -2564,11 +2831,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "How Jensen Huang’s exit from Nvidia impacts China’s AI supply chain",
-     "url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
      "jour": "2026-12-04",
      "titre": "Hong Kong’s free AI cyber checks draw 100 applicants but others fear flaws will show",
      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show"
@@ -2587,6 +2849,11 @@
      "jour": "2026-12-04",
      "titre": "Vente de Character.AI : transfert de données utilisateurs et enjeux juridiques",
      "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-05",
+     "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
+     "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/"
     }
    ],
    "briefs_compartiments": [
@@ -2681,16 +2948,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Spain votes in snap election dominated by housing and immigration issues",
-     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "El peligro para la democracia no es una exageración",
-     "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
      "url": "https://fr.allafrica.com/stories/202611300178.html"
@@ -2704,13 +2961,17 @@
      "jour": "2026-12-04",
      "titre": "Une université belge valide le diplôme d'İmamoğlu face à une enquête turque pour faux",
      "url": "https://www.occrp.org/en/news/belgian-university-backs-imamoglus-degree-amid-forgery-probe-and-backlash-in-turkey"
+    },
+    {
+     "jour": "2026-12-06",
+     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
+     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
     }
    ],
    "briefs_compartiments": [
     "calendriers-echeances:elections",
     "dirigeants-elus:mandats_succession",
-    "politique-americaine:congres",
-    "politique-interieure:elections"
+    "politique-americaine:congres"
    ]
   },
   {
@@ -2811,16 +3072,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "El peligro para la democracia no es una exageración",
-     "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss"
@@ -2834,6 +3085,16 @@
      "jour": "2026-11-30",
      "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
      "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
+     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/"
     }
    ],
    "briefs_compartiments": [
@@ -2966,16 +3227,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Ukrainian intelligence says North Korea has stopped sending troops and missiles to Russia",
-     "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Russia’s colossal losses in Ukraine will not push Putin toward peace",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
      "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece"
@@ -2989,6 +3240,16 @@
      "jour": "2026-12-01",
      "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
      "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "Fort Hood gunman Nidal Hasan’s execution can proceed, US appeal court rules",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "France expels two Russians who flew a drone over Les Invalides in Paris",
+     "url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions"
     }
    ],
    "briefs_compartiments": [
@@ -3010,11 +3271,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "El peligro para la democracia no es una exageración",
-     "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss"
@@ -3033,6 +3289,11 @@
      "jour": "2026-11-30",
      "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
      "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/"
     }
    ],
    "briefs_compartiments": [
@@ -3092,16 +3353,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
-     "url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Citing Trafficking Risks, Georgia Plans Total Ban on Surrogacy",
-     "url": "https://www.occrp.org/en/news/citing-trafficking-risks-georgia-plans-total-ban-on-surrogacy"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Hong Kong unveils merger incentives for well-established schools",
      "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools"
@@ -3115,6 +3366,16 @@
      "jour": "2026-12-01",
      "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
      "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "Baghdad Targets Foreign Firms and Local Operators in Escalating Crackdown on Alleged Kurdish Oil Smuggling",
+     "url": "https://www.occrp.org/en/news/baghdad-targets-foreign-firms-and-local-operators-in-escalating-crackdown-on-alleged-kurdish-oil-smuggling"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Des députés israéliens négocient avec Eisenkot après une tentative de veto de Bennett",
+     "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece"
     }
    ],
    "briefs_compartiments": [
@@ -3265,21 +3526,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Venezuela faces a deepening energy crisis as protests grow",
-     "url": "https://globalvoices.org/2026/10/22/venezuela-faces-a-deepening-energy-crisis-as-protests-grow/"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "At least 19 injured in protests on Albania’s Independence Day — agency",
-     "url": "https://tass.com/emergencies/2226465"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Police officer set on fire during Albania protests",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Indonesians demand justice after teen dies in alleged bullying attack",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss"
@@ -3288,6 +3534,21 @@
      "jour": "2026-12-01",
      "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
      "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "Hezbollah’s unprecedented legal challenge fuelling supporter protests",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Albania’s recent protests sparked misleading claims cross borders and screens",
+     "url": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Clashes in Beirut as Hezbollah protests enter third day",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -3320,16 +3581,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
-     "url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Citing Trafficking Risks, Georgia Plans Total Ban on Surrogacy",
-     "url": "https://www.occrp.org/en/news/citing-trafficking-risks-georgia-plans-total-ban-on-surrogacy"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Hong Kong unveils merger incentives for well-established schools",
      "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools"
@@ -3343,6 +3594,16 @@
      "jour": "2026-12-01",
      "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
      "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "Baghdad Targets Foreign Firms and Local Operators in Escalating Crackdown on Alleged Kurdish Oil Smuggling",
+     "url": "https://www.occrp.org/en/news/baghdad-targets-foreign-firms-and-local-operators-in-escalating-crackdown-on-alleged-kurdish-oil-smuggling"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Des députés israéliens négocient avec Eisenkot après une tentative de veto de Bennett",
+     "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece"
     }
    ],
    "briefs_compartiments": [
@@ -3362,16 +3623,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
-     "url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Citing Trafficking Risks, Georgia Plans Total Ban on Surrogacy",
-     "url": "https://www.occrp.org/en/news/citing-trafficking-risks-georgia-plans-total-ban-on-surrogacy"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Hong Kong unveils merger incentives for well-established schools",
      "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools"
@@ -3385,6 +3636,16 @@
      "jour": "2026-12-01",
      "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
      "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "Baghdad Targets Foreign Firms and Local Operators in Escalating Crackdown on Alleged Kurdish Oil Smuggling",
+     "url": "https://www.occrp.org/en/news/baghdad-targets-foreign-firms-and-local-operators-in-escalating-crackdown-on-alleged-kurdish-oil-smuggling"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Des députés israéliens négocient avec Eisenkot après une tentative de veto de Bennett",
+     "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece"
     }
    ],
    "briefs_compartiments": [
@@ -3404,21 +3665,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-11-29",
-     "titre": "Spain votes in snap election dominated by housing and immigration issues",
-     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "El peligro para la democracia no es una exageración",
-     "url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html"
-    },
-    {
-     "jour": "2026-11-29",
-     "titre": "Une défaite de Sánchez en Espagne laisserait seulement deux dirigeants de gauche au Conseil européen",
-     "url": "https://legrandcontinent.eu/fr/2026/11/27/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux-dirigeants-de-gauche-au-conseil-europeen/"
-    },
-    {
      "jour": "2026-11-30",
      "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
      "url": "https://fr.allafrica.com/stories/202611300178.html"
@@ -3427,6 +3673,21 @@
      "jour": "2026-11-30",
      "titre": "Germany’s ruling coalition may face risk of collapse in early December — Bild",
      "url": "https://tass.com/world/2226895"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Élections en Espagne : l’union des droites est majoritaire",
+     "url": "https://legrandcontinent.eu/fr/2026/11/29/elections-en-espagne-selon-les-premieres-estimations-la-droite-serait-majoritaire-vox-se-dirige-vers-un-score-record/"
+    },
+    {
+     "jour": "2026-11-30",
+     "titre": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
+     "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "La montée des extrêmes a allongé de moitié la formation des gouvernements en Europe de l’Ouest",
+     "url": "https://legrandcontinent.eu/fr/2026/11/30/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des-gouvernements-en-europe-de-louest/"
     }
    ],
    "briefs_compartiments": [
@@ -3436,7 +3697,6 @@
     "politique-americaine:congres",
     "politique-americaine:executif",
     "politique-interieure:dirigeants",
-    "politique-interieure:elections",
     "politique-interieure:partis"
    ]
   },
@@ -3818,40 +4078,40 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-06T18:47Z",
+  "date": "2026-12-07T06:53Z",
   "compte": {
    "absent": 0,
    "vide": 0,
    "retard": 2,
    "partiel": 5,
-   "attente": 2,
-   "ok": 53
+   "attente": 1,
+   "ok": 56
   },
   "alertes_bot": [],
   "serveur": {
    "disque": {
-    "date": "2026-12-06T04:23Z",
+    "date": "2026-12-07T04:23Z",
     "total_octets": 102888095744,
-    "utilise_octets": 10244288512,
-    "libre_octets": 92627030016,
-    "part_utilisee": 0.1,
+    "utilise_octets": 10375069696,
+    "libre_octets": 92496248832,
+    "part_utilisee": 0.101,
     "alerte": false,
     "dossiers": {
-     "~/alphabet/metac-bot-template": 1512611695,
-     "~/alphabet/bot-relais": 1092803656,
-     "~/alphabet/bot-relais-marqueur": 510104879,
+     "~/alphabet/metac-bot-template": 1535805193,
+     "~/alphabet/bot-relais": 1096361699,
+     "~/alphabet/bot-relais-marqueur": 513662922,
      "~/alphabet/emo": 451984529,
-     "~/alphabet/lecteur-local": 71821492,
-     "~/alphabet/journaux": 620701,
-     "~/.cache": 3020638411,
-     "~/.local/share/uv": 90955220
+     "~/alphabet/lecteur-local": 83946481,
+     "~/alphabet/journaux": 857015,
+     "~/.cache": 3081112818,
+     "~/.local/share/uv": 91094858
     }
    },
    "sauvegarde": {
-    "date": "2026-12-06T04:23Z",
+    "date": "2026-12-07T04:23Z",
     "etat": "ok",
-    "fichiers": 1302,
-    "octets": 491768539,
+    "fichiers": 1358,
+    "octets": 495083471,
     "dossiers": [
      "registre",
      "briefs",
@@ -3860,10 +4120,10 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.6,
+   "sauvegarde_age_jours": 0.1,
    "alerte": false
   },
-  "total": 62,
+  "total": 64,
   "bot": [
    {
     "nom": "collecte_elections",
@@ -3928,7 +4188,7 @@
      {
       "fichier": "registre/eia.csv",
       "etat": "retard",
-      "age_jours": 3.7
+      "age_jours": 4.2
      }
     ]
    },
@@ -3942,7 +4202,7 @@
      {
       "fichier": "registre/matieres",
       "etat": "retard",
-      "age_jours": 3.7
+      "age_jours": 4.2
      }
     ]
    },
@@ -3956,7 +4216,7 @@
      {
       "fichier": "registre/treves-journal.jsonl",
       "etat": "retard",
-      "age_jours": 3.8
+      "age_jours": 4.3
      }
     ]
    },
@@ -3970,7 +4230,7 @@
      {
       "fichier": "registre/publications-nbs.csv",
       "etat": "retard",
-      "age_jours": 4.8
+      "age_jours": 5.3
      }
     ]
    },
@@ -3984,7 +4244,7 @@
      {
       "fichier": "registre/portwatch-detroits.csv",
       "etat": "retard",
-      "age_jours": 4.8
+      "age_jours": 5.3
      }
     ]
    },
@@ -3998,7 +4258,7 @@
      {
       "fichier": "registre/sanctions.csv",
       "etat": "retard",
-      "age_jours": 3.7
+      "age_jours": 4.2
      }
     ]
    },
@@ -4012,24 +4272,17 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 4.8
+      "age_jours": 5.3
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 4.8
+      "age_jours": 5.3
      }
     ]
    }
   ],
   "attente": [
-   {
-    "nom": "apprentissage_question",
-    "lieu": "serveur",
-    "fichiers": [
-     "registre/apprentissage-question.jsonl"
-    ]
-   },
    {
     "nom": "autopsies",
     "lieu": "serveur",
@@ -4037,11 +4290,18 @@
      "registre/autopsies-bilan.json",
      "registre/autopsies.jsonl"
     ]
+   },
+   {
+    "nom": "collecte_rss",
+    "lieu": "serveur",
+    "fichiers": [
+     "registre/calendrier-eurostat.csv"
+    ]
    }
   ]
  },
  "suivi": {
-  "date": "2026-12-06T18:47Z",
+  "date": "2026-12-07T06:53Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 9,
