@@ -49,6 +49,8 @@ button.leger{background:transparent;color:var(--accent);padding:3px 11px;font-si
 .signaux button:hover{border-color:var(--doux)}
 .signaux .err{font-size:11.5px;color:var(--non);align-self:center}
 .signaux button[aria-pressed=true]{color:var(--texte);border-style:solid;border-color:var(--texte)}
+.res .autres{margin:4px 0 2px;font-size:14px}.res .autres summary{cursor:pointer;color:var(--doux)}
+.res .autre{border-left:2px solid var(--trait);padding-left:8px;margin:6px 0 0 4px}
 .res .orig{color:var(--doux);font-size:13px;font-style:italic;margin-top:1px}
 nav.pages{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:22px 0 0}
 nav.pages button{background:transparent;color:var(--accent);border:1px solid transparent;border-radius:8px;min-width:36px;padding:6px 10px}
@@ -717,6 +719,27 @@ async function appeler(chemin, options = {}) {
   return d;
 }
 
+// 2026-12-07 : reprises d'une même dépêche et articles sur le même fait (evenements.py), repliés sous le premier
+function plier(L) {
+  const tetes = [], par = {};
+  for (const x of L) {
+    const e = x.evenement;
+    if (e !== undefined && x.tete === false && par[e]) { par[e].autres.push(x); continue; }
+    x.autres = [];
+    if (e !== undefined) par[e] = x;
+    tetes.push(x);
+  }
+  return tetes;
+}
+function replis(x) {
+  const A = x.autres || [];
+  if (!A.length) return "";
+  const r = A.filter(o => o.reprise).length, a = A.length - r;
+  const lib = [r ? `${r} reprise${r > 1 ? "s" : ""} de la même dépêche` : "", a ? `${a} autre${a > 1 ? "s" : ""} article${a > 1 ? "s" : ""} sur le même fait` : ""].filter(Boolean).join(" · ");
+  return `<details class="autres"><summary>+ ${lib} · ${x.independantes} source${x.independantes > 1 ? "s" : ""} indépendante${x.independantes > 1 ? "s" : ""}</summary>
+    ${A.map(o => `<div class="autre"><a href="${esc(o.lien)}" target="_blank" rel="noopener noreferrer">${esc(o.titre_fr || o.titre)}</a>
+      <div class="meta">${esc(o.source)} · ${esc((o.date || "").slice(0, 10))}${o.reprise ? " · reprise" : ""}</div></div>`).join("")}</details>`;
+}
 function afficher() {
   const n = tout.length, pages = Math.max(1, Math.ceil(n / PAR_PAGE));
   page = Math.min(Math.max(1, page), pages);
@@ -729,6 +752,7 @@ function afficher() {
       <a class="t" href="${esc(x.lien)}" target="_blank" rel="noopener noreferrer">${esc(x.titre_fr || x.titre)}</a>
       ${x.titre_fr ? `<div class="orig">Titre d'origine : ${esc(x.titre)}</div>` : ""}
       <div class="meta">${esc(x.lien)}</div>
+      ${replis(x)}
       ${x.mots ? `<div class="mots">Mots-clés : ${esc(x.mots)}</div>` : ""}
       ${x.themes ? `<div class="mots">Thèmes de la carte (flux) : ${esc(x.themes)}</div>` : ""}
       ${x.exploration ? `<div class="raisons explo">Exploration : cet article a été écarté par les filtres (${esc(x.motif_exclusion || "")}). Notez-le : s'il est souvent utile, les filtres sont trop stricts.</div>` : ""}
@@ -843,7 +867,7 @@ async function lancer(q, orig, corrige = false) {
       });
     } else $("decoupage").textContent = "";
     $("retourQ")?.addEventListener("click", () => { montrerQuestions(); window.scrollTo({top: 0, behavior: "smooth"}); });
-    tout = (d.resultats || []).slice();        // l'ordre vient du serveur (tri choisi ; « bruit » en fin de liste)
+    tout = plier((d.resultats || []).slice());   // l'ordre vient du serveur (tri choisi ; « bruit » en fin de liste)
     afficher();
   } catch (err) { $("etat").textContent = err.message; }
 }

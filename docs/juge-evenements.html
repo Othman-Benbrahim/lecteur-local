@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Même fait ?</title>
+<style>
+:root{--fond:#f6f5f1;--panneau:#fff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;--oui:#2e7d4f;--non:#b23a3a}
+@media (prefers-color-scheme:dark){:root{--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--oui:#5fbf86;--non:#e07070}}
+body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:620px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:6px 0}
+.doux{color:var(--doux);font-size:14px}
+.boite{background:var(--panneau);border:1px solid var(--trait);border-radius:14px;padding:16px;margin-top:14px}
+.q{font-size:14px;color:var(--doux);margin:0 0 8px}
+.t{font-size:18px;font-weight:600;margin:0 0 6px}
+.gestes{display:flex;gap:10px;margin-top:14px}
+.gestes button{flex:1;padding:13px 0;border-radius:12px;border:1px solid;background:transparent;font:inherit;font-weight:600;cursor:pointer}
+.g-oui{color:var(--oui);border-color:var(--oui)}.g-nsp{color:var(--doux);border-color:var(--trait)}
+.art{border-left:3px solid var(--trait);padding-left:10px;margin:10px 0}.g-non{color:var(--non);border-color:var(--non)}
+code{display:block;word-break:break-all;background:var(--panneau);border:1px solid var(--trait);border-radius:8px;padding:10px;margin-top:8px}
+a{color:var(--accent)}
+.retour{font-size:14px;background:none;border:none;color:var(--accent);padding:0;margin-top:10px;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<h1>Même fait ? (événements)</h1>
+<p class="doux">30 paires d'articles tirées au hasard. Pour chacune : les deux articles racontent-ils <b>le même fait</b> (même annonce, même décision, même incident) ? Un même sujet ne suffit pas. Réponds sur les titres ; « Je ne sais pas » si tu hésites vraiment. Tes réponses restent dans ce navigateur ; à la fin, copie le code et envoie-le à Claude.</p>
+<div id="zone"></div>
+</main>
+<script>
+const CLE = "juge_evenements";
+let items = [], rep = {};
+try { rep = JSON.parse(localStorage.getItem(CLE) || "{}"); } catch (e) {}
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+function garder() { try { localStorage.setItem(CLE, JSON.stringify(rep)); } catch (e) {} }
+function afficher() {
+  const z = document.getElementById("zone");
+  const x = items.find(i => !(i.n in rep));
+  const faits = Object.keys(rep).length;
+  if (!x) {
+    const code = items.map(i => rep[i.n]).join("");
+    z.innerHTML = `<div class="boite"><p class="t">Terminé : ${faits} / ${items.length}</p>
+      <p>Code à envoyer à Claude :</p><code id="code">${code}</code>
+      <div class="gestes"><button class="g-oui" id="copier">Copier le code</button></div>
+      <button class="retour" id="raz">Tout recommencer</button></div>`;
+    document.getElementById("copier").onclick = async () => { try { await navigator.clipboard.writeText(code); document.getElementById("copier").textContent = "Copié"; } catch (e) {} };
+    document.getElementById("raz").onclick = () => { rep = {}; garder(); afficher(); };
+    return;
+  }
+  const dom = l => { try { return new URL(l).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+  z.innerHTML = `<div class="boite"><p class="doux">${faits + 1} / ${items.length}</p>
+    <div class="art"><p class="t">${esc(x.titre_a)}</p><a href="${esc(x.lien_a)}" target="_blank" rel="noopener noreferrer" class="doux">${esc(dom(x.lien_a))}</a></div>
+    <div class="art"><p class="t">${esc(x.titre_b)}</p><a href="${esc(x.lien_b)}" target="_blank" rel="noopener noreferrer" class="doux">${esc(dom(x.lien_b))}</a></div>
+    <div class="gestes"><button class="g-non" data-v="N">Non</button><button class="g-nsp" data-v="?">Je ne sais pas</button><button class="g-oui" data-v="O">Oui</button></div>
+    ${faits ? '<button class="retour" id="annuler">← revenir au précédent</button>' : ""}</div>`;
+  z.querySelectorAll(".gestes button").forEach(b => b.onclick = () => { rep[x.n] = b.dataset.v; garder(); afficher(); });
+  const a = document.getElementById("annuler");
+  if (a) a.onclick = () => { const k = Object.keys(rep).map(Number).sort((p, q) => p - q).pop(); delete rep[k]; garder(); afficher(); };
+}
+fetch("https://raw.githubusercontent.com/Othman-Benbrahim/metac-bot-template/main/registre/evenements-paires.json", {cache: "no-store"})
+  .then(r => r.json()).then(d => { items = (d.paires || []).sort((a, b) => a.n - b.n); afficher(); })
+  .catch(() => { document.getElementById("zone").textContent = "Les paires ne sont pas encore tirées : lance la tâche evenements_paires sur le serveur."; });
+</script>
+</body>
+</html>
