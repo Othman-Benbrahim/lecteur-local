@@ -38,6 +38,7 @@ for essai in range(1, 7):
 PY
 then
   echo "sauvegarde : ÉCHEC"
+  termux-notification --id 51 --priority high --title "Téléphone serveur" --content "Sauvegarde de la nuit : échec (voir ~/noeud-journal.txt)" 2>/dev/null || true
   sed -i 's/^dernier_echec=.*//' "$ETAT" 2>/dev/null
   echo "dernier_echec=$(date '+%Y-%m-%d %H:%M')" >> "$ETAT"
   exit 1
