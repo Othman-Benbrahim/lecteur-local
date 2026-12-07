@@ -1,0 +1,64 @@
+# Essai de restauration du serveur (2026-12-07, accord de l'auteur à 1 h 36 : dans lecteur-local, données effacées
+# juste après). Sur une machine GitHub vierge : vraie installation (serveur/installer.sh du bot), récupération de la
+# sauvegarde Hugging Face selon serveur/RESTAURER.md, puis secours/verifier_restauration.py (4 niveaux).
+# DÉPÔT PUBLIC : le journal et le bilan ne contiennent que des comptes et des statuts. La machine est détruite à la
+# fin ; l'étape « Effacer » supprime en plus les données restaurées, même en cas d'échec.
+# Secret nécessaire : HF_TOKEN_LECTURE (clé Hugging Face en LECTURE seule).
+name: "Secours : essai de restauration du serveur"
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 9 * *"          # le 9 de chaque mois, 7 h 17 à Paris en hiver (après la copie de l'index du dimanche)
+permissions:
+  contents: write
+concurrency:
+  group: essai-restauration
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN_LECTURE }}
+      HF_SAUVEGARDE: othman-benbrahim/alphabet-sauvegarde
+    steps:
+      - uses: actions/checkout@v4
+      - name: Clé présente ?
+        run: |
+          [ -n "$HF_TOKEN" ] || { echo "Secret HF_TOKEN_LECTURE absent : l'ajouter dans Settings → Secrets → Actions."; exit 1; }
+      - name: Installation comme sur une machine neuve (serveur/installer.sh du bot)
+        run: |
+          mkdir -p ~/alphabet/secrets
+          printf 'export HF_TOKEN=%s\nexport HF_SAUVEGARDE=%s\n' "$HF_TOKEN" "$HF_SAUVEGARDE" > ~/alphabet/secrets/env
+          chmod 600 ~/alphabet/secrets/env
+          curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/metac-bot-template/main/serveur/installer.sh -o /tmp/installer.sh
+          bash /tmp/installer.sh 2>&1 | grep -v -i "token" | tail -40
+      - name: Récupérer la sauvegarde (étape 5 de RESTAURER.md)
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          cd ~ && uv run --quiet --with huggingface_hub==0.26.2 huggingface-cli download "$HF_SAUVEGARDE" --repo-type dataset --local-dir sauvegarde --quiet
+          for d in registre briefs ecosystemes donnees veille; do
+            [ -d "sauvegarde/$d" ] && cp -r "sauvegarde/$d" ~/alphabet/metac-bot-template/
+          done
+          mkdir -p ~/alphabet/recherche ~/alphabet/journaux
+          cp sauvegarde/serveur/recherche/* ~/alphabet/recherche/ 2>/dev/null || true
+          (cd ~/alphabet/recherche && [ -f index.sqlite.gz ] && gunzip -f index.sqlite.gz || true)
+          echo "fichiers récupérés : $(find sauvegarde -type f -not -path '*/.cache/*' | wc -l)"
+      - name: Vérifier (4 niveaux)
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          RESTAURATION_RECHERCHE="$HOME/alphabet/recherche" uv run --quiet --with huggingface_hub==0.26.2 \
+            python secours/verifier_restauration.py "$HOME/sauvegarde" "$HOME/alphabet/metac-bot-template"
+      - name: Effacer les données restaurées
+        if: always()
+        run: |
+          rm -rf ~/sauvegarde ~/alphabet/recherche ~/alphabet/secrets ~/alphabet/metac-bot-template/registre
+          echo "données restaurées effacées"
+      - name: Publier le bilan (comptes seulement)
+        if: always()
+        run: |
+          [ -f docs/restauration.json ] || exit 0
+          git config user.name "essai-restauration"
+          git config user.email "essai-restauration@users.noreply.github.com"
+          git add docs/restauration.json
+          git commit -qm "Essai de restauration du serveur : bilan" || exit 0
+          git pull -q --rebase origin main && git push -q origin HEAD:main
