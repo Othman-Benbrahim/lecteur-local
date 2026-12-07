@@ -17,11 +17,24 @@ mkdir -p "$SAUV/courante"
 
 echo "sauvegarde : téléchargement de ${HF_SAUVEGARDE:-?}"
 if ! ${PYTHON:-python} - "$SAUV/courante" <<'PY'
-import os, sys
+import os, sys, time
+# Téléphone et Wi-Fi modestes, ~1 200 fichiers : peu de téléchargements en parallèle, délais longs, et reprises
+# (les fichiers déjà là ne sont pas retéléchargés, chaque essai reprend où le précédent s'est arrêté).
+os.environ.setdefault("HF_HUB_ETAG_TIMEOUT", "60")
+os.environ.setdefault("HF_HUB_DOWNLOAD_TIMEOUT", "120")
 from huggingface_hub import snapshot_download
 dest = sys.argv[1]
-snapshot_download(os.environ["HF_SAUVEGARDE"], repo_type="dataset", local_dir=dest, token=os.environ["HF_TOKEN"])
-print("sauvegarde : à jour")
+for essai in range(1, 7):
+    try:
+        snapshot_download(os.environ["HF_SAUVEGARDE"], repo_type="dataset", local_dir=dest,
+                          token=os.environ["HF_TOKEN"], max_workers=2)
+        print("sauvegarde : à jour")
+        break
+    except Exception as e:
+        print(f"sauvegarde : essai {essai} interrompu ({type(e).__name__}), reprise dans {30 * essai} s", flush=True)
+        if essai == 6:
+            raise
+        time.sleep(30 * essai)
 PY
 then
   echo "sauvegarde : ÉCHEC"
