@@ -1,0 +1,226 @@
+"""Essai d'extraction « à la LangExtract » sur le téléphone (2026-12-08, accord de l'auteur à 19 h 10).
+
+Une seule page, dont la décision est connue : le communiqué du FOMC du 18 décembre 2024 (baisse de 1/4 de point, nouvelle
+fourchette 4-1/4 à 4-1/2 %, un vote contre : Beth M. Hammack). On demande à chaque modèle local (llama-server) une fiche
+JSON : décision, variation, fourchette, votes contre, et, comme LangExtract, la PHRASE EXACTE du texte qui appuie la
+décision et les votes. On vérifie ensuite : (1) les valeurs contre la vérité connue ; (2) que chaque citation se trouve
+mot pour mot dans la page (sinon : inventée) ; (3) le temps.
+
+La bibliothèque langextract elle-même n'est pas installée : ses dépendances (pandas, pydantic, google-genai…) sont lourdes
+à compiler sous Termux. On reproduit sa méthode : exemple écrit à la main, sortie structurée, rattachement au texte.
+Le texte de la page n'est gardé qu'en mémoire, jamais écrit sur le disque.
+
+    python essai_extraction.py MODELE.gguf [MODELE2.gguf …]
+"""
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+import urllib.robotparser
+from html.parser import HTMLParser
+
+URL = "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm"
+UA = "alphabet-situationnel/0.10 (recherche non commerciale ; https://github.com/Othman-Benbrahim/metac-bot-template)"
+PORT = 8089
+VERITE = {"decision": "baisse", "variation_points": 0.25, "fourchette_basse": 4.25, "fourchette_haute": 4.5,
+          "votes_contre": 1, "noms_contre": "hammack"}
+
+SCHEMA = {
+    "type": "object",
+    "properties": {
+        "decision": {"type": "string", "enum": ["hausse", "baisse", "maintien"]},
+        "variation_points": {"type": "number"},
+        "fourchette_basse": {"type": "number"},
+        "fourchette_haute": {"type": "number"},
+        "votes_contre": {"type": "integer"},
+        "noms_contre": {"type": "array", "items": {"type": "string"}},
+        "citation_decision": {"type": "string"},
+        "citation_votes_contre": {"type": "string"},
+    },
+    "required": ["decision", "variation_points", "fourchette_basse", "fourchette_haute", "votes_contre",
+                 "noms_contre", "citation_decision", "citation_votes_contre"],
+}
+
+CONSIGNE = """You extract a central bank decision from an official statement.
+Return JSON only. Numbers as decimals (1/4 = 0.25, 4-3/4 = 4.75). "decision" is "hausse" (raise), "baisse" (lower) or
+"maintien" (unchanged). "variation_points" is the size of the move in percentage points (0 if unchanged).
+"citation_decision" and "citation_votes_contre" must be COPIED WORD FOR WORD from the statement: the sentence that states
+the decision, and the sentence that names who voted against (empty string if nobody voted against)."""
+
+EXEMPLE_TEXTE = """In support of its goals, the Committee decided to raise the target range for the federal funds rate by
+1/2 percentage point to 2-3/4 to 3 percent. Voting for the monetary policy action were Jane Doe, Chair; and John Roe.
+Voting against the action were Ann Smith and Bob Brown, who preferred to raise the target range by 3/4 percentage point."""
+EXEMPLE_FICHE = {"decision": "hausse", "variation_points": 0.5, "fourchette_basse": 2.75, "fourchette_haute": 3.0,
+                 "votes_contre": 2, "noms_contre": ["Ann Smith", "Bob Brown"],
+                 "citation_decision": "the Committee decided to raise the target range for the federal funds rate by "
+                                      "1/2 percentage point to 2-3/4 to 3 percent.",
+                 "citation_votes_contre": "Voting against the action were Ann Smith and Bob Brown, who preferred to "
+                                          "raise the target range by 3/4 percentage point."}
+
+
+class Texte(HTMLParser):
+    """Texte du bloc <div id="article"> (le communiqué), sinon de tous les paragraphes."""
+
+    def __init__(self):
+        super().__init__()
+        self.prof, self.dans, self.article, self.p, self.dans_p = 0, False, [], [], 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "div":
+            if self.dans:
+                self.prof += 1
+            elif dict(attrs).get("id") == "article":
+                self.dans, self.prof = True, 1
+        if tag == "p":
+            self.dans_p += 1
+
+    def handle_endtag(self, tag):
+        if tag == "div" and self.dans:
+            self.prof -= 1
+            if self.prof == 0:
+                self.dans = False
+        if tag == "p" and self.dans_p:
+            self.dans_p -= 1
+
+    def handle_data(self, data):
+        if self.dans:
+            self.article.append(data)
+        if self.dans_p:
+            self.p.append(data)
+
+
+def norme(t: str) -> str:
+    t = t.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
+    t = t.replace("–", "-").replace("—", "-").replace("\xa0", " ")
+    return re.sub(r"\s+", " ", t).strip().lower()
+
+
+def texte_page(html: str) -> str:
+    p = Texte()
+    p.feed(html)
+    t = " ".join(p.article) if len(" ".join(p.article).split()) > 100 else " ".join(p.p)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def lire_page() -> str:
+    rp = urllib.robotparser.RobotFileParser("https://www.federalreserve.gov/robots.txt")
+    try:
+        rp.read()
+        if not rp.can_fetch(UA, URL):
+            sys.exit("robots.txt de la Fed refuse cette page : essai arrêté")
+    except Exception:
+        pass
+    req = urllib.request.Request(URL, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return texte_page(r.read().decode("utf-8", "replace"))
+
+
+def cite(citation: str, texte: str) -> bool:
+    c = norme(citation)
+    return len(c) >= 20 and c in norme(texte)
+
+
+def noter(fiche: dict, texte: str) -> dict:
+    v = VERITE
+    ok = {
+        "décision": fiche.get("decision") == v["decision"],
+        "variation": abs(float(fiche.get("variation_points", -1)) - v["variation_points"]) < 1e-6,
+        "fourchette": (abs(float(fiche.get("fourchette_basse", -1)) - v["fourchette_basse"]) < 1e-6 and
+                       abs(float(fiche.get("fourchette_haute", -1)) - v["fourchette_haute"]) < 1e-6),
+        "votes contre": int(fiche.get("votes_contre", -1)) == v["votes_contre"],
+        "nom": any(v["noms_contre"] in str(n).lower() for n in fiche.get("noms_contre", [])),
+        "citation décision trouvée": cite(fiche.get("citation_decision", ""), texte),
+        "citation votes trouvée": cite(fiche.get("citation_votes_contre", ""), texte),
+    }
+    return ok
+
+
+def demander(texte: str, port: int = PORT) -> tuple[dict, float]:
+    corps = {
+        "messages": [
+            {"role": "system", "content": CONSIGNE},
+            {"role": "user", "content": "Statement:\n" + EXEMPLE_TEXTE},
+            {"role": "assistant", "content": json.dumps(EXEMPLE_FICHE)},
+            {"role": "user", "content": "Statement:\n" + texte + "\n/no_think"},
+        ],
+        "temperature": 0, "max_tokens": 500,
+        "chat_template_kwargs": {"enable_thinking": False},
+        "response_format": {"type": "json_schema", "json_schema": {"name": "decision", "schema": SCHEMA}},
+    }
+    req = urllib.request.Request(f"http://127.0.0.1:{port}/v1/chat/completions", data=json.dumps(corps).encode(),
+                                 headers={"Content-Type": "application/json"})
+    t0 = time.time()
+    try:
+        with urllib.request.urlopen(req, timeout=900) as r:
+            rep = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        if e.code != 400:
+            raise
+        # version de llama-server sans sortie structurée : même demande, sans le schéma imposé
+        print("   (schéma JSON refusé par llama-server : demande sans schéma)", flush=True)
+        del corps["response_format"]
+        req = urllib.request.Request(req.full_url, data=json.dumps(corps).encode(),
+                                     headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=900) as r:
+            rep = json.loads(r.read())
+    duree = time.time() - t0
+    contenu = rep["choices"][0]["message"]["content"]
+    contenu = re.sub(r"<think>.*?</think>", "", contenu, flags=re.S).strip()
+    return json.loads(contenu[contenu.find("{"):contenu.rfind("}") + 1]), duree
+
+
+def attendre(port: int, maxi: float = 300) -> bool:
+    t0 = time.time()
+    while time.time() - t0 < maxi:
+        try:
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/health", timeout=5) as r:
+                if r.status == 200:
+                    return True
+        except Exception:
+            pass
+        time.sleep(2)
+    return False
+
+
+def principal(modeles: list[str]) -> int:
+    print("lecture du communiqué du FOMC du 18 décembre 2024…", flush=True)
+    texte = lire_page()
+    print(f"texte : {len(texte.split())} mots (gardé en mémoire seulement)\n", flush=True)
+    for m in modeles:
+        nom = m.rsplit("/", 1)[-1]
+        print(f"== {nom}", flush=True)
+        srv = subprocess.Popen(["llama-server", "-m", m, "--jinja", "-t", "4", "-c", "8192", "--port", str(PORT)],
+                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        try:
+            if not attendre(PORT):
+                print("   le modèle n'a pas démarré\n")
+                continue
+            try:
+                fiche, duree = demander(texte)
+            except Exception as e:
+                print(f"   échec : {type(e).__name__} {str(e)[:120]}\n")
+                continue
+            ok = noter(fiche, texte)
+            print(f"   durée : {duree:.0f} s")
+            print(f"   fiche : décision={fiche.get('decision')} variation={fiche.get('variation_points')} "
+                  f"fourchette={fiche.get('fourchette_basse')}-{fiche.get('fourchette_haute')} "
+                  f"votes contre={fiche.get('votes_contre')} {fiche.get('noms_contre')}")
+            for k, v in ok.items():
+                print(f"   {'OK ' if v else 'NON'} {k}")
+            print(f"   score : {sum(ok.values())}/{len(ok)}\n", flush=True)
+        finally:
+            srv.terminate()
+            try:
+                srv.wait(timeout=20)
+            except Exception:
+                srv.kill()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(principal(sys.argv[1:]))

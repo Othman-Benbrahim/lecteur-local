@@ -39,6 +39,10 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <p>Voir quelle adresse il obtient (une adresse en 104.244… ou contenant face:b00c est fausse) :</p>
 <div class="cmd"><code>curl -sv https://huggingface.co -o /dev/null 2>&1 | grep -iE "IPv4|subject:"</code><button>Copier</button></div>
 
+<h2>Essai d'extraction (communiqué de la Fed)</h2>
+<p>Après le test de vitesse Q4_0 : chaque modèle lit le communiqué du FOMC du 18 décembre 2024 et en tire la décision, avec la phrase exacte qui l'appuie. Quelques minutes.</p>
+<div class="cmd"><code>curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/essai_extraction.sh | bash</code><button>Copier</button></div>
+
 <h2>Test de vitesse d'un petit modèle de langue</h2>
 <p>Installe llama.cpp, télécharge deux petits modèles publics (environ 3,6 Go en tout, en Wi-Fi) et mesure leur vitesse. Quelques minutes ; envoie ensuite une photo de la fin à Claude.</p>
 <div class="cmd"><code>curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/test_modele.sh | bash</code><button>Copier</button></div>
