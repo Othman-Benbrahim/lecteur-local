@@ -1,19 +1,952 @@
 {
- "genere_le": "2026-12-07T20:51:12+00:00",
+ "genere_le": "2026-12-08T13:44:57+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 112,
-  "jours": 6,
-  "dernier": "2026-12-07",
+  "briefs": 128,
+  "jours": 7,
+  "dernier": "2026-12-08",
   "faits": {
-   "relayé": 165,
-   "vérifié dans la source": 57,
-   "affirmé par le média": 40,
-   "chiffre non retrouvé dans la source": 8,
-   "affirmé par un média d'État": 20
+   "relayé": 193,
+   "affirmé par le média": 43,
+   "affirmé par un média d'État": 23,
+   "vérifié dans la source": 61,
+   "chiffre non retrouvé dans la source": 9
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-07",
+   "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Trump menace de réduire l'aide à l'Ukraine et de modifier la présence militaire américaine en cas de blocage du budget",
+   "faits": [
+    {
+     "fait": "Donald Trump menace de retirer les troupes américaines d'Europe, d'Asie et d'Afrique ainsi que toute aide étrangère si les démocrates bloquent le budget fédéral.",
+     "chiffre": "",
+     "origine": "Donald Trump (via un message sur les réseaux sociaux)",
+     "statut": "relayé (attribué à Donald Trump (via un message sur les réseaux sociaux))"
+    },
+    {
+     "fait": "Des sénateurs démocrates proposent un amendement pour couper le financement des opérations militaires américaines contre l'Iran.",
+     "chiffre": "",
+     "origine": "Sénatrice Tammy Duckworth et autres démocrates",
+     "statut": "relayé (attribué à Sénatrice Tammy Duckworth et autres démocrates)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que les tensions budgétaires pourraient entraîner des réductions de l'engagement militaire américain à l'étranger et des restrictions sur l'aide à l'Ukraine. Il souligne aussi une possible réorientation des priorités militaires, notamment concernant l'Iran.",
+   "compartiments": [
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "L'article ne précise pas si Trump peut agir sans l'accord du Congrès pour suspendre l'aide à l'Ukraine.",
+    "Il n'est pas confirmé que l'amendement sur l'Iran sera adopté avant la fin de la législature actuelle."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-08",
+        "valeur": 112.0,
+        "age_jours": 0,
+        "variation": 13.375,
+        "z": 0.31,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-07",
+        "valeur": 4.0,
+        "age_jours": 1,
+        "variation": 2.0,
+        "z": 1.35,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-07",
+        "valeur": 98.0,
+        "age_jours": 1,
+        "variation": 98.0,
+        "z": 1.16,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-08",
+   "url": "https://legrandcontinent.eu/fr/2026/12/08/sondage-exclusif-les-grandes-tendances-de-lopinion-europeenne-dans-les-27-etats-membres/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Sondage Eurobazooka : tendances de l’opinion publique dans les 27 États membres de l’UE",
+   "faits": [
+    {
+     "fait": "Les Européens expriment une défiance croissante envers les partis traditionnels dans la majorité des 27 États membres.",
+     "chiffre": "",
+     "origine": "sondage Eurobazooka (Le Grand Continent)",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "La popularité des dirigeants élus varie fortement selon les pays, avec des écarts notables entre le Nord et le Sud de l’Europe.",
+     "chiffre": "",
+     "origine": "sondage Eurobazooka (Le Grand Continent)",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Les enjeux climatiques et migratoires dominent les préoccupations des citoyens européens en 2024.",
+     "chiffre": "",
+     "origine": "sondage Eurobazooka (Le Grand Continent)",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Ce sondage révèle les priorités et les mécontentements actuels des Européens, sans analyser leurs causes profondes. Il met en lumière des dynamiques transversales mais ne propose pas de solutions politiques.",
+   "compartiments": [
+    "humain:opinion_publique"
+   ],
+   "limites": [
+    "Aucun détail chiffré précis n’est fourni sur les pourcentages ou évolutions.",
+    "Les méthodologies du sondage (échantillon, questions posées) ne sont pas précisées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://legrandcontinent.eu/fr/2026/12/08/sondage-exclusif-les-grandes-tendances-de-lopinion-europeenne-dans-les-27-etats-membres/",
+    "compartiments": [
+     {
+      "compartiment": "humain:opinion_publique",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-07",
+   "url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "media": "restofworld.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Les laboratoires du Golfe entraînent des chatbots IA sur les dialectes arabes locaux et les coutumes",
+   "faits": [
+    {
+     "fait": "Un laboratoire émirati a créé un chatbot en dialecte émirati capable de répondre à des questions sur les coutumes locales comme la place dans un majlis.",
+     "chiffre": "",
+     "origine": "Technology Innovation Institute (laboratoire public d'Abu Dhabi)",
+     "statut": "relayé (attribué à Technology Innovation Institute (laboratoire public d'Abu Dhabi))"
+    },
+    {
+     "fait": "Les grands modèles internationaux (Alibaba Qwen, Meta Llama) obtiennent des scores inférieurs (70-75 %) aux petits modèles locaux (82-85 %) sur des tests culturels émiratis.",
+     "chiffre": "70 % et 75 % (grands modèles), 82 % et 77 % (petits modèles)",
+     "origine": "Technology Innovation Institute et Inception (entreprise et université d'Abu Dhabi)",
+     "statut": "relayé (attribué à Technology Innovation Institute et Inception (entreprise et université d'Abu Dhabi))"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que les tests d'évaluation des chatbots en arabe se concentrent désormais sur les dialectes et les comportements sociaux locaux. Les résultats révèlent un écart entre les performances des modèles internationaux et celles des petits systèmes entraînés spécifiquement pour ces contextes.",
+   "compartiments": [
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Les tests ne couvrent pas tous les dialectes arabes ni toutes les coutumes régionales.",
+    "L'indépendance des benchmarks est questionnée lorsque les mêmes acteurs financent les modèles et les tests."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "compartiments": [
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 37,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "70 % et 75 % (grands modèles), 82 % et 77 % (petits modèles)",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-06",
+   "url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Les femmes pêcheuses du Bangladesh exclues des dispositifs officiels malgré leur rôle clé",
+   "faits": [
+    {
+     "fait": "Seulement 44 000 des 1,7 million de pêcheurs enregistrés au Bangladesh sont des femmes, soit 2,5 % selon le directeur général des pêches.",
+     "chiffre": "44 000 / 1,7 million / 2,5 %",
+     "origine": "Département des pêches du Bangladesh",
+     "statut": "relayé (attribué à Département des pêches du Bangladesh)"
+    },
+    {
+     "fait": "83 % des 525 femmes pêcheuses interrogées dans une étude locale n’ont pas de carte d’identification officielle, bien que 67 % aient tenté de s’enregistrer.",
+     "chiffre": "83 % / 525 / 67 %",
+     "origine": "Badabon Sangho (organisation de droits des femmes)",
+     "statut": "relayé (attribué à Badabon Sangho (organisation de droits des femmes))"
+    },
+    {
+     "fait": "Les cartes d’identification des pêcheurs sont exigées pour accéder à des aides alimentaires comme le programme VGF, souvent attribuées aux hommes.",
+     "chiffre": "",
+     "origine": "Ministère des pêches et de l’élevage du Bangladesh",
+     "statut": "relayé (attribué à Ministère des pêches et de l’élevage du Bangladesh)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que l’absence de reconnaissance officielle des femmes pêcheuses les prive d’aides gouvernementales et de prêts coopératifs. Il souligne aussi des inégalités dans l’accès aux programmes sociaux, malgré leur contribution économique avérée.",
+   "compartiments": [
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Le document ne précise pas les causes exactes des refus d’enregistrement ou des délais prolongés.",
+    "Il ne compare pas les situations entre régions ou entre types de pêche."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "44 000 / 1,7 million / 2,5 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "83 % / 525 / 67 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-08",
+   "url": "https://www.dawn.com/news/2049767/pm-calls-for-joint-climate-action-and-economic-cooperation",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Le Premier ministre pakistanais plaide pour une action climatique et une coopération économique régionales",
+   "faits": [
+    {
+     "fait": "Le Premier ministre Shehbaz Sharif a réaffirmé l’engagement du Pakistan envers les principes de la SAARC, notamment la souveraineté et la non-ingérence.",
+     "chiffre": "",
+     "origine": "Premier ministre pakistanais Shehbaz Sharif",
+     "statut": "relayé (attribué à Premier ministre pakistanais Shehbaz Sharif)"
+    },
+    {
+     "fait": "Le Pakistan, responsable de moins de 1 % des émissions mondiales, subit des catastrophes climatiques répétées ayant causé des milliers de morts et des millions de déplacés.",
+     "chiffre": "1 %",
+     "origine": "Premier ministre pakistanais Shehbaz Sharif",
+     "statut": "relayé (attribué à Premier ministre pakistanais Shehbaz Sharif)"
+    },
+    {
+     "fait": "L’Asie du Sud, abritant près d’un quart de l’humanité, est l’une des régions les plus vulnérables au climat, confrontée à des inondations, canicules et fonte des glaciers.",
+     "chiffre": "",
+     "origine": "Premier ministre pakistanais Shehbaz Sharif",
+     "statut": "relayé (attribué à Premier ministre pakistanais Shehbaz Sharif)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne la volonté du Pakistan de mobiliser la SAARC pour des solutions climatiques régionales, comme des systèmes d’alerte précoce et une réponse coordonnée aux catastrophes. Il met en avant le rôle potentiel de cette organisation dans la représentation commune des pays vulnérables lors",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur"
+   ],
+   "limites": [
+    "Le document ne détaille pas les mécanismes concrets proposés pour financer ces actions climatiques.",
+    "Aucune mention des positions des autres États membres de la SAARC sur ces propositions n’est incluse."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://www.dawn.com/news/2049767/pm-calls-for-joint-climate-action-and-economic-cooperation",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "1 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-07",
+   "url": "https://tass.com/politics/2230855",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
+   "faits": [
+    {
+     "fait": "L'Ukraine a mené des attaques massives par drones le 12 novembre, après des négociations trilatérales à Abu Dhabi, selon un rapport russe.",
+     "chiffre": "1 198 drones fixes dont 467 vers la région de Moscou",
+     "origine": "Ambassadeur itinérant du ministère russe des Affaires étrangères Rodion Miroshnik",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Une attaque ukrainienne le 19 novembre a endommagé un secteur du pont de Crimée-Krasnodar, non utilisé pour le déploiement militaire russe.",
+     "chiffre": "",
+     "origine": "Rodion Miroshnik",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Les attaques coïncidaient avec des sommets internationaux où des solutions pacifiques au conflit étaient discutées.",
+     "chiffre": "",
+     "origine": "Rapport du ministère russe des Finances",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que la Russie présente les actions ukrainiennes comme des tentatives délibérées de saboter les efforts diplomatiques. Il souligne une stratégie russe visant à discréditer l'Ukraine lors de négociations internationales.",
+   "compartiments": [
+    "dirigeants-elus:diplomatie_personnelle"
+   ],
+   "limites": [
+    "Aucune preuve indépendante des motivations ukrainiennes n'est fournie.",
+    "Les détails techniques des attaques (origines, cibles précises) ne sont pas vérifiés par une source tierce."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://tass.com/politics/2230855",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:diplomatie_personnelle",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "1 198 drones fixes dont 467 vers la région de Moscou",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-07",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "L'armée libanaise disperse des partisans du Hezbollah avec du gaz lacrymogène",
+   "faits": [
+    {
+     "fait": "L'armée libanaise a utilisé du gaz lacrymogène contre des manifestants du Hezbollah bloquant une route à Beyrouth.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les protestataires s'opposaient à la décision du gouvernement de renvoyer l'affaire des explosifs de Dahr el-Baidar devant le Conseil judiciaire.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document relate un passage à l'acte violent entre l'armée et des partisans du Hezbollah au Liban. Il souligne une tension politique liée à une décision judiciaire controversée.",
+   "compartiments": [
+    "guerre-levant:liban",
+    "humain:passage_acte"
+   ],
+   "limites": [
+    "Le document ne précise pas l'ampleur des violences ou le nombre de blessés.",
+    "Il n'explique pas les motivations profondes des manifestants au-delà de leur opposition à la décision gouvernementale."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:liban",
+      "series": [
+       {
+        "adaptateur": "feux:LB",
+        "source": "feux actifs au Liban (FIRMS)",
+        "date": "2026-12-06",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire:IL:LB:force",
+        "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+        "date": "2026-12-06",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "humain:passage_acte",
+      "series": [
+       {
+        "adaptateur": "manifestations:US",
+        "source": "manifestations aux États-Unis (GDELT)",
+        "date": "2026-12-06",
+        "valeur": 94.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": -0.01,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations en Israël (GDELT)",
+        "date": "2026-12-06",
+        "valeur": 23.0,
+        "age_jours": 2,
+        "variation": -4.0,
+        "z": -0.15,
+        "anormal": false
+       },
+       {
+        "adaptateur": "hostilites:UA",
+        "source": "hostilités en Ukraine (GDELT)",
+        "date": "2026-12-06",
+        "valeur": 44.0,
+        "age_jours": 2,
+        "variation": -36.0,
+        "z": -1.39,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-08",
+   "url": "https://www.thehindu.com/news/international/unhrc-adopts-call-for-myanmar-to-comply-with-icj-genocide-ruling/article71789829.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "L'UNHRC demande à la Birmanie de respecter l'arrêt de la CIJ sur le génocide des Rohingyas",
+   "faits": [
+    {
+     "fait": "L'UNHRC a adopté un appel exigeant que la Birmanie se conforme à l'arrêt de la CIJ sur le génocide des Rohingyas",
+     "chiffre": "",
+     "origine": "UNHRC",
+     "statut": "relayé (attribué à UNHRC)"
+    },
+    {
+     "fait": "La Birmanie, absente lors du vote, conteste l'arrêt de la CIJ qualifiant de « injuste » la qualification de génocide",
+     "chiffre": "",
+     "origine": "Gouvernement birman",
+     "statut": "relayé (attribué à Gouvernement birman)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que l'UNHRC renforce la pression internationale sur la Birmanie pour appliquer l'arrêt de la CIJ. Cela pourrait influencer les débats à l'ONU sur la représentation birmane et les sanctions.",
+   "compartiments": [
+    "organisations-internationales:justice_internationale"
+   ],
+   "limites": [
+    "Le document ne précise pas les mesures concrètes que la Birmanie devrait prendre.",
+    "Il ne détaille pas les conséquences possibles en cas de non-respect de l'arrêt."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://www.thehindu.com/news/international/unhrc-adopts-call-for-myanmar-to-comply-with-icj-genocide-ruling/article71789829.ece",
+    "compartiments": [
+     {
+      "compartiment": "organisations-internationales:justice_internationale",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-07",
+   "url": "https://www.atlanticcouncil.org/blogs/econographics/india-finds-itself-on-the-horns-of-a-trade-dilemma-with-china/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "L'Inde face à un dilemme commercial avec la Chine : dépendance économique et tensions persistantes",
+   "faits": [
+    {
+     "fait": "Le déficit commercial de l'Inde avec la Chine a atteint 112 milliards de dollars en 2025 pour un volume total d'échanges de 150 milliards.",
+     "chiffre": "112 milliards de dollars / 150 milliards de dollars",
+     "origine": "auteurs de l'article (Vasuki Shastry et Jeremy Mark)",
+     "statut": "relayé (attribué à auteurs de l'article (Vasuki Shastry et Jeremy Mark))"
+    },
+    {
+     "fait": "La Chine restreint sélectivement ses exportations vers l'Inde, notamment des machines pour tunnels et des équipements liés à la production d'iPhone et de panneaux solaires.",
+     "chiffre": "",
+     "origine": "auteurs de l'article (Vasuki Shastry et Jeremy Mark)",
+     "statut": "relayé (attribué à auteurs de l'article (Vasuki Shastry et Jeremy Mark))"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne les tensions économiques croissantes entre l'Inde et la Chine, marquées par une dépendance indienne aux importations chinoises et des restrictions chinoises ciblées. Il met en lumière la difficulté pour New Delhi de réduire cette asymétrie sans compromettre sa croissance économique.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne précise pas si les restrictions chinoises sont systématiques ou ponctuelles.",
+    "Il n'évalue pas l'impact réel de ces tensions sur la croissance économique indienne à moyen terme."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://www.atlanticcouncil.org/blogs/econographics/india-finds-itself-on-the-horns-of-a-trade-dilemma-with-china/",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "112 milliards de dollars / 150 milliards de dollars",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-06",
+   "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html",
+   "media": "hespress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
+   "faits": [
+    {
+     "fait": "Gadi Eisenkot a informé le président israélien de sa capacité à constituer le prochain gouvernement israélien",
+     "chiffre": "",
+     "origine": "Gadi Eisenkot",
+     "statut": "relayé (attribué à Gadi Eisenkot)"
+    },
+    {
+     "fait": "Eisenkot prévoit de soumettre ce gouvernement au vote de confiance du Parlement dans les prochains jours",
+     "chiffre": "",
+     "origine": "Gadi Eisenkot",
+     "statut": "relayé (attribué à Gadi Eisenkot)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique qu’une alternative politique à Benjamin Netanyahu émerge en Israël, avec une procédure de formation gouvernementale en cours. Cela pourrait modifier l’équilibre des forces politiques si le vote de confiance aboutit.",
+   "compartiments": [
+    "politique-interieure:elections"
+   ],
+   "limites": [
+    "Le document ne précise pas le nombre de soutiens dont dispose Eisenkot au Parlement.",
+    "Aucun détail n’est donné sur la composition ou le programme du futur gouvernement."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:elections",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-08",
+   "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+   "media": "eff.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "EFF conteste devant la Cour suprême les manœuvres d'Apple pour contourner une décision antitrust",
+   "faits": [
+    {
+     "fait": "Apple impose des commissions de 27 % sur les achats via des liens externes, rendant les alternatives peu attractives pour les développeurs.",
+     "chiffre": "27 %",
+     "origine": "EFF (Electronic Frontier Foundation)",
+     "statut": "relayé (attribué à EFF (Electronic Frontier Foundation))"
+    },
+    {
+     "fait": "Seulement 34 des 136 000 développeurs de l'App Store ont participé au programme de paiement externe après les restrictions d'Apple.",
+     "chiffre": "34 / 136 000",
+     "origine": "décision de la cour de district",
+     "statut": "relayé (attribué à décision de la cour de district)"
+    },
+    {
+     "fait": "Epic Games a réduit de 20 % les prix de sa monnaie virtuelle via son option de paiement direct après l'injonction judiciaire.",
+     "chiffre": "20 %",
+     "origine": "EFF",
+     "statut": "relayé (attribué à EFF)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme qu'Apple contourne une décision de justice visant à rétablir la concurrence en imposant des restrictions techniques et financières aux alternatives de paiement. Il souligne que ces pratiques limitent les choix des consommateurs et étouffent l'innovation.",
+   "compartiments": [
+    "politique-americaine:tribunaux"
+   ],
+   "limites": [
+    "Le document ne mentionne pas les arguments juridiques d'Apple pour justifier ses restrictions.",
+    "Aucune donnée n'est fournie sur l'impact économique global des pratiques d'Apple."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:tribunaux",
+      "series": [
+       {
+        "adaptateur": "tribunaux:scotus",
+        "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+        "date": "2026-12-04",
+        "valeur": 11.0,
+        "age_jours": 4,
+        "variation": 11.0
+       },
+       {
+        "adaptateur": "tribunaux:cadc",
+        "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+        "date": "2026-12-07",
+        "valeur": 3.0,
+        "age_jours": 1,
+        "variation": 3.0
+       },
+       {
+        "adaptateur": "proces",
+        "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+        "date": "2026-11-01",
+        "valeur": 7.0,
+        "age_jours": 37,
+        "variation": -17.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "27 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "34 / 136 000",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "20 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-07",
+   "url": "https://defence24.com/industry/russian-geran-5-packed-with-american-electronics-drone-production-reaches-thousands",
+   "media": "defence24.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Drones Geran-5 russes : composants américains et production massive malgré les sanctions",
+   "faits": [
+    {
+     "fait": "Le drone Geran-5 K5-K intègre 93 composants électroniques étrangers dont 52 fabriqués par des entreprises américaines",
+     "chiffre": "93, 52",
+     "origine": "renseignement ukrainien",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "La Russie produit environ 4 000 drones Geran à réaction par mois malgré les sanctions occidentales",
+     "chiffre": "4 000",
+     "origine": "renseignement ukrainien",
+     "statut": "relayé (attribué à renseignement ukrainien)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle que des composants américains équipent des drones russes utilisés en Ukraine, malgré les restrictions. Cela questionne l’efficacité des sanctions technologiques et leur contrôle.",
+   "compartiments": [
+    "militaire:technologies"
+   ],
+   "limites": [
+    "Aucune preuve directe que les composants proviennent de circuits officiels ou détournés",
+    "Le document ne précise pas comment ces composants parviennent en Russie"
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://defence24.com/industry/russian-geran-5-packed-with-american-electronics-drone-production-reaches-thousands",
+    "compartiments": [
+     {
+      "compartiment": "militaire:technologies",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "93, 52",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "4 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-07",
+   "url": "https://meduza.io/en/news/2026/12/07/14-years-and-counting-former-president-medvedev-wins-another-term-at-the-helm-of-russia-s-ruling-party",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Dmitri Medvedev réélu à la tête du parti Russie unie après 14 ans",
+   "faits": [
+    {
+     "fait": "Dmitri Medvedev a été réélu président du parti Russie unie lors de son congrès le 6 décembre 2026.",
+     "chiffre": "",
+     "origine": "TASS",
+     "statut": "relayé (attribué à TASS)"
+    },
+    {
+     "fait": "Le congrès a également reconduit Boris Gryzlov à la tête du Conseil suprême du parti, avec l'ajout de plusieurs hauts responsables dont Vladimir Medinsky et Sergueï Narychkine.",
+     "chiffre": "",
+     "origine": "TASS",
+     "statut": "relayé (attribué à TASS)"
+    },
+    {
+     "fait": "Vladimir Poutine, non membre de Russie unie, a participé au congrès et affirmé que la Russie avait « non seulement survécu mais s’était renforcée » malgré les tentatives de déstabilisation.",
+     "chiffre": "",
+     "origine": "TASS",
+     "statut": "relayé (attribué à TASS)"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme la pérennité de la direction de Medvedev au sein du parti dominant russe, malgré des tensions internes passées. Il souligne aussi la centralité de Russie unie dans le discours officiel et la légitimité des figures dirigeantes.",
+   "compartiments": [
+    "partis-politiques:partis_dominants"
+   ],
+   "limites": [
+    "Aucun détail sur les modalités de vote ou les oppositions internes lors du congrès.",
+    "Aucune analyse des conséquences politiques ou électorales de cette réélection."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://meduza.io/en/news/2026/12/07/14-years-and-counting-former-president-medvedev-wins-another-term-at-the-helm-of-russia-s-ruling-party",
+    "compartiments": [
+     {
+      "compartiment": "partis-politiques:partis_dominants",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-07",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Des milliers de manifestants dénoncent les règles électorales au Mexique en 2026",
+   "faits": [
+    {
+     "fait": "Des milliers de personnes ont manifesté dans plusieurs villes du Mexique contre des règles électorales jugées favorables au parti au pouvoir, Morena.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les protestataires s'opposent à ces règles alors que le pays se prépare pour les élections législatives de 2027.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale une mobilisation sociale contre le cadre électoral en vigueur, sans préciser l'impact réel sur le scrutin de 2027. Il met en lumière des tensions autour des règles en place.",
+   "compartiments": [
+    "politique-interieure:elections"
+   ],
+   "limites": [
+    "Aucun détail sur les règles contestées ou leur contenu précis.",
+    "Aucune information sur la représentativité ou l'ampleur réelle des manifestations."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:elections",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-08",
+   "url": "https://www.scmp.com/news/asia/australasia/article/3377213/police-arrest-australian-man-sydney-accused-spying-china",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Arrestation d'un Australien à Sydney pour espionnage au profit de la Chine",
+   "faits": [
+    {
+     "fait": "Un homme de 40 ans a été arrêté à Sydney pour avoir prétendument collecté des informations pour le compte du ministère chinois de la Sécurité d'État.",
+     "chiffre": "40",
+     "origine": "Police fédérale australienne",
+     "statut": "relayé (attribué à Police fédérale australienne)"
+    },
+    {
+     "fait": "Les autorités australiennes l'accusent d'avoir recherché des données sur des militants pro-démocratie hongkongais, des leaders religieux et des responsables gouvernementaux.",
+     "chiffre": "",
+     "origine": "Police fédérale australienne",
+     "statut": "relayé (attribué à Police fédérale australienne)"
+    },
+    {
+     "fait": "Il devrait être inculpé pour des infractions liées à l'ingérence étrangère, selon la police fédérale.",
+     "chiffre": "",
+     "origine": "Police fédérale australienne",
+     "statut": "relayé (attribué à Police fédérale australienne)"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale une arrestation liée à des accusations d'espionnage au profit d'un État étranger, mettant en lumière des tensions géopolitiques et des enjeux de sécurité nationale en Australie.",
+   "compartiments": [
+    "surveillance-espionnage:espionnage_etats"
+   ],
+   "limites": [
+    "Le document ne précise pas les preuves à l'appui des accusations.",
+    "Aucun détail n'est fourni sur les méthodes utilisées pour collecter les informations."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://www.scmp.com/news/asia/australasia/article/3377213/police-arrest-australian-man-sydney-accused-spying-china",
+    "compartiments": [
+     {
+      "compartiment": "surveillance-espionnage:espionnage_etats",
+      "series": [],
+      "attention": [
+       {
+        "adaptateur": "rss_matiere:espionnage",
+        "source": "articles qui nomment l'espionnage d'État (espionnage, Salt Typhoon, Volt Typhoon, groupes APT), par jour ; flux suivis : Citizen Lab, EFF, The Record, Google TA",
+        "date": "2026-12-07",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": 1.0
+       }
+      ]
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "40",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-08",
+   "publie": "2026-12-07",
+   "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Annulation du projet de fusion Tesla-SpaceX en raison d'un désaccord sur les valorisations",
+   "faits": [
+    {
+     "fait": "Les négociations de fusion entre Tesla et SpaceX ont échoué en raison d'un désaccord sur la valorisation respective des deux entreprises.",
+     "chiffre": "",
+     "origine": "Tesla (communication à la SEC)",
+     "statut": "relayé (attribué à Tesla (communication à la SEC))"
+    },
+    {
+     "fait": "L'annonce a provoqué une chute de plus de 11 % du cours de l'action Tesla à l'ouverture des marchés.",
+     "chiffre": "11 %",
+     "origine": "Wall Street Journal",
+     "statut": "relayé (attribué à Wall Street Journal)"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme l'échec des discussions pour une fusion entre Tesla et SpaceX, mettant fin à un projet qui aurait pu créer une entité valorisée à environ 3 000 milliards d'euros. Les valorisations respectives des deux entreprises restent non résolues.",
+   "compartiments": [
+    "economie-entreprises:entreprises"
+   ],
+   "limites": [
+    "Aucun détail n'est fourni sur les raisons précises du désaccord de valorisation.",
+    "Le document ne précise pas les conséquences à long terme pour les deux entreprises ou leurs actionnaires."
+   ],
+   "recoupement": {
+    "jour": "2026-12-08",
+    "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "economie-entreprises:entreprises",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "11 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
   {
    "jour": "2026-12-07",
    "publie": "2026-12-07",
@@ -122,30 +1055,30 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-12-07",
-        "valeur": 27.0,
+        "valeur": 98.625,
         "age_jours": 0,
-        "variation": -0.5,
-        "z": 0.1,
+        "variation": 71.125,
+        "z": 1.18,
         "anormal": false
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-06",
-        "valeur": 2.0,
-        "age_jours": 1,
-        "variation": -1.0,
-        "z": -0.67,
+        "date": "2026-12-07",
+        "valeur": 4.0,
+        "age_jours": 0,
+        "variation": 2.0,
+        "z": 1.35,
         "anormal": false
        },
        {
         "adaptateur": "federal_register",
         "source": "textes déposés en inspection publique au Federal Register par jour",
-        "date": "2026-12-04",
-        "valeur": 107.0,
-        "age_jours": 3,
-        "variation": -3.0,
-        "z": -0.03,
+        "date": "2026-12-07",
+        "valeur": 98.0,
+        "age_jours": 0,
+        "variation": 98.0,
+        "z": 1.16,
         "anormal": false
        }
       ],
@@ -281,20 +1214,20 @@
         "adaptateur": "gestes:RUS:UKR",
         "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
         "date": "2026-11-30",
-        "valeur": 17.0,
+        "valeur": 28.0,
         "age_jours": 7,
-        "variation": -21.0,
-        "z": -0.67,
+        "variation": -10.0,
+        "z": -0.32,
         "anormal": false
        },
        {
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 1812.0,
+        "valeur": 1999.0,
         "age_jours": 6,
-        "variation": -7628.0,
-        "z": -1.93,
+        "variation": -7441.0,
+        "z": -1.88,
         "anormal": false
        }
       ],
@@ -842,9 +1775,9 @@
        {
         "adaptateur": "tfr:SPACE OPERATIONS",
         "source": "interdictions de survol pour opérations spatiales (FAA)",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0
        }
       ],
@@ -1018,10 +1951,10 @@
        {
         "adaptateur": "federal_register:tous:Treasury",
         "source": "textes du Trésor déposés au Federal Register",
-        "date": "2026-11-27",
-        "valeur": 3.0,
-        "age_jours": 9,
-        "variation": 3.0
+        "date": "2026-12-06",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
        }
       ],
       "attention": []
@@ -1469,29 +2402,29 @@
        {
         "adaptateur": "gestes:IRN:ISR",
         "source": "nombre de gestes de l'Iran envers Israël (GDELT)",
-        "date": "2026-11-23",
-        "valeur": 2.0,
-        "age_jours": 13,
-        "variation": -3.0,
-        "z": -0.51,
+        "date": "2026-11-30",
+        "valeur": 1.0,
+        "age_jours": 6,
+        "variation": -1.0,
+        "z": -0.17,
         "anormal": false
        },
        {
         "adaptateur": "ooni:IR",
         "source": "coupures et censure d'internet en Iran (OONI)",
-        "date": "2026-12-05",
-        "valeur": 0.2309090909090909,
-        "age_jours": 1,
-        "variation": 0.01753329473074694,
-        "z": 0.96,
-        "anormal": false
+        "date": "2026-12-06",
+        "valeur": 0.1820388349514563,
+        "age_jours": 0,
+        "variation": -0.048870255957634584,
+        "z": -2.51,
+        "anormal": true
        },
        {
         "adaptateur": "paire:IL:IR:force",
         "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0
        }
       ],
@@ -1503,9 +2436,9 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -1513,9 +2446,9 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -1586,10 +2519,10 @@
        {
         "adaptateur": "tribunaux:cadc",
         "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-        "date": "2026-12-04",
-        "valeur": 1.0,
-        "age_jours": 2,
-        "variation": 1.0
+        "date": "2026-12-06",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
        },
        {
         "adaptateur": "proces",
@@ -1808,9 +2741,9 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -1818,9 +2751,9 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -1954,10 +2887,10 @@
        {
         "adaptateur": "certificats",
         "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
-        "date": "2026-12-04",
-        "valeur": 4.0,
-        "age_jours": 2,
-        "variation": 1.0
+        "date": "2026-12-06",
+        "valeur": 5.0,
+        "age_jours": 0,
+        "variation": 5.0
        }
       ],
       "attention": []
@@ -2540,10 +3473,10 @@
        {
         "adaptateur": "certificats",
         "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
-        "date": "2026-12-04",
-        "valeur": 4.0,
-        "age_jours": 1,
-        "variation": 1.0
+        "date": "2026-12-05",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -4.0
        }
       ],
       "attention": []
@@ -3439,9 +4372,9 @@
        {
         "adaptateur": "fred:DFF",
         "source": "taux directeur effectif de la Réserve fédérale (FRED DFF) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valeur": 3.89,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0
        }
       ],
@@ -4145,10 +5078,10 @@
        {
         "adaptateur": "federal_register:tous:Treasury",
         "source": "textes du Trésor déposés au Federal Register",
-        "date": "2026-11-27",
-        "valeur": 3.0,
-        "age_jours": 7,
-        "variation": 3.0
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
        }
       ],
       "attention": []
@@ -5498,10 +6431,10 @@
        {
         "adaptateur": "federal_register:tous:Treasury",
         "source": "textes du Trésor déposés au Federal Register",
-        "date": "2026-11-27",
-        "valeur": 3.0,
-        "age_jours": 5,
-        "variation": 3.0
+        "date": "2026-12-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
        }
       ],
       "attention": []
@@ -6540,20 +7473,20 @@
         "adaptateur": "gestes:RUS:UKR",
         "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
         "date": "2026-11-30",
-        "valeur": 17.0,
+        "valeur": 28.0,
         "age_jours": 1,
-        "variation": -21.0,
-        "z": -0.67,
+        "variation": -10.0,
+        "z": -0.32,
         "anormal": false
        },
        {
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 1812.0,
+        "valeur": 1999.0,
         "age_jours": 0,
-        "variation": -7628.0,
-        "z": -1.93,
+        "variation": -7441.0,
+        "z": -1.88,
         "anormal": false
        }
       ],
@@ -6631,9 +7564,9 @@
         "date": "2026-11-12",
         "valeur": 11.0,
         "age_jours": 19,
-        "variation": 10.0,
-        "z": 0.34,
-        "anormal": false
+        "variation": -66.0,
+        "z": -2.38,
+        "anormal": true
        }
       ],
       "attention": []
@@ -6991,9 +7924,9 @@
         "date": "2026-11-12",
         "valeur": 11.0,
         "age_jours": 19,
-        "variation": 10.0,
-        "z": 0.34,
-        "anormal": false
+        "variation": -66.0,
+        "z": -2.38,
+        "anormal": true
        }
       ],
       "attention": []
