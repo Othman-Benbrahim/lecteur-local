@@ -186,6 +186,7 @@ button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;
   <div class="espaces" id="choixEspace" role="radiogroup" aria-label="Où chercher">
     <button type="button" role="radio" aria-checked="true" data-espace="actualite">Actualité</button>
     <button type="button" role="radio" aria-checked="false" data-espace="veille">Veille (arXiv, GitHub, Zenodo)</button>
+    <button type="button" role="radio" aria-checked="false" data-espace="officiel" title="Introductions en Bourse, fusions, offres publiques déposées à la SEC (titres, dates et liens seulement)">Dépôts SEC</button>
   </div>
   <div class="espaces tris" id="choixTri" role="radiogroup" aria-label="Ordre des résultats">
     <button type="button" role="radio" aria-checked="true" data-tri="recents">Récents d'abord</button>
@@ -266,7 +267,7 @@ const SIGNAUX = [
   ["mots_faux", "Mots-clés faux", "Les mots-clés ou les thèmes affichés ne correspondent pas à l'article"],
   ["traduction_fausse", "Traduction fausse", "La traduction du titre est fausse ou trompeuse"]];
 let cle = lire("recherche_cle"), base = lire("recherche_base"), derniere = "", moteur = "", tout = [], page = 1;
-let espace = "actualite";   // « actualite » (flux et briefs) ou « veille » : jamais mélangés (décision du 2026-12-05)
+let espace = "actualite";   // « actualite » (flux et briefs), « veille » ou « officiel » (dépôts SEC, 2026-12-08) : jamais mélangés
 let origine = "libre";
 let mode = "mots";          // « mots » ou « question » (2026-12-05 : une question entière, notes « utile pour trancher »)
 let tri = "recents";        // « recents » (par défaut, décision de l'auteur) ou « utiles » (selon ses notes)      // d'où vient la recherche : « libre », « nuage » ou « metaculus » (enregistré avec chaque note)
