@@ -1,7 +1,7 @@
 """Essai d'extraction « à la LangExtract » sur le téléphone (2026-12-08, accord de l'auteur à 19 h 10).
 
-Une seule page, dont la décision est connue : le communiqué du FOMC du 18 décembre 2024 (baisse de 1/4 de point, nouvelle
-fourchette 4-1/4 à 4-1/2 %, un vote contre : Beth M. Hammack). On demande à chaque modèle local (llama-server) une fiche
+Cinq communiqués du FOMC dont la décision est connue (liste CAS : baisses de 1/4 et 1/2 point, statu quo unanime,
+statu quo avec deux votes contre ; deux sont postérieurs à l'entraînement des modèles). On demande à chaque modèle local (llama-server) une fiche
 JSON : décision, variation, fourchette, votes contre, et, comme LangExtract, la PHRASE EXACTE du texte qui appuie la
 décision et les votes. On vérifie ensuite : (1) les valeurs contre la vérité connue ; (2) que chaque citation se trouve
 mot pour mot dans la page (sinon : inventée) ; (3) le temps.
@@ -24,11 +24,23 @@ import urllib.request
 import urllib.robotparser
 from html.parser import HTMLParser
 
-URL = "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm"
+BASE = "https://www.federalreserve.gov/newsevents/pressreleases/monetary{}a.htm"
+# 2026-12-08, 19 h 41 (demande de l'auteur : plusieurs cas, dont des cas plus durs) : vérités vérifiées sur les
+# communiqués officiels. Juillet et septembre 2025 sont postérieurs à l'entraînement de Qwen3 (avril 2025).
+CAS = [
+    ("20241218", {"decision": "baisse", "variation_points": 0.25, "fourchette_basse": 4.25, "fourchette_haute": 4.5,
+                  "votes_contre": 1, "noms_contre": ["hammack"]}),
+    ("20240918", {"decision": "baisse", "variation_points": 0.5, "fourchette_basse": 4.75, "fourchette_haute": 5.0,
+                  "votes_contre": 1, "noms_contre": ["bowman"]}),
+    ("20250129", {"decision": "maintien", "variation_points": 0.0, "fourchette_basse": 4.25, "fourchette_haute": 4.5,
+                  "votes_contre": 0, "noms_contre": []}),
+    ("20250730", {"decision": "maintien", "variation_points": 0.0, "fourchette_basse": 4.25, "fourchette_haute": 4.5,
+                  "votes_contre": 2, "noms_contre": ["bowman", "waller"]}),
+    ("20250917", {"decision": "baisse", "variation_points": 0.25, "fourchette_basse": 4.0, "fourchette_haute": 4.25,
+                  "votes_contre": 1, "noms_contre": ["miran"]}),
+]
 UA = "alphabet-situationnel/0.10 (recherche non commerciale ; https://github.com/Othman-Benbrahim/metac-bot-template)"
 PORT = 8089
-VERITE = {"decision": "baisse", "variation_points": 0.25, "fourchette_basse": 4.25, "fourchette_haute": 4.5,
-          "votes_contre": 1, "noms_contre": "hammack"}
 
 SCHEMA = {
     "type": "object",
@@ -107,7 +119,7 @@ def texte_page(html: str) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
-def lire_page() -> str:
+def lire_page(url: str) -> str:
     # robots.txt lu AVEC notre identifiant (le lecteur standard de Python se présente sous un nom générique, que
     # certains sites refusent : il conclut alors à tort que tout est interdit). Absent ou illisible = autorisé,
     # refus explicite = arrêt (même règle que politesse.autorise sur le serveur).
@@ -116,13 +128,19 @@ def lire_page() -> str:
         with urllib.request.urlopen(req, timeout=30) as r:
             rp = urllib.robotparser.RobotFileParser()
             rp.parse(r.read().decode("utf-8", "replace").splitlines())
-            if not rp.can_fetch(UA, URL):
+            if not rp.can_fetch(UA, url):
                 sys.exit("robots.txt de la Fed refuse cette page : essai arrêté")
     except (urllib.error.URLError, OSError):
         pass
-    req = urllib.request.Request(URL, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return texte_page(r.read().decode("utf-8", "replace"))
+    for u in (url, url.replace("/newsevents/pressreleases/", "/monetarypolicy/")):
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return texte_page(r.read().decode("utf-8", "replace"))
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+    raise RuntimeError(f"page introuvable : {url}")
 
 
 def cite(citation: str, texte: str) -> bool:
@@ -130,19 +148,21 @@ def cite(citation: str, texte: str) -> bool:
     return len(c) >= 20 and c in norme(texte)
 
 
-def noter(fiche: dict, texte: str) -> dict:
-    v = VERITE
-    ok = {
+def noter(fiche: dict, texte: str, v: dict) -> dict:
+    noms = [str(n).lower() for n in fiche.get("noms_contre", []) if str(n).strip()]
+    cv = fiche.get("citation_votes_contre", "") or ""
+    return {
         "décision": fiche.get("decision") == v["decision"],
         "variation": abs(float(fiche.get("variation_points", -1)) - v["variation_points"]) < 1e-6,
         "fourchette": (abs(float(fiche.get("fourchette_basse", -1)) - v["fourchette_basse"]) < 1e-6 and
                        abs(float(fiche.get("fourchette_haute", -1)) - v["fourchette_haute"]) < 1e-6),
         "votes contre": int(fiche.get("votes_contre", -1)) == v["votes_contre"],
-        "nom": any(v["noms_contre"] in str(n).lower() for n in fiche.get("noms_contre", [])),
+        "noms": (len(noms) == len(v["noms_contre"]) and
+                 all(any(x in n for n in noms) for x in v["noms_contre"])),
         "citation décision trouvée": cite(fiche.get("citation_decision", ""), texte),
-        "citation votes trouvée": cite(fiche.get("citation_votes_contre", ""), texte),
+        # aucun vote contre : la citation doit être vide ; sinon, retrouvée mot pour mot
+        "citation votes": (not cv.strip()) if v["votes_contre"] == 0 else cite(cv, texte),
     }
-    return ok
 
 
 def demander(texte: str, port: int = PORT) -> tuple[dict, float]:
@@ -193,31 +213,44 @@ def attendre(port: int, maxi: float = 300) -> bool:
 
 
 def principal(modeles: list[str]) -> int:
-    print("lecture du communiqué du FOMC du 18 décembre 2024…", flush=True)
-    texte = lire_page()
-    print(f"texte : {len(texte.split())} mots (gardé en mémoire seulement)\n", flush=True)
+    pages = {}
+    for d, _ in CAS:
+        try:
+            pages[d] = lire_page(BASE.format(d))
+            print(f"communiqué du {d} : {len(pages[d].split())} mots", flush=True)
+        except Exception as e:
+            print(f"communiqué du {d} : illisible ({type(e).__name__})", flush=True)
+        time.sleep(2)
+    print("(textes gardés en mémoire seulement)\n", flush=True)
     for m in modeles:
         nom = m.rsplit("/", 1)[-1]
         print(f"== {nom}", flush=True)
         srv = subprocess.Popen(["llama-server", "-m", m, "--jinja", "-t", "4", "-c", "8192", "--port", str(PORT)],
                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        total, maxi, temps = 0, 0, 0.0
         try:
             if not attendre(PORT):
                 print("   le modèle n'a pas démarré\n")
                 continue
-            try:
-                fiche, duree = demander(texte)
-            except Exception as e:
-                print(f"   échec : {type(e).__name__} {str(e)[:120]}\n")
-                continue
-            ok = noter(fiche, texte)
-            print(f"   durée : {duree:.0f} s")
-            print(f"   fiche : décision={fiche.get('decision')} variation={fiche.get('variation_points')} "
-                  f"fourchette={fiche.get('fourchette_basse')}-{fiche.get('fourchette_haute')} "
-                  f"votes contre={fiche.get('votes_contre')} {fiche.get('noms_contre')}")
-            for k, v in ok.items():
-                print(f"   {'OK ' if v else 'NON'} {k}")
-            print(f"   score : {sum(ok.values())}/{len(ok)}\n", flush=True)
+            for d, v in CAS:
+                if d not in pages:
+                    continue
+                try:
+                    fiche, duree = demander(pages[d])
+                except Exception as e:
+                    print(f"   {d} : échec ({type(e).__name__})", flush=True)
+                    maxi += 7
+                    continue
+                ok = noter(fiche, pages[d], v)
+                total, maxi, temps = total + sum(ok.values()), maxi + len(ok), temps + duree
+                rates = [k for k, x in ok.items() if not x]
+                print(f"   {d} : {sum(ok.values())}/{len(ok)} en {duree:.0f} s"
+                      + (f"  — raté : {', '.join(rates)}" if rates else ""), flush=True)
+                if rates:
+                    print(f"      fiche : {fiche.get('decision')} {fiche.get('variation_points')} "
+                          f"{fiche.get('fourchette_basse')}-{fiche.get('fourchette_haute')} "
+                          f"contre={fiche.get('votes_contre')} {fiche.get('noms_contre')}", flush=True)
+            print(f"   TOTAL : {total}/{maxi}, {temps:.0f} s en tout\n", flush=True)
         finally:
             srv.terminate()
             try:
