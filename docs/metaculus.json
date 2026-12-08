@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-08T13:44+00:00",
+ "genere_le": "2026-12-08T19:36+00:00",
  "stats": {
-  "questions": 145,
+  "questions": 146,
   "binaires": 56,
-  "ouvertes": 118,
+  "ouvertes": 119,
   "a_relever": 2,
   "resolues": 25,
   "resolues_binaires": 9,
@@ -3482,6 +3482,18 @@
    "statut": "ouverte"
   },
   {
+   "id": "47084",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be Lake Mead’s elevation at the end of 2026?",
+   "url": "https://www.metaculus.com/questions/46826",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ 1 042",
+   "date_prevision": "2026-12-08",
+   "statut": "ouverte"
+  },
+  {
    "id": "47029",
    "type": "numérique",
    "mises_a_jour": 1,
@@ -3811,9 +3823,9 @@
   }
  ],
  "cheminement": {
-  "releves": 27,
+  "releves": 28,
   "releves_ecartes": 5,
-  "questions_relevees": 29,
+  "questions_relevees": 30,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -3826,10 +3838,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00195,
+    "cout_par_question": 0.00189,
     "appels_par_question": 1.1,
     "prix_inconnu": false,
-    "part": 0.0151
+    "part": 0.0149
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -3842,7 +3854,7 @@
     "cout_par_question": 0.01036,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0804
+    "part": 0.0815
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -3852,7 +3864,7 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00044,
+    "cout_par_question": 0.00043,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
     "part": 0.0034
@@ -3865,10 +3877,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00374,
+    "cout_par_question": 0.00375,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.029
+    "part": 0.0295
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -3878,10 +3890,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00503,
+    "cout_par_question": 0.00506,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.039
+    "part": 0.0398
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -3891,10 +3903,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.02012,
+    "cout_par_question": 0.02022,
     "appels_par_question": 3.0,
     "prix_inconnu": false,
-    "part": 0.1561
+    "part": 0.159
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -3906,10 +3918,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00335,
-    "appels_par_question": 1.8,
+    "cout_par_question": 0.00323,
+    "appels_par_question": 1.7,
     "prix_inconnu": false,
-    "part": 0.026
+    "part": 0.0254
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -3920,7 +3932,7 @@
      "gpt-5-mini",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00022,
+    "cout_par_question": 0.00021,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
     "part": 0.0017
@@ -3933,10 +3945,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00129,
+    "cout_par_question": 0.00125,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.01
+    "part": 0.0098
    },
    {
     "cle": "alphabet_bot._critique",
@@ -3959,10 +3971,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00036,
+    "cout_par_question": 0.00034,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0028
+    "part": 0.0027
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -3975,10 +3987,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.0028,
+    "cout_par_question": 0.00286,
     "appels_par_question": 1.6,
     "prix_inconnu": false,
-    "part": 0.0217
+    "part": 0.0225
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -3991,7 +4003,7 @@
     "cout_par_question": 0.00147,
     "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.0114
+    "part": 0.0116
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -4002,10 +4014,10 @@
      "gpt-5-mini",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.002,
+    "cout_par_question": 0.00193,
     "appels_par_question": 1.1,
     "prix_inconnu": false,
-    "part": 0.0155
+    "part": 0.0152
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -4015,10 +4027,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.05652,
-    "appels_par_question": 4.6,
+    "cout_par_question": 0.05563,
+    "appels_par_question": 4.5,
     "prix_inconnu": false,
-    "part": 0.4386
+    "part": 0.4374
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -4028,10 +4040,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00162,
+    "cout_par_question": 0.00156,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0126
+    "part": 0.0123
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -4041,10 +4053,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00539,
+    "cout_par_question": 0.00521,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0418
+    "part": 0.041
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -4054,10 +4066,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00141,
+    "cout_par_question": 0.00136,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0109
+    "part": 0.0107
    },
    {
     "cle": "main.run_research",
@@ -4069,10 +4081,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00217,
+    "cout_par_question": 0.0021,
     "appels_par_question": 1.7,
     "prix_inconnu": false,
-    "part": 0.0168
+    "part": 0.0165
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -4084,10 +4096,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00851,
-    "appels_par_question": 4.2,
+    "cout_par_question": 0.00822,
+    "appels_par_question": 4.0,
     "prix_inconnu": false,
-    "part": 0.066
+    "part": 0.0646
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -4103,11 +4115,11 @@
     "part": 0.0009
    }
   ],
-  "cout_modele_par_question": 0.1289,
+  "cout_modele_par_question": 0.1272,
   "cout_par_question": {
-   "moyenne": 0.1215,
-   "moyenne_comptee_avant_correction": 0.2181,
-   "n": 136,
+   "moyenne": 0.1211,
+   "moyenne_comptee_avant_correction": 0.2171,
+   "n": 137,
    "lignes_corrigees": 111
   },
   "decision": {
@@ -4123,7 +4135,7 @@
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 30,
+    "adresses du texte": 31,
     "keenable": 15
    },
    "recherches_classe_reference": {
@@ -4143,14 +4155,14 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-08T06:55Z",
+  "date": "2026-12-08T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
-   "retard": 3,
-   "partiel": 4,
+   "retard": 4,
+   "partiel": 5,
    "attente": 0,
-   "ok": 57
+   "ok": 56
   },
   "alertes_bot": [],
   "serveur": {
@@ -4185,10 +4197,10 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
-  "total": 64,
+  "total": 65,
   "bot": [
    {
     "nom": "collecte_elections",
@@ -4253,7 +4265,7 @@
      {
       "fichier": "registre/eia.csv",
       "etat": "retard",
-      "age_jours": 5.2
+      "age_jours": 5.7
      }
     ]
    },
@@ -4267,7 +4279,7 @@
      {
       "fichier": "registre/matieres",
       "etat": "retard",
-      "age_jours": 5.2
+      "age_jours": 5.7
      }
     ]
    },
@@ -4281,7 +4293,41 @@
      {
       "fichier": "registre/prix-alimentaires.csv",
       "etat": "retard",
-      "age_jours": 17.6
+      "age_jours": 18.1
+     }
+    ]
+   },
+   {
+    "nom": "donnees_gjp",
+    "lieu": "serveur",
+    "etat": "retard",
+    "rythme_jours": 0.041666666666666664,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "donnees/gjp-revisions/CITATION.cff",
+      "etat": "retard",
+      "age_jours": 3.4
+     },
+     {
+      "fichier": "donnees/gjp-revisions/LICENSE.md",
+      "etat": "retard",
+      "age_jours": 3.4
+     },
+     {
+      "fichier": "donnees/gjp-revisions/README.md",
+      "etat": "retard",
+      "age_jours": 3.4
+     },
+     {
+      "fichier": "donnees/gjp-revisions/data_dictionary.csv",
+      "etat": "retard",
+      "age_jours": 3.4
+     },
+     {
+      "fichier": "registre/gjp-schema.json",
+      "etat": "retard",
+      "age_jours": 3.3
      }
     ]
    },
@@ -4295,7 +4341,7 @@
      {
       "fichier": "registre/secheresse-usdm.csv",
       "etat": "retard",
-      "age_jours": 3.9
+      "age_jours": 4.4
      }
     ]
    },
@@ -4309,7 +4355,26 @@
      {
       "fichier": "registre/publications-nbs.csv",
       "etat": "retard",
-      "age_jours": 6.3
+      "age_jours": 6.8
+     }
+    ]
+   },
+   {
+    "nom": "collecte_edgar",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 1.0,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "registre/edgar-trimestres.csv",
+      "etat": "retard",
+      "age_jours": 3.5
+     },
+     {
+      "fichier": "registre/mise-au-point/resultats-entreprises-v2.json",
+      "etat": "retard",
+      "age_jours": 3.5
      }
     ]
    },
@@ -4323,12 +4388,12 @@
      {
       "fichier": "registre/portwatch-detroits.csv",
       "etat": "retard",
-      "age_jours": 6.3
+      "age_jours": 6.8
      },
      {
       "fichier": "registre/portwatch-ports.csv",
       "etat": "retard",
-      "age_jours": 3.8
+      "age_jours": 4.3
      }
     ]
    },
@@ -4342,12 +4407,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 6.3
+      "age_jours": 6.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 6.3
+      "age_jours": 6.8
      }
     ]
    }
@@ -4363,7 +4428,7 @@
   ]
  },
  "suivi": {
-  "date": "2026-12-08T06:55Z",
+  "date": "2026-12-08T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 9,
