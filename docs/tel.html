@@ -42,6 +42,8 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <h2>Test de vitesse d'un petit modèle de langue</h2>
 <p>Installe llama.cpp, télécharge deux petits modèles publics (environ 3,6 Go en tout, en Wi-Fi) et mesure leur vitesse. Quelques minutes ; envoie ensuite une photo de la fin à Claude.</p>
 <div class="cmd"><code>curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/test_modele.sh | bash</code><button>Copier</button></div>
+<p>Même test avec la compression Q4_0 (lecture plus rapide sur les puces ARM, à vérifier) :</p>
+<div class="cmd"><code>curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/test_modele.sh | QUANT=Q4_0 bash</code><button>Copier</button></div>
 
 <h2>Installation complète en une commande</h2>
 <p class="alerte">Avant : crée une <b>nouvelle clé de lecture</b> sur huggingface.co (Settings → Access Tokens → Create new token → type <b>Read</b>) et copie-la avec son bouton Copier. Le script te la demandera.</p>
