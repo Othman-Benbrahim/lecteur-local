@@ -108,12 +108,17 @@ def texte_page(html: str) -> str:
 
 
 def lire_page() -> str:
-    rp = urllib.robotparser.RobotFileParser("https://www.federalreserve.gov/robots.txt")
+    # robots.txt lu AVEC notre identifiant (le lecteur standard de Python se présente sous un nom générique, que
+    # certains sites refusent : il conclut alors à tort que tout est interdit). Absent ou illisible = autorisé,
+    # refus explicite = arrêt (même règle que politesse.autorise sur le serveur).
     try:
-        rp.read()
-        if not rp.can_fetch(UA, URL):
-            sys.exit("robots.txt de la Fed refuse cette page : essai arrêté")
-    except Exception:
+        req = urllib.request.Request("https://www.federalreserve.gov/robots.txt", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            rp = urllib.robotparser.RobotFileParser()
+            rp.parse(r.read().decode("utf-8", "replace").splitlines())
+            if not rp.can_fetch(UA, URL):
+                sys.exit("robots.txt de la Fed refuse cette page : essai arrêté")
+    except (urllib.error.URLError, OSError):
         pass
     req = urllib.request.Request(URL, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as r:
