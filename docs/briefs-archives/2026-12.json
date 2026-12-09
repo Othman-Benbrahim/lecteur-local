@@ -1,19 +1,1106 @@
 {
- "genere_le": "2026-12-08T19:36:24+00:00",
+ "genere_le": "2026-12-09T15:32:02+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 128,
-  "jours": 7,
-  "dernier": "2026-12-08",
+  "briefs": 144,
+  "jours": 8,
+  "dernier": "2026-12-09",
   "faits": {
-   "relayé": 193,
-   "affirmé par le média": 43,
-   "affirmé par un média d'État": 23,
-   "vérifié dans la source": 61,
+   "vérifié dans la source": 76,
+   "relayé": 210,
+   "affirmé par le média": 51,
+   "affirmé par un média d'État": 26,
    "chiffre non retrouvé dans la source": 9
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-08",
+   "url": "https://en.mercopress.com/2026/12/08/brazil-s-foreign-ministry-evacuated-over-threat-by-man-outside-its-brasilia-headquarters?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Évacuation du ministère brésilien des Affaires étrangères après une menace à Brasilia",
+   "faits": [
+    {
+     "fait": "Un homme a menacé de s’immoler devant le palais Itamaraty, siège du ministère brésilien des Affaires étrangères à Brasilia.",
+     "chiffre": "",
+     "origine": "mercopress.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "L’Esplanade des Ministères, où se trouvent les institutions politiques majeures, a été fermée à la circulation par la police militaire.",
+     "chiffre": "",
+     "origine": "mercopress.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "L’homme, qui s’est aspergé d’essence et a menacé de faire exploser un véhicule, a finalement été maîtrisé par les forces de l’ordre.",
+     "chiffre": "",
+     "origine": "mercopress.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document relate un incident sécuritaire ayant entraîné l’évacuation temporaire d’un ministère et la fermeture d’un lieu central du pouvoir brésilien. Il souligne les mesures de précaution prises sans préciser les motivations ou l’identité de l’individu.",
+   "compartiments": [],
+   "limites": [
+    "Les raisons exactes de la menace ou les revendications de l’individu ne sont pas mentionnées.",
+    "Aucune information n’est donnée sur d’éventuelles conséquences politiques ou administratives de cet incident."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://en.mercopress.com/2026/12/08/brazil-s-foreign-ministry-evacuated-over-threat-by-man-outside-its-brasilia-headquarters?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-09",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Tensions régionales : sanctions américaines accrues et tir houthi sur Riyad",
+   "faits": [
+    {
+     "fait": "Les États-Unis renforcent leurs sanctions dans le cadre des tensions et hostilités liées à l'Iran.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un missile tiré par les Houthis a touché un bâtiment de type tour à Riyad.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Selon Al Jazeera, ces événements illustrent un durcissement des sanctions économiques par Washington et une portée des frappes houthies touchant la capitale saoudienne.",
+   "compartiments": [
+    "guerre-levant:iran",
+    "politique-americaine:sanctions"
+   ],
+   "limites": [
+    "Le document ne donne aucun détail sur la nature précise des sanctions imposées.",
+    "Aucune précision n'est apportée sur les éventuels dégâts ou victimes causés par le missile à Riyad."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:iran",
+      "series": [
+       {
+        "adaptateur": "gestes:IRN:ISR",
+        "source": "nombre de gestes de l'Iran envers Israël (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 1.0,
+        "age_jours": 9,
+        "variation": -1.0,
+        "z": -0.17,
+        "anormal": false
+       },
+       {
+        "adaptateur": "ooni:IR",
+        "source": "coupures et censure d'internet en Iran (OONI)",
+        "date": "2026-12-07",
+        "valeur": 0.11027568922305764,
+        "age_jours": 2,
+        "variation": -0.07176314572839868,
+        "z": -3.62,
+        "anormal": true
+       },
+       {
+        "adaptateur": "paire:IL:IR:force",
+        "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
+        "date": "2026-12-07",
+        "valeur": 2.0,
+        "age_jours": 2,
+        "variation": 2.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions:IR",
+        "source": "listes de sanctions (désignations visant l'Iran)",
+        "date": "2026-12-08",
+        "valeur": 25.0,
+        "age_jours": 1,
+        "variation": 15.0,
+        "z": 1.45,
+        "anormal": false
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "listes de sanctions (désignations visant la Russie)",
+        "date": "2026-12-08",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": -16.0,
+        "z": -0.6,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register:tous:Treasury",
+        "source": "textes du Trésor déposés au Federal Register",
+        "date": "2026-12-07",
+        "valeur": 1.0,
+        "age_jours": 2,
+        "variation": 1.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-09",
+   "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Les États-Unis annoncent de nouvelles sanctions contre un réseau de transport maritime lié à l’Iran",
+   "faits": [
+    {
+     "fait": "Les États-Unis imposent des sanctions à deux pétroliers et plusieurs individus et entreprises pour avoir transporté des centaines de millions de dollars de pétrole iranien.",
+     "chiffre": "",
+     "origine": "Département du Trésor des États-Unis",
+     "statut": "relayé (attribué à Département du Trésor des États-Unis)"
+    },
+    {
+     "fait": "Le secrétaire au Trésor, Scott Bessent, annonce une contraction de 25 % du PIB iranien entre mars 2026 et mars 2027.",
+     "chiffre": "25 %",
+     "origine": "Département du Trésor des États-Unis",
+     "statut": "relayé (attribué à Département du Trésor des États-Unis)"
+    },
+    {
+     "fait": "Les sanctions ciblent des actifs détenus aux États-Unis et interdisent les transactions avec les personnes et entreprises sanctionnées.",
+     "chiffre": "",
+     "origine": "Département du Trésor des États-Unis",
+     "statut": "relayé (attribué à Département du Trésor des États-Unis)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que les États-Unis renforcent leur pression économique sur l’Iran via des sanctions ciblées et une campagne discrète. Il indique aussi une possible levée partielle de restrictions pour réduire les coûts du fret maritime, tout en maintenant une posture de blocage naval.",
+   "compartiments": [
+    "monnaie-pouvoir:sanctions_financieres",
+    "politique-americaine:sanctions"
+   ],
+   "limites": [
+    "Le document ne précise pas l’impact réel des sanctions sur l’économie iranienne.",
+    "Il ne détaille pas les réactions des pays tiers concernés par les sanctions."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "monnaie-pouvoir:sanctions_financieres",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions:IR",
+        "source": "listes de sanctions (désignations visant l'Iran)",
+        "date": "2026-12-08",
+        "valeur": 25.0,
+        "age_jours": 1,
+        "variation": 15.0,
+        "z": 1.45,
+        "anormal": false
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "listes de sanctions (désignations visant la Russie)",
+        "date": "2026-12-08",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": -16.0,
+        "z": -0.6,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register:tous:Treasury",
+        "source": "textes du Trésor déposés au Federal Register",
+        "date": "2026-12-07",
+        "valeur": 1.0,
+        "age_jours": 2,
+        "variation": 1.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "25 %",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "sanctions:IR",
+      "source": "listes de sanctions (désignations visant l'Iran)",
+      "date": "2026-12-08",
+      "valeur": 25.0
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-08",
+   "url": "https://www.atlanticcouncil.org/news/press-releases/atlantic-council-launches-bipartisan-task-force-to-develop-a-new-framework-for-global-security-and-prosperity/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Lancement d'un groupe de travail de l'Atlantic Council sur la sécurité mondiale",
+   "faits": [
+    {
+     "fait": "L'Atlantic Council a créé un groupe de travail transpartisan chargé d'élaborer un nouveau modèle pour la sécurité et la prospérité internationales.",
+     "chiffre": "",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Coprésidée par Lael Brainard, Stephen Hadley et Meghan O’Sullivan, l'équipe prévoit de publier un rapport stratégique dans l'année à venir.",
+     "chiffre": "",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "La structure rassemble d'anciens responsables publics, des dirigeants d'entreprises ainsi que des experts académiques et techniques.",
+     "chiffre": "",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "L'organisation affirme vouloir fournir une feuille de route opérationnelle pour orienter les futures administrations américaines et leurs alliés face aux transformations profondes de l'ordre géopolitique international.",
+   "compartiments": [],
+   "limites": [
+    "Le texte ne détaille pas les mesures stratégiques concrètes qui seront proposées.",
+    "Rien ne garantit que les futures administrations publiques reprendront les recommandations de ce groupe non gouvernemental."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://www.atlanticcouncil.org/news/press-releases/atlantic-council-launches-bipartisan-task-force-to-develop-a-new-framework-for-global-security-and-prosperity/",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-08",
+   "url": "https://legrandcontinent.eu/fr/2026/12/08/la-moitie-des-francais-accueille-favorablement-la-politique-de-rearmement-de-lallemagne/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "La moitié des Français favorables au réarmement allemand",
+   "faits": [
+    {
+     "fait": "50 % des Français jugent positive la volonté allemande de créer la première armée conventionnelle d'Europe",
+     "chiffre": "50 %",
+     "origine": "sondage Eurobazooka",
+     "statut": "relayé (attribué à sondage Eurobazooka)"
+    }
+   ],
+   "ce_que_ca_change": "Ce sondage indique un soutien majoritaire en France à la politique de réarmement de l'Allemagne, ce qui pourrait influencer les débats sur la défense européenne et les relations franco-allemandes.",
+   "compartiments": [
+    "humain:opinion_publique"
+   ],
+   "limites": [
+    "Le sondage ne précise pas les motifs de cette opinion.",
+    "Aucune comparaison avec d'autres pays ou périodes n'est fournie."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://legrandcontinent.eu/fr/2026/12/08/la-moitie-des-francais-accueille-favorablement-la-politique-de-rearmement-de-lallemagne/",
+    "compartiments": [
+     {
+      "compartiment": "humain:opinion_publique",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "50 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-09",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "La Cour suprême américaine examine les règles électorales de l'Arizona",
+   "faits": [
+    {
+     "fait": "La Cour suprême examine si les lois de l'Arizona sur la preuve de citoyenneté violent l'interdiction de purger des listes électorales avant un scrutin.",
+     "chiffre": "90",
+     "origine": "Reuters et The Associated Press via Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les juges conservateurs Brett Kavanaugh et Amy Coney Barrett sont apparus indécis en interrogeant les deux parties sur la légalité de ces mesures.",
+     "chiffre": "",
+     "origine": "Reuters et The Associated Press via Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le parlement républicain de l'Arizona avait approuvé ces dispositions électorales restrictives en 2022 pour renforcer la sécurité du vote.",
+     "chiffre": "2022",
+     "origine": "Reuters et The Associated Press via Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "La décision à venir précisera les limites imposées aux États pour vérifier la citoyenneté des électeurs et radier des inscrits à l'approche des élections.",
+   "compartiments": [
+    "politique-americaine:tribunaux",
+    "politique-americaine:elections"
+   ],
+   "limites": [
+    "Le document ne mentionne pas la date à laquelle la Cour suprême rendra son verdict.",
+    "L'article n'indique pas le résultat final du vote des juges."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:tribunaux",
+      "series": [
+       {
+        "adaptateur": "tribunaux:scotus",
+        "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+        "date": "2026-12-04",
+        "valeur": 11.0,
+        "age_jours": 5,
+        "variation": 8.0
+       },
+       {
+        "adaptateur": "tribunaux:cadc",
+        "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+        "date": "2026-12-07",
+        "valeur": 3.0,
+        "age_jours": 2,
+        "variation": 3.0
+       },
+       {
+        "adaptateur": "proces",
+        "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+        "date": "2026-11-01",
+        "valeur": 7.0,
+        "age_jours": 38,
+        "variation": -17.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:elections",
+      "series": [
+       {
+        "adaptateur": "elections:US",
+        "source": "jours avant la prochaine élection connue aux États-Unis (Wikidata)",
+        "date": "2026-12-09",
+        "valeur": 23.0,
+        "age_jours": 0,
+        "variation": -1.0
+       },
+       {
+        "adaptateur": "manifestations:US",
+        "source": "manifestations par jour aux États-Unis (GDELT)",
+        "date": "2026-12-07",
+        "valeur": 164.0,
+        "age_jours": 2,
+        "variation": 70.0,
+        "z": 1.01,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "90",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "manifestations:US",
+      "source": "manifestations par jour aux États-Unis (GDELT)",
+      "date": "2026-12-06",
+      "valeur": 94.0
+     },
+     {
+      "chiffre": "2022",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-09",
+   "url": "https://www.dawn.com/news/2050007/life-insurance-terms-must-be-read-before-signing-fcc",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "La Cour constitutionnelle fédérale du Pakistan rappelle l'importance de lire les contrats d'assurance-vie avant signature",
+   "faits": [
+    {
+     "fait": "La Cour constitutionnelle fédérale (FCC) du Pakistan a rappelé aux futurs souscripteurs de contrats d'assurance-vie de lire attentivement toutes les clauses avant de signer.",
+     "chiffre": "",
+     "origine": "FCC (Cour constitutionnelle fédérale du Pakistan)",
+     "statut": "relayé (attribué à FCC (Cour constitutionnelle fédérale du Pakistan))"
+    },
+    {
+     "fait": "Un assuré a obtenu gain de cause pour obtenir le remboursement intégral de 1,6 million de roupies de primes versées sur deux polices d'assurance-vie.",
+     "chiffre": "1,6 million",
+     "origine": "Président du Pakistan (via une représentation)",
+     "statut": "relayé (attribué à Président du Pakistan (via une représentation))"
+    },
+    {
+     "fait": "La FCC a précisé que la valeur de rachat d'une police d'assurance-vie dépend de la loi et du contrat, et peut être inférieure aux primes versées en cas de retrait anticipé.",
+     "chiffre": "",
+     "origine": "FCC (Cour constitutionnelle fédérale du Pakistan)",
+     "statut": "relayé (attribué à FCC (Cour constitutionnelle fédérale du Pakistan))"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l'obligation pour les assurés de bien comprendre les termes des contrats d'assurance-vie avant signature. Il rappelle aussi que les valeurs de rachat ne sont pas automatiquement égales aux primes versées et peuvent être réduites en cas de retrait prématuré.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur"
+   ],
+   "limites": [
+    "Le document ne précise pas si les pratiques de vente des banques ont été modifiées après ce jugement.",
+    "Il n'indique pas si d'autres assurés ont bénéficié de remboursements similaires depuis cette décision."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://www.dawn.com/news/2050007/life-insurance-terms-must-be-read-before-signing-fcc",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "1,6 million",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-08",
+   "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
+   "media": "defence24.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
+   "faits": [
+    {
+     "fait": "Le gouvernement ukrainien prévoit de réformer le système de mobilisation en réduisant le nombre de reports d'incorporation.",
+     "chiffre": "",
+     "origine": "defence24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le Premier ministre Serhiy Koretskyi avertit que le rythme des dérogations compromet la reconstitution des effectifs de l'armée.",
+     "chiffre": "",
+     "origine": "Serhiy Koretskyi",
+     "statut": "relayé (attribué à Serhiy Koretskyi)"
+    },
+    {
+     "fait": "Les modifications réglementaires prévues toucheront également les entreprises identifiées comme d'importance critique pour le pays.",
+     "chiffre": "",
+     "origine": "defence24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que l'Ukraine entend élargir son vivier de recrutement militaire en limitant les dispenses accordées aux citoyens et aux entreprises étatiques clés.",
+   "compartiments": [
+    "militaire:forces",
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Le document ne fournit aucun chiffre sur le volume des effectifs nécessaires ni sur les dérogations déjà accordées.",
+    "Les modalités précises et le calendrier d'application de ces restrictions ne sont pas détaillés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-09",
+   "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Hyon lance un GPU rivalisant avec les produits internationaux",
+   "faits": [
+    {
+     "fait": "Hyon prévoit de dévoiler un GPU de nouvelle génération, le DCU-4G, capable de rivaliser avec les produits internationaux en performance de cluster de calcul.",
+     "chiffre": "",
+     "origine": "médias financiers chinois",
+     "statut": "relayé (attribué à médias financiers chinois)"
+    },
+    {
+     "fait": "Ce GPU s'accompagnera d'une nouvelle gamme de clusters supernodes basée sur cette puce.",
+     "chiffre": "",
+     "origine": "médias financiers chinois",
+     "statut": "relayé (attribué à médias financiers chinois)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que la Chine accélère le déploiement de ses propres solutions GPU face aux restrictions américaines sur les puces. Cela pourrait réduire sa dépendance aux technologies étrangères dans ce domaine.",
+   "compartiments": [
+    "sciences-techniques:recherche"
+   ],
+   "limites": [
+    "Aucun détail technique précis sur les performances comparées n'est fourni.",
+    "L'origine exacte de l'information (étude, institution) n'est pas précisée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
+    "compartiments": [
+     {
+      "compartiment": "sciences-techniques:recherche",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-08",
+   "url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Hommage et parcours du défenseur bahreïni des droits humains Nabeel Rajab",
+   "faits": [
+    {
+     "fait": "Le défenseur des droits humains bahreïni Nabeel Rajab est mort en exil à Istanbul à l'âge de 62 ans.",
+     "chiffre": "62",
+     "origine": "Khalid Ibrahim",
+     "statut": "relayé (attribué à Khalid Ibrahim)"
+    },
+    {
+     "fait": "Entre 2012 et 2020, il a passé plus de six ans en prison au Bahreïn après avoir dénoncé des abus.",
+     "chiffre": "2012",
+     "origine": "Khalid Ibrahim",
+     "statut": "relayé (attribué à Khalid Ibrahim)"
+    },
+    {
+     "fait": "Le militant a notamment cofondé le Centre bahreïni pour les droits humains et dirigé le Centre du Golfe.",
+     "chiffre": "",
+     "origine": "Khalid Ibrahim",
+     "statut": "relayé (attribué à Khalid Ibrahim)"
+    }
+   ],
+   "ce_que_ca_change": "Le document retrace l'action associative de Nabeel Rajab et détaille la répression subie par les voix critiques au Bahreïn à travers ses multiples condamnations et son exil final.",
+   "compartiments": [
+    "societe-droits:droits_humains",
+    "securite-publique:prisons"
+   ],
+   "limites": [
+    "La cause médicale exacte du décès de Nabeel Rajab n'est pas précisée.",
+    "Le récit émane d'un proche collaborateur dans le cadre d'un texte d'hommage personnel."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy/",
+    "compartiments": [
+     {
+      "compartiment": "societe-droits:droits_humains",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:prisons",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "62",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "2012",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-07",
+   "url": "https://burkina24.com/2026/12/07/cote-divoire-une-operation-policiere-conjointe-avec-le-fbi-demantele-un-reseau-de-sextorsion-a-abobo/",
+   "media": "burkina24.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Démantèlement d'un réseau de sextorsion à Abidjan avec l'appui du FBI",
+   "faits": [
+    {
+     "fait": "Une intervention menée avec le FBI a abouti à l'arrestation de dix-sept suspects de chantage sexuel dans le quartier d'Abobo.",
+     "chiffre": "17",
+     "origine": "burkina24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Ce coup de filet prolonge une précédente intervention ciblant les extorsions sur Internet menée en août 2026.",
+     "chiffre": "août 2026",
+     "origine": "burkina24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, cette opération illustre une coopération entre les autorités ivoiriennes et la police fédérale américaine contre la cybercriminalité financière et le chantage numérique.",
+   "compartiments": [
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le document s'interrompt au milieu d'une phrase et n'expose pas l'ensemble des éléments judiciaires.",
+    "L'identité et la situation légale exacte des personnes arrêtées ne sont pas précisées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://burkina24.com/2026/12/07/cote-divoire-une-operation-policiere-conjointe-avec-le-fbi-demantele-un-reseau-de-sextorsion-a-abobo/",
+    "compartiments": [
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "17",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "août 2026",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-08",
+   "url": "https://www.occrp.org/en/news/spanish-jury-finds-man-guilty-of-killing-police-informant",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Condamnation en Espagne pour le meurtre d'un informateur de police",
+   "faits": [
+    {
+     "fait": "Un jury espagnol a reconnu un ressortissant allemand coupable de l'assassinat d'un informateur serbe de la police allemande.",
+     "chiffre": "",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "L'accusé risque une condamnation à la réclusion criminelle à perpétuité.",
+     "chiffre": "",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "La défense affirme que les jurés n'ont pas démontré la présence du prévenu au moment de l'homicide.",
+     "chiffre": "",
+     "origine": "l'avocat de l'accusé",
+     "statut": "relayé (attribué à l'avocat de l'accusé)"
+    }
+   ],
+   "ce_que_ca_change": "Cette décision judiciaire expose le prévenu à la prison à vie, tandis que son avocat remet en cause la solidité des conclusions du jury concernant sa participation matérielle.",
+   "compartiments": [],
+   "limites": [
+    "Le document n'indique pas la peine exacte qui sera prononcée.",
+    "Les éléments de preuve matériels ayant motivé la décision du jury ne sont pas détaillés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://www.occrp.org/en/news/spanish-jury-finds-man-guilty-of-killing-police-informant",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-08",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+   "media": "cisa.gov",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "CISA alerte sur 7 vulnérabilités critiques dans Malcolm affectant les infrastructures critiques",
+   "faits": [
+    {
+     "fait": "Sept vulnérabilités, dont une critique notée 9,3/10, touchent Malcolm v26.10.0 ou antérieures, permettant des accès non autorisés ou des fuites de données.",
+     "chiffre": "7",
+     "origine": "CISA",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les failles exposent des données sensibles, permettent des redirections malveillantes ou contournent l'authentification dans des systèmes industriels critiques.",
+     "chiffre": "",
+     "origine": "CISA",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un correctif est disponible dans Malcolm v26.11.0, corrigeant les CVE-2026-117672 à CVE-2026-140264.",
+     "chiffre": "",
+     "origine": "CISA",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale des risques concrets pour les infrastructures critiques (énergie, IT, eaux) utilisant Malcolm. Il impose une mise à jour immédiate pour éviter des compromissions. Aucune preuve d'exploitation active n'est mentionnée.",
+   "compartiments": [
+    "information-cyber:cyber"
+   ],
+   "limites": [
+    "Aucune indication sur l'étendue réelle des déploiements vulnérables.",
+    "Les impacts potentiels sur les systèmes non mis à jour ne sont pas quantifiés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [
+       {
+        "adaptateur": "webamon:scans",
+        "source": "analyses d'URL suspectes soumises par jour (Webamon, offre gratuite ; comptes seulement)",
+        "date": "2026-12-08",
+        "valeur": 480473.0,
+        "age_jours": 1,
+        "variation": 84278.0
+       },
+       {
+        "adaptateur": "webamon:new_domains",
+        "source": "nouveaux domaines enregistrés par jour (Webamon ; matière première de l'hameçonnage)",
+        "date": "2026-12-08",
+        "valeur": 367871.0,
+        "age_jours": 1,
+        "variation": -57512.0
+       },
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-09",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "7",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-08",
+   "url": "https://meduza.io/en/news/2026/12/08/a-u-s-government-plane-landed-in-london-after-flying-to-russia-the-flight-s-purpose-remains-unclear-but-another-prisoner-swap-is-a-possibility",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Atterrissage à Londres d'un vol officiel américain venu de Russie",
+   "faits": [
+    {
+     "fait": "Un avion du département américain de la Justice a rejoint Londres après avoir fait escale à Moscou et Saint-Pétersbourg.",
+     "chiffre": "757",
+     "origine": "Flightradar24",
+     "statut": "relayé (attribué à Flightradar24)"
+    },
+    {
+     "fait": "Un cortège des services de sécurité russes transportant régulièrement des détenus notables a quitté l'aéroport moscovite après ce décollage.",
+     "chiffre": "",
+     "origine": "le canal Telegram VChK-OGPU",
+     "statut": "relayé (attribué à le canal Telegram VChK-OGPU)"
+    },
+    {
+     "fait": "Les autorités américaines et russes ont refusé d'expliquer les motifs de cette liaison aérienne.",
+     "chiffre": "",
+     "origine": "Meduza",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Ce vol sans explication officielle alimente les spéculations sur d'éventuels pourparlers confidentiels ou un nouvel échange de prisonniers entre Washington et Moscou.",
+   "compartiments": [
+    "transports-villes:aerien",
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "L'identité des personnes à bord et la raison exacte du voyage restent totalement inconnues.",
+    "L'éventualité d'un échange de prisonniers n'est confirmée par aucune source officielle."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://meduza.io/en/news/2026/12/08/a-u-s-government-plane-landed-in-london-after-flying-to-russia-the-flight-s-purpose-remains-unclear-but-another-prisoner-swap-is-a-possibility",
+    "compartiments": [
+     {
+      "compartiment": "transports-villes:aerien",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "757",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-09",
+   "url": "https://tass.com/world/2231571",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
+   "faits": [
+    {
+     "fait": "Le Congrès américain a validé une législation interdisant aux tribunaux nationaux d'exécuter des jugements étrangers contre les sociétés appliquant les sanctions.",
+     "chiffre": "",
+     "origine": "TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le texte a été approuvé par la Chambre des représentants après le Sénat et doit être signé par Donald Trump.",
+     "chiffre": "",
+     "origine": "TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "En 2024, un tribunal russe a ordonné des mesures conservatoires sur 74,45 millions de dollars réclamés par VTB à JPMorgan Chase.",
+     "chiffre": "74.45 million",
+     "origine": "TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, cette mesure empêcherait que des entreprises américaines soient contraintes d'indemniser des contreparties étrangères pour avoir respecté le régime fédéral des sanctions.",
+   "compartiments": [
+    "politique-americaine:congres",
+    "politique-americaine:sanctions"
+   ],
+   "limites": [
+    "Le document n'indique pas si Donald Trump signera effectivement la loi.",
+    "L'issue du recours déposé par JPMorgan Chase à New York n'est pas précisée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://tass.com/world/2231571",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:congres",
+      "series": [
+       {
+        "adaptateur": "congres",
+        "source": "réunions de commission du Congrès par date prévue",
+        "date": "2026-12-09",
+        "valeur": 30.0,
+        "age_jours": 0,
+        "variation": 26.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions:IR",
+        "source": "listes de sanctions (désignations visant l'Iran)",
+        "date": "2026-12-08",
+        "valeur": 25.0,
+        "age_jours": 1,
+        "variation": 15.0,
+        "z": 1.45,
+        "anormal": false
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "listes de sanctions (désignations visant la Russie)",
+        "date": "2026-12-08",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": -16.0,
+        "z": -0.6,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register:tous:Treasury",
+        "source": "textes du Trésor déposés au Federal Register",
+        "date": "2026-12-07",
+        "valeur": 1.0,
+        "age_jours": 2,
+        "variation": 1.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "74.45 million",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-09",
+   "publie": "2026-12-09",
+   "url": "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Accusations américaines de détournement de technologies Nvidia vers la Chine",
+   "faits": [
+    {
+     "fait": "La justice américaine accuse un dirigeant chinois d'avoir collaboré avec l'entreprise Megaspeed afin de détourner des technologies Nvidia vers la Chine.",
+     "chiffre": "",
+     "origine": "Un acte d'accusation américain",
+     "statut": "relayé (attribué à Un acte d'accusation américain)"
+    },
+    {
+     "fait": "Un scandale lié à Jensen Huang met en lumière l'obtention par Pékin de puces d'intelligence artificielle frappées de restrictions.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Ces composants d'intelligence artificielle sont perçus comme un élément stratégique central dans la course technologique entre Washington et Pékin.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l'attention portée aux voies de contournement des contrôles américains sur les semi-conducteurs d'IA dans le cadre de la compétition sino-américaine.",
+   "compartiments": [
+    "rivalite-sino-americaine:technologie",
+    "politique-americaine:tribunaux"
+   ],
+   "limites": [
+    "La nature exacte des technologies ou puces Nvidia détournées n'est pas précisée.",
+    "Le document ne détaille pas la teneur du scandale impliquant Jensen Huang."
+   ],
+   "recoupement": {
+    "jour": "2026-12-09",
+    "url": "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece",
+    "compartiments": [
+     {
+      "compartiment": "rivalite-sino-americaine:technologie",
+      "series": [
+       {
+        "adaptateur": "certificats",
+        "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
+        "date": "2026-12-07",
+        "valeur": 5.0,
+        "age_jours": 2,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:tribunaux",
+      "series": [
+       {
+        "adaptateur": "tribunaux:scotus",
+        "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+        "date": "2026-12-04",
+        "valeur": 11.0,
+        "age_jours": 5,
+        "variation": 8.0
+       },
+       {
+        "adaptateur": "tribunaux:cadc",
+        "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+        "date": "2026-12-07",
+        "valeur": 3.0,
+        "age_jours": 2,
+        "variation": 3.0
+       },
+       {
+        "adaptateur": "proces",
+        "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+        "date": "2026-11-01",
+        "valeur": 7.0,
+        "age_jours": 38,
+        "variation": -17.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
   {
    "jour": "2026-12-08",
    "publie": "2026-12-07",
@@ -56,30 +1143,30 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-12-08",
-        "valeur": 112.0,
+        "valeur": 139.25,
         "age_jours": 0,
-        "variation": 13.375,
-        "z": 0.31,
+        "variation": 40.625,
+        "z": 0.71,
         "anormal": false
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-07",
-        "valeur": 4.0,
-        "age_jours": 1,
-        "variation": 2.0,
-        "z": 1.35,
-        "anormal": false
+        "date": "2026-12-08",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": -3.0,
+        "z": -2.02,
+        "anormal": true
        },
        {
         "adaptateur": "federal_register",
         "source": "textes déposés en inspection publique au Federal Register par jour",
-        "date": "2026-12-07",
-        "valeur": 98.0,
-        "age_jours": 1,
-        "variation": 98.0,
-        "z": 1.16,
+        "date": "2026-12-08",
+        "valeur": 110.0,
+        "age_jours": 0,
+        "variation": 12.0,
+        "z": 0.13,
         "anormal": false
        }
       ],
@@ -410,9 +1497,9 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "valeur": 0.0,
-        "age_jours": 2,
+        "age_jours": 1,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -420,9 +1507,9 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "valeur": 0.0,
-        "age_jours": 2,
+        "age_jours": 1,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -436,31 +1523,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-12-06",
-        "valeur": 94.0,
-        "age_jours": 2,
-        "variation": 0.0,
-        "z": -0.01,
+        "date": "2026-12-07",
+        "valeur": 164.0,
+        "age_jours": 1,
+        "variation": 70.0,
+        "z": 1.01,
         "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-12-06",
-        "valeur": 23.0,
-        "age_jours": 2,
-        "variation": -4.0,
-        "z": -0.15,
+        "date": "2026-12-07",
+        "valeur": 31.0,
+        "age_jours": 1,
+        "variation": 8.0,
+        "z": 0.3,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-12-06",
-        "valeur": 44.0,
-        "age_jours": 2,
-        "variation": -36.0,
-        "z": -1.39,
+        "date": "2026-12-07",
+        "valeur": 53.0,
+        "age_jours": 1,
+        "variation": 9.0,
+        "z": 0.43,
         "anormal": false
        }
       ],
@@ -649,7 +1736,7 @@
         "date": "2026-12-04",
         "valeur": 11.0,
         "age_jours": 4,
-        "variation": 11.0
+        "variation": 8.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -882,10 +1969,10 @@
        {
         "adaptateur": "rss_matiere:espionnage",
         "source": "articles qui nomment l'espionnage d'État (espionnage, Salt Typhoon, Volt Typhoon, groupes APT), par jour ; flux suivis : Citizen Lab, EFF, The Record, Google TA",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "valeur": 1.0,
-        "age_jours": 1,
-        "variation": 1.0
+        "age_jours": 0,
+        "variation": 0.0
        }
       ]
      }
@@ -1224,10 +2311,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 1999.0,
+        "valeur": 2322.0,
         "age_jours": 6,
-        "variation": -7441.0,
-        "z": -1.88,
+        "variation": -7118.0,
+        "z": -1.8,
         "anormal": false
        }
       ],
@@ -2514,7 +3601,7 @@
         "date": "2026-12-04",
         "valeur": 11.0,
         "age_jours": 2,
-        "variation": 11.0
+        "variation": 8.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -5307,12 +6394,12 @@
        {
         "adaptateur": "portwatch:ormuz:navires",
         "source": "IMF PortWatch (navires par jour)",
-        "date": "2026-11-29",
-        "valeur": 3.0,
-        "age_jours": 5,
-        "variation": 1.0,
-        "z": 0.34,
-        "anormal": false
+        "date": "2026-12-04",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -6.0,
+        "z": -2.02,
+        "anormal": true
        }
       ],
       "attention": []
@@ -5959,9 +7046,9 @@
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
         "date": "2026-12-02",
-        "valeur": 0.0,
+        "valeur": 6.0,
         "age_jours": 0,
-        "variation": -1.0
+        "variation": 5.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -6084,11 +7171,11 @@
        {
         "adaptateur": "portwatch:ormuz:navires",
         "source": "IMF PortWatch (navires par jour)",
-        "date": "2026-11-29",
-        "valeur": 3.0,
-        "age_jours": 3,
-        "variation": 1.0,
-        "z": 0.34,
+        "date": "2026-12-02",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        }
       ],
@@ -6503,7 +7590,7 @@
         "date": "2026-12-02",
         "valeur": 31.0,
         "age_jours": 0,
-        "variation": 2.0
+        "variation": 1.0
        }
       ],
       "attention": []
@@ -6740,9 +7827,9 @@
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
         "date": "2026-12-02",
-        "valeur": 0.0,
+        "valeur": 6.0,
         "age_jours": 0,
-        "variation": -1.0
+        "variation": 5.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -7483,10 +8570,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 1999.0,
+        "valeur": 2322.0,
         "age_jours": 0,
-        "variation": -7441.0,
-        "z": -1.88,
+        "variation": -7118.0,
+        "z": -1.8,
         "anormal": false
        }
       ],
