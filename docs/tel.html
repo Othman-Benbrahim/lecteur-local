@@ -57,6 +57,8 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <h2>Clé de dépôt pour les briefs du téléphone</h2>
 <p><b>1.</b> Crée la clé sur le téléphone (la partie privée ne quitte jamais le téléphone) ; la commande affiche la partie PUBLIQUE, une ligne qui commence par <code>ssh-ed25519</code>. Appui long sur cette ligne pour la copier.</p>
 <div class="cmd"><code>pkg install -y openssh git &gt;/dev/null 2&gt;&amp;1; mkdir -p ~/.ssh; [ -f ~/.ssh/cle_briefs ] || ssh-keygen -q -t ed25519 -N "" -C honor-briefs -f ~/.ssh/cle_briefs; printf 'Host github-briefs\n  HostName github.com\n  User git\n  IdentityFile ~/.ssh/cle_briefs\n  IdentitiesOnly yes\n' &gt; ~/.ssh/config; cat ~/.ssh/cle_briefs.pub</code><button>Copier</button></div>
+<p><b>1 bis.</b> Envoyer la clé publique à Claude (passe par ntfy ; une clé publique peut être montrée sans risque) : la commande doit répondre « envoyé ».</p>
+<div class="cmd"><code>curl -s -d "$(cat ~/.ssh/cle_briefs.pub)" https://ntfy.sh/cle-honor-briefs-4817 &gt;/dev/null &amp;&amp; echo envoyé</code><button>Copier</button></div>
 <p><b>2.</b> Dans Firefox (sur le téléphone ou le PC), ouvre <a href="https://github.com/Othman-Benbrahim/metac-bot-template/settings/keys/new">la page d'ajout de clé de déploiement du dépôt du bot</a> : titre <code>honor-briefs</code>, colle la ligne publique, coche <b>Allow write access</b>, puis « Add key ».</p>
 <p><b>3.</b> Test : la réponse doit contenir « successfully authenticated ».</p>
 <div class="cmd"><code>ssh -T -o StrictHostKeyChecking=accept-new github-briefs</code><button>Copier</button></div>
