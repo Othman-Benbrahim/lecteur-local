@@ -33,6 +33,11 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <p>Puis le bilan :</p>
 <div class="cmd"><code>cat ~/noeud-etat.txt</code><button>Copier</button></div>
 
+<h2>Wi-Fi qui décroche la nuit</h2>
+<p>Le téléphone vérifie Internet toutes les 15 minutes et rebranche le Wi-Fi s'il a décroché. À coller une seule fois dans Termux.</p>
+<div class="cmd"><code>git -C ~/noeud pull &amp;&amp; termux-job-scheduler --cancel-all &amp;&amp; termux-job-scheduler --job-id 1 --script ~/noeud/telephone/nuit.sh --period-ms 900000 --persisted true &amp;&amp; echo OK</code><button>Copier</button></div>
+<p>Pour voir les reconnexions faites : <code>cat ~/noeud-wifi.txt</code> (fichier absent = aucune coupure).</p>
+
 <h2>Dépannage réseau (DNS)</h2>
 <p>Voir si le téléphone joint Hugging Face (dernières lignes du dialogue) :</p>
 <div class="cmd"><code>curl -sv https://huggingface.co -o /dev/null 2>&1 | tail -5</code><button>Copier</button></div>

@@ -1,5 +1,5 @@
 #!/data/data/com.termux/files/usr/bin/bash
-# Tâche de nuit du téléphone serveur (2026-12-07). Appelée toutes les heures par le planificateur d'Android
+# Tâche de nuit du téléphone serveur (2026-12-07). Appelée toutes les 15 minutes (2026-12-09) par le planificateur d'Android
 # (termux-job-scheduler) ; ne travaille vraiment qu'une fois par nuit :
 #   - entre 1 h et 5 h du matin si la dernière réussite date de plus de 18 heures ;
 #   - à toute heure si elle date de plus de 36 heures (téléphone resté éteint, panne) ;
@@ -10,6 +10,22 @@ NOEUD="${NOEUD:-$HOME/noeud}"
 ETAT="${ETAT:-$HOME/noeud-etat.txt}"
 VERROU="${VERROU:-$HOME/.noeud-verrou}"
 JOURNAL="${JOURNAL:-$HOME/noeud-journal.txt}"
+
+# 2026-12-09 : le Wi-Fi du Honor décroche pendant la veille (bouton activé, mais plus connecté à la box). À chaque réveil
+# (toutes les 15 minutes), on teste Internet ; sans réponse, on éteint puis rallume le Wi-Fi (Termux:API), ce qui le
+# fait se reconnecter à la box. Rien n'est fait si Internet répond.
+en_ligne() { curl -s -m 10 -o /dev/null https://cloudflare.com/cdn-cgi/trace; }
+if ! en_ligne; then
+  termux-wake-lock 2>/dev/null || true
+  for essai in 1 2 3; do
+    termux-wifi-enable false 2>/dev/null; sleep 5; termux-wifi-enable true 2>/dev/null; sleep 40
+    en_ligne && break
+  done
+  if en_ligne; then r="reconnecté (essai $essai)"; else r="toujours hors ligne"; fi
+  echo "$(date '+%Y-%m-%d %H:%M:%S') Wi-Fi : $r" >> "$HOME/noeud-wifi.txt"
+  tail -n 200 "$HOME/noeud-wifi.txt" > "$HOME/noeud-wifi.tmp" 2>/dev/null && mv "$HOME/noeud-wifi.tmp" "$HOME/noeud-wifi.txt"
+  [ -d "$VERROU" ] || termux-wake-unlock 2>/dev/null || true   # pas pendant un travail en cours (verrou)
+fi
 
 derniere=$(sed -n 's/^derniere_reussite_epoch=//p' "$ETAT" 2>/dev/null)
 maintenant=$(date +%s)

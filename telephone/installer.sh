@@ -55,9 +55,10 @@ done
 
 dire "4/5 Réveil programmé"
 termux-job-scheduler --cancel-all >/dev/null 2>&1 || true
-if termux-job-scheduler --job-id 1 --script "$NOEUD/telephone/nuit.sh" --period-ms 3600000 --persisted true \
-     --network any >/dev/null 2>&1; then
-  echo "  Réveil toutes les heures (le travail ne se fait qu'une fois par nuit)."
+if termux-job-scheduler --job-id 1 --script "$NOEUD/telephone/nuit.sh" --period-ms 900000 --persisted true \
+     >/dev/null 2>&1; then
+  # 2026-12-09 : sans « --network any » (le réveil doit aussi avoir lieu quand le Wi-Fi a décroché, pour le rebrancher)
+  echo "  Réveil toutes les 15 minutes (Wi-Fi vérifié à chaque fois ; le travail ne se fait qu'une fois par nuit)."
 else
   echo "  Le réveil n'a pas pu être programmé : vérifie que l'application Termux:API est installée (F-Droid)."
 fi
