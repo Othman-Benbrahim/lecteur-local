@@ -64,6 +64,8 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <div class="cmd"><code>ssh -T -o StrictHostKeyChecking=accept-new github-briefs</code><button>Copier</button></div>
 <p><b>4. Sur le téléphone, mise à jour des scripts</b> (le relais démarre ensuite seul chaque matin entre 5 h et 10 h, téléphone branché) :</p>
 <div class="cmd"><code>git -C ~/noeud pull &amp;&amp; echo scripts à jour</code><button>Copier</button></div>
+<p><b>5. Essai du branchement</b> (copie le dépôt du bot avec la clé, sans rien écrire) : réponse attendue « pas de file du téléphone » (la première file arrive cette nuit).</p>
+<div class="cmd"><code>python ~/noeud/telephone/brief_relais.py</code><button>Copier</button></div>
 
 <h2>Essai du brief sur le téléphone (20 articles, Qwen3 14 B)</h2>
 <p>Essai préenregistré : 20 articles tirés au sort, brief écrit par le modèle du téléphone et comparé à celui du serveur. Modèle choisi par la règle écrite à l'avance : Qwen3 14 B (environ 8 minutes estimées par brief). Compte 2 à 3 heures ; téléphone branché, en Wi-Fi. Envoie ensuite une photo de la ligne BILAN à Claude.</p>
