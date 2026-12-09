@@ -10,6 +10,7 @@
 # Résultat : à l'écran et dans ~/test-modele-<QUANT>.txt.
 set -u
 QUANT="${QUANT:-Q4_K_M}"
+TAILLES="${TAILLES:-1.7B 4B}"      # 2026-12-09 : TAILLES="8B 14B" pour les modèles plus gros (16 Go de mémoire)
 SORTIE="$HOME/test-modele-$QUANT.txt"
 mkdir -p "$HOME/modeles"
 termux-wake-lock 2>/dev/null || true
@@ -20,13 +21,13 @@ command -v llama-bench >/dev/null || pkg install -y llama-cpp >/dev/null 2>&1 ||
 command -v llama-bench >/dev/null || { echo "llama-bench introuvable après installation : envoie cette page à Claude"; exit 1; }
 
 echo "== 2. modèles ($QUANT)"
-QUANT="$QUANT" python - "$HOME/modeles" <<'PY'
+QUANT="$QUANT" TAILLES="$TAILLES" python - "$HOME/modeles" <<'PY'
 import os, re, sys
 from huggingface_hub import HfApi, hf_hub_download
 dest, q = sys.argv[1], os.environ["QUANT"]
 api = HfApi()
 motif = re.compile(rf"[-_.]{re.escape(q)}\.gguf$", re.I)       # Q4_0 exactement, pas Q4_0_4_8 ni Q4_K_M
-for taille in ("1.7B", "4B"):
+for taille in os.environ["TAILLES"].split():
     trouve = False
     for depot in (f"ggml-org/Qwen3-{taille}-GGUF", f"unsloth/Qwen3-{taille}-GGUF", f"bartowski/Qwen_Qwen3-{taille}-GGUF"):
         try:
@@ -51,12 +52,12 @@ echo "== 3. mesures (quelques minutes ; le téléphone va chauffer un peu, c'est
 echo "température avant : $(temp)"
 shopt -s nullglob nocaseglob
 n=0
-for m in "$HOME"/modeles/*"$QUANT".gguf; do
+for t in $TAILLES; do for m in "$HOME"/modeles/*-"$t"-*"$QUANT".gguf; do
   n=$((n + 1))
   echo
   echo "-- $(basename "$m") ($(du -h "$m" | cut -f1))"
   llama-bench -m "$m" -p 256 -n 64 -t "$COEURS" -r 2 2>&1 | grep -E '^\|' || echo "échec de la mesure"
-done
+done; done
 [ "$n" -eq 0 ] && echo "aucun modèle $QUANT téléchargé : rien à mesurer"
 echo
 echo "température après : $(temp)"
