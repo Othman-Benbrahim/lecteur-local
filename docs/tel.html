@@ -54,6 +54,10 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <p>Après le test de vitesse Q4_0 : chaque modèle lit cinq communiqués de la Fed (baisses, statu quo, votes contre ; deux sont postérieurs à son entraînement) et en tire la décision, avec la phrase exacte qui l'appuie. Environ 10 minutes.</p>
 <div class="cmd"><code>curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/essai_extraction.sh | bash</code><button>Copier</button></div>
 
+<h2>Essai « même fait ? » (23 paires, Qwen3 14 B)</h2>
+<p>Essai préenregistré : le modèle du téléphone juge si deux titres racontent le même fait, comparé à tes réponses du 7 décembre. Environ 5 minutes, téléphone branché. Envoie ensuite une photo de la ligne BILAN à Claude.</p>
+<div class="cmd"><code>curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/meme_fait.sh | bash</code><button>Copier</button></div>
+
 <h2>Clé de dépôt pour les briefs du téléphone</h2>
 <p><b>1.</b> Crée la clé sur le téléphone (la partie privée ne quitte jamais le téléphone) ; la commande affiche la partie PUBLIQUE, une ligne qui commence par <code>ssh-ed25519</code>. Appui long sur cette ligne pour la copier.</p>
 <div class="cmd"><code>pkg install -y openssh git &gt;/dev/null 2&gt;&amp;1; mkdir -p ~/.ssh; [ -f ~/.ssh/cle_briefs ] || ssh-keygen -q -t ed25519 -N "" -C honor-briefs -f ~/.ssh/cle_briefs; printf 'Host github-briefs\n  HostName github.com\n  User git\n  IdentityFile ~/.ssh/cle_briefs\n  IdentitiesOnly yes\n' &gt; ~/.ssh/config; cat ~/.ssh/cle_briefs.pub</code><button>Copier</button></div>
