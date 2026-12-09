@@ -34,6 +34,8 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <div class="cmd"><code>cat ~/noeud-etat.txt</code><button>Copier</button></div>
 
 <h2>Wi-Fi qui décroche la nuit</h2>
+<p><b>Test d'abord</b> : le Wi-Fi se coupe et revient (environ 35 secondes). Résultat attendu : 3 lignes qui commencent par fl=, h=, ip=.</p>
+<div class="cmd"><code>termux-wifi-enable false; sleep 5; termux-wifi-enable true; sleep 30; curl -s -m 10 https://cloudflare.com/cdn-cgi/trace | head -3</code><button>Copier</button></div>
 <p>Le téléphone vérifie Internet toutes les 15 minutes et rebranche le Wi-Fi s'il a décroché. À coller une seule fois dans Termux.</p>
 <div class="cmd"><code>git -C ~/noeud pull &amp;&amp; termux-job-scheduler --cancel-all &amp;&amp; termux-job-scheduler --job-id 1 --script ~/noeud/telephone/nuit.sh --period-ms 900000 --persisted true &amp;&amp; echo OK</code><button>Copier</button></div>
 <p>Pour voir les reconnexions faites : <code>cat ~/noeud-wifi.txt</code> (fichier absent = aucune coupure).</p>
