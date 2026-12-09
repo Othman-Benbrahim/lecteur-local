@@ -14,7 +14,9 @@ JOURNAL="${JOURNAL:-$HOME/noeud-journal.txt}"
 # 2026-12-09 : le Wi-Fi du Honor décroche pendant la veille (bouton activé, mais plus connecté à la box). À chaque réveil
 # (toutes les 15 minutes), on teste Internet ; sans réponse, on éteint puis rallume le Wi-Fi (Termux:API), ce qui le
 # fait se reconnecter à la box. Rien n'est fait si Internet répond.
-en_ligne() { curl -s -m 10 -o /dev/null https://cloudflare.com/cdn-cgi/trace; }
+# Deux sites indépendants : un seul qui ne répond pas (incident chez lui) ne suffit pas à couper le Wi-Fi, ce qui
+# interromprait pour rien un téléchargement en cours (sauvegarde, modèle).
+en_ligne() { curl -s -m 10 -o /dev/null https://cloudflare.com/cdn-cgi/trace || curl -s -m 10 -o /dev/null https://www.google.com/generate_204; }
 if ! en_ligne; then
   termux-wake-lock 2>/dev/null || true
   for essai in 1 2 3; do
