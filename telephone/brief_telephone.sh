@@ -15,6 +15,7 @@ curl -sfL "$R/metac-bot-template/main/brief.py" -o "$D/brief.py" || { echo "brie
 curl -sfL "$R/metac-bot-template/main/registre/brief-telephone-echantillon.json" -o "$D/ech.json" \
   || { echo "échantillon pas encore publié"; exit 1; }
 cd "$HOME"
-python "$D/b.py" "$D/ech.json" "$D/brief.py" "${M[0]}" 2>&1 | tee "$HOME/brief-telephone.txt"
+DEPUIS="${DEPUIS:-1}" python "$D/b.py" "$D/ech.json" "$D/brief.py" "${M[0]}" 2>&1 \
+  | tee "$HOME/brief-telephone${DEPUIS:+-depuis-$DEPUIS}.txt"
 rm -rf "$D"
 echo "== Terminé. Envoie une photo de la ligne BILAN à Claude."

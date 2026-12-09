@@ -108,8 +108,10 @@ def principal(argv: list[str]) -> int:
     ech = json.load(open(argv[1], encoding="utf-8"))
     b = charger_brief(argv[2])
     modele = argv[3].rsplit("/", 1)[-1]
+    import os
+    depuis = int(os.environ.get("DEPUIS", "1"))    # reprise après coupure : les articles déjà faits gardent leur résultat
     textes = {}
-    for c in ech["cas"]:
+    for c in ech["cas"][depuis - 1:]:
         brut = lire(c["url"])
         if brut:
             textes[c["url"]] = b["texte_page"](brut)
@@ -124,6 +126,8 @@ def principal(argv: list[str]) -> int:
             print("le modèle n'a pas démarré")
             return 1
         for i, c in enumerate(ech["cas"], 1):
+            if i < depuis:
+                continue
             if c["url"] not in textes:
                 res.append({"url": c["url"], "illisible": True})
                 continue
@@ -166,7 +170,7 @@ def principal(argv: list[str]) -> int:
              "retires_recopie": sum(x["retires_recopie"] for x in tel),
              "duree_mediane_s": round(statistics.median(durees)) if durees else None}
     print("\nBILAN : " + json.dumps(bilan, ensure_ascii=False), flush=True)
-    with open("brief-telephone.json", "w", encoding="utf-8") as h:
+    with open(f"brief-telephone{'-depuis-' + str(depuis) if depuis > 1 else ''}.json", "w", encoding="utf-8") as h:
         json.dump({"bilan": bilan, "cas": res}, h, ensure_ascii=False, indent=1)
     return 0
 
