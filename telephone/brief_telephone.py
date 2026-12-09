@@ -49,7 +49,8 @@ def charger_brief(chemin: str, noms: set[str] | None = None) -> dict:
 _ROBOTS: dict = {}
 
 
-def lire(url: str) -> str | None:
+def autorise_robots(url: str) -> bool:
+    """robots.txt lu avec notre identifiant ; absent ou illisible = autorisé, refus explicite = non."""
     base = "{0.scheme}://{0.netloc}".format(urlparse(url))
     if base not in _ROBOTS:
         try:
@@ -61,7 +62,11 @@ def lire(url: str) -> str | None:
         except (urllib.error.URLError, OSError):
             _ROBOTS[base] = None
     rp = _ROBOTS[base]
-    if rp is not None and not rp.can_fetch(UA, url):
+    return rp is None or rp.can_fetch(UA, url)
+
+
+def lire(url: str) -> str | None:
+    if not autorise_robots(url):
         return None
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:

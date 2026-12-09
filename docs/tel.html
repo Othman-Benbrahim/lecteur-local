@@ -68,6 +68,8 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <div class="cmd"><code>ssh -T -o StrictHostKeyChecking=accept-new github-briefs</code><button>Copier</button></div>
 <p><b>4. Sur le téléphone, mise à jour des scripts</b> (le relais démarre ensuite seul chaque matin entre 5 h et 10 h, téléphone branché) :</p>
 <div class="cmd"><code>git -C ~/noeud pull &amp;&amp; echo scripts à jour</code><button>Copier</button></div>
+<p><b>6. Flux refusés au serveur</b> (lus depuis ta box ; se fait seul chaque soir entre 20 h et 22 h) : essai à la main, réponse attendue « déposés : N flux ».</p>
+<div class="cmd"><code>git -C ~/noeud pull -q; FORCER=1 python ~/noeud/telephone/flux_telephone.py</code><button>Copier</button></div>
 <p><b>5. Essai du branchement</b> (copie le dépôt du bot avec la clé, sans rien écrire) : réponse attendue « pas de file du téléphone » (la première file arrive cette nuit).</p>
 <div class="cmd"><code>python ~/noeud/telephone/brief_relais.py</code><button>Copier</button></div>
 

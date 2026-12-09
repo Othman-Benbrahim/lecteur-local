@@ -40,6 +40,14 @@ if [ -f "$HOME/.ssh/cle_briefs" ] && [ "$h" -ge 5 ] && [ "$h" -lt 10 ] && [ ! -e
     >/dev/null 2>&1 &
 fi
 
+# 2026-12-09 : flux refusés au serveur, relus depuis la box (telephone/flux_telephone.py), une fois par soir entre
+# 20 h et 22 h, avant la collecte RSS du serveur (22 h 05).
+if [ -f "$HOME/.ssh/cle_briefs" ] && [ "$h" -ge 20 ] && [ "$h" -lt 22 ] && [ ! -e "$HOME/flux-fait-$(date +%Y-%m-%d)" ] \
+   && mkdir "$HOME/.flux-verrou" 2>/dev/null; then
+  nohup setsid bash -c "python '$NOEUD/telephone/flux_telephone.py' >> '$HOME/flux-journal.txt' 2>&1; rmdir '$HOME/.flux-verrou'" \
+    >/dev/null 2>&1 &
+fi
+
 derniere=$(sed -n 's/^derniere_reussite_epoch=//p' "$ETAT" 2>/dev/null)
 maintenant=$(date +%s)
 age=$(( maintenant - ${derniere:-0} ))
