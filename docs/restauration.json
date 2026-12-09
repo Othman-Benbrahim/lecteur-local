@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-09T21:00:12Z",
+ "reussi": false,
+ "echecs": 3,
+ "verifications": [
+  {
+   "niveau": "1 complète",
+   "verification": "fichiers téléchargés",
+   "ok": true,
+   "detail": "1526 fichiers locaux, 1525 au dépôt, 0 manquant(s)"
+  },
+  {
+   "niveau": "2 récente",
+   "verification": "dernière sauvegarde",
+   "ok": true,
+   "detail": "il y a 17 h"
+  },
+  {
+   "niveau": "2 récente",
+   "verification": "copie de l'index",
+   "ok": false,
+   "detail": "absente de la sauvegarde (première copie le dimanche)"
+  },
+  {
+   "niveau": "3 lisible",
+   "verification": "apports-carte.jsonl",
+   "ok": true,
+   "detail": "4 élément(s)"
+  },
+  {
+   "niveau": "3 lisible",
+   "verification": "propositions-auteur.json",
+   "ok": true,
+   "detail": "4 élément(s)"
+  },
+  {
+   "niveau": "3 lisible",
+   "verification": "lettres.json",
+   "ok": true,
+   "detail": "2 élément(s)"
+  },
+  {
+   "niveau": "3 lisible",
+   "verification": "moments-auteur.json",
+   "ok": null,
+   "detail": "absent (peut-être jamais créé)"
+  },
+  {
+   "niveau": "3 lisible",
+   "verification": "releves-carte.json",
+   "ok": true,
+   "detail": "1 élément(s)"
+  },
+  {
+   "niveau": "3 lisible",
+   "verification": "jugements.jsonl",
+   "ok": true,
+   "detail": "1249 élément(s)"
+  },
+  {
+   "niveau": "3 lisible",
+   "verification": "notes-sources.jsonl",
+   "ok": null,
+   "detail": "absent (peut-être jamais créé)"
+  },
+  {
+   "niveau": "3 lisible",
+   "verification": "index de recherche",
+   "ok": false,
+   "detail": "pas de copie dans la sauvegarde"
+  },
+  {
+   "niveau": "4 utilisable",
+   "verification": "moteur de recherche",
+   "ok": false,
+   "detail": "pas d'index à servir"
+  }
+ ]
+}
