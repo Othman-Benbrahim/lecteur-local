@@ -59,9 +59,11 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <div class="cmd"><code>pkg install -y openssh git &gt;/dev/null 2&gt;&amp;1; mkdir -p ~/.ssh; [ -f ~/.ssh/cle_briefs ] || ssh-keygen -q -t ed25519 -N "" -C honor-briefs -f ~/.ssh/cle_briefs; printf 'Host github-briefs\n  HostName github.com\n  User git\n  IdentityFile ~/.ssh/cle_briefs\n  IdentitiesOnly yes\n' &gt; ~/.ssh/config; cat ~/.ssh/cle_briefs.pub</code><button>Copier</button></div>
 <p><b>1 bis.</b> Envoyer la clé publique à Claude (passe par ntfy ; une clé publique peut être montrée sans risque) : la commande doit répondre « envoyé ».</p>
 <div class="cmd"><code>curl -s -d "$(cat ~/.ssh/cle_briefs.pub)" https://ntfy.sh/cle-honor-briefs-4817 &gt;/dev/null &amp;&amp; echo envoyé</code><button>Copier</button></div>
-<p><b>2.</b> Dans Firefox (sur le téléphone ou le PC), ouvre <a href="https://github.com/Othman-Benbrahim/metac-bot-template/settings/keys/new">la page d'ajout de clé de déploiement du dépôt du bot</a> : titre <code>honor-briefs</code>, colle la ligne publique, coche <b>Allow write access</b>, puis « Add key ».</p>
-<p><b>3.</b> Test : la réponse doit contenir « successfully authenticated ».</p>
+<p><b>2. Sur le PC.</b> Ouvre <a href="https://ntfy.sh/cle-honor-briefs-4817">ntfy.sh/cle-honor-briefs-4817</a> : copie la ligne <code>ssh-ed25519 … honor-briefs</code>. Puis ouvre <a href="https://github.com/Othman-Benbrahim/metac-bot-template/settings/keys/new">l'ajout de clé de déploiement du dépôt du bot</a> : Title <code>honor-briefs</code>, Key = la ligne collée, coche <b>Allow write access</b>, « Add key ».</p>
+<p><b>3. Sur le téléphone, test</b> : la réponse doit contenir « successfully authenticated ».</p>
 <div class="cmd"><code>ssh -T -o StrictHostKeyChecking=accept-new github-briefs</code><button>Copier</button></div>
+<p><b>4. Sur le téléphone, mise à jour des scripts</b> (le relais démarre ensuite seul chaque matin entre 5 h et 10 h, téléphone branché) :</p>
+<div class="cmd"><code>git -C ~/noeud pull &amp;&amp; echo scripts à jour</code><button>Copier</button></div>
 
 <h2>Essai du brief sur le téléphone (20 articles, Qwen3 14 B)</h2>
 <p>Essai préenregistré : 20 articles tirés au sort, brief écrit par le modèle du téléphone et comparé à celui du serveur. Modèle choisi par la règle écrite à l'avance : Qwen3 14 B (environ 8 minutes estimées par brief). Compte 2 à 3 heures ; téléphone branché, en Wi-Fi. Envoie ensuite une photo de la ligne BILAN à Claude.</p>
