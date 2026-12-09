@@ -27,19 +27,20 @@ NOMS = {"CONSIGNE", "TEXTE_MAX", "MOTS_MAX_CHANGE", "MEDIAS_ETAT", "texte_page",
         "chiffre_present", "recopie", "_plat", "_meme_media", "controler"}
 
 
-def charger_brief(chemin: str) -> dict:
+def charger_brief(chemin: str, noms: set[str] | None = None) -> dict:
     """Exécute seulement les définitions utiles de brief.py (le reste importe des modules absents du téléphone)."""
+    NOMS_ = noms or NOMS
     arbre = ast.parse(open(chemin, encoding="utf-8").read())
     garde = []
     for n in arbre.body:
-        if isinstance(n, ast.FunctionDef) and n.name in NOMS:
+        if isinstance(n, ast.FunctionDef) and n.name in NOMS_:
             garde.append(n)
-        elif isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id in NOMS for t in n.targets):
+        elif isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id in NOMS_ for t in n.targets):
             garde.append(n)
     ns = {"__name__": "brief_extrait"}
     exec("import re, html, json\n", ns)
     exec(compile(ast.Module(body=garde, type_ignores=[]), chemin, "exec"), ns)
-    manque = NOMS - set(ns)
+    manque = NOMS_ - set(ns)
     if manque:
         raise SystemExit(f"brief.py : éléments introuvables {sorted(manque)}")
     return ns

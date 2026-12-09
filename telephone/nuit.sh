@@ -29,6 +29,17 @@ if ! en_ligne; then
   [ -d "$VERROU" ] || termux-wake-unlock 2>/dev/null || true   # pas pendant un travail en cours (verrou)
 fi
 
+# 2026-12-09 : relais des briefs (telephone/brief_relais.py), entre 5 h et 10 h, une fois par jour, en arrière-plan
+# (il dure plusieurs heures) ; verrou propre, libéré s'il a plus de 7 heures (coupure).
+RV="$HOME/.relais-verrou"
+[ -d "$RV" ] && [ -n "$(find "$RV" -maxdepth 0 -mmin +420 2>/dev/null)" ] && rmdir "$RV" 2>/dev/null
+h=$(date +%H)
+if [ -f "$HOME/.ssh/cle_briefs" ] && [ "$h" -ge 5 ] && [ "$h" -lt 10 ] && [ ! -e "$HOME/relais-fait-$(date -u +%Y-%m-%d)" ] \
+   && mkdir "$RV" 2>/dev/null; then
+  nohup setsid bash -c "python '$NOEUD/telephone/brief_relais.py' >> '$HOME/relais-journal.txt' 2>&1; rmdir '$RV'" \
+    >/dev/null 2>&1 &
+fi
+
 derniere=$(sed -n 's/^derniere_reussite_epoch=//p' "$ETAT" 2>/dev/null)
 maintenant=$(date +%s)
 age=$(( maintenant - ${derniere:-0} ))
