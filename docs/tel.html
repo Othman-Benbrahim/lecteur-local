@@ -54,6 +54,13 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <p>Après le test de vitesse Q4_0 : chaque modèle lit cinq communiqués de la Fed (baisses, statu quo, votes contre ; deux sont postérieurs à son entraînement) et en tire la décision, avec la phrase exacte qui l'appuie. Environ 10 minutes.</p>
 <div class="cmd"><code>curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/essai_extraction.sh | bash</code><button>Copier</button></div>
 
+<h2>Clé de dépôt pour les briefs du téléphone</h2>
+<p><b>1.</b> Crée la clé sur le téléphone (la partie privée ne quitte jamais le téléphone) ; la commande affiche la partie PUBLIQUE, une ligne qui commence par <code>ssh-ed25519</code>. Appui long sur cette ligne pour la copier.</p>
+<div class="cmd"><code>pkg install -y openssh git &gt;/dev/null 2&gt;&amp;1; mkdir -p ~/.ssh; [ -f ~/.ssh/cle_briefs ] || ssh-keygen -q -t ed25519 -N "" -C honor-briefs -f ~/.ssh/cle_briefs; printf 'Host github-briefs\n  HostName github.com\n  User git\n  IdentityFile ~/.ssh/cle_briefs\n  IdentitiesOnly yes\n' &gt; ~/.ssh/config; cat ~/.ssh/cle_briefs.pub</code><button>Copier</button></div>
+<p><b>2.</b> Dans Firefox (sur le téléphone ou le PC), ouvre <a href="https://github.com/Othman-Benbrahim/metac-bot-template/settings/keys/new">la page d'ajout de clé de déploiement du dépôt du bot</a> : titre <code>honor-briefs</code>, colle la ligne publique, coche <b>Allow write access</b>, puis « Add key ».</p>
+<p><b>3.</b> Test : la réponse doit contenir « successfully authenticated ».</p>
+<div class="cmd"><code>ssh -T -o StrictHostKeyChecking=accept-new github-briefs</code><button>Copier</button></div>
+
 <h2>Essai du brief sur le téléphone (20 articles, Qwen3 14 B)</h2>
 <p>Essai préenregistré : 20 articles tirés au sort, brief écrit par le modèle du téléphone et comparé à celui du serveur. Modèle choisi par la règle écrite à l'avance : Qwen3 14 B (environ 8 minutes estimées par brief). Compte 2 à 3 heures ; téléphone branché, en Wi-Fi. Envoie ensuite une photo de la ligne BILAN à Claude.</p>
 <div class="cmd"><code>curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/brief_telephone.sh | TAILLE=14B bash</code><button>Copier</button></div>
