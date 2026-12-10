@@ -28,16 +28,12 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <p class="doux">Touche « Copier », puis dans Termux : appui long → Coller → Entrée. Une commande à la fois ; attends l'invite <code>$</code> avant la suivante. Aucune clé ni aucun secret sur cette page.</p>
 
 <h2>Désactiver le navigateur préinstallé (ADB)</h2>
-<p><b>1.</b> Active <b>Débogage sans fil</b> (Paramètres → Système → Options pour les développeurs). Le téléphone a déjà été associé le 9 décembre : pas besoin de code. Recopie seulement le <b>port</b> affiché sous « Adresse IP et port » (le nombre après les deux-points) :</p>
-<input id="adbPortC" placeholder="port (ex. 39957)" inputmode="numeric" autocomplete="off">
-<p><b>2.</b> Connexion (réponse attendue : « connected to … ») :</p>
-<div class="cmd"><code id="adbAssoc">pkg install -y android-tools &gt;/dev/null 2&gt;&amp;1; adb connect 127.0.0.1:PORTC</code><button>Copier</button></div>
-<p class="doux">Si la réponse parle d'échec ou d'association (« failed to authenticate ») : touche « Associer l'appareil avec un code », puis en écran partagé (Termux à côté), tape <code>adb pair 127.0.0.1:</code> suivi du port de la petite fenêtre, Entrée, puis le code à 6 chiffres quand il est demandé. Ensuite relance la commande 2.</p>
-<p><b>3.</b> Lister les navigateurs installés : envoie une photo de la réponse à Claude.</p>
-<div class="cmd"><code id="adbListe">adb -s 127.0.0.1:PORTC shell pm list packages | grep -i -E "browser|baidu|hihonor.*web|quark|uc"</code><button>Copier</button></div>
-<p><b>4.</b> Désactiver le paquet (nom donné par Claude, ou recopié de la liste) :</p>
+<p><b>1.</b> Active <b>Débogage sans fil</b> (Paramètres → Système → Options pour les développeurs), puis reviens dans Termux. Rien à recopier : la commande trouve le port seule, se connecte et liste les navigateurs. Photo de la réponse pour Claude.</p>
+<div class="cmd"><code>git -C ~/noeud pull -q; bash ~/noeud/telephone/adb_auto.sh</code><button>Copier</button></div>
+<p class="doux">Le port est retenu dans ~/.adb-port pour l'étape suivante.</p>
+<p><b>2.</b> Désactiver le paquet (nom donné par Claude, ou recopié de la liste) :</p>
 <input id="adbPaquet" placeholder="nom du paquet, ex. com.exemple.browser" autocomplete="off" autocapitalize="off" spellcheck="false">
-<div class="cmd"><code id="adbRetirer">adb -s 127.0.0.1:PORTC shell pm uninstall -k --user 0 PAQUET</code><button>Copier</button></div>
+<div class="cmd"><code id="adbRetirer">adb -s 127.0.0.1:$(cat ~/.adb-port) shell pm uninstall -k --user 0 PAQUET</code><button>Copier</button></div>
 <p class="doux">« Success » = retiré pour ton profil (réversible : <code>adb shell cmd package install-existing PAQUET</code>). Une mise à jour du système peut le remettre : il suffira de refaire l'étape 4.</p>
 
 <h2>Réinstallation après la remise à zéro de Termux (10 décembre)</h2>
@@ -167,16 +163,11 @@ function maj() {
 }
 champ.addEventListener("input", maj); maj();
 // 2026-12-10 : commandes ADB remplies avec le code et les ports saisis (rien n'est gardé)
-const adbModeles = {adbAssoc: document.getElementById("adbAssoc").textContent, adbListe: document.getElementById("adbListe").textContent,
-  adbRetirer: document.getElementById("adbRetirer").textContent};
-function adbMaj() {
-  const v = id => (document.getElementById(id).value || "").trim();
-  const chiffres = x => x.replace(/\D/g, ""), paquet = v("adbPaquet").replace(/[^\w.]/g, "");
-  for (const [id, m] of Object.entries(adbModeles))
-    document.getElementById(id).textContent = m.replace(/PORTC/g, chiffres(v("adbPortC")) || "PORTC")
-      .replace("PAQUET", paquet || "PAQUET");
-}
-["adbPortC", "adbPaquet"].forEach(id => document.getElementById(id).addEventListener("input", adbMaj));
+const adbModele = document.getElementById("adbRetirer").textContent;
+document.getElementById("adbPaquet").addEventListener("input", e => {
+  const paquet = e.target.value.trim().replace(/[^\w.]/g, "");
+  document.getElementById("adbRetirer").textContent = adbModele.replace("PAQUET", paquet || "PAQUET");
+});
 document.querySelectorAll(".cmd button").forEach(b => b.addEventListener("click", async () => {
   const t = b.previousElementSibling.textContent;
   try { await navigator.clipboard.writeText(t); }
