@@ -27,6 +27,19 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <h1>Téléphone serveur : commandes</h1>
 <p class="doux">Touche « Copier », puis dans Termux : appui long → Coller → Entrée. Une commande à la fois ; attends l'invite <code>$</code> avant la suivante. Aucune clé ni aucun secret sur cette page.</p>
 
+<h2>Grand nettoyage de MagicOS (depuis l'ordinateur)</h2>
+<p class="doux">10 décembre. Tout se fait depuis l'<b>ordinateur</b>, comme le 9 décembre. Retraits réversibles (« pour ton profil ») : rien n'est effacé du système, tout peut être remis.</p>
+<p><b>1. Connexion</b> (comme hier). Sur le téléphone : Options pour les développeurs → Débogage sans fil → « Associer l'appareil avec un code ». Sur l'ordinateur, en remplaçant par ce qui est affiché :</p>
+<div class="cmd"><code>adb pair IP:PORT_ASSOCIATION</code><button>Copier</button></div>
+<div class="cmd"><code>adb connect IP:PORT_CONNEXION</code><button>Copier</button></div>
+<p class="doux">« more than one device » sur une commande : ajouter <code>-s IP:PORT_CONNEXION</code> juste après <code>adb</code>.</p>
+<p><b>2. Termux protégé</b> (plus jamais endormi ni arrêté par la batterie) : trois commandes, chacune doit répondre sans erreur.</p>
+<div class="cmd"><code>adb shell cmd deviceidle whitelist +com.termux +com.termux.api</code><button>Copier</button></div>
+<div class="cmd"><code>adb shell cmd appops set com.termux RUN_ANY_IN_BACKGROUND allow</code><button>Copier</button></div>
+<div class="cmd"><code>adb shell am set-standby-bucket com.termux active</code><button>Copier</button></div>
+<p><b>3. Liste des applications</b> : crée le fichier <code>paquets.txt</code> dans le dossier où tu es, puis <b>envoie ce fichier à Claude</b> (pièce jointe). Claude prépare la liste de ce qu'on retire et la commande unique ; rien n'est retiré à cette étape.</p>
+<div class="cmd"><code>adb shell pm list packages -s &gt; paquets.txt</code><button>Copier</button></div>
+
 <h2>Retirer une application imposée (ADB depuis l'ordinateur)</h2>
 <p class="doux">Méthode qui marche (9 décembre) : depuis l'<b>ordinateur</b>, pas depuis le téléphone. Essayer d'abord Paramètres → Applications → l'application → Désinstaller ou Désactiver : si le bouton est actif, inutile d'aller plus loin.</p>
 <p><b>Sur le téléphone</b> : Options pour les développeurs → Débogage sans fil (activé) → « Associer l'appareil avec un code » : la fenêtre affiche un code et une adresse <code>IP:port</code>. L'écran « Débogage sans fil » affiche une autre adresse <code>IP:port</code> (connexion).</p>
