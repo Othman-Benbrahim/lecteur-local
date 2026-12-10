@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratoire des marchés</title>
+<style>
+:root{
+  --fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;
+  --oui:#2e7d4f;--non:#b23a3a;--attente:#b5651d;--barre:#e9e6dd;--ombre:rgba(0,0,0,.06);
+  --cone1:rgba(47,93,138,.13);--cone2:rgba(47,93,138,.20);--cone3:rgba(47,93,138,.32);--passe:rgba(107,103,93,.13);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
+  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--barre:#2c2b27;--ombre:rgba(0,0,0,.3);
+  --cone1:rgba(127,176,222,.13);--cone2:rgba(127,176,222,.21);--cone3:rgba(127,176,222,.34);--passe:rgba(161,157,146,.14);}}
+:root[data-theme="dark"]{
+  --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
+  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--barre:#2c2b27;--ombre:rgba(0,0,0,.3);
+  --cone1:rgba(127,176,222,.13);--cone2:rgba(127,176,222,.21);--cone3:rgba(127,176,222,.34);--passe:rgba(161,157,146,.14);}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--fond);color:var(--texte);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:baseline;gap:16px;padding:10px 16px;border-bottom:1px solid var(--trait);flex-wrap:wrap;background:var(--panneau)}
+header h1{font-size:17px;margin:0;font-weight:650}
+header .meta{color:var(--doux);font-size:12.5px}
+header a{color:var(--accent);text-decoration:none;font-size:13px;margin-left:auto}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--doux);margin:26px 0 8px;font-weight:600}
+.intro{font-size:15px;max-width:760px;margin:4px 0 14px}
+.intro b{font-weight:600}
+.puces{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.puce{border:1px solid var(--trait);background:var(--panneau);color:var(--texte);border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.puce[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.carte{background:var(--panneau);border:1px solid var(--trait);border-radius:12px;padding:14px;box-shadow:0 1px 2px var(--ombre)}
+.titre-graphe{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.titre-graphe .nom{font-size:18px;font-weight:650}
+.titre-graphe .cours{font-size:18px;font-variant-numeric:tabular-nums}
+.titre-graphe .var{font-size:13px;font-variant-numeric:tabular-nums}
+.var.haut{color:var(--oui)}.var.bas{color:var(--non)}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--doux);font-size:11px;font-family:inherit}
+.tuiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px}
+.tuile{background:var(--fond);border:1px solid var(--trait);border-radius:10px;padding:10px 12px}
+.tuile .v{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
+.tuile .l{font-size:12px;color:var(--doux)}
+.legende{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--doux);margin-top:10px}
+.legende span{display:inline-flex;align-items:center;gap:6px}
+.pastille-l{display:inline-block;width:18px;height:10px;border-radius:3px}
+.lire{font-size:13.5px;color:var(--texte);background:var(--panneau);border:1px solid var(--trait);border-left:3px solid var(--accent);border-radius:8px;padding:10px 14px;margin-top:12px}
+.lire p{margin:4px 0}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.mini .carte{cursor:pointer;padding:10px 12px}
+.mini .carte:hover{border-color:var(--accent)}
+.mini .haut-mini{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.mini .n{font-weight:600}
+.mini .c{font-variant-numeric:tabular-nums;font-size:13px}
+.mini .s{font-size:12px;color:var(--doux);margin-top:4px}
+.bras{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.bras .carte h3{margin:0 0 4px;font-size:14px}
+.bras .carte p{margin:0;font-size:13px;color:var(--doux)}
+.etiq{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11.5px;border:1px solid var(--trait);color:var(--doux);margin-left:6px;white-space:nowrap}
+.etiq.attente{color:var(--attente);border-color:var(--attente)}
+.etiq.oui{color:var(--oui);border-color:var(--oui)}
+.etiq.non{color:var(--non);border-color:var(--non)}
+.score{margin-top:8px}
+.score .piste{position:relative;height:12px;background:var(--barre);border-radius:6px}
+.score .zero{position:absolute;top:-3px;width:2px;height:18px;background:var(--doux)}
+.score .ic{position:absolute;top:3px;height:6px;border-radius:3px}
+.score .pt{position:absolute;top:0;width:12px;height:12px;border-radius:50%;margin-left:-6px}
+.bulle{position:fixed;pointer-events:none;background:var(--panneau);border:1px solid var(--trait);border-radius:6px;padding:5px 8px;font-size:12px;box-shadow:0 2px 6px var(--ombre);display:none;font-variant-numeric:tabular-nums;z-index:5}
+footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
+@media (max-width:600px){main{padding:12px}.tuiles{grid-template-columns:1fr 1fr}.tuile .v{font-size:17px}.titre-graphe .nom,.titre-graphe .cours{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Laboratoire des marchés</h1>
+  <span class="meta" id="meta">chargement…</span>
+  <a href="index.html">← Carte des écosystèmes</a>
+</header>
+<main>
+  <p class="intro">Notre bot ne devine pas si un prix va monter ou baisser. Il estime <b>jusqu'où il peut raisonnablement aller</b>.
+  L'éventail bleu montre, pour les 30 prochains jours, la zone où notre brique attend le prix 8 fois sur 10.
+  Les éventails gris sont ceux des mois passés : on voit s'ils ont vu juste.</p>
+
+  <div class="puces" id="puces" role="group" aria-label="Choisir un actif"></div>
+
+  <section class="carte" id="principal">
+    <div class="titre-graphe">
+      <span class="nom" id="nom"></span>
+      <span class="cours" id="cours"></span>
+      <span class="var" id="variation"></span>
+    </div>
+    <svg id="graphe" viewBox="0 0 900 380" role="img" aria-label="Cours et éventail de prévision"></svg>
+    <div class="legende">
+      <span><i class="pastille-l" style="background:var(--texte);height:2px"></i>cours réel</span>
+      <span><i class="pastille-l" style="background:var(--cone1)"></i>80 % de chances</span>
+      <span><i class="pastille-l" style="background:var(--cone2)"></i>60 %</span>
+      <span><i class="pastille-l" style="background:var(--cone3)"></i>20 %</span>
+      <span><i class="pastille-l" style="background:var(--passe)"></i>éventails passés</span>
+      <span><i class="pastille-l" style="background:var(--oui);width:10px;height:10px;border-radius:50%"></i>arrivé dans la zone</span>
+      <span><i class="pastille-l" style="background:var(--non);width:10px;height:10px;border-radius:50%"></i>sorti de la zone</span>
+    </div>
+    <div class="tuiles" id="tuiles"></div>
+  </section>
+
+  <div class="lire">
+    <p><b>Comment lire.</b> Plus l'éventail est large, plus le marché est agité ces dernières semaines. Il s'ouvre avec le temps :
+    l'incertitude grandit comme la racine carrée de la durée.</p>
+    <p>Si la brique est bien réglée, environ 8 éventails passés sur 10 doivent voir le cours finir dans leur zone.
+    Beaucoup plus : elle est trop prudente. Beaucoup moins : elle sous-estime les grands mouvements.</p>
+  </div>
+
+  <h2>Les sept actifs suivis</h2>
+  <div class="mini" id="mini"></div>
+
+  <h2>L'essai en cours : affiner la largeur de l'éventail</h2>
+  <p class="intro" id="essai-intro" style="font-size:14px"></p>
+  <div class="bras" id="bras"></div>
+
+  <footer>Cours : FRED (Réserve fédérale de Saint-Louis), clôtures quotidiennes. Brique : marche au hasard log-normale sur la volatilité des
+  30 dernières séances, sans dérive (seuils_prix.py du bot). Aucune cote de marché ni prévision de foule n'entre dans le calcul.
+  <span id="genere"></span></footer>
+</main>
+<div class="bulle" id="bulle"></div>
+
+<script>
+const BRAS = [
+  {id:"B0", nom:"La brique actuelle", txt:"La référence : agitation des 30 dernières séances, loi normale, pas de direction."},
+  {id:"V1", nom:"Les vagues d'agitation", txt:"Un marché nerveux le reste quelques jours : la largeur suit ces vagues (modèle GARCH)."},
+  {id:"V2", nom:"Les queues épaisses", txt:"Les très grands mouvements arrivent plus souvent que ne le dit la loi normale."},
+  {id:"V3", nom:"Les rendez-vous datés", txt:"Une décision de la Fed avant l'échéance élargit l'éventail."},
+  {id:"V4", nom:"La direction", txt:"La tendance des 90 derniers jours penche l'éventail. Mesurée sans attente particulière."},
+  {id:"V5", nom:"L'ensemble", txt:"Vagues, queues et rendez-vous réunis, combinaison fixée d'avance."},
+];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = (v, u) => {
+  const d = v >= 1000 ? 0 : v >= 100 ? 1 : 2;
+  const t = v.toLocaleString("fr-FR", {minimumFractionDigits: d, maximumFractionDigits: d});
+  return u === "$" ? t + " $" : u === "$ le baril" ? t + " $" : t;
+};
+const pct = v => (v > 0 ? "+" : "") + (v * 100).toLocaleString("fr-FR", {maximumFractionDigits: 1}) + " %";
+const jourFr = j => new Date(j + "T00:00:00").toLocaleDateString("fr-FR", {day: "numeric", month: "short", year: "numeric"});
+const NS = "http://www.w3.org/2000/svg";
+const el = (n, a = {}) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+const t = j => new Date(j + "T00:00:00").getTime();
+
+let D = null, choisi = 0;
+try { choisi = +(localStorage.getItem("marches-actif") || 0); } catch (e) {}
+
+function zone(ev, bas, haut, X, Y) {
+  const h = ev.map(p => `${X(t(p.j)).toFixed(1)},${Y(p[haut]).toFixed(1)}`);
+  const b = ev.slice().reverse().map(p => `${X(t(p.j)).toFixed(1)},${Y(p[bas]).toFixed(1)}`);
+  return "M" + h.join("L") + "L" + b.join("L") + "Z";
+}
+
+function dessiner(svg, a, opts) {
+  const W = opts.w, H = opts.h, m = opts.m;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = "";
+  const cours = a.cours, ev = a.eventail;
+  const passes = opts.passes ? a.passes : [];
+  const x0 = t(cours[0][0]), x1 = t(ev[ev.length - 1].j);
+  let lo = Infinity, hi = -Infinity;
+  for (const [, v] of cours) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
+  for (const p of ev) { lo = Math.min(lo, p.p10); hi = Math.max(hi, p.p90); }
+  for (const ps of passes) for (const p of ps.eventail) { lo = Math.min(lo, p.p10); hi = Math.max(hi, p.p90); }
+  const pad = (hi - lo) * 0.06; lo -= pad; hi += pad;
+  const X = v => m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r);
+  const Y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+  if (opts.axes) {
+    const pas = (hi - lo) / 4;
+    for (let i = 0; i <= 4; i++) {
+      const v = lo + pas * i, y = Y(v);
+      svg.append(el("line", {x1: m.l, x2: W - m.r, y1: y, y2: y, stroke: "var(--trait)", "stroke-width": 1}));
+      const tx = el("text", {x: W - m.r + 6, y: y + 4}); tx.textContent = fmt(v, ""); svg.append(tx);
+    }
+    const d0 = new Date(x0); d0.setDate(1);
+    for (let d = new Date(d0); d.getTime() <= x1; d.setMonth(d.getMonth() + (opts.pasMois || 2))) {
+      if (d.getTime() < x0) continue;
+      const x = X(d.getTime());
+      const tx = el("text", {x, y: H - 6, "text-anchor": "middle"});
+      tx.textContent = d.toLocaleDateString("fr-FR", {month: "short", year: "2-digit"}); svg.append(tx);
+    }
+  }
+  for (const ps of passes) {
+    svg.append(el("path", {d: zone(ps.eventail, "p10", "p90", X, Y), fill: "var(--passe)"}));
+  }
+  svg.append(el("path", {d: zone(ev, "p10", "p90", X, Y), fill: "var(--cone1)"}));
+  svg.append(el("path", {d: zone(ev, "p20", "p80", X, Y), fill: "var(--cone2)"}));
+  svg.append(el("path", {d: zone(ev, "p40", "p60", X, Y), fill: "var(--cone3)"}));
+  const ligne = cours.map(([j, v], i) => (i ? "L" : "M") + X(t(j)).toFixed(1) + "," + Y(v).toFixed(1)).join("");
+  svg.append(el("path", {d: ligne, fill: "none", stroke: "var(--texte)", "stroke-width": opts.trait, "stroke-linejoin": "round"}));
+  const d = cours[cours.length - 1];
+  svg.append(el("circle", {cx: X(t(d[0])), cy: Y(d[1]), r: opts.axes ? 4 : 2.5, fill: "var(--accent)"}));
+  for (const ps of passes) {
+    svg.append(el("circle", {cx: X(t(ps.fin)), cy: Y(ps.cours_fin), r: 4.5, fill: ps.dans_80 ? "var(--oui)" : "var(--non)", stroke: "var(--panneau)", "stroke-width": 1.5}));
+  }
+  if (opts.axes) {
+    const xa = X(t(d[0]));
+    svg.append(el("line", {x1: xa, x2: xa, y1: m.t, y2: H - m.b, stroke: "var(--doux)", "stroke-dasharray": "3 4", "stroke-width": 1}));
+    const tx = el("text", {x: xa - 4, y: m.t + 10, "text-anchor": "end"}); tx.textContent = "aujourd'hui"; svg.append(tx);
+    const fin = ev[ev.length - 1];
+    for (const [k, lab] of [["p90", "90 %"], ["p10", "10 %"]]) {
+      const tl = el("text", {x: X(t(fin.j)) - 4, y: Y(fin[k]) + (k === "p90" ? -6 : 14), "text-anchor": "end"});
+      tl.textContent = fmt(fin[k], ""); svg.append(tl);
+    }
+    survol(svg, a, X, Y, x0, x1, m, W, H);
+  }
+}
+
+function survol(svg, a, X, Y, x0, x1, m, W, H) {
+  const bulle = document.getElementById("bulle");
+  const curseur = el("line", {y1: m.t, y2: H - m.b, stroke: "var(--accent)", "stroke-width": 1, opacity: 0});
+  svg.append(curseur);
+  svg.onpointermove = e => {
+    const r = svg.getBoundingClientRect();
+    const vx = (e.clientX - r.left) / r.width * W;
+    const tv = x0 + (vx - m.l) / (W - m.l - m.r) * (x1 - x0);
+    let best = null, dist = Infinity;
+    for (const [j, v] of a.cours) { const dd = Math.abs(t(j) - tv); if (dd < dist) { dist = dd; best = {j, txt: fmt(v, a.unite)}; } }
+    for (const p of a.eventail.slice(1)) {
+      const dd = Math.abs(t(p.j) - tv);
+      if (dd < dist) { dist = dd; best = {j: p.j, txt: `80 % de chances entre ${fmt(p.p10, a.unite)} et ${fmt(p.p90, a.unite)}`}; }
+    }
+    if (!best) return;
+    curseur.setAttribute("x1", X(t(best.j))); curseur.setAttribute("x2", X(t(best.j))); curseur.setAttribute("opacity", .5);
+    bulle.innerHTML = `<b>${esc(jourFr(best.j))}</b><br>${esc(best.txt)}`;
+    bulle.style.display = "block";
+    bulle.style.left = Math.min(e.clientX + 12, innerWidth - 230) + "px";
+    bulle.style.top = (e.clientY + 12) + "px";
+  };
+  svg.onpointerleave = () => { bulle.style.display = "none"; curseur.setAttribute("opacity", 0); };
+}
+
+function principal() {
+  const a = D.actifs[choisi];
+  document.querySelectorAll(".puce").forEach((b, i) => b.setAttribute("aria-pressed", i === choisi));
+  document.getElementById("nom").textContent = a.nom;
+  document.getElementById("cours").textContent = fmt(a.dernier.cours, a.unite);
+  const v = document.getElementById("variation");
+  v.textContent = a.sur_un_an == null ? "" : `${pct(a.sur_un_an)} sur un an · ${jourFr(a.dernier.jour)}`;
+  v.className = "var " + (a.sur_un_an > 0 ? "haut" : a.sur_un_an < 0 ? "bas" : "");
+  const etroit = innerWidth < 600;
+  dessiner(document.getElementById("graphe"), a, {w: etroit ? 380 : 900, h: etroit ? 300 : 380, m: {l: 6, r: etroit ? 50 : 64, t: 14, b: 26}, trait: 1.6, axes: true, passes: true, pasMois: etroit ? 3 : 2});
+  const fin = a.eventail[a.eventail.length - 1];
+  const bons = a.passes.filter(p => p.dans_80).length;
+  document.getElementById("tuiles").innerHTML = [
+    [`± ${(a.mouvement_30j * 100).toLocaleString("fr-FR", {maximumFractionDigits: 1})} %`, "mouvement habituel sur 30 jours"],
+    [`${fmt(fin.p10, a.unite)} – ${fmt(fin.p90, a.unite)}`, `zone à 80 % au ${jourFr(fin.j)}`],
+    [`${bons} sur ${a.passes.length}`, "éventails passés qui ont vu juste"],
+    [`${(a.sigma_annuel * 100).toLocaleString("fr-FR", {maximumFractionDigits: 0})} %`, "agitation annuelle (volatilité)"],
+  ].map(([v, l]) => `<div class="tuile"><div class="v">${esc(v)}</div><div class="l">${esc(l)}</div></div>`).join("");
+}
+
+function minis() {
+  const z = document.getElementById("mini"); z.innerHTML = "";
+  D.actifs.forEach((a, i) => {
+    const c = document.createElement("div"); c.className = "carte"; c.tabIndex = 0;
+    c.innerHTML = `<div class="haut-mini"><span class="n">${esc(a.nom)}</span><span class="c">${esc(fmt(a.dernier.cours, a.unite))}</span></div>`;
+    const s = el("svg"); c.append(s);
+    const p = document.createElement("div"); p.className = "s";
+    p.textContent = `± ${(a.mouvement_30j * 100).toLocaleString("fr-FR", {maximumFractionDigits: 1})} % habituel sur 30 jours`;
+    c.append(p);
+    const aller = () => { choisi = i; try { localStorage.setItem("marches-actif", i); } catch (e) {} principal(); document.getElementById("principal").scrollIntoView({behavior: "smooth"}); };
+    c.onclick = aller; c.onkeydown = e => { if (e.key === "Enter") aller(); };
+    z.append(c);
+    dessiner(s, {...a, cours: a.cours.slice(-120)}, {w: 300, h: 90, m: {l: 2, r: 2, t: 4, b: 4}, trait: 1.3, axes: false, passes: false});
+  });
+}
+
+function essai() {
+  const E = D.essai || {};
+  const intro = document.getElementById("essai-intro");
+  const statuts = {absent: "pas encore écrit", projet: "préenregistrement en attente de validation", valide: "préenregistré, calcul à venir", resultat: "résultat publié"};
+  intro.innerHTML = `On fabrique des milliers de questions de seuil à partir des cours passés (« le 3 mars 2019, le S&P 500 finira-t-il au-dessus de tel niveau 30 jours plus tard ? »), on règle chaque variante sur 2015-2022, puis on la juge une seule fois sur 2023-2026, contre la brique actuelle. Aucun modèle de langue, aucun coût. <span class="etiq ${E.statut === "resultat" ? "oui" : "attente"}">${esc(statuts[E.statut] || E.statut)}</span>`;
+  const R = (E.resultat && E.resultat.bras) || [];
+  const parId = Object.fromEntries(R.map(r => [r.id, r]));
+  const lim = Math.max(0.02, ...R.flatMap(r => r.ic ? r.ic.map(Math.abs) : []));
+  document.getElementById("bras").innerHTML = BRAS.map(b => {
+    const r = parId[b.id];
+    let etat = b.id === "B0" ? `<span class="etiq">référence</span>` : `<span class="etiq attente">à mesurer</span>`;
+    let score = "";
+    if (r && b.id !== "B0" && r.ic) {
+      etat = r.gagne ? `<span class="etiq oui">gagne</span>` : `<span class="etiq non">ne gagne pas</span>`;
+      const P = v => 50 + v / lim * 48;
+      const coul = r.gagne ? "var(--oui)" : "var(--doux)";
+      score = `<div class="score"><div class="piste"><span class="zero" style="left:50%"></span>
+        <span class="ic" style="left:${P(r.ic[0])}%;width:${P(r.ic[1]) - P(r.ic[0])}%;background:${coul};opacity:.5"></span>
+        <span class="pt" style="left:${P(r.delta)}%;background:${coul}"></span></div>
+        <div class="l" style="font-size:11.5px;color:var(--doux);margin-top:4px">← mieux que la brique · moins bien →</div></div>`;
+    }
+    return `<div class="carte"><h3>${esc(b.id)} · ${esc(b.nom)} ${etat}</h3><p>${esc(b.txt)}</p>${score}</div>`;
+  }).join("");
+}
+
+fetch("marches.json", {cache: "no-store"}).then(r => r.json()).then(d => {
+  D = d;
+  if (choisi >= D.actifs.length) choisi = 0;
+  document.getElementById("meta").textContent = `${D.actifs.length} actifs · mis à jour le ${new Date(D.genere).toLocaleString("fr-FR", {dateStyle: "medium", timeStyle: "short"})}`;
+  document.getElementById("puces").innerHTML = D.actifs.map((a, i) => `<button class="puce" data-i="${i}">${esc(a.nom)}</button>`).join("");
+  document.querySelectorAll(".puce").forEach(b => b.onclick = () => { choisi = +b.dataset.i; try { localStorage.setItem("marches-actif", choisi); } catch (e) {} principal(); });
+  principal(); minis(); essai();
+  let att; addEventListener("resize", () => { clearTimeout(att); att = setTimeout(principal, 150); });
+}).catch(() => { document.getElementById("meta").textContent = "données indisponibles"; });
+</script>
+</body>
+</html>
