@@ -1,25 +1,25 @@
 {
- "date": "2026-12-09T21:00:12Z",
- "reussi": false,
- "echecs": 3,
+ "date": "2026-12-10T06:07:09Z",
+ "reussi": true,
+ "echecs": 0,
  "verifications": [
   {
    "niveau": "1 complète",
    "verification": "fichiers téléchargés",
    "ok": true,
-   "detail": "1526 fichiers locaux, 1525 au dépôt, 0 manquant(s)"
+   "detail": "1574 fichiers locaux, 1573 au dépôt, 0 manquant(s)"
   },
   {
    "niveau": "2 récente",
    "verification": "dernière sauvegarde",
    "ok": true,
-   "detail": "il y a 17 h"
+   "detail": "il y a 0 h"
   },
   {
    "niveau": "2 récente",
    "verification": "copie de l'index",
-   "ok": false,
-   "detail": "absente de la sauvegarde (première copie le dimanche)"
+   "ok": true,
+   "detail": "il y a 0.0 jour(s)"
   },
   {
    "niveau": "3 lisible",
@@ -31,7 +31,7 @@
    "niveau": "3 lisible",
    "verification": "propositions-auteur.json",
    "ok": true,
-   "detail": "4 élément(s)"
+   "detail": "5 élément(s)"
   },
   {
    "niveau": "3 lisible",
@@ -55,7 +55,7 @@
    "niveau": "3 lisible",
    "verification": "jugements.jsonl",
    "ok": true,
-   "detail": "1249 élément(s)"
+   "detail": "1256 élément(s)"
   },
   {
    "niveau": "3 lisible",
@@ -65,15 +65,45 @@
   },
   {
    "niveau": "3 lisible",
-   "verification": "index de recherche",
-   "ok": false,
-   "detail": "pas de copie dans la sauvegarde"
+   "verification": "intégrité de l'index",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "niveau": "3 lisible",
+   "verification": "articles de l'index",
+   "ok": null,
+   "detail": "6387 restaurés ; vrai serveur injoignable (HTTPError)"
   },
   {
    "niveau": "4 utilisable",
-   "verification": "moteur de recherche",
-   "ok": false,
-   "detail": "pas d'index à servir"
+   "verification": "démarrage du moteur",
+   "ok": true,
+   "detail": "6387 documents servis"
+  },
+  {
+   "niveau": "4 utilisable",
+   "verification": "recherche « Ukraine »",
+   "ok": true,
+   "detail": "146 élément(s)"
+  },
+  {
+   "niveau": "4 utilisable",
+   "verification": "apports de la carte",
+   "ok": true,
+   "detail": "4 élément(s)"
+  },
+  {
+   "niveau": "4 utilisable",
+   "verification": "calendrier des décisions",
+   "ok": true,
+   "detail": "132 élément(s)"
+  },
+  {
+   "niveau": "4 utilisable",
+   "verification": "questions probables",
+   "ok": true,
+   "detail": "60 élément(s)"
   }
  ]
 }
