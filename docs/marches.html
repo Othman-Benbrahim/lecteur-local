@@ -121,7 +121,9 @@ footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
   <h2>Deuxième essai : la brique surestimait les seuils « atteints avant »</h2>
   <p class="intro" style="font-size:14px">Quand la brique annonçait 85 % de chances qu'un prix touche un niveau avant une date, c'est arrivé environ 72 % du temps.
   Raison : la formule suppose un prix suivi en continu, alors que la question se juge sur les cours de clôture. Correction testée sur
-  neuf actifs jamais utilisés (Nikkei, litecoin, bitcoin cash, gaz naturel, cinq taux de change).</p>
+  neuf actifs jamais utilisés (Nikkei, litecoin, bitcoin cash, gaz naturel, cinq taux de change).
+  <b>Limite trouvée à la relecture :</b> beaucoup de vraies questions (« atteindre », « toucher ») se jugent sur le plus haut ou le plus bas
+  de la journée, pas sur la clôture ; là, la brique est plutôt trop prudente. La correction n'est donc appliquée qu'aux questions jugées à la clôture.</p>
   <div class="bras" id="bras2"></div>
   <div class="carte" id="calib2" style="margin-top:10px"></div>
 
