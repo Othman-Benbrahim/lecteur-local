@@ -1,19 +1,1399 @@
 {
- "genere_le": "2026-12-09T22:31:27+00:00",
+ "genere_le": "2026-12-10T11:12:54+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 144,
-  "jours": 8,
-  "dernier": "2026-12-09",
+  "briefs": 170,
+  "jours": 9,
+  "dernier": "2026-12-10",
   "faits": {
-   "vérifié dans la source": 76,
-   "relayé": 210,
-   "affirmé par le média": 51,
-   "affirmé par un média d'État": 26,
-   "chiffre non retrouvé dans la source": 9
+   "relayé": 258,
+   "chiffre non retrouvé dans la source": 11,
+   "affirmé par le média": 58,
+   "vérifié dans la source": 88,
+   "affirmé par un média d'État": 29
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+   "faits": [
+    {
+     "fait": "Zelensky affirme que l’administration Trump ne souhaite pas que l’Ukraine gagne la guerre.",
+     "chiffre": "",
+     "origine": "Zelensky",
+     "statut": "relayé (attribué à Zelensky)"
+    },
+    {
+     "fait": "L’administration Trump craint ce qui pourrait arriver si la Russie perd la guerre.",
+     "chiffre": "",
+     "origine": "Zelensky",
+     "statut": "relayé (attribué à Zelensky)"
+    },
+    {
+     "fait": "L’administration Trump considère que laisser l’Ukraine gagner entraînerait une escalade.",
+     "chiffre": "",
+     "origine": "Zelensky",
+     "statut": "relayé (attribué à Zelensky)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document met en lumière les préoccupations de Zelensky concernant l’attitude de l’administration Trump face à la guerre en Ukraine et sa volonté de ne pas laisser l’Ukraine remporter une victoire.",
+   "compartiments": [
+    "politique-americaine:executif",
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Le document ne fournit pas de preuve directe de l’attitude de l’administration Trump.",
+    "Il ne précise pas les réactions officielles de l’administration Trump à ces affirmations."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-10",
+   "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Ukraine, États-Unis et Europe évaluent des négociations de paix avec la Russie",
+   "faits": [
+    {
+     "fait": "Des responsables ukrainiens, américains et européens ont convenu de positions communes pour les prochaines négociations de paix sur la guerre en Ukraine.",
+     "chiffre": "",
+     "origine": "Rustem Umerov (négociateur ukrainien)",
+     "statut": "relayé (attribué à Rustem Umerov (négociateur ukrainien))"
+    },
+    {
+     "fait": "Les États-Unis et l'Europe discutent d'un plan de reconstruction économique post-guerre pour l'Ukraine et de garanties de sécurité.",
+     "chiffre": "",
+     "origine": "Jared Kushner (envoyé spécial américain)",
+     "statut": "relayé (attribué à Jared Kushner (envoyé spécial américain))"
+    },
+    {
+     "fait": "La Russie accuse l'OTAN de préparer un conflit armé et réclame un cadre de sécurité européen contraignant.",
+     "chiffre": "",
+     "origine": "Maria Zakharova (porte-parole du ministère russe des Affaires étrangères)",
+     "statut": "relayé (attribué à Maria Zakharova (porte-parole du ministère russe des Affaires étrangères))"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que les parties prenantes s’alignent sur des positions pour relancer les négociations, tout en maintenant des divergences publiques. Il souligne aussi l’importance des garanties de sécurité et de la reconstruction pour l’Ukraine.",
+   "compartiments": [
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Aucun détail concret sur les termes des négociations ou les concessions envisagées.",
+    "Les déclarations de Rubio et Zakharova reflètent des tensions internes et externes, mais ne reflètent pas nécessairement une position officielle consolidée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-11-30",
+        "valeur": 28.0,
+        "age_jours": 10,
+        "variation": -10.0,
+        "z": -0.32,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 2542.0,
+        "age_jours": 9,
+        "variation": -6898.0,
+        "z": -1.74,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "US House passes Chinese car ban after lengthy negotiations",
+   "faits": [
+    {
+     "fait": "Le Congrès américain a adopté une loi interdisant les véhicules connectés liés à la Chine à partir de 2027.",
+     "chiffre": "",
+     "origine": "US House of Representatives",
+     "statut": "relayé (attribué à US House of Representatives)"
+    },
+    {
+     "fait": "La loi, intitulée Connected Vehicle Security Act of 2026, expirera après 15 ans si le Département du Commerce ne la prolonge pas.",
+     "chiffre": "15",
+     "origine": "US House of Representatives",
+     "statut": "relayé (attribué à US House of Representatives)"
+    },
+    {
+     "fait": "La loi a été présentée par le représentant républicain John Moolenaar et la représentante démocrate Debbie Dingell.",
+     "chiffre": "",
+     "origine": "US House of Representatives",
+     "statut": "relayé (attribué à US House of Representatives)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document indique que le Congrès américain a adopté une loi limitant les véhicules connectés liés à la Chine à partir de 2027, avec une expiration conditionnelle après 15 ans.",
+   "compartiments": [
+    "politique-americaine:congres",
+    "politique-interieure:procedures"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences économiques ou diplomatiques de cette loi.",
+    "Il ne mentionne pas les réactions de la Chine ou des constructeurs automobiles concernés."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "US Federal Reserve raises rates by quarter percentage point, sees multiple hikes in 2027",
+   "faits": [
+    {
+     "fait": "La Réserve fédérale a augmenté les taux d'intérêt de 0,25 point de pourcentage.",
+     "chiffre": "0,25",
+     "origine": "South China Morning Post",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "La Réserve fédérale prévoit plusieurs hausses de taux en 2027.",
+     "chiffre": "",
+     "origine": "South China Morning Post",
+     "statut": "relayé (attribué à South China Morning Post)"
+    },
+    {
+     "fait": "Huit des dix-huit responsables de la Réserve fédérale anticipent une troisième hausse de 0,25 point de pourcentage en 2027.",
+     "chiffre": "8",
+     "origine": "South China Morning Post",
+     "statut": "relayé (attribué à South China Morning Post)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que la Réserve fédérale maintient une politique monétaire restrictive et prévoit des hausses de taux en 2027, malgré les critiques du président Trump.",
+   "compartiments": [
+    "politique-americaine:reserve_federale",
+    "calendriers-echeances:banques_centrales"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences exactes de ces hausses de taux sur l'économie américaine.",
+    "Il ne mentionne pas les réactions des marchés financiers ou des citoyens à ces décisions."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-10",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377505/singapore-envoy-testifies-attack-during-terrifying-malaysia-clinic-robbery",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Témoignage du haut-commissaire de Singapour lors d'un procès pour vol en Malaisie",
+   "faits": [
+    {
+     "fait": "Le représentant singapourien Vanu Gopala Menon a témoigné au tribunal de Kuala Lumpur concernant son agression lors du braquage d'une clinique.",
+     "chiffre": "",
+     "origine": "médias malaisiens",
+     "statut": "relayé (attribué à médias malaisiens)"
+    },
+    {
+     "fait": "Deux hommes âgés de 49 et 37 ans comparaissent pour des accusations de vol en bande organisée.",
+     "chiffre": "49",
+     "origine": "Free Malaysia Today (FMT)",
+     "statut": "relayé (attribué à Free Malaysia Today (FMT))"
+    },
+    {
+     "fait": "Les deux prévenus risquent des peines de bastonnade et jusqu'à vingt années d'emprisonnement s'ils sont reconnus coupables.",
+     "chiffre": "20",
+     "origine": "Free Malaysia Today (FMT)",
+     "statut": "relayé (attribué à Free Malaysia Today (FMT))"
+    }
+   ],
+   "ce_que_ca_change": "La déposition du diplomate apporte un témoignage direct dans le cadre des poursuites judiciaires menées contre deux individus accusés de vol avec séquestration.",
+   "compartiments": [
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le texte tronqué ne donne pas les détails complets de l'attaque.",
+    "L'article ne mentionne pas la date du jugement ni son issue."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377505/singapore-envoy-testifies-attack-during-terrifying-malaysia-clinic-robbery",
+    "compartiments": [
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "49",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "20",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
+   "media": "themoscowtimes.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
+   "faits": [
+    {
+     "fait": "Un suspect dans une enquête sur l'utilisation des fonds de la banque centrale hongroise a été arrêté à Moscou selon un mandat international.",
+     "chiffre": "",
+     "origine": "Police hongroise",
+     "statut": "relayé (attribué à Police hongroise)"
+    },
+    {
+     "fait": "Plus de 266 milliards de forints (787 millions de dollars) ont été transférés via des fondations et entreprises liées à la banque centrale.",
+     "chiffre": "266 milliards de forints ($787 million)",
+     "origine": "Procureurs et police",
+     "statut": "relayé (attribué à Procureurs et police)"
+    },
+    {
+     "fait": "Le fils de György Matolcsy, Ádám Matolcsy, ainsi que son associé György Stofa, ont été placés sous mandat d'arrêt international.",
+     "chiffre": "",
+     "origine": "Police hongroise",
+     "statut": "relayé (attribué à Police hongroise)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que des enquêtes sont en cours sur des opérations financières de la banque centrale hongroise, impliquant des personnalités politiques et des fondations.",
+   "compartiments": [
+    "dirigeants-elus:justice_immunites",
+    "politique-americaine:poursuites_personnalites"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences juridiques ou politiques potentielles de l'arrestation.",
+    "Il ne mentionne pas les détails des opérations financières ou des responsabilités exactes des personnes impliquées."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://fr.hespress.com/499744-belgique-le-recours-dune-enseignante-licenciee-pour-avoir-porte-le-voile-rejete.html",
+   "media": "hespress.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Rejet du recours d'une enseignante belge licenciée pour le port du voile",
+   "faits": [
+    {
+     "fait": "L'instance belge de recours a validé le licenciement d'une professeure ayant voulu garder son voile devant ses élèves.",
+     "chiffre": "",
+     "origine": "la chambre de recours de l’enseignement officiel subventionné",
+     "statut": "relayé (attribué à la chambre de recours de l’enseignement officiel subventionné)"
+    },
+    {
+     "fait": "Le maintien de cette sanction a été acté par un vote serré des membres de la commission.",
+     "chiffre": "quatre voix contre trois",
+     "origine": "Hespress",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, cette décision marque un coup d'arrêt pour la contestation initiée par l'enseignante de Flandre orientale.",
+   "compartiments": [],
+   "limites": [
+    "Le document n'indique pas les fondements juridiques précis ayant justifié le vote de la chambre.",
+    "L'existence d'autres voies de recours ultérieures n'est pas mentionnée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://fr.hespress.com/499744-belgique-le-recours-dune-enseignante-licenciee-pour-avoir-porte-le-voile-rejete.html",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://www.themoscowtimes.com/2026/12/09/putin-vows-full-takeover-of-ukraines-zaporizhzhia-region-a812488",
+   "media": "themoscowtimes.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Putin Vows Full Takeover of Ukraine’s Zaporizhzhia Region",
+   "faits": [
+    {
+     "fait": "Putin affirme que les forces russes prendront le reste du territoire de la région de Zaporizhzhia en Ukraine.",
+     "chiffre": "",
+     "origine": "The Moscow Times",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Valery Gerasimov affirme que les forces russes contrôlent plus de 85 % de la région de Zaporizhzhia.",
+     "chiffre": "85%",
+     "origine": "The Moscow Times",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Gerasimov déclare que les troupes russes sont à moins de 2 kilomètres de la capitale de la région.",
+     "chiffre": "2 kilomètres",
+     "origine": "The Moscow Times",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que la Russie persiste dans ses revendications territoriales en Ukraine et que les autorités russes affirment des progrès militaires, même si des analystes indépendants en doutent.",
+   "compartiments": [
+    "russie-ukraine:front",
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne confirme pas les affirmations militaires russes",
+    "Il ne précise pas les réactions officielles de l'Ukraine"
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://www.dawn.com/news/2050109/ppp-says-pm-phoned-bilawal-thanked-him-for-appreciating-govts-performance-in-parliament-address",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "PPP says PM phoned Bilawal, thanked him for appreciating govt's performance in Parliament address",
+   "faits": [
+    {
+     "fait": "Le Premier ministre Shehbaz Sharif a téléphoné au chef du PPP Bilawal Bhutto-Zardari pour le remercier d'avoir apprécié les performances du gouvernement.",
+     "chiffre": "",
+     "origine": "PPP",
+     "statut": "relayé (attribué à PPP)"
+    },
+    {
+     "fait": "Bilawal Bhutto-Zardari a félicité le Premier ministre pour son travail acharné lors de son discours au Parlement.",
+     "chiffre": "",
+     "origine": "PPP",
+     "statut": "relayé (attribué à PPP)"
+    },
+    {
+     "fait": "Bilawal a critiqué le PTI pour sa responsabilité dans l'extension du gouvernorat en Khyber Pakhtunkhwa.",
+     "chiffre": "",
+     "origine": "PPP",
+     "statut": "relayé (attribué à PPP)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre une interaction entre le Premier ministre et le chef du PPP, ainsi que des tensions politiques avec le PTI concernant des décisions gouvernementales.",
+   "compartiments": [
+    "politique-interieure:partis",
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences politiques de ces déclarations.",
+    "Il ne mentionne pas les réactions du PTI à ces critiques."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://www.dawn.com/news/2050088/naqvi-urges-political-parties-to-reach-consensus-on-system-reset-work-towards-win-win-situation",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Naqvi urges political parties to reach consensus on system reset, work towards ‘win-win situation’",
+   "faits": [
+    {
+     "fait": "Le ministre de l'Intérieur Mohsin Naqvi appelle les partis politiques à trouver un consensus sur un réajustement du système de gouvernance.",
+     "chiffre": "",
+     "origine": "dawn.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Naqvi propose la création de nouvelles unités administratives et suggère un référendum pour mesurer l'opinion publique.",
+     "chiffre": "",
+     "origine": "dawn.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le ministre souligne que les problèmes des citoyens n'ont pas été résolus malgré les améliorations économiques et diplomatiques.",
+     "chiffre": "",
+     "origine": "dawn.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Ce document montre que le gouvernement pakistanais cherche à réformer le système de gouvernance et à impliquer les partis politiques dans ce processus, tout en soulignant les préoccupations des citoyens.",
+   "compartiments": [
+    "politique-interieure:partis",
+    "asie-du-sud:pakistan_interieur"
+   ],
+   "limites": [
+    "Le document ne précise pas les détails techniques du référendum proposé.",
+    "Il ne mentionne pas les réactions des partis politiques à ce projet de réforme."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-10",
+   "url": "https://tass.com/politics/2232173",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Moscou critique l'attitude européenne vis-à-vis des négociations sur l'Ukraine",
+   "faits": [
+    {
+     "fait": "Moscou estime que l'implication accrue de l'Allemagne dans la guerre contredit sa prétention d'obtenir un siège à la table des négociations.",
+     "chiffre": "",
+     "origine": "Maria Zakharova (ministère russe des Affaires étrangères)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "La diplomatie russe prépare activement le sommet du G20 à Miami et y organise plusieurs rencontres bilatérales pour Sergueï Lavrov.",
+     "chiffre": "",
+     "origine": "Maria Zakharova (ministère russe des Affaires étrangères)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "La Russie affirme maintenir une dissuasion nucléaire défensive, réservant une riposte atomique uniquement à des cas exceptionnels d'agression.",
+     "chiffre": "",
+     "origine": "Maria Zakharova (ministère russe des Affaires étrangères)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document expose la posture de Moscou, qui récuse la légitimité des pays européens à négocier la paix tout en affirmant préparer des échanges internationaux lors du G20.",
+   "compartiments": [
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Le texte ne présente pas la position de l'Allemagne ni des autres pays européens mentionnés.",
+    "Aucun calendrier ni cadre réel pour de futures négociations de paix n'est précisé."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://tass.com/politics/2232173",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-11-30",
+        "valeur": 28.0,
+        "age_jours": 10,
+        "variation": -10.0,
+        "z": -0.32,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 2542.0,
+        "age_jours": 9,
+        "variation": -6898.0,
+        "z": -1.74,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-10",
+   "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Les États-Unis appellent à une trêve de 90 jours au Soudan",
+   "faits": [
+    {
+     "fait": "Le chef de la diplomatie américaine réclame une suspension immédiate des combats pendant trois mois afin de secourir la population civile.",
+     "chiffre": "90",
+     "origine": "Marco Rubio",
+     "statut": "relayé (attribué à Marco Rubio)"
+    },
+    {
+     "fait": "L'organisation de suivi des conflits armés a comptabilisé plus de cinquante-huit mille morts recensés depuis le déclenchement des hostilités.",
+     "chiffre": "58,000",
+     "origine": "ACLED",
+     "statut": "relayé (attribué à ACLED)"
+    },
+    {
+     "fait": "Les Émirats arabes unis ont quitté le groupe diplomatique à quatre qui œuvrait pour une issue négociée au conflit.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "D'après l'article, Washington tente d'imposer une pause humanitaire au Soudan, malgré les blocages récurrents des belligérants et l'affaiblissement du format quadripartite après le retrait émirati.",
+   "compartiments": [],
+   "limites": [
+    "Le texte ne précise pas si l'armée soudanaise ou les forces de soutien rapide sont disposées à accepter cet arrêt des combats.",
+    "L'article n'indique pas quelles mesures Washington compte adopter face au départ des Émirats arabes unis du groupe de négociation."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "90",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "58,000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-10",
+   "url": "https://www.dawn.com/news/2050250/interior-minister-naqvi-seeks-nfc-share-for-islamabad",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Le ministre de l'Intérieur pakistanais propose un partage des ressources pour Islamabad",
+   "faits": [
+    {
+     "fait": "Le ministre de l'Intérieur Mohsin Naqvi demande que la capitale Islamabad obtienne une part dans les revenus du NFC pour compenser ses contributions fiscales.",
+     "chiffre": "",
+     "origine": "Ministre de l'Intérieur Mohsin Naqvi",
+     "statut": "relayé (attribué à Ministre de l'Intérieur Mohsin Naqvi)"
+    },
+    {
+     "fait": "Tariq Fazal Chaudhry affirme que le Premier ministre soutient la proposition d'accorder à Islamabad une autonomie législative et administrative via une assemblée locale.",
+     "chiffre": "",
+     "origine": "Ministre des Affaires parlementaires Tariq Fazal Chaudhry",
+     "statut": "relayé (attribué à Ministre des Affaires parlementaires Tariq Fazal Chaudhry)"
+    },
+    {
+     "fait": "Naqvi souligne l'absence de système local unifié depuis l'ère Musharraf et critique la complexité administrative actuelle pour résoudre les problèmes des citoyens.",
+     "chiffre": "",
+     "origine": "Ministre de l'Intérieur Mohsin Naqvi",
+     "statut": "relayé (attribué à Ministre de l'Intérieur Mohsin Naqvi)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle une volonté politique de réformer le statut d'Islamabad, soit comme province, soit comme unité autonome, pour améliorer son autonomie et son financement. Il met en lumière des tensions entre efficacité administrative et partage des ressources.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "asie-du-sud:pakistan_interieur"
+   ],
+   "limites": [
+    "Le document ne précise pas les modalités concrètes de partage des ressources du NFC.",
+    "Il n'indique pas si les autres provinces soutiennent cette proposition."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://www.dawn.com/news/2050250/interior-minister-naqvi-seeks-nfc-share-for-islamabad",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://en.mercopress.com/2026/12/09/milei-accuses-catholic-university-of-politicising-poverty-data-and-calls-its-director-a-liar?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Javier Milei conteste les statistiques de pauvreté publiées par l'Université catholique d'Argentine",
+   "faits": [
+    {
+     "fait": "Une étude universitaire estime que la pauvreté touche plus de quatre citadins argentins sur dix au troisième trimestre 2026.",
+     "chiffre": "43.4%",
+     "origine": "Observatoire de la dette sociale de l'UCA",
+     "statut": "relayé (attribué à Observatoire de la dette sociale de l'UCA)"
+    },
+    {
+     "fait": "L'institut officiel de la statistique enregistrait un niveau de pauvreté nettement inférieur au cours du premier semestre de l'année.",
+     "chiffre": "32.3%",
+     "origine": "INDEC",
+     "statut": "relayé (attribué à INDEC)"
+    },
+    {
+     "fait": "Le président argentin Javier Milei a publiquement qualifié le directeur de l'observatoire de menteur et réclamé son renvoi.",
+     "chiffre": "",
+     "origine": "Javier Milei",
+     "statut": "relayé (attribué à Javier Milei)"
+    }
+   ],
+   "ce_que_ca_change": "Le document illustre une vive confrontation politique autour de la mesure de la pauvreté en Argentine, le gouvernement rejetant la méthodologie universitaire tandis que des experts défendent l'indépendance des travaux statistiques.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "plancher-social:pauvrete"
+   ],
+   "limites": [
+    "Le document n'établit pas quelle méthodologie de mesure est la plus rigoureuse.",
+    "L'article ne prouve pas l'existence d'une intention partisane derrière l'étude de l'UCA."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://en.mercopress.com/2026/12/09/milei-accuses-catholic-university-of-politicising-poverty-data-and-calls-its-director-a-liar?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "plancher-social:pauvrete",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "43.4%",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "32.3%",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-10",
+   "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377274/hong-kong-government-whistle-blowers-shouldnt-need-turn-tv",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Hong Kong government whistle-blowers shouldn’t need to turn to TV",
+   "faits": [
+    {
+     "fait": "Le gouvernement de Hong Kong n’a pas détecté un problème de fraude au sein d’un service public par ses propres mécanismes de surveillance.",
+     "chiffre": "",
+     "origine": "Mike Rowse",
+     "statut": "relayé (attribué à Mike Rowse)"
+    },
+    {
+     "fait": "13 personnes ont été arrêtées pour fraude après une enquête de la police sur des absences liées à des activités syndicales.",
+     "chiffre": "13",
+     "origine": "Mike Rowse",
+     "statut": "relayé (attribué à Mike Rowse)"
+    },
+    {
+     "fait": "Le problème a été découvert grâce à un signalement médiatique, et non par les autorités elles-mêmes.",
+     "chiffre": "",
+     "origine": "Mike Rowse",
+     "statut": "relayé (attribué à Mike Rowse)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne que les failles internes du gouvernement ne sont pas toujours identifiées par ses propres systèmes, mais par des signalements extérieurs.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le document ne précise pas les détails de l’enquête policière ni les conséquences à long terme des arrestations."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-10",
+   "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Hausse des taux de la Fed face aux pressions politiques",
+   "faits": [
+    {
+     "fait": "Les douze membres du comité monétaire ont approuvé à l'unanimité une hausse des taux directeurs entre 4,00 et 4,25 %.",
+     "chiffre": "4.00 and 4.25%",
+     "origine": "Federal Open Market Committee (FOMC)",
+     "statut": "relayé (attribué à Federal Open Market Committee (FOMC))"
+    },
+    {
+     "fait": "La banque centrale justifie ce relèvement par une inflation excessive afin de retrouver son objectif à long terme de deux pour cent.",
+     "chiffre": "two-percent",
+     "origine": "Federal Open Market Committee (FOMC)",
+     "statut": "relayé (attribué à Federal Open Market Committee (FOMC))"
+    },
+    {
+     "fait": "Cette hausse des taux d'intérêt a été adoptée malgré de fortes pressions exercées par Donald Trump.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, la banque centrale américaine maintient ses hausses de taux pour freiner l'inflation, ignorant les pressions politiques rapportées à l'encontre de sa politique monétaire.",
+   "compartiments": [
+    "politique-americaine:reserve_federale",
+    "inflation-mondiale:banques_centrales"
+   ],
+   "limites": [
+    "La nature précise et le contexte des pressions exercées par Donald Trump ne sont pas détaillés.",
+    "Le niveau des taux directeurs avant cette décision n'est pas mentionné."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:reserve_federale",
+      "series": [
+       {
+        "adaptateur": "fred:DFF",
+        "source": "taux effectif de la Réserve fédérale (FRED)",
+        "date": "2026-12-08",
+        "valeur": 3.89,
+        "age_jours": 2,
+        "variation": 0.0
+       }
+      ],
+      "attention": [
+       {
+        "adaptateur": "wikipedia:Fed",
+        "source": "pages vues de l'article Fed (relevées pour les bancs)",
+        "date": "2026-08-15",
+        "valeur": 8.0,
+        "age_jours": 117,
+        "variation": -7.0,
+        "z": -0.94,
+        "anormal": false
+       }
+      ]
+     },
+     {
+      "compartiment": "inflation-mondiale:banques_centrales",
+      "series": [
+       {
+        "adaptateur": "fred:DFF",
+        "source": "taux effectif de la Réserve fédérale (FRED)",
+        "date": "2026-12-08",
+        "valeur": 3.89,
+        "age_jours": 2,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "fred:ECBDFR",
+        "source": "taux de dépôt de la BCE (FRED)",
+        "date": "2026-12-09",
+        "valeur": 2.5,
+        "age_jours": 1,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "fred:DFEDTARU",
+        "source": "borne haute de la fourchette cible de la Fed (FRED DFEDTARU)",
+        "date": "2026-12-09",
+        "valeur": 4.0,
+        "age_jours": 1,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "4.00 and 4.25%",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "fred:DFF",
+      "source": "taux effectif de la Réserve fédérale (FRED)",
+      "date": "2026-12-08",
+      "valeur": 3.89
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-10",
+   "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
+   "faits": [
+    {
+     "fait": "L'Estonie interdit aux Russes et Biélorusses sans permis de résidence d'acheter des biens immobiliers, y compris aux entreprises russes ou biélorusses.",
+     "chiffre": "71-1",
+     "origine": "Riigikogu (Parlement estonien)",
+     "statut": "relayé (attribué à Riigikogu (Parlement estonien))"
+    },
+    {
+     "fait": "La loi, non rétroactive, entrera en vigueur le 1er janvier 2027 et exclut les détenteurs de permis de résidence longue durée ou de droit de séjour permanent.",
+     "chiffre": "",
+     "origine": "Riigikogu",
+     "statut": "relayé (attribué à Riigikogu)"
+    }
+   ],
+   "ce_que_ca_change": "Ce texte renforce les restrictions sur les achats immobiliers par des ressortissants russes ou biélorusses en Estonie, justifié par des risques d'espionnage ou de sabotage. Il s'inscrit dans une série de mesures similaires adoptées par les pays baltes et la Finlande.",
+   "compartiments": [
+    "politique-interieure:procedures"
+   ],
+   "limites": [
+    "Le document ne précise pas les critères exacts pour les exceptions accordées par le gouvernement.",
+    "Aucun détail n'est fourni sur les conséquences pratiques pour les personnes déjà propriétaires en Estonie."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:procedures",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "71-1",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-08",
+   "url": "https://defence24.com/technology/power-in-independence-key-takeaways-from-the-energy-resilience-congress-2026",
+   "media": "defence24.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Enseignements sur la résilience énergétique d'après l'expérience ukrainienne",
+   "faits": [
+    {
+     "fait": "L'invasion russe en Ukraine montre qu'un système énergétique robuste est indispensable à la survie d'une nation en crise.",
+     "chiffre": "",
+     "origine": "defence24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "La Pologne ainsi que d'autres nations font face à des actions de sabotage ciblant leur approvisionnement électrique.",
+     "chiffre": "",
+     "origine": "defence24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne la vulnérabilité des réseaux énergétiques face aux actes de sabotage et affirme leur caractère stratégique pour préserver la sécurité nationale.",
+   "compartiments": [
+    "infrastructures-critiques:attaques"
+   ],
+   "limites": [
+    "Le texte n'identifie pas les responsables des sabotages et ne détaille pas la nature exacte des attaques.",
+    "Les mesures précises à adopter pour assurer cette résilience ne sont pas exposées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://defence24.com/technology/power-in-independence-key-takeaways-from-the-energy-resilience-congress-2026",
+    "compartiments": [
+     {
+      "compartiment": "infrastructures-critiques:attaques",
+      "series": [
+       {
+        "adaptateur": "urgences:7500",
+        "source": "aéronefs affichant le code 7500 (intervention illicite), moyenne par jour (adsb.fi)",
+        "date": "2026-12-10",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-10",
+   "url": "https://www.dawn.com/news/2050192/disciplinary-proceedings-cannot-be-initiated-one-year-after-retirement-lhc",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Disciplinary proceedings cannot be initiated one year after retirement: LHC",
+   "faits": [
+    {
+     "fait": "Le Lahore High Court a déclaré que les procédures disciplinaires ne peuvent pas être lancées contre un fonctionnaire retraité plus d'un an après sa retraite.",
+     "chiffre": "1",
+     "origine": "LHC",
+     "statut": "relayé (attribué à LHC)"
+    },
+    {
+     "fait": "Un fonctionnaire retraité a reçu une mise en demeure quatre ans après sa retraite, ce qui a été jugé non recevable.",
+     "chiffre": "4",
+     "origine": "LHC",
+     "statut": "relayé (attribué à LHC)"
+    },
+    {
+     "fait": "La règle 1.8(b) des règles de pension de 1963 interdit les poursuites disciplinaires plus d'un an après la retraite.",
+     "chiffre": "1",
+     "origine": "LHC",
+     "statut": "relayé (attribué à LHC)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document établit une limite claire pour les poursuites disciplinaires contre les fonctionnaires retraités, en soulignant que celles-ci ne peuvent être lancées qu'à l'intérieur d'un délai d'un an après la retraite.",
+   "compartiments": [
+    "politique-interieure:procedures",
+    "calendriers-echeances:dates_limites"
+   ],
+   "limites": [
+    "Le document ne précise pas comment cette décision affectera les cas similaires dans d'autres régions ou institutions.",
+    "Il ne mentionne pas les conséquences possibles de cette décision sur les lois ou règlements existants."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats",
+   "media": "middleeasteye.net",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
+   "faits": [
+    {
+     "fait": "Le projet de loi sur l'autorisation de la défense nationale (NDAA) pour 2027 a supprimé une disposition controversée visant à fusionner des éléments des armées américaine et israélienne.",
+     "chiffre": "",
+     "origine": "Middle East Eye",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le budget de défense inclut des financements pour des programmes de défense antimissile, de contredrones et de recherche conjointe, totalisant 650 millions de dollars.",
+     "chiffre": "650 millions de dollars",
+     "origine": "American Israel Public Affairs Committee (Aipac)",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Le projet de loi conserve des avantages habituels pour Israël, notamment un stock de réserves de guerre jusqu'en 2029.",
+     "chiffre": "",
+     "origine": "Middle East Eye",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le retrait de la disposition sur la fusion militaire entre les États-Unis et Israël reflète une pression croissante de la part des électeurs américains, tout en maintenant des liens de défense avec Israël.",
+   "compartiments": [
+    "politique-americaine:congres",
+    "guerre-levant:israel"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences à long terme de ce retrait sur les relations militaires entre les États-Unis et Israël.",
+    "Il ne mentionne pas les réactions officielles d'Israël ou du gouvernement américain à ce changement."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://www.occrp.org/en/news/azerbaijani-opposition-leader-sentenced-to-17-years-in-jail",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Condamnation d'un opposant azerbaïdjanais à dix-sept ans de prison",
+   "faits": [
+    {
+     "fait": "Un chef de file de l'opposition azerbaïdjanaise a été condamné à purger dix-sept ans de prison.",
+     "chiffre": "17",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Cette personnalité politique critiquait le pouvoir en l'accusant de répression politique et de corruption.",
+     "chiffre": "",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Les autorités l'ont accusé d'avoir essayé de s'emparer du pouvoir par la force.",
+     "chiffre": "",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document fait état de la lourde incarcération d'un opposant politique ayant dénoncé les dérives des dirigeants de son pays.",
+   "compartiments": [
+    "securite-publique:justice",
+    "dirigeants-elus:justice_immunites"
+   ],
+   "limites": [
+    "Le nom de l'opposant et les détails du procès ne sont pas mentionnés.",
+    "Aucune précision n'est fournie sur les preuves appuyant la tentative de coup de force."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://www.occrp.org/en/news/azerbaijani-opposition-leader-sentenced-to-17-years-in-jail",
+    "compartiments": [
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:justice_immunites",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "17",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Blocage de la révision commerciale nord-américaine et proposition d'accords partiels",
+   "faits": [
+    {
+     "fait": "Les taxes douanières américaines ont provoqué une diminution de 37,1 % en volume des livraisons d'acier mexicain vers les États-Unis.",
+     "chiffre": "37,1 %",
+     "origine": "experts de l'industrie",
+     "statut": "relayé (attribué à experts de l'industrie)"
+    },
+    {
+     "fait": "Washington souhaite relever le critère de contenu nord-américain imposé aux importations de véhicules pour atteindre 82 %.",
+     "chiffre": "82 %",
+     "origine": "représentation américaine au commerce",
+     "statut": "relayé (attribué à représentation américaine au commerce)"
+    },
+    {
+     "fait": "Les usines mexicaines exportatrices ont supprimé environ 74 000 emplois dans le secteur automobile depuis les mesures tarifaires instaurées en 2025.",
+     "chiffre": "74 000",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que des accords ciblés pourraient atténuer les frictions commerciales bilatérales face à l'impossibilité de reconduire globalement l'accord nord-américain.",
+   "compartiments": [
+    "politique-americaine:commerce"
+   ],
+   "limites": [
+    "Le document ne précise pas si les deux exécutifs accepteront formellement de négocier ces compromis partiels.",
+    "Le texte s'interrompt avant la fin de sa démonstration sur les constructeurs automobiles américains."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship/",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:commerce",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "37,1 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "82 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "74 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches",
+   "media": "eff.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Appel d'ONG pour soumettre la future police britannique au droit d'accès à l'information",
+   "faits": [
+    {
+     "fait": "Douze organisations de la société civile réclament que le futur Service national de police britannique respecte la législation sur l'accès à l'information.",
+     "chiffre": "11",
+     "origine": "Electronic Frontier Foundation",
+     "statut": "relayé (attribué à Electronic Frontier Foundation)"
+    },
+    {
+     "fait": "L'agence de lutte contre la criminalité intégrée au projet bénéficie actuellement d'une dérogation секреte la dispensant de fournir ses archives.",
+     "chiffre": "23(3)",
+     "origine": "Electronic Frontier Foundation",
+     "statut": "relayé (attribué à Electronic Frontier Foundation)"
+    },
+    {
+     "fait": "Le nouvel organisme sera notamment chargé d'encadrer l'expansion de l'intelligence artificielle dans les pratiques policières au Royaume-Uni.",
+     "chiffre": "",
+     "origine": "Electronic Frontier Foundation",
+     "statut": "relayé (attribué à Electronic Frontier Foundation)"
+    }
+   ],
+   "ce_que_ca_change": "Selon les associations, accorder une dispense de transparence au nouvel organisme entraverait la surveillance publique des forces de l'ordre et des technologies déployées.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le document ne rapporte aucune réponse officielle de la ministre de l'Intérieur britannique.",
+    "Il ne précise pas si le gouvernement a formellement décidé d'exempter le futur service de la loi."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "11",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "23(3)",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-10",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Affrontements entre partisans du Hezbollah et police antiémeute au Liban",
+   "faits": [
+    {
+     "fait": "Des partisans du Hezbollah ont affronté la police antiémeute près du siège du Premier ministre à Beyrouth",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "77 personnes ont été arrêtées lors des neuf jours de protestations contre la corruption",
+     "chiffre": "77",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale une escalade des tensions entre groupes politiques et forces de l’ordre au Liban. Il met en lumière l’impact des protestations sur la sécurité publique et les institutions.",
+   "compartiments": [
+    "politique-interieure:contestation"
+   ],
+   "limites": [
+    "Aucun détail sur les causes exactes des arrestations ou les charges retenues.",
+    "Le document ne précise pas l’ampleur des dégâts matériels ou des blessés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "77",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-08",
+   "url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Adoption d'une loi sur le devoir de vigilance numérique en Australie",
+   "faits": [
+    {
+     "fait": "L'Australie impose aux plateformes numériques un devoir de vigilance assorti de sanctions financières pouvant atteindre une part de leurs revenus mondiaux.",
+     "chiffre": "5%",
+     "origine": "Rob Nicholls",
+     "statut": "relayé (attribué à Rob Nicholls)"
+    },
+    {
+     "fait": "La réglementation interdit d'exposer les mineurs de moins de seize ans à des mécanismes addictifs comme le défilement infini.",
+     "chiffre": "16",
+     "origine": "The West Report",
+     "statut": "relayé (attribué à The West Report)"
+    },
+    {
+     "fait": "L'ambassadeur américain soutient que les sanctions prévues inciteront les réseaux sociaux à supprimer des discours légaux en raison de critères imprécis.",
+     "chiffre": "",
+     "origine": "David Brat",
+     "statut": "relayé (attribué à David Brat)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le texte, cette législation accroît la responsabilité légale des plateformes en Australie, tout en provoquant des oppositions diplomatiques américaines liées aux risques de censure.",
+   "compartiments": [
+    "information-cyber:censure"
+   ],
+   "limites": [
+    "Le document n'indique pas comment seront concrètement définis et évalués les préjudices en ligne par les autorités."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety/",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:censure",
+      "series": [
+       {
+        "adaptateur": "ooni:IR",
+        "source": "mesures OONI de censure en Iran",
+        "date": "2026-12-08",
+        "valeur": 0.20803782505910165,
+        "age_jours": 2,
+        "variation": 0.09776213583604401,
+        "z": 5.11,
+        "anormal": true
+       },
+       {
+        "adaptateur": "ooni:RU",
+        "source": "mesures OONI de censure en Russie",
+        "date": "2026-12-08",
+        "valeur": 0.35413333333333336,
+        "age_jours": 2,
+        "variation": 0.0007067599067599462,
+        "z": 0.08,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5%",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "16",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-10",
+   "publie": "2026-12-09",
+   "url": "https://legrandcontinent.eu/fr/2026/12/09/plus-des-deux-tiers-des-europeens-veulent-le-retour-du-royaume-uni-dans-lunion/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Adhésion européenne au retour du Royaume-Uni",
+   "faits": [
+    {
+     "fait": "Une proportion importante de citoyens d'Europe soutient une réintégration du Royaume-Uni au sein de l'Union.",
+     "chiffre": "70 %",
+     "origine": "le sondage Eurobazooka",
+     "statut": "relayé (attribué à le sondage Eurobazooka)"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte une adhésion très majoritaire des populations interrogées à une réintégration britannique au sein du bloc européen.",
+   "compartiments": [
+    "humain:opinion_publique"
+   ],
+   "limites": [
+    "La méthodologie, la date et le panel du sondage ne sont pas précisés.",
+    "L'avis des citoyens britanniques n'est pas mentionné."
+   ],
+   "recoupement": {
+    "jour": "2026-12-10",
+    "url": "https://legrandcontinent.eu/fr/2026/12/09/plus-des-deux-tiers-des-europeens-veulent-le-retour-du-royaume-uni-dans-lunion/",
+    "compartiments": [
+     {
+      "compartiment": "humain:opinion_publique",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "70 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
   {
    "jour": "2026-12-09",
    "publie": "2026-12-08",
@@ -108,20 +1488,20 @@
        {
         "adaptateur": "ooni:IR",
         "source": "coupures et censure d'internet en Iran (OONI)",
-        "date": "2026-12-07",
-        "valeur": 0.11027568922305764,
-        "age_jours": 2,
-        "variation": -0.07176314572839868,
-        "z": -3.62,
+        "date": "2026-12-08",
+        "valeur": 0.20803782505910165,
+        "age_jours": 1,
+        "variation": 0.09776213583604401,
+        "z": 5.11,
         "anormal": true
        },
        {
         "adaptateur": "paire:IL:IR:force",
         "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
-        "date": "2026-12-07",
-        "valeur": 2.0,
-        "age_jours": 2,
-        "variation": 2.0
+        "date": "2026-12-08",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": -2.0
        }
       ],
       "attention": []
@@ -391,18 +1771,18 @@
        {
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-        "date": "2026-12-04",
-        "valeur": 11.0,
-        "age_jours": 5,
-        "variation": 8.0
+        "date": "2026-12-09",
+        "valeur": 9.0,
+        "age_jours": 0,
+        "variation": 9.0
        },
        {
         "adaptateur": "tribunaux:cadc",
         "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-        "date": "2026-12-07",
-        "valeur": 3.0,
-        "age_jours": 2,
-        "variation": 3.0
+        "date": "2026-12-09",
+        "valeur": 2.0,
+        "age_jours": 0,
+        "variation": 2.0
        },
        {
         "adaptateur": "proces",
@@ -429,11 +1809,11 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations par jour aux États-Unis (GDELT)",
-        "date": "2026-12-07",
-        "valeur": 164.0,
-        "age_jours": 2,
-        "variation": 70.0,
-        "z": 1.01,
+        "date": "2026-12-08",
+        "valeur": 169.0,
+        "age_jours": 1,
+        "variation": 5.0,
+        "z": 0.06,
         "anormal": false
        }
       ],
@@ -818,18 +2198,18 @@
        {
         "adaptateur": "webamon:scans",
         "source": "analyses d'URL suspectes soumises par jour (Webamon, offre gratuite ; comptes seulement)",
-        "date": "2026-12-08",
-        "valeur": 480473.0,
-        "age_jours": 1,
-        "variation": 84278.0
+        "date": "2026-12-09",
+        "valeur": 378379.0,
+        "age_jours": 0,
+        "variation": -102094.0
        },
        {
         "adaptateur": "webamon:new_domains",
         "source": "nouveaux domaines enregistrés par jour (Webamon ; matière première de l'hameçonnage)",
-        "date": "2026-12-08",
-        "valeur": 367871.0,
-        "age_jours": 1,
-        "variation": -57512.0
+        "date": "2026-12-09",
+        "valeur": 694743.0,
+        "age_jours": 0,
+        "variation": 326872.0
        },
        {
         "adaptateur": "cyber_kev",
@@ -961,9 +2341,9 @@
         "adaptateur": "congres",
         "source": "réunions de commission du Congrès par date prévue",
         "date": "2026-12-09",
-        "valeur": 30.0,
+        "valeur": 42.0,
         "age_jours": 0,
-        "variation": 26.0
+        "variation": 38.0
        }
       ],
       "attention": []
@@ -1059,10 +2439,10 @@
        {
         "adaptateur": "certificats",
         "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
-        "date": "2026-12-07",
-        "valeur": 5.0,
-        "age_jours": 2,
-        "variation": 0.0
+        "date": "2026-12-09",
+        "valeur": 6.0,
+        "age_jours": 0,
+        "variation": 1.0
        }
       ],
       "attention": []
@@ -1073,18 +2453,18 @@
        {
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-        "date": "2026-12-04",
-        "valeur": 11.0,
-        "age_jours": 5,
-        "variation": 8.0
+        "date": "2026-12-09",
+        "valeur": 9.0,
+        "age_jours": 0,
+        "variation": 9.0
        },
        {
         "adaptateur": "tribunaux:cadc",
         "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-        "date": "2026-12-07",
-        "valeur": 3.0,
-        "age_jours": 2,
-        "variation": 3.0
+        "date": "2026-12-09",
+        "valeur": 2.0,
+        "age_jours": 0,
+        "variation": 2.0
        },
        {
         "adaptateur": "proces",
@@ -1497,9 +2877,9 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -1507,9 +2887,9 @@
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -1523,31 +2903,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-12-07",
-        "valeur": 164.0,
-        "age_jours": 1,
-        "variation": 70.0,
-        "z": 1.01,
+        "date": "2026-12-08",
+        "valeur": 169.0,
+        "age_jours": 0,
+        "variation": 5.0,
+        "z": 0.06,
         "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-12-07",
-        "valeur": 31.0,
-        "age_jours": 1,
-        "variation": 8.0,
-        "z": 0.3,
+        "date": "2026-12-08",
+        "valeur": 43.0,
+        "age_jours": 0,
+        "variation": 12.0,
+        "z": 0.45,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-12-07",
-        "valeur": 53.0,
-        "age_jours": 1,
-        "variation": 9.0,
-        "z": 0.43,
+        "date": "2026-12-08",
+        "valeur": 38.0,
+        "age_jours": 0,
+        "variation": -15.0,
+        "z": -0.56,
         "anormal": false
        }
       ],
@@ -1733,18 +3113,18 @@
        {
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-        "date": "2026-12-04",
-        "valeur": 11.0,
-        "age_jours": 4,
-        "variation": 8.0
+        "date": "2026-12-08",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
        },
        {
         "adaptateur": "tribunaux:cadc",
         "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-        "date": "2026-12-07",
-        "valeur": 3.0,
-        "age_jours": 1,
-        "variation": 3.0
+        "date": "2026-12-08",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -3.0
        },
        {
         "adaptateur": "proces",
@@ -2311,10 +3691,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 2322.0,
+        "valeur": 2542.0,
         "age_jours": 6,
-        "variation": -7118.0,
-        "z": -1.8,
+        "variation": -6898.0,
+        "z": -1.74,
         "anormal": false
        }
       ],
@@ -3598,10 +4978,10 @@
        {
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-        "date": "2026-12-04",
-        "valeur": 11.0,
-        "age_jours": 2,
-        "variation": 8.0
+        "date": "2026-12-06",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -4504,11 +5884,7 @@
     "chiffres": [
      {
       "chiffre": "90 jours",
-      "verdict": "cohérent avec la série",
-      "adaptateur": "cyber_nvd:critiques",
-      "source": "failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)",
-      "date": "2026-10-01",
-      "valeur": 93.0
+      "verdict": "non recoupable"
      }
     ]
    }
@@ -4793,7 +6169,11 @@
      },
      {
       "chiffre": "40 % et 90 %",
-      "verdict": "non recoupable"
+      "verdict": "cohérent avec la série",
+      "adaptateur": "cyber_nvd:critiques",
+      "source": "failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)",
+      "date": "2026-11-01",
+      "valeur": 39.0
      }
     ]
    }
@@ -6341,7 +7721,11 @@
     "chiffres": [
      {
       "chiffre": "plus de 100",
-      "verdict": "non recoupable"
+      "verdict": "cohérent avec la série",
+      "adaptateur": "cyber_nvd:critiques",
+      "source": "failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)",
+      "date": "2026-10-01",
+      "valeur": 97.0
      }
     ]
    }
@@ -7048,7 +8432,7 @@
         "date": "2026-12-02",
         "valeur": 6.0,
         "age_jours": 0,
-        "variation": 5.0
+        "variation": 4.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -7829,7 +9213,7 @@
         "date": "2026-12-02",
         "valeur": 6.0,
         "age_jours": 0,
-        "variation": 5.0
+        "variation": 4.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -8570,10 +9954,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 2322.0,
+        "valeur": 2542.0,
         "age_jours": 0,
-        "variation": -7118.0,
-        "z": -1.8,
+        "variation": -6898.0,
+        "z": -1.74,
         "anormal": false
        }
       ],
