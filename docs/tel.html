@@ -33,7 +33,7 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <p class="doux">Le port est retenu dans ~/.adb-port pour l'étape suivante.</p>
 <p><b>2.</b> Désactiver le paquet (nom donné par Claude, ou recopié de la liste) :</p>
 <input id="adbPaquet" placeholder="nom du paquet, ex. com.exemple.browser" autocomplete="off" autocapitalize="off" spellcheck="false">
-<div class="cmd"><code id="adbRetirer">adb -s 127.0.0.1:$(cat ~/.adb-port) shell pm uninstall -k --user 0 PAQUET</code><button>Copier</button></div>
+<div class="cmd"><code id="adbRetirer">adb -s $(cat ~/.adb-port) shell pm uninstall -k --user 0 PAQUET</code><button>Copier</button></div>
 <p class="doux">« Success » = retiré pour ton profil (réversible : <code>adb shell cmd package install-existing PAQUET</code>). Une mise à jour du système peut le remettre : il suffira de refaire l'étape 4.</p>
 
 <h2>Réinstallation après la remise à zéro de Termux (10 décembre)</h2>
