@@ -27,6 +27,20 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <h1>Téléphone serveur : commandes</h1>
 <p class="doux">Touche « Copier », puis dans Termux : appui long → Coller → Entrée. Une commande à la fois ; attends l'invite <code>$</code> avant la suivante. Aucune clé ni aucun secret sur cette page.</p>
 
+<h2>Réinstallation après la remise à zéro de Termux (10 décembre)</h2>
+<p class="alerte">Avant : une <b>clé de lecture Hugging Face</b> (huggingface.co → Settings → Access Tokens → Create new token → type <b>Read</b>), copiée avec son bouton Copier. Téléphone <b>branché</b> et en <b>Wi-Fi</b> (le modèle pèse environ 8,5 Go).</p>
+<p><b>1. Sur le téléphone</b>, une seule commande. Elle réinstalle tout : outils, scripts, clé Hugging Face (colle-la quand « Clé : » apparaît ; rien ne s'affiche, c'est normal), réveil, sauvegarde, nouvelle clé de dépôt des briefs, llama.cpp et le modèle 14B. Compte 20 à 40 minutes. À la fin, un bilan : photo pour Claude.</p>
+<div class="cmd"><code>pkg install -y curl &gt;/dev/null 2&gt;&amp;1; curl -sL https://raw.githubusercontent.com/Othman-Benbrahim/lecteur-local/main/telephone/reinstaller.sh | bash</code><button>Copier</button></div>
+<p><b>2. Sur le PC</b>, quand le téléphone a fini :</p>
+<ul>
+<li>Ouvre <a href="https://github.com/Othman-Benbrahim/metac-bot-template/settings/keys">les clés de déploiement du dépôt du bot</a> et <b>supprime l'ancienne clé « honor-briefs »</b> (sa partie privée a disparu avec Termux).</li>
+<li>Ouvre <a href="https://ntfy.sh/cle-honor-briefs-4817">ntfy.sh/cle-honor-briefs-4817</a> et copie la <b>dernière</b> ligne <code>ssh-ed25519 … honor-briefs</code>.</li>
+<li>Ouvre <a href="https://github.com/Othman-Benbrahim/metac-bot-template/settings/keys/new">l'ajout de clé</a> : Title <code>honor-briefs</code>, Key = la ligne collée, coche <b>Allow write access</b>, « Add key ».</li>
+</ul>
+<p><b>3. Sur le téléphone, test de la clé</b> : la réponse doit contenir « successfully authenticated ».</p>
+<div class="cmd"><code>ssh -T -o StrictHostKeyChecking=accept-new github-briefs</code><button>Copier</button></div>
+<p><b>4. Si Termux a été tué par Android</b> (le réglage ADB a pu sauter si tout le téléphone a été remis à zéro) : dis-le à Claude, on refera le réglage.</p>
+
 <h2>Lancer une sauvegarde maintenant</h2>
 <p class="doux">Met les scripts à jour, puis sauvegarde tout de suite en affichant l'avancement (environ 500 Mo la première fois). La clé et le réveil doivent déjà être installés (commande ci-dessous).</p>
 <div class="cmd"><code>git -C ~/noeud pull -q; FORCER=1 JOURNAL=- bash ~/noeud/telephone/nuit.sh</code><button>Copier</button></div>
