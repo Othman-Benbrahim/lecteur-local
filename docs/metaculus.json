@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-10T12:20+00:00",
+ "genere_le": "2026-12-10T17:21+00:00",
  "stats": {
-  "questions": 155,
-  "binaires": 61,
-  "ouvertes": 127,
+  "questions": 157,
+  "binaires": 63,
+  "ouvertes": 129,
   "a_relever": 2,
   "resolues": 26,
   "resolues_binaires": 9,
@@ -3526,6 +3526,40 @@
    ]
   },
   {
+   "id": "47192",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-10",
+     0.25
+    ]
+   ],
+   "titre": "Will the EU formally adopt a 22nd package of sanctions against Russia before January 1, 2027?",
+   "url": "https://www.metaculus.com/questions/46938",
+   "echeance": "2027-01-01",
+   "prevision": 0.25,
+   "date_prevision": "2026-12-10",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47193",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-10",
+     0.39
+    ]
+   ],
+   "titre": "Will the French Parliament pass the 2027 national budget by vote before 2027?",
+   "url": "https://www.metaculus.com/questions/46939",
+   "echeance": "2027-01-01",
+   "prevision": 0.39,
+   "date_prevision": "2026-12-10",
+   "statut": "ouverte"
+  },
+  {
    "id": "47029",
    "type": "numérique",
    "mises_a_jour": 1,
@@ -3842,9 +3876,9 @@
   }
  ],
  "cheminement": {
-  "releves": 37,
+  "releves": 39,
   "releves_ecartes": 5,
-  "questions_relevees": 39,
+  "questions_relevees": 41,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -3857,10 +3891,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00145,
+    "cout_par_question": 0.00138,
     "appels_par_question": 1.1,
     "prix_inconnu": false,
-    "part": 0.0121
+    "part": 0.0115
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -3870,10 +3904,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.01053,
+    "cout_par_question": 0.01073,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0878
+    "part": 0.0892
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -3883,10 +3917,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00033,
+    "cout_par_question": 0.00031,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0028
+    "part": 0.0026
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -3896,10 +3930,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00369,
+    "cout_par_question": 0.00375,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0308
+    "part": 0.0312
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -3909,10 +3943,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.005,
+    "cout_par_question": 0.00499,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0417
+    "part": 0.0415
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -3922,10 +3956,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.02064,
+    "cout_par_question": 0.02057,
     "appels_par_question": 3.0,
     "prix_inconnu": false,
-    "part": 0.172
+    "part": 0.1711
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -3937,10 +3971,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00416,
-    "appels_par_question": 2.2,
+    "cout_par_question": 0.00448,
+    "appels_par_question": 2.4,
     "prix_inconnu": false,
-    "part": 0.0347
+    "part": 0.0373
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -3951,10 +3985,10 @@
      "gpt-5-mini",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00016,
+    "cout_par_question": 0.00015,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0013
+    "part": 0.0012
    },
    {
     "cle": "bras_m._prevoir_m",
@@ -3964,10 +3998,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00165,
-    "appels_par_question": 0.5,
+    "cout_par_question": 0.00185,
+    "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0138
+    "part": 0.0154
    },
    {
     "cle": "alphabet_bot._critique",
@@ -3990,10 +4024,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00048,
+    "cout_par_question": 0.00057,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.004
+    "part": 0.0047
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -4006,10 +4040,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00246,
-    "appels_par_question": 1.4,
+    "cout_par_question": 0.00234,
+    "appels_par_question": 1.3,
     "prix_inconnu": false,
-    "part": 0.0205
+    "part": 0.0195
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -4019,10 +4053,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00132,
+    "cout_par_question": 0.00125,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.011
+    "part": 0.0104
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -4034,10 +4068,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00168,
-    "appels_par_question": 1.0,
+    "cout_par_question": 0.0016,
+    "appels_par_question": 0.9,
     "prix_inconnu": false,
-    "part": 0.014
+    "part": 0.0133
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -4047,10 +4081,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.04972,
-    "appels_par_question": 3.9,
+    "cout_par_question": 0.04876,
+    "appels_par_question": 3.8,
     "prix_inconnu": false,
-    "part": 0.4144
+    "part": 0.4055
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -4060,10 +4094,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00174,
+    "cout_par_question": 0.00254,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0145
+    "part": 0.0211
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -4073,10 +4107,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.0053,
+    "cout_par_question": 0.00572,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.0442
+    "part": 0.0476
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -4101,10 +4135,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00162,
-    "appels_par_question": 1.7,
+    "cout_par_question": 0.00154,
+    "appels_par_question": 1.8,
     "prix_inconnu": false,
-    "part": 0.0135
+    "part": 0.0128
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -4116,10 +4150,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00633,
-    "appels_par_question": 3.1,
+    "cout_par_question": 0.00602,
+    "appels_par_question": 3.0,
     "prix_inconnu": false,
-    "part": 0.0528
+    "part": 0.0501
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -4142,50 +4176,51 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.0004,
+    "cout_par_question": 0.00038,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0033
+    "part": 0.0032
    }
   ],
-  "cout_modele_par_question": 0.12,
+  "cout_modele_par_question": 0.1202,
   "cout_par_question": {
-   "moyenne": 0.1196,
-   "moyenne_comptee_avant_correction": 0.2096,
-   "n": 146,
+   "moyenne": 0.1197,
+   "moyenne_comptee_avant_correction": 0.2085,
+   "n": 148,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 69,
+   "questions": 71,
    "bras_poste": {
     "modèle seul (bras A)": 26,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 41
+    "modèle guidé par l'alphabet (bras M)": 43
    },
-   "avec_brique": 43
+   "avec_brique": 45
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 40,
+    "adresses du texte": 42,
     "keenable": 15
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 39
+    "keenable": 44
    },
    "puits_sources": {
-    "wayback": 34,
+    "wayback": 36,
     "wikipedia": 12,
     "fred": 2,
     "wikidata_poste": 3,
     "federal_register": 2,
-    "sanctions_us": 1
+    "sanctions_us": 1,
+    "sanctions_ue": 1
    },
-   "questions_avec_puits": 32
+   "questions_avec_puits": 34
   }
  },
  "sante_collectes": {
