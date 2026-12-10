@@ -161,11 +161,25 @@ def essai(bot: Path) -> dict:
     return etat
 
 
+def essai2(bot: Path) -> dict | None:
+    """Second essai (2026-12-10) : correction de continuité et recalage en matriochka, confirmé sur des actifs neufs."""
+    f = bot / "registre" / "marches-matriochka-a.json"
+    if not f.exists():
+        return None
+    try:
+        r = json.loads(f.read_text(encoding="utf-8"))
+    except ValueError:
+        return None
+    return {"questions": r.get("questions"), "bras": r.get("bras", []), "pertes": r.get("pertes"),
+            "couches_gardees": (r.get("reglage") or {}).get("couches_gardees"),
+            "calibration_touche": r.get("calibration_touche"), "par_actif": r.get("par_actif")}
+
+
 def principal(bot: Path) -> dict:
     s = lire_series(bot)
     actifs = [a for a in (actif(c, n, u, p, s[c]) for c, n, u, p in ACTIFS) if a]
     d = {"genere": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "horizon_jours": HORIZON,
-         "actifs": actifs, "essai": essai(bot)}
+         "actifs": actifs, "essai": essai(bot), "essai2": essai2(bot)}
     SORTIE.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return d
 

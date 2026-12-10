@@ -114,9 +114,16 @@ footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
   <h2>Les sept actifs suivis</h2>
   <div class="mini" id="mini"></div>
 
-  <h2>L'essai en cours : affiner la largeur de l'éventail</h2>
+  <h2>Premier essai : affiner la largeur de l'éventail</h2>
   <p class="intro" id="essai-intro" style="font-size:14px"></p>
   <div class="bras" id="bras"></div>
+
+  <h2>Deuxième essai : la brique surestimait les seuils « atteints avant »</h2>
+  <p class="intro" style="font-size:14px">Quand la brique annonçait 85 % de chances qu'un prix touche un niveau avant une date, c'est arrivé environ 72 % du temps.
+  Raison : la formule suppose un prix suivi en continu, alors que la question se juge sur les cours de clôture. Correction testée sur
+  neuf actifs jamais utilisés (Nikkei, litecoin, bitcoin cash, gaz naturel, cinq taux de change).</p>
+  <div class="bras" id="bras2"></div>
+  <div class="carte" id="calib2" style="margin-top:10px"></div>
 
   <footer>Cours : FRED (Réserve fédérale de Saint-Louis), clôtures quotidiennes. Brique : marche au hasard log-normale sur la volatilité des
   30 dernières séances, sans dérive (seuils_prix.py du bot). Aucune cote de marché ni prévision de foule n'entre dans le calcul.
@@ -294,13 +301,37 @@ function essai() {
   }).join("");
 }
 
+const BRAS2 = {C1: "La correction de continuité : le seuil est un peu éloigné, car un niveau frôlé en séance ne compte pas s'il n'est pas atteint à la clôture.",
+  C2: "Continuité, plus une correction globale des probabilités.", C3: "Continuité, plus une correction couche par couche (matriochka) : aucune couche plus fine n'a battu la couche commune."};
+function essai2() {
+  const E = D.essai2; if (!E) { document.getElementById("bras2").innerHTML = "<p class='note'>Résultat à venir.</p>"; return; }
+  const lim = Math.max(0.02, ...E.bras.flatMap(r => r.ic.map(Math.abs)));
+  const P = v => 50 + v / lim * 48;
+  document.getElementById("bras2").innerHTML = E.bras.map(r => {
+    const coul = r.gagne ? "var(--oui)" : "var(--doux)";
+    return `<div class="carte"><h3>${esc(r.id)} · ${esc(r.nom)} <span class="etiq ${r.gagne ? "oui" : "non"}">${r.gagne ? "gagne" : "ne gagne pas"}</span></h3><p>${esc(BRAS2[r.id] || "")}</p>
+      <div class="score"><div class="piste"><span class="zero" style="left:50%"></span>
+      <span class="ic" style="left:${P(r.ic[0])}%;width:${P(r.ic[1]) - P(r.ic[0])}%;background:${coul};opacity:.5"></span>
+      <span class="pt" style="left:${P(r.delta)}%;background:${coul}"></span></div>
+      <div style="font-size:11.5px;color:var(--doux);margin-top:4px">← mieux que la brique · moins bien →</div></div></div>`;
+  }).join("");
+  const R = (E.calibration_touche || {}).R || [], C = (E.calibration_touche || {}).C3 || [];
+  const lignes = R.filter(c => c.p_moyenne > 0.5).map(c => {
+    const c3 = C.find(x => x.tranche === c.tranche);
+    return `<tr><td>${esc(c.tranche)}</td><td class="num">${Math.round(c.part_oui * 100)} %</td><td class="num">${c3 ? Math.round(c3.part_oui * 100) + " %" : "—"}</td></tr>`;
+  }).join("");
+  document.getElementById("calib2").innerHTML = `<div style="font-size:13px;font-weight:600;margin-bottom:6px">Ce qui s'est réellement produit, questions « atteint avant » des neuf actifs neufs (${E.questions.toLocaleString("fr-FR")} questions en tout)</div>
+    <table style="width:100%;font-size:13px;border-collapse:collapse"><tr><th style="text-align:left">Annoncé</th><th style="text-align:left">Brique d'avant</th><th style="text-align:left">Après correction et recalage</th></tr>${lignes}</table>
+    <p class="note">Une brique bien réglée doit tomber dans la tranche annoncée.</p>`;
+}
+
 fetch("marches.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   D = d;
   if (choisi >= D.actifs.length) choisi = 0;
   document.getElementById("meta").textContent = `${D.actifs.length} actifs · mis à jour le ${new Date(D.genere).toLocaleString("fr-FR", {dateStyle: "medium", timeStyle: "short"})}`;
   document.getElementById("puces").innerHTML = D.actifs.map((a, i) => `<button class="puce" data-i="${i}">${esc(a.nom)}</button>`).join("");
   document.querySelectorAll(".puce").forEach(b => b.onclick = () => { choisi = +b.dataset.i; try { localStorage.setItem("marches-actif", choisi); } catch (e) {} principal(); });
-  principal(); minis(); essai();
+  principal(); minis(); essai(); essai2();
   let att; addEventListener("resize", () => { clearTimeout(att); att = setTimeout(principal, 150); });
 }).catch(() => { document.getElementById("meta").textContent = "données indisponibles"; });
 </script>
