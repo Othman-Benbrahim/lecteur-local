@@ -32,6 +32,7 @@ else
   git clone -q --depth 1 --filter=blob:none --sparse "$DEPOT" "$NOEUD" && git -C "$NOEUD" sparse-checkout set telephone
 fi
 [ -f "$NOEUD/telephone/nuit.sh" ] || { echo "Scripts introuvables : envoie une photo de l'écran à Claude."; exit 1; }
+git -C "$NOEUD" config core.fileMode false   # 2026-12-10 : le chmod ci-dessous ne doit plus bloquer les « git pull »
 chmod +x "$NOEUD"/telephone/*.sh
 
 dire "3/5 Clé Hugging Face (lecture seule)"

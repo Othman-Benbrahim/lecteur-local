@@ -29,7 +29,7 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 
 <h2>Désactiver le navigateur préinstallé (ADB)</h2>
 <p><b>1.</b> Active <b>Débogage sans fil</b> (Paramètres → Système → Options pour les développeurs), puis reviens dans Termux. Rien à recopier : la commande trouve le port seule, se connecte et liste les navigateurs. Photo de la réponse pour Claude.</p>
-<div class="cmd"><code>git -C ~/noeud pull -q; bash ~/noeud/telephone/adb_auto.sh</code><button>Copier</button></div>
+<div class="cmd"><code>git -C ~/noeud config core.fileMode false; git -C ~/noeud checkout -- .; git -C ~/noeud pull -q; bash ~/noeud/telephone/adb_auto.sh</code><button>Copier</button></div>
 <p class="doux">Le port est retenu dans ~/.adb-port pour l'étape suivante.</p>
 <p><b>2.</b> Désactiver le paquet (nom donné par Claude, ou recopié de la liste) :</p>
 <input id="adbPaquet" placeholder="nom du paquet, ex. com.exemple.browser" autocomplete="off" autocapitalize="off" spellcheck="false">
