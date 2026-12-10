@@ -27,14 +27,16 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <h1>Téléphone serveur : commandes</h1>
 <p class="doux">Touche « Copier », puis dans Termux : appui long → Coller → Entrée. Une commande à la fois ; attends l'invite <code>$</code> avant la suivante. Aucune clé ni aucun secret sur cette page.</p>
 
-<h2>Désactiver le navigateur préinstallé (ADB)</h2>
-<p><b>1.</b> Active <b>Débogage sans fil</b> (Paramètres → Système → Options pour les développeurs), puis reviens dans Termux. Rien à recopier : la commande trouve le port seule, se connecte et liste les navigateurs. Photo de la réponse pour Claude.</p>
-<div class="cmd"><code>git -C ~/noeud config core.fileMode false; git -C ~/noeud checkout -- .; git -C ~/noeud pull -q; bash ~/noeud/telephone/adb_auto.sh</code><button>Copier</button></div>
-<p class="doux">Le port est retenu dans ~/.adb-port pour l'étape suivante.</p>
-<p><b>2.</b> Désactiver le paquet (nom donné par Claude, ou recopié de la liste) :</p>
-<input id="adbPaquet" placeholder="nom du paquet, ex. com.exemple.browser" autocomplete="off" autocapitalize="off" spellcheck="false">
-<div class="cmd"><code id="adbRetirer">adb -s $(cat ~/.adb-port) shell pm uninstall -k --user 0 PAQUET</code><button>Copier</button></div>
-<p class="doux">« Success » = retiré pour ton profil (réversible : <code>adb shell cmd package install-existing PAQUET</code>). Une mise à jour du système peut le remettre : il suffira de refaire l'étape 4.</p>
+<h2>Retirer une application imposée (ADB depuis l'ordinateur)</h2>
+<p class="doux">Méthode qui marche (9 décembre) : depuis l'<b>ordinateur</b>, pas depuis le téléphone. Essayer d'abord Paramètres → Applications → l'application → Désinstaller ou Désactiver : si le bouton est actif, inutile d'aller plus loin.</p>
+<p><b>Sur le téléphone</b> : Options pour les développeurs → Débogage sans fil (activé) → « Associer l'appareil avec un code » : la fenêtre affiche un code et une adresse <code>IP:port</code>. L'écran « Débogage sans fil » affiche une autre adresse <code>IP:port</code> (connexion).</p>
+<p><b>Sur l'ordinateur</b>, dans un terminal (outils « platform-tools » d'Android installés), en remplaçant par ce qui est affiché :</p>
+<div class="cmd"><code>adb pair IP:PORT_ASSOCIATION</code><button>Copier</button></div>
+<p class="doux">Il demande le code à 6 chiffres. Puis :</p>
+<div class="cmd"><code>adb connect IP:PORT_CONNEXION</code><button>Copier</button></div>
+<div class="cmd"><code>adb shell pm list packages | findstr /i browser</code><button>Copier</button></div>
+<p class="doux">(sous macOS ou Linux : <code>grep -i browser</code> au lieu de <code>findstr /i browser</code>). « more than one device » : ajouter <code>-s IP:PORT_CONNEXION</code> après <code>adb</code>. Retirer pour ton profil (réversible) :</p>
+<div class="cmd"><code>adb shell pm uninstall -k --user 0 NOM_DU_PAQUET</code><button>Copier</button></div>
 
 <h2>Réinstallation après la remise à zéro de Termux (10 décembre)</h2>
 <p class="alerte">Avant : une <b>clé de lecture Hugging Face</b> (huggingface.co → Settings → Access Tokens → Create new token → type <b>Read</b>), copiée avec son bouton Copier. Téléphone <b>branché</b> et en <b>Wi-Fi</b> (le modèle pèse environ 8,5 Go).</p>
@@ -163,11 +165,7 @@ function maj() {
 }
 champ.addEventListener("input", maj); maj();
 // 2026-12-10 : commandes ADB remplies avec le code et les ports saisis (rien n'est gardé)
-const adbModele = document.getElementById("adbRetirer").textContent;
-document.getElementById("adbPaquet").addEventListener("input", e => {
-  const paquet = e.target.value.trim().replace(/[^\w.]/g, "");
-  document.getElementById("adbRetirer").textContent = adbModele.replace("PAQUET", paquet || "PAQUET");
-});
+
 document.querySelectorAll(".cmd button").forEach(b => b.addEventListener("click", async () => {
   const t = b.previousElementSibling.textContent;
   try { await navigator.clipboard.writeText(t); }
