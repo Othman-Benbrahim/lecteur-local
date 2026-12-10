@@ -230,6 +230,14 @@ button.retourQ{background:transparent;color:var(--accent);border:none;padding:0;
       <button type="button" role="radio" aria-checked="false" data-b="lettres">Lettres d'information</button>
     </div>
     <p class="decoupage" id="aideB"></p>
+    <!-- 2026-12-10 (remarque de l'auteur : impossible de proposer une source hors des catégories listées) -->
+    <form id="propLibre" class="propB" style="margin:0 0 .8rem">
+      <div class="t" style="margin-bottom:.3rem">Proposer une source, hors catégorie</div>
+      <input name="url" type="text" placeholder="Adresse d'une source (site ou flux)" aria-label="Adresse de la source">
+      <input name="note" type="text" placeholder="Pourquoi (facultatif)" aria-label="Pourquoi">
+      <button type="submit">Proposer</button><span class="ok"></span>
+      <ul class="statuts" id="propLibreStatuts"></ul>
+    </form>
     <input id="filtreB" type="search" placeholder="Filtrer (nom, pays, thème…)" aria-label="Filtrer les catégories" autocomplete="off">
     <ul id="listeB" class="res listeQ"></ul>
     <nav id="pagesB" class="pages" aria-label="Pages de catégories"></nav>
@@ -439,6 +447,7 @@ function carteB(x, i) {
 }
 
 function afficherBriques() {
+  statutsLibres();
   document.querySelectorAll(".sousBriques button").forEach(b => b.setAttribute("aria-checked", String(b.dataset.b === sousB)));
   $("aideB").textContent = AIDES_B[sousB] + (briquesDonnees && briquesDonnees.date && sousB !== "lettres" ? ` (calculé le ${briquesDonnees.date})` : "");
   $("filtreB").hidden = sousB === "lettres";
@@ -709,6 +718,31 @@ async function chargerNuages() {
   }));
 }
 chargerNuages();
+
+// 2026-12-10 : proposition libre (catégorie vide), vérifiée chaque matin comme les autres ; statuts des 10 dernières.
+function statutsLibres() {
+  const L = ((briquesDonnees || {}).propositions || []).filter(p => !p.categorie).slice(-10);
+  const ul = document.getElementById("propLibreStatuts");
+  if (ul) ul.innerHTML = L.map(p => `<li class="st-${esc(p.statut)}">${esc(p.url)} — ${esc((typeof LIB_ST !== "undefined" && LIB_ST[p.statut]) || p.statut)}${p.raison ? " : " + esc(p.raison) : ""}</li>`).join("");
+}
+document.addEventListener("DOMContentLoaded", () => {
+  const f = document.getElementById("propLibre");
+  if (!f) return;
+  f.addEventListener("submit", async e => {
+    e.preventDefault();
+    const ok = f.querySelector(".ok"), url = f.url.value.trim();
+    if (!url) { ok.textContent = "Colle d'abord une adresse."; return; }
+    ok.textContent = "…";
+    try {
+      const r = await appeler("/api/proposition", {method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({url, note: f.note.value.trim(), categorie: "", categorie_nom: "Hors catégorie", mots: []})});
+      if (briquesDonnees) briquesDonnees.propositions = [...(briquesDonnees.propositions || []), r.proposition];
+      ok.textContent = "Proposée : vérifiée demain matin (flux, robots.txt, titres récents).";
+      f.url.value = ""; f.note.value = "";
+      statutsLibres();
+    } catch (err) { ok.textContent = err.message; }
+  });
+});
 
 async function appeler(chemin, options = {}) {
   if (!base || !cle) { majReglages(); throw new Error("Renseignez la clé et l'adresse du serveur."); }
