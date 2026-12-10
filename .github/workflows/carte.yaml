@@ -7,10 +7,8 @@ on:
     paths:
       - "listes/**"
   workflow_dispatch:
-  schedule:
-    # 2026-12-04 (décision de l'auteur : page santé à jour) : 33 min après chaque contrôle de santé du serveur
-    # (sante_collectes à 6 h 47 et 18 h 47 UTC), pour que la page n'affiche plus un contrôle vieux d'une demi-journée.
-    - cron: "20 7,19 * * *"
+  # 2026-12-10 (accord de l'auteur) : plus d'horaire GitHub (il dérivait de plusieurs heures). Le serveur Oracle lance ce
+  # workflow à 7 h 20, 9 h 20 et 19 h 20 UTC (metac-bot-template : serveur/declencher_carte.sh).
 
 permissions:
   contents: write
