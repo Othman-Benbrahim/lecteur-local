@@ -24,6 +24,19 @@ else
   echo "  envoi à ntfy impossible : la voici, à recopier à la main"; cat ~/.ssh/cle_briefs.pub
 fi
 
+dire "C0. Modèles rangés dans la mémoire du téléphone (hors de Termux : ils survivent si Termux est vidé)"
+# 2026-12-10 (demande de l'auteur : « que cette situation ne se répète pas ») : ~/modeles devient un lien vers
+# /sdcard/Termux-modeles. Si Termux est de nouveau vidé, les 8,5 Go ne sont pas à retélécharger.
+[ -d ~/storage/shared ] || { echo "  Android va demander l'accès aux fichiers : touche « Autoriser »."; termux-setup-storage; sleep 8; }
+if [ -d ~/storage/shared ]; then
+  mkdir -p ~/storage/shared/Termux-modeles
+  if [ -d ~/modeles ] && [ ! -L ~/modeles ]; then mv ~/modeles/* ~/storage/shared/Termux-modeles/ 2>/dev/null; rmdir ~/modeles 2>/dev/null; fi
+  [ -e ~/modeles ] || ln -s ~/storage/shared/Termux-modeles ~/modeles
+  echo "  modèles dans la mémoire du téléphone (dossier Termux-modeles)"
+else
+  echo "  accès aux fichiers refusé : modèles gardés dans Termux (relance la commande pour réessayer)"
+fi
+
 dire "C. llama.cpp et Qwen3 14B (≈ 8,5 Go : plusieurs minutes en Wi-Fi)"
 if ls ~/modeles/*-14B-*Q4_0.gguf >/dev/null 2>&1; then
   echo "  modèle déjà présent"
