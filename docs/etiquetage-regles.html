@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Étiquetage des règles</title>
+<style>
+:root{--fond:#f6f5f1;--panneau:#fff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;--oui:#2e7d4f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--oui:#5fbf86}}
+:root[data-theme="dark"]{--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--oui:#5fbf86}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;background:var(--panneau);border-bottom:1px solid var(--trait);padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;z-index:2}
+header h1{font-size:16px;margin:0}
+#compte{color:var(--doux);font-size:13px}
+main{max-width:820px;margin:0 auto;padding:16px}
+.intro{font-size:14px;color:var(--doux)}
+.q{background:var(--panneau);border:1px solid var(--trait);border-radius:10px;padding:12px 14px;margin:12px 0}
+.q.fait{border-left:4px solid var(--oui)}
+.q h2{font-size:15px;margin:0 0 6px}
+.crit{font-size:13px;color:var(--doux);white-space:pre-wrap;max-height:9em;overflow:auto;border-left:2px solid var(--trait);padding-left:8px}
+.champs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:10px}
+label{font-size:12px;color:var(--doux);display:block}
+select{width:100%;font:inherit;font-size:14px;padding:6px;border:1px solid var(--trait);border-radius:6px;background:var(--fond);color:var(--texte)}
+button{font:inherit;border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:8px;padding:6px 12px;cursor:pointer}
+#sortie{width:100%;min-height:6em;font-family:ui-monospace,monospace;font-size:12px;margin-top:10px;display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Étiquetage des règles de résolution</h1>
+  <span id="compte"></span>
+  <button id="copier">Copier mes réponses</button>
+</header>
+<main>
+  <p class="intro">Pour chaque question, indique ce que disent le titre et les critères : où se lit le prix, à quelle heure, sous quelle forme, et sur quel produit.
+  Si le texte ne le dit pas, choisis « non dit ». Tes réponses restent dans ce navigateur jusqu'à ce que tu les copies et me les envoies.
+  Préenregistrement : marches-regles.md (60 questions de ForecastBench tirées au hasard).</p>
+  <div id="liste"></div>
+  <textarea id="sortie" readonly></textarea>
+</main>
+<script>
+const CHAMPS = {
+  place: [["inconnue","non dit"],["coinbase","Coinbase"],["binance","Binance"],["coingecko","CoinGecko"],["coinmarketcap","CoinMarketCap"],["kraken","Kraken"],["bitstamp","Bitstamp"],["cme","CME"],["nymex","NYMEX"],["ice","ICE"],["yahoo","Yahoo Finance"],["bloomberg","Bloomberg"],["fred","FRED"],["eia","EIA"],["polygon","Polygon"],["pyth","Pyth"],["chainlink","Chainlink"],["autre","autre"]],
+  coupure: [["inconnue","non dit"],["new_york","heure de New York (ET)"],["utc","UTC / GMT"],["les_deux","les deux"]],
+  forme: [["inconnue","non dit"],["cloture","clôture / règlement"],["seance","à tout moment (plus haut, plus bas)"],["moyenne","moyenne"],["les_deux","les deux"]],
+  produit: [["inconnu","non dit"],["comptant","comptant (spot)"],["contrat","contrat à terme"]]
+};
+const NOMS = {place: "Où se lit le prix", coupure: "Heure de référence", forme: "Forme", produit: "Produit"};
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let R = {};
+try { R = JSON.parse(localStorage.getItem("etiquetage-regles") || "{}"); } catch (e) { R = {}; }
+const garder = () => { try { localStorage.setItem("etiquetage-regles", JSON.stringify(R)); } catch (e) {} };
+let Q = [];
+function compte() {
+  const n = Q.filter(q => R[q.id] && Object.keys(CHAMPS).every(k => R[q.id][k])).length;
+  document.getElementById("compte").textContent = `${n} / ${Q.length} étiquetées`;
+}
+function afficher() {
+  document.getElementById("liste").innerHTML = Q.map((q, i) => `<div class="q" id="q${i}"><h2>${i + 1}. ${esc(q.question)}</h2>
+    <div class="crit">${esc(q.criteres || "(pas de critères)")}</div>
+    <div class="champs">${Object.entries(CHAMPS).map(([k, opts]) => `<div><label>${NOMS[k]}</label>
+      <select data-id="${esc(q.id)}" data-k="${k}"><option value="">—</option>${opts.map(([v, l]) => `<option value="${v}" ${R[q.id] && R[q.id][k] === v ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></div>`).join("")}</div></div>`).join("");
+  document.querySelectorAll("select").forEach(s => s.onchange = () => {
+    (R[s.dataset.id] = R[s.dataset.id] || {})[s.dataset.k] = s.value; garder(); marquer(); compte();
+  });
+  marquer(); compte();
+}
+function marquer() {
+  Q.forEach((q, i) => document.getElementById("q" + i).classList.toggle("fait", !!(R[q.id] && Object.keys(CHAMPS).every(k => R[q.id][k]))));
+}
+document.getElementById("copier").onclick = () => {
+  const lignes = Q.filter(q => R[q.id]).map(q => [q.id, ...Object.keys(CHAMPS).map(k => R[q.id][k] || "")].join("|"));
+  const t = "etiquetage-regles\n" + lignes.join("\n");
+  const z = document.getElementById("sortie"); z.style.display = "block"; z.value = t; z.select();
+  try { navigator.clipboard.writeText(t); } catch (e) {}
+};
+fetch("etiquetage-regles.json", {cache: "no-store"}).then(r => r.json()).then(d => { Q = d.questions; afficher(); });
+</script>
+</body>
+</html>

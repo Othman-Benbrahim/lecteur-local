@@ -1,0 +1,365 @@
+{
+ "note": "échantillon tiré au hasard (graine 20261211) parmi les questions de prix de ForecastBench ; à étiqueter à l'aveugle par l'auteur (préenregistrement marches-regles.md)",
+ "questions": [
+  {
+   "id": "KXWTI-26NOV03-T108.99",
+   "source": "kalshi",
+   "question": "Will the WTI front-month settle oil price  be >108.99 on Nov 3, 2026? [Yes: $109 or above]",
+   "criteres": "If the front-month settle price for a barrel of West Texas Intermediate oil on November 03, 2026 is above $108.99, then the market resolves to Yes. Outcome verified from ICE (https://www.theice.com/products/213/WTI-Crude-Futures)."
+  },
+  {
+   "id": "VXVCLS",
+   "source": "fred",
+   "question": "Will the Chicago Board Options Exchange's S&P 500 3-Month Volatility Index have increased by {resolution_date} as compared to its value on {forecast_due_date}?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXBTCMINMON-BTC-26OCT31-6500000",
+   "source": "kalshi",
+   "question": "Will BTC trimmed mean be below $65000.00 by 11:59 PM ET on Oct 31, 2026? [Yes: Below $65,000.00]",
+   "criteres": "If the price of BTC after issuance and through 11:59 PM ET on Oct 31, 2026 is ever below $65000.00, then the market resolves to Yes. At each minute throughout the market duration, a settlement value is calculated using every minute-by-minute CF BRTI price for BTC. For each of these individual minute-by-minute checks, the top 20% and bottom 20% of the cumulative dataset are removed before calculating the average of the remaining values. If the trimmed mean associated with any single minute during the period is below the threshold, the market resolves to Yes. This methodology reduces the impact of extreme price spikes or drops. The measurement period runs from when the market is issued until the specified end time. If CF Benchmarks data is unavailable or incomplete at the expiration time, affected strikes resolve to No. For cryptocurrencies with multiple versions, the Exchange will specify which version or ticker is being tracked. Outcome verified from CF Benchmarks (https://www.cfbenchmarks.com/)."
+  },
+  {
+   "id": "0x1239389645c8a73b170b78ef3a83d69b6cf1d2711d412829ea8836660b08fc93",
+   "source": "polymarket",
+   "question": "Will Bitcoin reach $85,000 by December 31, 2026?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXBRENTMON-26NOV3017-T91.99",
+   "source": "kalshi",
+   "question": "Will the brent crude oil close price be above 91.99 USD/Bbl on November 30, 2026 at 5:00 PM EST? [Yes: Above $91.99]",
+   "criteres": "If the close price of the 1-minute candlestick for brent crude oil on November 30, 2026 at 5:00 PM EST is above 91.99 USD/Bbl, then the market resolves to Yes. The settlement value is rounded to the nearest 2 decimal places. When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval. For example, the candlestick timestamped 4:59 PM reflects trading during 4:59:00 PM to 4:59:59 PM and closes at 5:00:00 PM. If no data is published by the specified source agency for the specified time, then the most recently available published data will be used to resolve the market. Outcome verified from Pyth - Brent (https://app.pyth.com/explore/Commodities.Index.BRENT%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Dbrent%2Bindex%26state%3Dstable)."
+  },
+  {
+   "id": "0xbb57ccf5853a85487bc3d83d04d669310d28c6c810758953b9d9b91d1aee89d2",
+   "source": "polymarket",
+   "question": "Will bitcoin hit $1m before GTA VI?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "0x55937e321733f53af84a7c74884fc86801b97def5b14be888250e7d5057f4be8",
+   "source": "polymarket",
+   "question": "Will WTI Crude Oil (WTI) hit (HIGH) $90 in August?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "0x590733a087d9e14aa053182b38573b22ae45cd257bb11119de537ad5ce44f088",
+   "source": "polymarket",
+   "question": "Will a new country buy Bitcoin by December 31, 2026?",
+   "criteres": "This market will resolve to \"Yes\" if the government of any sovereign UN member state announces between November 13, 3:00 PM ET and December 31, 2026, 11:59 PM ET that they bought Bitcoin for the first time. Otherwise, this market will resolve to \"No\".\n\nThis announcement can pertain to a first purchase of Bitcoin outside of the timeframe of this market (e.g. if a country announces it made its first purchase of Bitcoin prior to this market's timeframe, but the announcement is made within the timeframe, this market will resolve to \"Yes\").\n\nA qualifying purchase requires a relevant country take direct custody over the Bitcoin they purchase. Buying into investment vehicles, ETFs, etc., which do not constitute a direct purchase of Bitcoin, will not qualify.\n\nThe primary resolution source will be official announcements from the governments of any purchasing UN member state, however a consensus of credible reporting will also be used."
+  },
+  {
+   "id": "KXWTI-26NOV03-T110.99",
+   "source": "kalshi",
+   "question": "Will the WTI front-month settle oil price  be >110.99 on Nov 3, 2026? [Yes: $111 or above]",
+   "criteres": "If the front-month settle price for a barrel of West Texas Intermediate oil on November 03, 2026 is above $110.99, then the market resolves to Yes. Outcome verified from ICE (https://www.theice.com/products/213/WTI-Crude-Futures)."
+  },
+  {
+   "id": "0xe8c4faf45974a68fa5b72d7bb52012a249357454f17235f14e310dc4bb526a99",
+   "source": "polymarket",
+   "question": "Will Bitcoin dip to $47,500 in June?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXBRENTMON-26SEP3017-T71.99",
+   "source": "kalshi",
+   "question": "Will the brent crude oil close price be above 71.99 USD/Bbl on September 30, 2026 at 5:00 PM EDT?",
+   "criteres": "If the close price of the 1-minute candlestick for brent crude oil on September 30, 2026 at 5:00 PM EDT is above 71.99 USD/Bbl, then the market resolves to Yes. The settlement value is rounded to the nearest 2 decimal places. When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval. For example, the candlestick timestamped 4:59 PM reflects trading during 4:59:00 PM to 4:59:59 PM and closes at 5:00:00 PM. If no data is published by the specified source agency for the specified time, then the most recently available published data will be used to resolve the market. Outcome verified from Pyth (https://app.pyth.com/explore/Commodities.Index.BRENT%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Dbrent%26state%3Dstable)."
+  },
+  {
+   "id": "9LPpAtIQEn",
+   "source": "manifold",
+   "question": "Bitcoin below $55K in 2026?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "0x9a3ff64dc7b27e7f084e9e87a23bd02d5299fd102108f370a58fcbac51963dc4",
+   "source": "polymarket",
+   "question": "Will WTI Crude Oil (WTI) hit (LOW) $75 in August?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "0x024b68f77bfc019341ee3db8f57c103334e4b9430bba4746d8c94aafd8b36fee",
+   "source": "polymarket",
+   "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+   "criteres": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) between November 24, 2025, 14:00 and December 31, 2026, 23:59 in the ET timezone has a final \"Low\" price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Low\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.\n"
+  },
+  {
+   "id": "KXWTI-26NOV03-T74.99",
+   "source": "kalshi",
+   "question": "Will the WTI front-month settle oil price  be >74.99 on Nov 3, 2026? [Yes: $75 or above]",
+   "criteres": "If the front-month settle price for a barrel of West Texas Intermediate oil on November 03, 2026 is above $74.99, then the market resolves to Yes. Outcome verified from ICE (https://www.theice.com/products/213/WTI-Crude-Futures)."
+  },
+  {
+   "id": "KXETHY-27JAN0100-B1875",
+   "source": "kalshi",
+   "question": "ETH price  on Jan 1, 2027? [Yes: 1,750 to 1,999.99]",
+   "criteres": "If the simple average of the sixty seconds of CF Benchmarks' ETHUSD_RTI before 12 AM EST is between 1750.00-1999.99 at 12 AM EST on Jan 1, 2027, then the market resolves to Yes. Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices. Outcome verified from CF Benchmarks (https://www.cfbenchmarks.com/)."
+  },
+  {
+   "id": "KXBRENTMON-26SEP3017-T107.99",
+   "source": "kalshi",
+   "question": "Will the brent crude oil close price be above 107.99 USD/Bbl on September 30, 2026 at 5:00 PM EDT?",
+   "criteres": "If the close price of the 1-minute candlestick for brent crude oil on September 30, 2026 at 5:00 PM EDT is above 107.99 USD/Bbl, then the market resolves to Yes. The settlement value is rounded to the nearest 2 decimal places. When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval. For example, the candlestick timestamped 4:59 PM reflects trading during 4:59:00 PM to 4:59:59 PM and closes at 5:00:00 PM. If no data is published by the specified source agency for the specified time, then the most recently available published data will be used to resolve the market. Outcome verified from Pyth (https://app.pyth.com/explore/Commodities.Index.BRENT%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Dbrent%26state%3Dstable)."
+  },
+  {
+   "id": "DCOILWTICO",
+   "source": "fred",
+   "question": "Will the price of West Texas Intermediate (WTI - Cushing) crude oil have increased by {resolution_date} as compared to its value on {forecast_due_date}?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "0x6a18969bc603992de4c5c9d53c2881e1378ac193cdad01e7f932afa7fdc4af3e",
+   "source": "polymarket",
+   "question": "Will Crude Oil reach a new all-time high by September 30?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "DJIA",
+   "source": "fred",
+   "question": "Will the Dow Jones Industrial Average have increased by {resolution_date} as compared to its value on {forecast_due_date}?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXBTC50VS100-BTC-26DEC31",
+   "source": "kalshi",
+   "question": "Will BTC hit $50,000 before $100,000 by Dec 31, 2026? [Yes: 50,000 first]",
+   "criteres": "If BTC reaches $50,000 before reaching $100,000 between Issuance and 11:59 PM on Dec 31, 2026, then the market resolves to Yes. The market tracks whether the cryptocurrency price reaches the first threshold before the second threshold. \"Reaches\" means the price touches or falls below $50,000 (the lower threshold) OR touches or rises above $100,000 (the upper threshold). The first threshold reached determines the outcome. Price is measured using the CF Real-Time Index, taking a simple average over any 60-second period. If $50,000 is reached first, the market resolves to Yes. If $100,000 is reached first, the market resolves to No. If neither threshold is reached by the deadline, the market resolves to No. If no data is available at expiration, the market resolves to No. Outcome verified from CF Benchmarks (https://www.cfbenchmarks.com/data/indices/BRTI)."
+  },
+  {
+   "id": "KXNDKOIL-27FEB26-T421.101",
+   "source": "kalshi",
+   "question": "Will North Dakota’s field production of crude oil for 2026 be above 421.101 million barrels? [Yes: Above 421.101 million barrels]",
+   "criteres": "If EIA reports that North Dakota’s field production of crude oil for calendar year 2026 is above \n\n421.101 million barrels, then the market resolves to Yes. The Underlying is EIA’s North Dakota Field Production of Crude Oil annual total for 2026. EIA reports the statistic in thousand barrels, so the fixed threshold is 421,101 thousand barrels. The threshold will not change if EIA subsequently revises its 2025 value. Outcome verified from U.S. Energy Information Administration (https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=A&n=PET&s=MCRFPND1)."
+  },
+  {
+   "id": "0x6123b5cc75c38ba9783f6c8ea260107b546c7d3454a8f9b5280c9921cc39f3d9",
+   "source": "polymarket",
+   "question": "Bitcoin all time high by September 30, 2026?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "0xacec7e5b90ccb1ac4c950e3aff18156d6ce1bb7b0c87c001a281279412dca784",
+   "source": "polymarket",
+   "question": "Will Bitcoin reach $95,000 by December 31, 2026?",
+   "criteres": "This market will resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) between the creation of this market through 11:59 PM ET on the last day of the year specified in the title has a final \"High\" price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No”. Price action before this market's creation will not be considered.\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market."
+  },
+  {
+   "id": "KXWTIDIRY-26DEC31H1430-T80",
+   "source": "kalshi",
+   "question": "Will the price of WTI oil be above 80 on December 31, 2026 at 02:30 PM EST? [Yes: 80 or above]",
+   "criteres": "If the settlement price of WTI Crude Oil on December 31, 2026 at 02:30 PM EST is above 80 USD/Bbl, then the market resolves to Yes. Settlement is based on the February 2027 contract released on December 31, 2026. Outcome verified from ICE (https://www.theice.com/index)."
+  },
+  {
+   "id": "KXINXY-26DEC31H1600-B7500",
+   "source": "kalshi",
+   "question": "Will the S&P 500 be between 7400 and 7599.99 on Dec 31, 2026 at 4pm EST? [Yes: 7,400 to 7,599.99]",
+   "criteres": "If the S&P 500 index value on Dec 31, 2026 at 4pm EST is between 7400-7599.99, then the market resolves to Yes. The market will close on December 31, 2026. The market will expire at the sooner of the first release of the data, or one week after December 31, 2026.\n\nPursuant to the Kalshi Rulebook, the Exchange has modified the Source Agency and Underlying for indices markets. See the rules for more information. Outcome verified from S&P Dow Jones Indices - S&P 500 (https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview)."
+  },
+  {
+   "id": "0x352b48203f4838cf28f6065ac9d55798c411664723749f3166f0abe3bf64efa4",
+   "source": "polymarket",
+   "question": "Will Crude Oil reach a new all-time high by March 31, 2027?",
+   "criteres": "This market will resolve to \"Yes\" if, on any trading day after market creation, the official daily high price published by the CME Group for the Active Month (front month) of CME Crude Oil (CL) futures is greater than $147.27 by the final trading day on or before the specified date. Otherwise, this market will resolve to \"No\".\n\nFor CME Crude Oil (CL) futures contracts, the active month is the nearest of the contract months listed. The active month becomes a non-active month effective two business days prior to the spot month expiration. For example, if the spot month expires on a Friday the next listed contract will be considered the Active Month on the Wednesday prior to the spot month expiration.\n\nThis market will resolve as soon as a high price greater than the listed value is published, or once finalized data for the final trading day of the specified time period is published and a high price greater than $147.27 has not been achieved.\n\nThe resolution source for this market is the CME Group website (https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html) — specifically, the daily \"High\" prices for the Active Month of Crude Oil (CL) futures. If finalized data for the final trading day of the specified time period has not been published on the CME Group website within 14 calendar days (ET) of the end of that period, this market will resolve based on the data published through all CME Group channels up to that point."
+  },
+  {
+   "id": "0xdcae9573d5680a2c958cca4676ed28df7a06861572124f3396cc60ab6b92b9c2",
+   "source": "polymarket",
+   "question": "Will Bitcoin outperform Gold in 2026?",
+   "criteres": "This market will resolve to “Yes” if the percentage change for BTC/USDT is higher than the percentage change for XAU/USD for 2026. Otherwise, this market will resolve to “No”.\n\nThe resolution source for this market is information from TradingView, specifically the charts for BTC/USDT (https://fr.tradingview.com/chart/?symbol=BINANCE%3ABTCUSDT) and XAU/USD (https://www.tradingview.com/chart/?symbol=OANDA%3AXAUUSD). The change value displayed at the top of the graph for the “12M” candle dated “01 Jan ’26” will be used once the data for both relevant candles are finalized.\n\nIf the change is exactly equal according to the resolution source for the specified candles, this market will resolve 50-50."
+  },
+  {
+   "id": "NASDAQCOM",
+   "source": "fred",
+   "question": "Will the NASDAQ Composite Index, which represents the daily index value at market close, have increased by {resolution_date} as compared to its value on {forecast_due_date}?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXWTI-26NOV03-T80.99",
+   "source": "kalshi",
+   "question": "Will the WTI front-month settle oil price  be >80.99 on Nov 3, 2026? [Yes: $81 or above]",
+   "criteres": "If the front-month settle price for a barrel of West Texas Intermediate oil on November 03, 2026 is above $80.99, then the market resolves to Yes. Outcome verified from ICE (https://www.theice.com/products/213/WTI-Crude-Futures)."
+  },
+  {
+   "id": "0x94f606ee4120e4bd500ea2453de36a12fa792f3ecfba7afa37e2ae57d7fb7838",
+   "source": "polymarket",
+   "question": "Will Bitcoin hit $100k by March 31, 2027?",
+   "criteres": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) from the creation of this market until 11:59 PM ET on the date specified in the title has a final \"High\" price equal to or greater than $100,000. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market."
+  },
+  {
+   "id": "KXWTI-26NOV03-T79.99",
+   "source": "kalshi",
+   "question": "Will the WTI front-month settle oil price  be >79.99 on Nov 3, 2026?",
+   "criteres": "If the front-month settle price for a barrel of West Texas Intermediate oil on November 03, 2026 is above $79.99, then the market resolves to Yes. Outcome verified from ICE (https://www.theice.com/products/213/WTI-Crude-Futures)."
+  },
+  {
+   "id": "KXBTCMAXMON-BTC-26SEP30-8500000",
+   "source": "kalshi",
+   "question": "Will BTC trimmed mean be above $85000.00 by 11:59 PM ET on Sep 30, 2026?",
+   "criteres": "If the price of BTC after issuance and through 11:59 PM ET on Sep 30, 2026 is ever above $\n85000.00, then the market resolves to Yes. At each minute throughout the market duration, a settlement value is calculated using every minute-by-minute CF BRTI price for BTC. For each of these individual minute-by-minute checks, the top 20% and bottom 20% of the cumulative dataset are removed before calculating the average of the remaining values. If the trimmed mean associated with any single minute during the period is above the threshold, the market resolves to Yes. This methodology reduces the impact of extreme price spikes or drops. The measurement period runs from when the market is issued until the specified end time. If CF Benchmarks data is unavailable or incomplete at the expiration time, affected strikes resolve to No. For cryptocurrencies with multiple versions, the Exchange will specify which version or ticker is being tracked. Outcome verified from CF Benchmarks (https://www.cfbenchmarks.com/)."
+  },
+  {
+   "id": "0xff94b7e25f8377d7ad40bbfd172744bec6235b8ffbcaa1f276ec5465191b2216",
+   "source": "polymarket",
+   "question": "Will Bitcoin reach $87,500 in September?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXWTIDIRY-26DEC31H1430-T90",
+   "source": "kalshi",
+   "question": "Will the price of WTI oil be above 90 on December 31, 2026 at 02:30 PM EST? [Yes: 90 or above]",
+   "criteres": "If the settlement price of WTI Crude Oil on December 31, 2026 at 02:30 PM EST is above 90 USD/Bbl, then the market resolves to Yes. Settlement is based on the February 2027 contract released on December 31, 2026. Outcome verified from ICE (https://www.theice.com/index)."
+  },
+  {
+   "id": "0xfc98aa62bdcc0568c31fb97c6ef36f17e8675276dc42828194738b2273612328",
+   "source": "polymarket",
+   "question": "Will Bitmine announce that it holds more than 7M ETH before 2027?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXBRENTMON-26AUG3117-T84.99",
+   "source": "kalshi",
+   "question": "Will the brent crude oil close price be above 84.99 USD/Bbl on August 31, 2026 at 5:00 PM EDT?",
+   "criteres": "If the close price of the 1-minute candlestick for brent crude oil using the BRENTX6 contract on August 31, 2026 at 5:00 PM EDT is above 84.99 USD/Bbl, then the market resolves to Yes. Settlement is based on the nearest listed contract month, rolling forward to the next contract 5 business days before the current contract's last trading day. For example, if the May 2026 contract's last trading day is April 28, the active month switches from May → June 5 business days prior to the expiry date.\n\nThe settlement contract and corresponding month represent standard exchange symbology where contracts are named after their delivery month, not their expiration date. For example, while the pyth feed may describe BRENTM6 by its April 30th, 2026 expiration date, the settlement contract is listed as June 2026 to align with the official exchange-designated delivery month for the \"M\" code.The settlement value is rounded to the nearest 2 decimal places. When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval. For example, the candlestick timestamped 4:59 PM reflects trading during 4:59:00 PM to 4:59:59 PM and closes at 5:00:00 PM. If no data is published by the specified source agency for the specified time, then the most recently available published data will be used to resolve the market. Outcome verified from Pyth (https://pythdata.app/explore)."
+  },
+  {
+   "id": "KXWTI-26NOV03-T98.99",
+   "source": "kalshi",
+   "question": "Will the WTI front-month settle oil price  be >98.99 on Nov 3, 2026? [Yes: $99 or above]",
+   "criteres": "If the front-month settle price for a barrel of West Texas Intermediate oil on November 03, 2026 is above $98.99, then the market resolves to Yes. Outcome verified from ICE (https://www.theice.com/products/213/WTI-Crude-Futures)."
+  },
+  {
+   "id": "KXINXPOS-26DEC31H1900-T6845.5",
+   "source": "kalshi",
+   "question": "Will the S&P 500 be above 6845.5 on Dec 31, 2026 at 4pm EST? [Yes: Positive Growth]",
+   "criteres": "If the S&P 500 index value on Dec 31, 2026 at 4pm EST is above 6845.50, then the market resolves to Yes. The market will close on December 31, 2026. The market will expire at the sooner of the first release of the data, or one week after December 31, 2026.\n\nPursuant to the Kalshi Rulebook, the Exchange has modified the Source Agency and Underlying for indices markets. See the rules for more information. Outcome verified from S&P Dow Jones Indices - S&P 500 (https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview)."
+  },
+  {
+   "id": "0x6d7203b2161a636a6ad554a986400e29411aecfdb51f91416a0ef9f7b6685e3b",
+   "source": "polymarket",
+   "question": "Will Bitcoin dip to $70,000 by December 31, 2026?",
+   "criteres": "This market will resolve to “Yes” if any Binance 1-minute candle for Bitcoin (BTC/USDT) from the creation of this market through 11:59 PM ET on the last day of the year specified in the title has a final \"High\" or \"Low\" price equal to or beyond (above for ↑ High Prices, below for ↓ Low Prices) the listed price. Otherwise, this market will resolve to \"No”. Price action before this market's creation will not be considered.\n\nThe resolution source for this market is Binance, specifically the BTC/USDT “High” and “Low” prices available at:\nhttps://www.binance.com/en/trade/BTC_USDT with the chart settings on “1m” (one-minute candles) selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market."
+  },
+  {
+   "id": "KXBTCMINMON-BTC-26OCT31-6750000",
+   "source": "kalshi",
+   "question": "Will BTC trimmed mean be below $67500.00 by 11:59 PM ET on Oct 31, 2026? [Yes: Below $67,500.00]",
+   "criteres": "If the price of BTC after issuance and through 11:59 PM ET on Oct 31, 2026 is ever below $67500.00, then the market resolves to Yes. At each minute throughout the market duration, a settlement value is calculated using every minute-by-minute CF BRTI price for BTC. For each of these individual minute-by-minute checks, the top 20% and bottom 20% of the cumulative dataset are removed before calculating the average of the remaining values. If the trimmed mean associated with any single minute during the period is below the threshold, the market resolves to Yes. This methodology reduces the impact of extreme price spikes or drops. The measurement period runs from when the market is issued until the specified end time. If CF Benchmarks data is unavailable or incomplete at the expiration time, affected strikes resolve to No. For cryptocurrencies with multiple versions, the Exchange will specify which version or ticker is being tracked. Outcome verified from CF Benchmarks (https://www.cfbenchmarks.com/)."
+  },
+  {
+   "id": "KXBTCMINMON-BTC-26OCT31-7750000",
+   "source": "kalshi",
+   "question": "Will BTC trimmed mean be below $77500.00 by 11:59 PM ET on Oct 31, 2026? [Yes: Below $77,500.00]",
+   "criteres": "If the price of BTC after issuance and through 11:59 PM ET on Oct 31, 2026 is ever below $77500.00, then the market resolves to Yes. At each minute throughout the market duration, a settlement value is calculated using every minute-by-minute CF BRTI price for BTC. For each of these individual minute-by-minute checks, the top 20% and bottom 20% of the cumulative dataset are removed before calculating the average of the remaining values. If the trimmed mean associated with any single minute during the period is below the threshold, the market resolves to Yes. This methodology reduces the impact of extreme price spikes or drops. The measurement period runs from when the market is issued until the specified end time. If CF Benchmarks data is unavailable or incomplete at the expiration time, affected strikes resolve to No. For cryptocurrencies with multiple versions, the Exchange will specify which version or ticker is being tracked. Outcome verified from CF Benchmarks (https://www.cfbenchmarks.com/)."
+  },
+  {
+   "id": "nPhdNdqI6S",
+   "source": "manifold",
+   "question": "Will the S&P 500 close above 7883.34 on December 31, 2026?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXWTI-26NOV03-T82.99",
+   "source": "kalshi",
+   "question": "Will the WTI front-month settle oil price  be >82.99 on Nov 3, 2026? [Yes: $83 or above]",
+   "criteres": "If the front-month settle price for a barrel of West Texas Intermediate oil on November 03, 2026 is above $82.99, then the market resolves to Yes. Outcome verified from ICE (https://www.theice.com/products/213/WTI-Crude-Futures)."
+  },
+  {
+   "id": "0x752fa61c93f16c4b15e85b0bd438d9c684176b0ea7b319a84c8aca34616e8a8c",
+   "source": "polymarket",
+   "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+   "criteres": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) between November 24, 2025, 14:00 and December 31, 2026, 23:59 in the ET timezone has a final \"Low\" price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Low\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.\n"
+  },
+  {
+   "id": "KXNDQDIRY-26DEC31H1600-T27000",
+   "source": "kalshi",
+   "question": "Will the Nasdaq-100 be above 27000 on Dec 31, 2026 at 4pm EST? [Yes: 27,000 or above]",
+   "criteres": "If the Nasdaq 100 index value on Dec 31, 2026 at 4pm EST is above 27000, then the market resolves to Yes. Outcome verified from Google Finance (https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en)."
+  },
+  {
+   "id": "SP500",
+   "source": "fred",
+   "question": "Will the S&P 500, which represents the daily index value at market close have increased by {resolution_date} as compared to its value on {forecast_due_date}?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "US5qOI686S",
+   "source": "manifold",
+   "question": "Will TSLA outperform the S&P 500 in 2026?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "0x51cb05f3d4af8985141a29b81dcfdeec5081c4edc36640579823118ae91e516d",
+   "source": "polymarket",
+   "question": "Will Ethereum dip to $1,500 in November?",
+   "criteres": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for ETH/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the ETH/USDT Low prices available at https://www.binance.com/en/trade/ETH_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance ETH/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market."
+  },
+  {
+   "id": "KXWTIDIRY-26DEC31H1430-T75",
+   "source": "kalshi",
+   "question": "Will the price of WTI oil be above 75 on December 31, 2026 at 02:30 PM EST? [Yes: 75 or above]",
+   "criteres": "If the settlement price of WTI Crude Oil on December 31, 2026 at 02:30 PM EST is above 75 USD/Bbl, then the market resolves to Yes. Settlement is based on the February 2027 contract released on December 31, 2026. Outcome verified from ICE (https://www.theice.com/index)."
+  },
+  {
+   "id": "NASDAQ100",
+   "source": "fred",
+   "question": "Will the NASDAQ 100 Index, which represents the daily index value at market close, have increased by {resolution_date} as compared to its value on {forecast_due_date}?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXSP500ADDQ-26SEP30-BE",
+   "source": "kalshi",
+   "question": "Will Bloom Energy be added to the S&P 500 in Q3 2026?",
+   "criteres": "If Bloom Energy is announced to be or is officially added to S&P 500 during July 1, 2026 to September 30, 2026, then the market resolves to Yes. The market resolves to Yes if either the index administrator officially announces the membership change OR the change takes effect during the specified time period, whichever occurs first. The effective date of the change need not fall within the time period; only the announcement or implementation must occur within the time period. Temporary suspensions do not constitute removal unless explicitly designated as permanent by the index administrator. If an announced addition or removal is subsequently reversed due to error within the time period, the Exchange will determine resolution at its discretion. For companies undergoing mergers, acquisitions, or restructuring, removal from the index due to such corporate actions constitutes removal for purposes of this market. If a spin-off or successor entity is immediately added in place of the original company, the original company is still considered removed. Regular scheduled rebalancing events count as additions or removals if the company's membership status changes during such rebalancing. Outcome verified from S&P Global (https://www.spglobal.com/en)."
+  },
+  {
+   "id": "OVXCLS",
+   "source": "fred",
+   "question": "Will the Chicago Board Options Exchange's Crude Oil ETF Volatility Index have increased by {resolution_date} as compared to its value on {forecast_due_date}?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "0xd2295a289e6ae13eb1727274cfad9c8202e761d8a325bc423a0548b853fea926",
+   "source": "polymarket",
+   "question": "Will Bitcoin dip to $60,000 in November?",
+   "criteres": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT Low prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market."
+  },
+  {
+   "id": "0x5290e1debd1d164f7828f32c9da7747018462293928a8624e27a070b7255f1f1",
+   "source": "polymarket",
+   "question": "Will the S&P 500 have the best performance in 2026?",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXNDQDIRY-26DEC31H1600-T26000",
+   "source": "kalshi",
+   "question": "Will the Nasdaq-100 be above 26000 on Dec 31, 2026 at 4pm EST? [Yes: 26,000 or above]",
+   "criteres": "If the Nasdaq 100 index value on Dec 31, 2026 at 4pm EST is above 26000, then the market resolves to Yes. Outcome verified from Google Finance (https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en)."
+  },
+  {
+   "id": "NDAQ_AEP",
+   "source": "yfinance",
+   "question": "Will Nasdaq, Inc. (NDAQ) have a higher rate of return than American Electric Power Company, Inc. (AEP) between {forecast_due_date} and {resolution_date}?\n\nFor each resolution date, a stock's rate of return is calculated as its market close price on that date divided by its market close price on {forecast_due_date}, minus one. Prices are adjusted for stock splits and reverse splits. Dividends are not included. If either stock is delisted (e.g., through acquisition, merger, or bankruptcy), the most recent market close price before delisting is used for all subsequent resolution dates.",
+   "criteres": "N/A"
+  },
+  {
+   "id": "KXBTCMINY-27JAN01-55000.00",
+   "source": "kalshi",
+   "question": "Will Bitcoin be below $55000.00 by Jan 1, 2027 at 12:00am ET? [Yes: Below $55,000.00]",
+   "criteres": "If the Bitcoin spot price according to the CF Bitcoin Real-Time Index is below $55000.00 starting Feb 5, 2026 and before Jan 1, 2027 at 12:00am ET, then the market resolves to Yes. The market resolves based on the CF Bitcoin Real-Time Index (BRTI) using a trimmed mean calculation. The resolution value is calculated by taking all BRTI values for each minute from market issuance until the specified time on the target date, removing the top 20% and bottom 20% of values, then averaging the remaining 60% of values. If the BRTI crosses the threshold at any point during the measurement period (triggering early expiration), the market immediately resolves. If no data is available at the expiration time, the market resolves to No. The market can resolve early if Bitcoin definitively crosses the threshold before the target date and time. Outcome verified from CF Benchmarks (https://www.cfbenchmarks.com/data/indices/BRTI?ref=blog.cfbenchmarks.com)."
+  },
+  {
+   "id": "KXBTCMINMON-BTC-26SEP30-6000000",
+   "source": "kalshi",
+   "question": "Will BTC trimmed mean be below $60000.00 by 11:59 PM ET on Sep 30, 2026?",
+   "criteres": "If the price of BTC after issuance and through 11:59 PM ET on Sep 30, 2026 is ever below $60000.00, then the market resolves to Yes. At each minute throughout the market duration, a settlement value is calculated using every minute-by-minute CF BRTI price for BTC. For each of these individual minute-by-minute checks, the top 20% and bottom 20% of the cumulative dataset are removed before calculating the average of the remaining values. If the trimmed mean associated with any single minute during the period is below the threshold, the market resolves to Yes. This methodology reduces the impact of extreme price spikes or drops. The measurement period runs from when the market is issued until the specified end time. If CF Benchmarks data is unavailable or incomplete at the expiration time, affected strikes resolve to No. For cryptocurrencies with multiple versions, the Exchange will specify which version or ticker is being tracked. Outcome verified from CF Benchmarks (https://www.cfbenchmarks.com/)."
+  },
+  {
+   "id": "KXWTI-26NOV03-T81.99",
+   "source": "kalshi",
+   "question": "Will the WTI front-month settle oil price  be >81.99 on Nov 3, 2026? [Yes: $82 or above]",
+   "criteres": "If the front-month settle price for a barrel of West Texas Intermediate oil on November 03, 2026 is above $81.99, then the market resolves to Yes. Outcome verified from ICE (https://www.theice.com/products/213/WTI-Crude-Futures)."
+  }
+ ]
+}
