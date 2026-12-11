@@ -2,15 +2,15 @@
 
 Extrait automatiquement des fiches du bot, sans classement ajouté. Détail ligne par ligne : `inventaire-fiches.csv`.
 
-- 83 fiches, 883 compartiments (518 sans aucune trace collectée)
-- 2644 éléments (2531 textes distincts)
-- 535 acteurs (511 distincts) : 369 types génériques (« un média d'État »…), à peupler de noms ; 166 désignés autrement (déjà nommés, ou à relire)
+- 83 fiches, 886 compartiments (519 sans aucune trace collectée)
+- 2655 éléments (2542 textes distincts)
+- 536 acteurs (512 distincts) : 370 types génériques (« un média d'État »…), à peupler de noms ; 166 désignés autrement (déjà nommés, ou à relire)
 
 ## Acteurs par facette
 
 | | nombre |
 |---|---|
-| collectif | 335 |
+| collectif | 336 |
 | non_humain | 126 |
 | statut | 29 |
 | ideologie | 18 |
@@ -22,7 +22,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | | nombre |
 |---|---|
 | macro | 246 |
-| méso | 185 |
+| méso | 186 |
 | micro | 103 |
 | micro à méso | 1 |
 
@@ -30,8 +30,8 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 
 | | nombre |
 |---|---|
-| geopolitique | 420 |
-| economie | 418 |
+| economie | 426 |
+| geopolitique | 424 |
 | statut | 379 |
 | convention | 319 |
 | technique | 272 |
@@ -59,7 +59,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 
 | fiche | compartiments | éléments | acteurs | compartiments sans trace collectée |
 |---|---|---|---|---|
-| afrique | 9 | 25 | 0 | 5 |
+| afrique | 9 | 27 | 0 | 5 |
 | afrique-subsaharienne | 15 | 37 | 12 | 12 |
 | alimentation-mondiale | 14 | 59 | 21 | 8 |
 | amerique-latine | 6 | 16 | 0 | 3 |
@@ -80,7 +80,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | corps-humain | 10 | 30 | 4 | 8 |
 | corruption | 8 | 17 | 4 | 7 |
 | crime-organise | 8 | 15 | 1 | 4 |
-| crises-bancaires | 11 | 41 | 9 | 1 |
+| crises-bancaires | 12 | 44 | 10 | 1 |
 | croyances-religions | 18 | 27 | 19 | 15 |
 | culture-memoire | 7 | 18 | 2 | 7 |
 | cultures-emboitees | 7 | 12 | 0 | 7 |
@@ -90,7 +90,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | eau-douce-potable | 11 | 38 | 4 | 8 |
 | eau-moyen-orient | 14 | 50 | 19 | 10 |
 | economie-chinoise | 14 | 56 | 25 | 6 |
-| economie-entreprises | 13 | 30 | 2 | 13 |
+| economie-entreprises | 15 | 34 | 2 | 14 |
 | elections-amerique-latine | 9 | 31 | 6 | 5 |
 | energie-mondiale | 13 | 56 | 8 | 2 |
 | environnement-dechets | 13 | 33 | 7 | 11 |
@@ -110,7 +110,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | liban-institutions | 9 | 30 | 8 | 4 |
 | medias-diffusion | 11 | 24 | 1 | 11 |
 | migrations-demographie | 10 | 40 | 10 | 3 |
-| militaire | 9 | 13 | 3 | 3 |
+| militaire | 9 | 15 | 3 | 3 |
 | minerais-critiques | 12 | 38 | 2 | 9 |
 | monnaie-pouvoir | 7 | 9 | 0 | 2 |
 | niveaux-de-base | 3 | 3 | 0 | 3 |
