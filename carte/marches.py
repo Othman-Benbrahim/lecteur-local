@@ -175,11 +175,24 @@ def essai2(bot: Path) -> dict | None:
             "calibration_touche": r.get("calibration_touche"), "par_actif": r.get("par_actif")}
 
 
+def essai3(bot: Path) -> dict | None:
+    """Troisième essai (2026-12-11) : questions « atteint avant » jugées au plus haut ou au plus bas de séance."""
+    f = bot / "registre" / "marches-seance.json"
+    if not f.exists():
+        return None
+    try:
+        r = json.loads(f.read_text(encoding="utf-8"))
+    except ValueError:
+        return None
+    return {"questions": r.get("questions"), "bras": r.get("bras", []), "part_oui": r.get("part_oui"),
+            "p_moyennes": r.get("p_moyennes"), "vraies": r.get("verification_secondaire_vraies_questions")}
+
+
 def principal(bot: Path) -> dict:
     s = lire_series(bot)
     actifs = [a for a in (actif(c, n, u, p, s[c]) for c, n, u, p in ACTIFS) if a]
     d = {"genere": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "horizon_jours": HORIZON,
-         "actifs": actifs, "essai": essai(bot), "essai2": essai2(bot)}
+         "actifs": actifs, "essai": essai(bot), "essai2": essai2(bot), "essai3": essai3(bot)}
     SORTIE.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return d
 

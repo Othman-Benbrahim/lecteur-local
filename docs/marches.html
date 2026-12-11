@@ -127,6 +127,13 @@ footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
   <div class="bras" id="bras2"></div>
   <div class="carte" id="calib2" style="margin-top:10px"></div>
 
+  <h2>Troisième essai : les questions jugées au plus haut de la journée</h2>
+  <p class="intro" style="font-size:14px">« Le bitcoin atteindra-t-il 150 000 $ ? » se juge sur le plus haut de la journée : il suffit d'une pointe.
+  Avec les seules clôtures, la brique voyait mal ces pointes et était trop prudente. Testé sur le bitcoin, l'éther, le litecoin et le bitcoin cash
+  (bougies Coinbase, 2023-2026).</p>
+  <div class="bras" id="bras3"></div>
+  <p class="note" id="note3"></p>
+
   <footer>Cours : FRED (Réserve fédérale de Saint-Louis), clôtures quotidiennes. Brique : marche au hasard log-normale sur la volatilité des
   30 dernières séances, sans dérive (seuils_prix.py du bot). Aucune cote de marché ni prévision de foule n'entre dans le calcul.
   <span id="genere"></span></footer>
@@ -327,13 +334,31 @@ function essai2() {
     <p class="note">Une brique bien réglée doit tomber dans la tranche annoncée.</p>`;
 }
 
+const BRAS3 = {D1: "La volatilité est tirée de l'amplitude de chaque journée (écart entre plus haut et plus bas), pas de l'écart entre deux clôtures.",
+  D2: "Une correction globale des probabilités.", D3: "La même correction couche par couche (matriochka) : aucune couche plus fine n'a battu la couche commune."};
+function essai3() {
+  const E = D.essai3; const z = document.getElementById("bras3"); if (!E) { z.innerHTML = "<p class='note'>Résultat à venir.</p>"; return; }
+  const lim = Math.max(0.02, ...E.bras.flatMap(r => r.ic.map(Math.abs)));
+  const P = v => 50 + v / lim * 48;
+  z.innerHTML = E.bras.map(r => {
+    const coul = r.gagne ? "var(--oui)" : "var(--doux)";
+    return `<div class="carte"><h3>${esc(r.id)} · ${esc(r.nom)} <span class="etiq ${r.gagne ? "oui" : "non"}">${r.gagne ? "gagne" : "ne gagne pas"}</span></h3><p>${esc(BRAS3[r.id] || "")}</p>
+      <div class="score"><div class="piste"><span class="zero" style="left:50%"></span>
+      <span class="ic" style="left:${P(r.ic[0])}%;width:${P(r.ic[1]) - P(r.ic[0])}%;background:${coul};opacity:.5"></span>
+      <span class="pt" style="left:${P(r.delta)}%;background:${coul}"></span></div>
+      <div style="font-size:11.5px;color:var(--doux);margin-top:4px">← mieux que la brique · moins bien →</div></div></div>`;
+  }).join("");
+  const v = E.vraies || {};
+  document.getElementById("note3").textContent = v.n ? `Sur ${v.n} vraies questions déjà résolues : réalisé ${Math.round(v.part_oui * 100)} %, brique d'avant ${Math.round(v.p_moyennes.R * 100)} %, nouvelle brique ${Math.round(v.p_moyennes.D1 * 100)} %. Elle reste un peu prudente.` : "";
+}
+
 fetch("marches.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   D = d;
   if (choisi >= D.actifs.length) choisi = 0;
   document.getElementById("meta").textContent = `${D.actifs.length} actifs · mis à jour le ${new Date(D.genere).toLocaleString("fr-FR", {dateStyle: "medium", timeStyle: "short"})}`;
   document.getElementById("puces").innerHTML = D.actifs.map((a, i) => `<button class="puce" data-i="${i}">${esc(a.nom)}</button>`).join("");
   document.querySelectorAll(".puce").forEach(b => b.onclick = () => { choisi = +b.dataset.i; try { localStorage.setItem("marches-actif", choisi); } catch (e) {} principal(); });
-  principal(); minis(); essai(); essai2();
+  principal(); minis(); essai(); essai2(); essai3();
   let att; addEventListener("resize", () => { clearTimeout(att); att = setTimeout(principal, 150); });
 }).catch(() => { document.getElementById("meta").textContent = "données indisponibles"; });
 </script>
