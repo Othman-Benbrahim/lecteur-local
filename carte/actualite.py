@@ -27,11 +27,13 @@ def principal(bot: Path, auj: date | None = None) -> dict:
     lots = [x for x in (lire(f) for f in sorted(d.glob("lot-*.json"))) if x]
     VERTS.mkdir(parents=True, exist_ok=True)
     fichiers = []
-    for f in sorted(d.glob("verts-*.txt")):
-        shutil.copyfile(f, VERTS / f.name)
-        jour = f.stem.removeprefix("verts-")
-        n = sum(1 for l in f.read_text(encoding="utf-8").splitlines() if l[:1].isdigit())
-        fichiers.append({"date": jour, "fichier": f"actualite-verts/{f.name}", "hypotheses": n})
+    for motif, sorte in (("verts-*.txt", "vertes"), ("propositions-*.txt", "propositions")):
+        for f in sorted(d.glob(motif)):
+            shutil.copyfile(f, VERTS / f.name)
+            jour = f.stem.split("-", 1)[1]
+            n = sum(1 for l in f.read_text(encoding="utf-8").splitlines() if l[:1].isdigit())
+            fichiers.append({"date": jour, "sorte": sorte, "fichier": f"actualite-verts/{f.name}", "hypotheses": n})
+    fichiers.sort(key=lambda x: (x["date"], x["sorte"]))
     limite = (auj - timedelta(days=JOURS_ARCHIVE)).isoformat()
     recents = [x for x in fichiers if x["date"] >= limite]
     archives = [x for x in fichiers if x["date"] < limite]

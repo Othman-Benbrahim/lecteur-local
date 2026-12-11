@@ -100,7 +100,7 @@ tr.l-vert td:first-child{border-left:3px solid var(--oui)}tr.l-rouge td:first-ch
   2022, confirmation depuis 2023, correction pour tests multiples. Une hypothèse déjà invalidée n'est pas reprise.</p>
   <div class="legende"><span><i class="pastille vert"></i>vert : tient (première étape franchie)</span><span><i class="pastille rouge"></i>rouge : échoue</span><span><i class="pastille gris"></i>gris : pas encore testable</span></div>
   <div class="chiffres" id="chiffres"></div>
-  <h2>Fichier de la semaine : hypothèses vertes, pour la seconde étape</h2>
+  <h2>Fichiers du mois : hypothèses vertes (pour la seconde étape) et propositions de catégories</h2>
   <div class="carte" id="fichiers"></div>
   <h2>Tableau du dernier lot</h2>
   <div class="puces" id="filtres"></div>
@@ -133,10 +133,12 @@ fetch("actualite.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   const x = D.dernier || {}, n = x.compte || {};
   const c = (v, t) => `<div class="chiffre"><b>${v ?? "–"}</b><span>${t}</span></div>`;
   document.getElementById("chiffres").innerHTML = x.date ? [c(x.sujets, "sujets en pic"), c(x.sujets_rattaches, "rattachés à la carte"),
-    c(x.gabarits, "gabarits"), c(n.vert, "vertes"), c(n.rouge, "rouges"), c(n.gris, "grises")].join("") : "<p class='note'>Pas encore de lot.</p>";
+    c(x.gabarits, "gabarits"), c(x.sujets_hors_carte, "hors carte"), c(n.vert, "vertes"), c(n.rouge, "rouges"), c(n.gris, "grises")].join("") : "<p class='note'>Pas encore de lot.</p>";
+  const lib = f => f.sorte === "propositions" ? `Propositions de catégories, semaine du ${esc(f.date)} (${f.hypotheses})`
+    : `Hypothèses vertes, semaine du ${esc(f.date)} (${f.hypotheses})`;
   document.getElementById("fichiers").innerHTML = D.fichiers_recents.length ? D.fichiers_recents.map(f =>
-    `<a class="telecharger" href="${esc(f.fichier)}" download>Télécharger la semaine du ${esc(f.date)} (${f.hypotheses} hypothèse${f.hypotheses > 1 ? "s" : ""})</a>`).join("")
-    : "<p class='note'>Pas encore de fichier : il apparaît la semaine où au moins une hypothèse passe au vert.</p>";
+    `<a class="telecharger" href="${esc(f.fichier)}" download>Télécharger : ${lib(f)}</a>`).join("")
+    : "<p class='note'>Pas encore de fichier : il apparaît la semaine où au moins une hypothèse passe au vert, ou qu'un sujet récurrent hors carte reçoit une proposition de catégorie.</p>";
   const F = [["tout", "Toutes"], ["vert", "Vertes"], ["rouge", "Rouges"], ["gris", "Grises"]];
   const fl = document.getElementById("filtres");
   fl.innerHTML = F.map(([k, t]) => `<button class="puce" data-k="${k}" aria-pressed="${k === filtre}">${t}</button>`).join("");
@@ -145,7 +147,7 @@ fetch("actualite.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   document.getElementById("historique").innerHTML = "<tr><th>Lot</th><th>Vertes</th><th>Rouges</th><th>Grises</th><th>Testées</th><th>Gabarits</th></tr>" + (D.historique.slice().reverse().map(h =>
     `<tr><td>${esc(h.date)}</td><td>${h.vert}</td><td>${h.rouge}</td><td>${h.gris}</td><td>${h.testees}</td><td>${h.gabarits}</td></tr>`).join("") || "<tr><td colspan=6 class='note'>Aucun lot.</td></tr>");
   document.getElementById("archives").innerHTML = D.archives.map(f =>
-    `<a href="${esc(f.fichier)}" download title="semaine du ${esc(f.date)}">n° ${f.numero}</a>`).join("") || "<span class='note'>Aucune archive pour l'instant.</span>";
+    `<a href="${esc(f.fichier)}" download title="${f.sorte === "propositions" ? "propositions" : "vertes"}, semaine du ${esc(f.date)}">n° ${f.numero}${f.sorte === "propositions" ? " (propositions)" : ""}</a>`).join("") || "<span class='note'>Aucune archive pour l'instant.</span>";
 });
 </script>
 </body>

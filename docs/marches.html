@@ -70,6 +70,7 @@ svg text{fill:var(--doux);font-size:11px;font-family:inherit}
 .bulle{position:fixed;pointer-events:none;background:var(--panneau);border:1px solid var(--trait);border-radius:6px;padding:5px 8px;font-size:12px;box-shadow:0 2px 6px var(--ombre);display:none;font-variant-numeric:tabular-nums;z-index:5}
 footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
 @media (max-width:600px){main{padding:12px}.tuiles{grid-template-columns:1fr 1fr}.tuile .v{font-size:17px}.titre-graphe .nom,.titre-graphe .cours{font-size:16px}}
+.note{font-size:12.5px;color:var(--doux)}
 </style>
 </head>
 <body>
@@ -155,6 +156,13 @@ footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
   <p class="intro" style="font-size:14px">Chaque essai est préenregistré et calculé une seule fois ; le verdict affiché est celui du critère, tel quel.
   Pour les essais jugés sur le banc de questions de prix, la barre montre l'écart de perte avec la brique (à gauche du trait = mieux) et son intervalle à 95 %.</p>
   <div id="journal"></div>
+
+  <h2>Micro-hypothèses boursières</h2>
+  <p class="intro" style="font-size:14px">Chaque semaine, chaque série mesurée de la carte est testée contre les marchés (indices, bitcoin, éther,
+  pétrole, taux à 10 ans), en direction et en agitation, avec 1 à 12 semaines d'avance. Découverte jusqu'à 2022, confirmation depuis 2023,
+  correction pour un très grand nombre de tests : on attend très peu de vertes. Une verte passe ensuite au banc des seuils de prix
+  (mesure seulement ; rien n'entre dans le bot sans l'auteur). Aucune cote, prévision de foule ni volatilité implicite en entrée.</p>
+  <div id="bourse"></div>
 
   <footer>Cours : FRED (Réserve fédérale de Saint-Louis), clôtures quotidiennes. Brique : marche au hasard log-normale sur la volatilité des
   30 dernières séances, sans dérive (seuils_prix.py du bot). Aucune cote de marché ni prévision de foule n'entre dans le calcul.
@@ -472,13 +480,35 @@ function journal() {
   }).join("");
 }
 
+function bourse() {
+  const B = D.boursieres, el = document.getElementById("bourse");
+  if (!B || !B.dernier) { el.innerHTML = "<p class='note'>Premier lot dimanche, sur le serveur.</p>"; return; }
+  const x = B.dernier, c = x.compte || {};
+  const T = (v, t) => `<div class="tuile"><div class="v">${v ?? "–"}</div><div class="l">${t}</div></div>`;
+  const mes = m => m === "direction" ? "direction" : "agitation";
+  const n2 = n => !n ? "–" : n.etat !== "mesuré" ? esc(n.etat) : `${n.pertinente ? "<span class='etiq oui'>gain</span>" : "<span class='etiq non'>pas de gain</span>"} δ ${(+n.delta).toFixed(5)}`;
+  const lignes = B.verts.map(v => `<tr><td>${esc(v.nom)}<div class="note">${esc(v.source)}</div></td><td>${esc(v.cible)}, ${mes(v.mesure)}</td>
+    <td>${v.sens === "+" ? "même sens" : "sens opposé"}, ${v.k} ${v.pas === "mois" ? "mois" : "sem."}${v.coupure ? " · coupure propre" : ""}</td>
+    <td>${(+v.r_d).toFixed(2)} / ${(+v.r_c).toFixed(2)}</td><td>${n2(v.niveau2)}</td></tr>`).join("");
+  const fich = B.fichiers_recents.map(f => `<a class="puce" style="text-decoration:none;display:inline-block;margin:4px 6px 4px 0" href="${esc(f.fichier)}" download>Télécharger la semaine du ${esc(f.date)} (${f.hypotheses})</a>`).join("");
+  const arch = B.archives.map(f => `<a class="puce" style="text-decoration:none" href="${esc(f.fichier)}" download title="semaine du ${esc(f.date)}">n° ${f.numero}</a>`).join(" ");
+  el.innerHTML = `<div class="tuiles">${T(x.sources, "séries sources")}${T((x.cibles || []).length, "marchés cibles")}${T(x.testees?.toLocaleString("fr-FR"), "testées cette semaine")}
+    ${T(c.vert, "vertes")}${T(c.rouge?.toLocaleString("fr-FR"), "rouges")}${T(c.gris, "grises")}${T(x.niveau2_pertinentes, "gain au banc")}</div>
+    <div class="carte" style="margin-top:10px;overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:13px">
+    <tr><th style="text-align:left">Source</th><th style="text-align:left">Marché</th><th style="text-align:left">Sens, avance</th><th style="text-align:left">r découverte / confirmation</th><th style="text-align:left">Banc des seuils</th></tr>
+    ${lignes || "<tr><td colspan=5 class='note'>Aucune verte.</td></tr>"}</table></div>
+    <p style="margin:10px 0 4px">${fich || "<span class='note'>Pas de fichier ce mois-ci : il apparaît la semaine où une hypothèse passe au vert.</span>"}</p>
+    <p class="note">Historique : ${B.historique.map(h => `${esc(h.date)} — ${h.vert} vertes, ${h.rouge} rouges, ${h.gris} grises`).join(" · ")}</p>
+    <p class="note">Archives (plus d'un mois) : ${arch || "aucune"}</p>`;
+}
+
 fetch("marches.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   D = d;
   if (choisi >= D.actifs.length) choisi = 0;
   document.getElementById("meta").textContent = `${D.actifs.length} actifs · mis à jour le ${new Date(D.genere).toLocaleString("fr-FR", {dateStyle: "medium", timeStyle: "short"})}`;
   document.getElementById("puces").innerHTML = D.actifs.map((a, i) => `<button class="puce" data-i="${i}">${esc(a.nom)}</button>`).join("");
   document.querySelectorAll(".puce").forEach(b => b.onclick = () => { choisi = +b.dataset.i; try { localStorage.setItem("marches-actif", choisi); } catch (e) {} principal(); });
-  principal(); minis(); essai(); essai2(); essai3(); journal();
+  principal(); minis(); essai(); essai2(); essai3(); journal(); bourse();
   let att; addEventListener("resize", () => { clearTimeout(att); att = setTimeout(principal, 150); });
 }).catch(() => { document.getElementById("meta").textContent = "données indisponibles"; });
 </script>

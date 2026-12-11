@@ -286,12 +286,41 @@ def apprentissage(bot: Path) -> dict | None:
             "w": [{"mois": m[:7], "w": v.get("w")} for m, v in sorted(R.items())]}
 
 
+def boursieres(bot: Path) -> dict | None:
+    """Micro-hypothèses boursières (préenregistrement micro-hypotheses-boursieres.md du bot, validé le 2026-12-11 à
+    16 h 46) : vertes, historique des lots, fichiers texte hebdomadaires (archivés après un mois, liens numérotés)."""
+    import shutil
+    from datetime import timedelta
+    d = bot / "registre" / "micro-boursieres"
+    if not d.exists():
+        return None
+    lots = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(d.glob("lot-*.json"))]
+    dest = ICI / "docs" / "boursieres-verts"
+    dest.mkdir(parents=True, exist_ok=True)
+    F = []
+    for f in sorted(d.glob("verts-*.txt")):
+        shutil.copyfile(f, dest / f.name)
+        n = sum(1 for l in f.read_text(encoding="utf-8").splitlines() if l[:1].isdigit())
+        F.append({"date": f.stem.removeprefix("verts-"), "fichier": f"boursieres-verts/{f.name}", "hypotheses": n})
+    limite = (datetime.now(timezone.utc).date() - timedelta(days=30)).isoformat()
+    arch = [x for x in F if x["date"] < limite]
+    for i, x in enumerate(arch, 1):
+        x["numero"] = i
+    der = lots[-1] if lots else {}
+    garde = ("source", "nom", "cible", "mesure", "sens", "k", "pas", "r_d", "r_c", "n_d", "n_c", "coupure", "niveau2", "deja_mesuree")
+    return {"dernier": {k: v for k, v in der.items() if k not in ("verts", "gris")} if der else None,
+            "verts": [{k: v.get(k) for k in garde} for v in der.get("verts", [])],
+            "historique": [{"date": l["date"], **l["compte"], "testees": l["testees"], "n2": l.get("niveau2_pertinentes", 0)}
+                           for l in lots],
+            "fichiers_recents": [x for x in F if x["date"] >= limite][::-1], "archives": arch[::-1]}
+
+
 def principal(bot: Path) -> dict:
     s = lire_series(bot)
     actifs = [a for a in (actif(c, n, u, p, s[c]) for c, n, u, p in ACTIFS) if a]
     d = {"genere": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "horizon_jours": HORIZON,
          "actifs": actifs, "essai": essai(bot), "essai2": essai2(bot), "essai3": essai3(bot), "journal": journal(bot),
-         "apprentissage": apprentissage(bot)}
+         "apprentissage": apprentissage(bot), "boursieres": boursieres(bot)}
     SORTIE.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return d
 
