@@ -373,7 +373,7 @@ function afficherSources() {
   $("listeS").innerHTML = n ? L.map(x => `<li data-id="${esc(x.id)}">
       <div class="meta">${esc(x.pourquoi)} · trouvée le ${esc(x.date)} · ${x.recents} titre(s) récent(s)${x.parlants != null ? ", dont " + x.parlants + " sur le sujet" : ""}</div>
       <a class="t" href="${esc(x.flux)}" target="_blank" rel="noopener noreferrer">${esc(x.domaine)}</a>
-      <div class="raisons">Pour la question : ${esc(x.question)}</div>
+      <div class="raisons">${x.question ? "Pour la question : " + esc(x.question) : "Liée à aucune question : site très partagé sur Bluesky ou trouvé par la découverte générale (voir la ligne du dessus). À ajouter seulement s'il couvre des sujets utiles au bot."}</div>
       <ul class="listeS-ex">${(x.exemples || []).map(e => `<li><a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">${esc(e.titre)}</a> <span class="meta">${esc(e.jour || "")}</span></li>`).join("")}</ul>
       <div class="decide"><button type="button" data-d="ajouter">Ajouter</button><button type="button" class="refuser" data-d="refuser">Refuser</button><span class="ok"></span></div>
     </li>`).join("") : `<li class="aide">Aucune source en attente. Le serveur en cherche de nouvelles chaque matin.</li>`;
