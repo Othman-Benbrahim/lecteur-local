@@ -114,6 +114,15 @@ footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
   <h2>Les sept actifs suivis</h2>
   <div class="mini" id="mini"></div>
 
+  <h2>Le modèle qui apprend</h2>
+  <p class="intro" style="font-size:14px">Chaque jour, la brique en service et ses challengers prévoient les mêmes 48 questions par actif
+  (seuils à ±2, 5, 10, 20 % ; 7, 30 et 90 jours), scellées avant l'issue. Les réglages appris sont recalculés chaque mois sur le seul passé.
+  Courbe sous zéro = le challenger fait mieux que la brique en service (écart de perte cumulé, en millièmes). À gauche du trait vertical : passé
+  reconstitué depuis 2023 ; à droite : prévisions faites en avant, au fil des jours. L'actif suit le choix en haut de page.</p>
+  <div class="carte" id="app"><h3 id="app-titre"></h3><svg id="app-graphe" viewBox="0 0 900 300" role="img" aria-label="Écart de score des challengers"></svg>
+  <div id="app-legende" style="font-size:12.5px;margin-top:6px"></div><p class="note" id="app-note"></p>
+  <svg id="app-nu" viewBox="0 0 900 140" role="img" aria-label="Degrés de liberté appris" style="margin-top:8px"></svg></div>
+
   <h2>Premier essai : affiner la largeur de l'éventail</h2>
   <p class="intro" id="essai-intro" style="font-size:14px"></p>
   <div class="bras" id="bras"></div>
@@ -263,6 +272,7 @@ function principal() {
   v.textContent = a.sur_un_an == null ? "" : `${pct(a.sur_un_an)} sur un an · ${jourFr(a.dernier.jour)}`;
   v.className = "var " + (a.sur_un_an > 0 ? "haut" : a.sur_un_an < 0 ? "bas" : "");
   const etroit = innerWidth < 600;
+  if (D.apprentissage !== undefined) apprentissage();
   dessiner(document.getElementById("graphe"), a, {w: etroit ? 380 : 900, h: etroit ? 300 : 380, m: {l: 6, r: etroit ? 50 : 64, t: 14, b: 26}, trait: 1.6, axes: true, passes: true, pasMois: etroit ? 3 : 2});
   const fin = a.eventail[a.eventail.length - 1];
   const bons = a.passes.filter(p => p.dans_80).length;
@@ -355,6 +365,44 @@ function essai3() {
   }).join("");
   const v = E.vraies || {};
   document.getElementById("note3").textContent = v.n ? `Sur ${v.n} vraies questions déjà résolues : réalisé ${Math.round(v.part_oui * 100)} %, brique d'avant ${Math.round(v.p_moyennes.R * 100)} %, nouvelle brique ${Math.round(v.p_moyennes.D1 * 100)} %. Elle reste un peu prudente.` : "";
+}
+
+const APP_COUL = {appris: "var(--accent)", naissance: "var(--attente)", agitation: "var(--oui)"};
+const APP_NOM = {appris: "réglages réappris chaque mois", naissance: "naissance (volatilité mêlée après un choc)", agitation: "agitation annoncée (partie 2)"};
+function apprentissage() {
+  const A = D.apprentissage, g = document.getElementById("app-graphe");
+  if (!A) { document.getElementById("app").innerHTML = "<p class='note'>Pas encore de données.</p>"; return; }
+  const code = D.actifs[choisi].serie, nom = D.actifs[choisi].nom, P = A.par_actif[code];
+  document.getElementById("app-titre").textContent = nom;
+  if (!P) { g.innerHTML = ""; document.getElementById("app-note").textContent = "Actif non suivi."; return; }
+  const pts = [...P.retro.map(p => ({...p, ph: "r"})), ...P.avant.map(p => ({...p, ph: "a"}))];
+  const meth = (A.methodes || []).filter(m => m !== "en_service" && pts.some(p => p[m] != null));
+  const W = 900, H = 300, m = {l: 50, r: 12, t: 12, b: 26};
+  const ys = pts.flatMap(p => meth.map(k => p[k]).filter(v => v != null)).map(v => v * 1000);
+  const lim = Math.max(0.5, ...ys.map(Math.abs));
+  const X = i => m.l + i / Math.max(1, pts.length - 1) * (W - m.l - m.r), Y = v => m.t + (lim - v * 1000) / (2 * lim) * (H - m.t - m.b);
+  let s = `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--texte)" stroke-width="1"/>`;
+  [-lim, -lim / 2, lim / 2, lim].forEach(v => s += `<text x="${m.l - 6}" y="${Y(v / 1000) + 4}" text-anchor="end" font-size="11" fill="var(--doux)">${v.toFixed(1)}</text>`);
+  const coupe = P.retro.length;
+  if (coupe && P.avant.length) s += `<line x1="${X(coupe - 0.5)}" x2="${X(coupe - 0.5)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--doux)" stroke-dasharray="4 3"/>`;
+  [[0, "start"], [Math.floor(pts.length / 2), "middle"], [pts.length - 1, "end"]].forEach(([i, an]) => pts[i] && (s += `<text x="${X(i)}" y="${H - 8}" text-anchor="${an}" font-size="11" fill="var(--doux)">${esc(pts[i].jour)}</text>`));
+  meth.forEach(k => {
+    const d = pts.map((p, i) => p[k] == null ? null : `${X(i).toFixed(1)},${Y(p[k]).toFixed(1)}`).filter(Boolean).join(" ");
+    s += `<polyline points="${d}" fill="none" stroke="${APP_COUL[k] || "var(--doux)"}" stroke-width="1.8"/>`;
+  });
+  g.innerHTML = s;
+  document.getElementById("app-legende").innerHTML = meth.map(k => { const last = [...pts].reverse().find(p => p[k] != null);
+    return `<span style="display:inline-block;margin-right:14px"><span style="display:inline-block;width:14px;height:3px;background:${APP_COUL[k]};vertical-align:middle"></span> ${esc(APP_NOM[k] || k)} : ${last ? (last[k] * 1000).toFixed(2) : "–"}</span>`; }).join("");
+  const nr = (P.notees.retro || {}).en_service || 0, na = (P.notees.avant || {}).en_service || 0;
+  document.getElementById("app-note").textContent = `${nr.toLocaleString("fr-FR")} questions notées sur le passé reconstitué, ${na.toLocaleString("fr-FR")} en avant (les premières prévisions en avant se notent au bout de 7 jours). Aucun challenger ne remplace la brique sans essai, relecture et décision.`;
+  const N = (A.nu[code] || []).filter(r => r["30"] != null), gn = document.getElementById("app-nu");
+  if (!N.length) { gn.innerHTML = ""; return; }
+  const vals = N.flatMap(r => ["7", "30", "90"].map(h => r[h]).filter(v => v != null)), hi = Math.max(...vals), lo = Math.min(...vals);
+  const Xn = i => 50 + i / Math.max(1, N.length - 1) * 838, Yn = v => 12 + (hi - v) / Math.max(0.1, hi - lo) * 100;
+  let t2 = `<text x="50" y="10" font-size="11" fill="var(--doux)">degrés de liberté appris chaque mois (queues plus épaisses en bas) — 7 j, 30 j, 90 j</text>`;
+  ["7", "30", "90"].forEach((h, j) => { t2 += `<polyline points="${N.map((r, i) => r[h] == null ? null : `${Xn(i)},${Yn(r[h])}`).filter(Boolean).join(" ")}" fill="none" stroke="var(--accent)" stroke-opacity="${[1, .65, .35][j]}" stroke-width="1.5"/>`; });
+  t2 += `<text x="50" y="135" font-size="11" fill="var(--doux)">${esc(N[0].mois)}</text><text x="888" y="135" text-anchor="end" font-size="11" fill="var(--doux)">${esc(N[N.length - 1].mois)}</text>`;
+  gn.innerHTML = t2;
 }
 
 function journal() {

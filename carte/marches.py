@@ -263,11 +263,35 @@ def journal(bot: Path) -> list[dict]:
     return J
 
 
+def apprentissage(bot: Path) -> dict | None:
+    """Modèle qui apprend (apprentissage_marches.py du bot) : écart de score cumulé de chaque challenger à la brique en
+    service, phase reconstituée (rétro) puis en avant ; réglages appris mois par mois."""
+    d = bot / "registre" / "apprentissage"
+    try:
+        S = json.loads((d / "scores.json").read_text(encoding="utf-8"))
+        R = json.loads((d / "reglages.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    def reduire(c, n=160):
+        if len(c) <= n:
+            return c
+        pas = len(c) / n
+        return [c[int(i * pas)] for i in range(n)] + [c[-1]]
+    par = {}
+    for a in S["phases"].get("retro", {}):
+        par[a] = {ph: reduire((S["phases"].get(ph, {}).get(a) or {}).get("courbe", [])) for ph in ("retro", "avant")}
+        par[a]["notees"] = {ph: (S["phases"].get(ph, {}).get(a) or {}).get("questions_notees", {}) for ph in ("retro", "avant")}
+    nu = {a: [{"mois": m[:7], **(v["nu"].get(a) or {})} for m, v in sorted(R.items())] for a in par}
+    return {"genere": S.get("genere"), "methodes": S.get("methodes"), "par_actif": par, "nu": nu,
+            "w": [{"mois": m[:7], "w": v.get("w")} for m, v in sorted(R.items())]}
+
+
 def principal(bot: Path) -> dict:
     s = lire_series(bot)
     actifs = [a for a in (actif(c, n, u, p, s[c]) for c, n, u, p in ACTIFS) if a]
     d = {"genere": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "horizon_jours": HORIZON,
-         "actifs": actifs, "essai": essai(bot), "essai2": essai2(bot), "essai3": essai3(bot), "journal": journal(bot)}
+         "actifs": actifs, "essai": essai(bot), "essai2": essai2(bot), "essai3": essai3(bot), "journal": journal(bot),
+         "apprentissage": apprentissage(bot)}
     SORTIE.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return d
 
