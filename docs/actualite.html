@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hypothèses d'actualité</title>
+<style>
+:root{
+  --fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;
+  --oui:#2e7d4f;--non:#b23a3a;--attente:#b5651d;--barre:#e9e6dd;--ombre:rgba(0,0,0,.06);--s1:#257de0;--s2:#f47230;--s3:#00b894;
+  --cone1:rgba(47,93,138,.13);--cone2:rgba(47,93,138,.20);--cone3:rgba(47,93,138,.32);--passe:rgba(107,103,93,.13);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
+  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--barre:#2c2b27;--ombre:rgba(0,0,0,.3);--s1:#338ced;--s2:#e76624;--s3:#00a888;
+  --cone1:rgba(127,176,222,.13);--cone2:rgba(127,176,222,.21);--cone3:rgba(127,176,222,.34);--passe:rgba(161,157,146,.14);}}
+:root[data-theme="dark"]{
+  --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
+  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--barre:#2c2b27;--ombre:rgba(0,0,0,.3);--s1:#338ced;--s2:#e76624;--s3:#00a888;
+  --cone1:rgba(127,176,222,.13);--cone2:rgba(127,176,222,.21);--cone3:rgba(127,176,222,.34);--passe:rgba(161,157,146,.14);}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--fond);color:var(--texte);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:baseline;gap:16px;padding:10px 16px;border-bottom:1px solid var(--trait);flex-wrap:wrap;background:var(--panneau)}
+header h1{font-size:17px;margin:0;font-weight:650}
+header .meta{color:var(--doux);font-size:12.5px}
+header a{color:var(--accent);text-decoration:none;font-size:13px;margin-left:auto}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--doux);margin:26px 0 8px;font-weight:600}
+.intro{font-size:15px;max-width:760px;margin:4px 0 14px}
+.intro b{font-weight:600}
+.puces{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.puce{border:1px solid var(--trait);background:var(--panneau);color:var(--texte);border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.puce[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.carte{background:var(--panneau);border:1px solid var(--trait);border-radius:12px;padding:14px;box-shadow:0 1px 2px var(--ombre)}
+.titre-graphe{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.titre-graphe .nom{font-size:18px;font-weight:650}
+.titre-graphe .cours{font-size:18px;font-variant-numeric:tabular-nums}
+.titre-graphe .var{font-size:13px;font-variant-numeric:tabular-nums}
+.var.haut{color:var(--oui)}.var.bas{color:var(--non)}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--doux);font-size:11px;font-family:inherit}
+.tuiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px}
+.tuile{background:var(--fond);border:1px solid var(--trait);border-radius:10px;padding:10px 12px}
+.tuile .v{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
+.tuile .l{font-size:12px;color:var(--doux)}
+.legende{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--doux);margin-top:10px}
+.legende span{display:inline-flex;align-items:center;gap:6px}
+.pastille-l{display:inline-block;width:18px;height:10px;border-radius:3px}
+.lire{font-size:13.5px;color:var(--texte);background:var(--panneau);border:1px solid var(--trait);border-left:3px solid var(--accent);border-radius:8px;padding:10px 14px;margin-top:12px}
+.lire p{margin:4px 0}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.mini .carte{cursor:pointer;padding:10px 12px}
+.mini .carte:hover{border-color:var(--accent)}
+.mini .haut-mini{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.mini .n{font-weight:600}
+.mini .c{font-variant-numeric:tabular-nums;font-size:13px}
+.mini .s{font-size:12px;color:var(--doux);margin-top:4px}
+.bras{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.bras .carte h3{margin:0 0 4px;font-size:14px}
+.bras .carte p{margin:0;font-size:13px;color:var(--doux)}
+.etiq{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11.5px;border:1px solid var(--trait);color:var(--doux);margin-left:6px;white-space:nowrap}
+.etiq.attente{color:var(--attente);border-color:var(--attente)}
+.etiq.oui{color:var(--oui);border-color:var(--oui)}
+.etiq.non{color:var(--non);border-color:var(--non)}
+.score{margin-top:8px}
+.score .piste{position:relative;height:12px;background:var(--barre);border-radius:6px}
+.score .zero{position:absolute;top:-3px;width:2px;height:18px;background:var(--doux)}
+.score .ic{position:absolute;top:3px;height:6px;border-radius:3px}
+.score .pt{position:absolute;top:0;width:12px;height:12px;border-radius:50%;margin-left:-6px}
+.bulle{position:fixed;pointer-events:none;background:var(--panneau);border:1px solid var(--trait);border-radius:6px;padding:5px 8px;font-size:12px;box-shadow:0 2px 6px var(--ombre);display:none;font-variant-numeric:tabular-nums;z-index:5}
+footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
+@media (max-width:600px){main{padding:12px}.tuiles{grid-template-columns:1fr 1fr}.tuile .v{font-size:17px}.titre-graphe .nom,.titre-graphe .cours{font-size:16px}}
+</style>
+<style>
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--trait);vertical-align:top}
+th{color:var(--doux);font-weight:600;font-size:12px}
+.etiq{display:inline-block;border-radius:999px;padding:1px 8px;font-size:11.5px;font-weight:600;border:1px solid currentColor}
+.etiq.oui{color:var(--oui)}.etiq.non{color:var(--non)}.etiq.gris{color:var(--doux)}
+.chiffres{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 4px}
+.chiffre{background:var(--panneau);border:1px solid var(--trait);border-radius:10px;padding:10px 14px;min-width:150px}
+.chiffre b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.chiffre span{font-size:12px;color:var(--doux)}
+.defile{overflow-x:auto}
+.note{font-size:12.5px;color:var(--doux)}
+.pastille{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:baseline}
+.vert{background:var(--oui)}.rouge{background:var(--non)}.gris{background:var(--doux)}
+tr.l-vert td:first-child{border-left:3px solid var(--oui)}tr.l-rouge td:first-child{border-left:3px solid var(--non)}tr.l-gris td:first-child{border-left:3px solid var(--trait)}
+.telecharger{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:8px;padding:8px 12px;text-decoration:none;font-weight:600;margin:4px 8px 4px 0}
+.archives{display:flex;gap:6px;flex-wrap:wrap}
+.archives a{border:1px solid var(--trait);border-radius:6px;padding:3px 9px;color:var(--accent);text-decoration:none;font-size:12.5px;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<header><h1>Hypothèses d'actualité</h1><span class="meta" id="meta"></span><a href="index.html">← Carte des écosystèmes</a></header>
+<main>
+  <p class="intro">Chaque semaine, les sujets qui montent soudain dans l'actualité de nos sources donnent des hypothèses mesurables :
+  le sujet touche un compartiment de la carte ; un <b>gabarit</b> (écrit une fois par un petit modèle local, puis appliqué
+  mécaniquement) dit quelles séries réagissent d'habitude et dans quel sens. Même test que les micro-hypothèses : découverte jusqu'à
+  2022, confirmation depuis 2023, correction pour tests multiples. Une hypothèse déjà invalidée n'est pas reprise.</p>
+  <div class="legende"><span><i class="pastille vert"></i>vert : tient (première étape franchie)</span><span><i class="pastille rouge"></i>rouge : échoue</span><span><i class="pastille gris"></i>gris : pas encore testable</span></div>
+  <div class="chiffres" id="chiffres"></div>
+  <h2>Fichier de la semaine : hypothèses vertes, pour la seconde étape</h2>
+  <div class="carte" id="fichiers"></div>
+  <h2>Tableau du dernier lot</h2>
+  <div class="puces" id="filtres"></div>
+  <div class="carte defile"><table id="tableau"></table></div>
+  <h2>Historique des lots</h2>
+  <div class="carte defile"><table id="historique"></table></div>
+  <h2>Archives (fichiers de plus d'un mois)</h2>
+  <div class="archives" id="archives"></div>
+  <footer>Rien n'entre dans le bot : une hypothèse verte passe d'abord la vérification de Claude, puis un test de deuxième niveau
+  (améliore-t-elle les prévisions ?). Procédure : preenregistrements/hypotheses-actualite.md du bot.</footer>
+</main>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const NOM = {vert: "vert", rouge: "rouge", gris: "gris"};
+let D, filtre = "tout";
+function tableau() {
+  const L = D.lignes.filter(l => filtre === "tout" || l.couleur === filtre);
+  document.getElementById("tableau").innerHTML = "<tr><th>État</th><th>Sujet en pic</th><th>Hypothèse</th><th>Sens, délai</th><th>Mesure</th></tr>" + (L.map(l => {
+    const sens = l.sens ? (l.sens === "+" ? "même sens" : "sens opposé") : "–";
+    const att = l.attendu ? ` <span class="note">(attendu ${esc(l.attendu)})</span>` : "";
+    const mes = l.r_d != null && l.couleur !== "gris" ? `r ${(+l.r_d).toFixed(2)} / ${l.r_c != null ? (+l.r_c).toFixed(2) : "–"}` : "";
+    return `<tr class="l-${l.couleur}"><td><i class="pastille ${l.couleur}"></i>${NOM[l.couleur]}<div class="note">${esc(l.raison || (l.deja_mesuree ? "mesurée le " + l.deja_mesuree : ""))}</div></td>
+      <td>${esc(l.sujet)}<div class="note">×${esc(l.rapport)}</div></td>
+      <td>${esc(l.nom_de)} → ${esc(l.nom_vers || "…")}<div class="note">${esc([l.serie_de, l.serie_vers].filter(Boolean).join(" → "))}</div></td>
+      <td>${l.vers && l.sens ? sens + ", " + esc(l.delai || "–") + att : "–" + att}</td><td class="note">${mes}</td></tr>`; }).join("") || "<tr><td colspan=5 class='note'>Aucune ligne.</td></tr>");
+}
+fetch("actualite.json", {cache: "no-store"}).then(r => r.json()).then(d => {
+  D = d;
+  document.getElementById("meta").textContent = "mis à jour " + D.genere;
+  const x = D.dernier || {}, n = x.compte || {};
+  const c = (v, t) => `<div class="chiffre"><b>${v ?? "–"}</b><span>${t}</span></div>`;
+  document.getElementById("chiffres").innerHTML = x.date ? [c(x.sujets, "sujets en pic"), c(x.sujets_rattaches, "rattachés à la carte"),
+    c(x.gabarits, "gabarits"), c(n.vert, "vertes"), c(n.rouge, "rouges"), c(n.gris, "grises")].join("") : "<p class='note'>Pas encore de lot.</p>";
+  document.getElementById("fichiers").innerHTML = D.fichiers_recents.length ? D.fichiers_recents.map(f =>
+    `<a class="telecharger" href="${esc(f.fichier)}" download>Télécharger la semaine du ${esc(f.date)} (${f.hypotheses} hypothèse${f.hypotheses > 1 ? "s" : ""})</a>`).join("")
+    : "<p class='note'>Pas encore de fichier : il apparaît la semaine où au moins une hypothèse passe au vert.</p>";
+  const F = [["tout", "Toutes"], ["vert", "Vertes"], ["rouge", "Rouges"], ["gris", "Grises"]];
+  const fl = document.getElementById("filtres");
+  fl.innerHTML = F.map(([k, t]) => `<button class="puce" data-k="${k}" aria-pressed="${k === filtre}">${t}</button>`).join("");
+  fl.onclick = e => { const b = e.target.closest("button"); if (!b) return; filtre = b.dataset.k; fl.querySelectorAll("button").forEach(z => z.setAttribute("aria-pressed", z === b)); tableau(); };
+  tableau();
+  document.getElementById("historique").innerHTML = "<tr><th>Lot</th><th>Vertes</th><th>Rouges</th><th>Grises</th><th>Testées</th><th>Gabarits</th></tr>" + (D.historique.slice().reverse().map(h =>
+    `<tr><td>${esc(h.date)}</td><td>${h.vert}</td><td>${h.rouge}</td><td>${h.gris}</td><td>${h.testees}</td><td>${h.gabarits}</td></tr>`).join("") || "<tr><td colspan=6 class='note'>Aucun lot.</td></tr>");
+  document.getElementById("archives").innerHTML = D.archives.map(f =>
+    `<a href="${esc(f.fichier)}" download title="semaine du ${esc(f.date)}">n° ${f.numero}</a>`).join("") || "<span class='note'>Aucune archive pour l'instant.</span>";
+});
+</script>
+</body>
+</html>
