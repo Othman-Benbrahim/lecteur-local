@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T18:44+00:00",
+ "genere_le": "2026-12-11T19:21+00:00",
  "stats": {
   "questions": 161,
   "binaires": 64,
@@ -4337,14 +4337,14 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-11T07:02Z",
+  "date": "2026-12-11T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
    "retard": 3,
    "partiel": 6,
    "attente": 1,
-   "ok": 63
+   "ok": 69
   },
   "alertes_bot": [],
   "serveur": {
@@ -4379,10 +4379,10 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
-  "total": 73,
+  "total": 79,
   "bot": [
    {
     "nom": "gdelt_bigquery",
@@ -4447,7 +4447,7 @@
      {
       "fichier": "registre/gdelt-dyades-carte.json",
       "etat": "retard",
-      "age_jours": 4.1
+      "age_jours": 4.6
      }
     ]
    },
@@ -4461,7 +4461,7 @@
      {
       "fichier": "registre/matieres",
       "etat": "retard",
-      "age_jours": 8.2
+      "age_jours": 8.7
      }
     ]
    },
@@ -4475,7 +4475,7 @@
      {
       "fichier": "registre/prix-alimentaires.csv",
       "etat": "retard",
-      "age_jours": 20.6
+      "age_jours": 21.1
      }
     ]
    },
@@ -4489,27 +4489,27 @@
      {
       "fichier": "donnees/gjp-revisions/CITATION.cff",
       "etat": "retard",
-      "age_jours": 5.9
+      "age_jours": 6.4
      },
      {
       "fichier": "donnees/gjp-revisions/LICENSE.md",
       "etat": "retard",
-      "age_jours": 5.9
+      "age_jours": 6.4
      },
      {
       "fichier": "donnees/gjp-revisions/README.md",
       "etat": "retard",
-      "age_jours": 5.9
+      "age_jours": 6.4
      },
      {
       "fichier": "donnees/gjp-revisions/data_dictionary.csv",
       "etat": "retard",
-      "age_jours": 5.9
+      "age_jours": 6.4
      },
      {
       "fichier": "registre/gjp-schema.json",
       "etat": "retard",
-      "age_jours": 5.9
+      "age_jours": 6.3
      }
     ]
    },
@@ -4523,7 +4523,7 @@
      {
       "fichier": "registre/autopsies.jsonl",
       "etat": "retard",
-      "age_jours": 3.9
+      "age_jours": 4.3
      }
     ]
    },
@@ -4537,7 +4537,7 @@
      {
       "fichier": "registre/treves-journal.jsonl",
       "etat": "retard",
-      "age_jours": 3.1
+      "age_jours": 3.6
      }
     ]
    },
@@ -4551,7 +4551,7 @@
      {
       "fichier": "registre/publications-nbs.csv",
       "etat": "retard",
-      "age_jours": 9.3
+      "age_jours": 9.8
      }
     ]
    },
@@ -4565,7 +4565,7 @@
      {
       "fichier": "registre/mise-au-point/resultats-entreprises-v2.json",
       "etat": "retard",
-      "age_jours": 6.0
+      "age_jours": 6.5
      }
     ]
    },
@@ -4579,12 +4579,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 9.3
+      "age_jours": 9.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 9.3
+      "age_jours": 9.8
      }
     ]
    }
@@ -4608,7 +4608,7 @@
   ]
  },
  "suivi": {
-  "date": "2026-12-11T07:02Z",
+  "date": "2026-12-11T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 9,
