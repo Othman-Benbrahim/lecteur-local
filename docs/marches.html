@@ -7,16 +7,16 @@
 <style>
 :root{
   --fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;
-  --oui:#2e7d4f;--non:#b23a3a;--attente:#b5651d;--barre:#e9e6dd;--ombre:rgba(0,0,0,.06);
+  --oui:#2e7d4f;--non:#b23a3a;--attente:#b5651d;--barre:#e9e6dd;--ombre:rgba(0,0,0,.06);--s1:#257de0;--s2:#f47230;--s3:#00b894;
   --cone1:rgba(47,93,138,.13);--cone2:rgba(47,93,138,.20);--cone3:rgba(47,93,138,.32);--passe:rgba(107,103,93,.13);
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
-  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--barre:#2c2b27;--ombre:rgba(0,0,0,.3);
+  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--barre:#2c2b27;--ombre:rgba(0,0,0,.3);--s1:#338ced;--s2:#e76624;--s3:#00a888;
   --cone1:rgba(127,176,222,.13);--cone2:rgba(127,176,222,.21);--cone3:rgba(127,176,222,.34);--passe:rgba(161,157,146,.14);}}
 :root[data-theme="dark"]{
   --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
-  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--barre:#2c2b27;--ombre:rgba(0,0,0,.3);
+  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--barre:#2c2b27;--ombre:rgba(0,0,0,.3);--s1:#338ced;--s2:#e76624;--s3:#00a888;
   --cone1:rgba(127,176,222,.13);--cone2:rgba(127,176,222,.21);--cone3:rgba(127,176,222,.34);--passe:rgba(161,157,146,.14);}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--fond);color:var(--texte);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -119,9 +119,17 @@ footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
   (seuils à ±2, 5, 10, 20 % ; 7, 30 et 90 jours), scellées avant l'issue. Les réglages appris sont recalculés chaque mois sur le seul passé.
   Courbe sous zéro = le challenger fait mieux que la brique en service (écart de perte cumulé, en millièmes). À gauche du trait vertical : passé
   reconstitué depuis 2023 ; à droite : prévisions faites en avant, au fil des jours. L'actif suit le choix en haut de page.</p>
-  <div class="carte" id="app"><h3 id="app-titre"></h3><svg id="app-graphe" viewBox="0 0 900 300" role="img" aria-label="Écart de score des challengers"></svg>
-  <div id="app-legende" style="font-size:12.5px;margin-top:6px"></div><p class="note" id="app-note"></p>
-  <svg id="app-nu" viewBox="0 0 900 140" role="img" aria-label="Degrés de liberté appris" style="margin-top:8px"></svg></div>
+  <div class="carte" id="app" style="padding:18px 20px">
+    <h3 id="app-titre" style="margin:0 0 10px"></h3>
+    <div id="app-legende" style="display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;margin-bottom:12px"></div>
+    <div style="font-size:12px;color:var(--doux);margin-bottom:4px">Écart de perte cumulé avec la brique en service (en millièmes ; sous zéro = mieux)</div>
+    <div id="app-zone" style="position:relative"><svg id="app-graphe" role="img" aria-label="Écart de score des challengers" style="width:100%;display:block"></svg>
+      <div id="app-bulle" style="position:absolute;display:none;pointer-events:none;background:var(--panneau);border:1px solid var(--trait);border-radius:6px;padding:6px 9px;font-size:12px;box-shadow:0 2px 8px var(--ombre);white-space:nowrap"></div></div>
+    <p class="note" id="app-note" style="margin:14px 0 22px"></p>
+    <h4 style="margin:0 0 4px;font-size:14px">Réglages appris chaque mois</h4>
+    <div style="font-size:12px;color:var(--doux);margin-bottom:4px">Degrés de liberté de la loi (plus bas = queues plus épaisses, gros mouvements jugés plus probables)</div>
+    <svg id="app-nu" role="img" aria-label="Degrés de liberté appris" style="width:100%;display:block"></svg>
+  </div>
 
   <h2>Premier essai : affiner la largeur de l'éventail</h2>
   <p class="intro" id="essai-intro" style="font-size:14px"></p>
@@ -367,41 +375,80 @@ function essai3() {
   document.getElementById("note3").textContent = v.n ? `Sur ${v.n} vraies questions déjà résolues : réalisé ${Math.round(v.part_oui * 100)} %, brique d'avant ${Math.round(v.p_moyennes.R * 100)} %, nouvelle brique ${Math.round(v.p_moyennes.D1 * 100)} %. Elle reste un peu prudente.` : "";
 }
 
-const APP_COUL = {appris: "var(--accent)", naissance: "var(--attente)", agitation: "var(--oui)"};
-const APP_NOM = {appris: "réglages réappris chaque mois", naissance: "naissance (volatilité mêlée après un choc)", agitation: "agitation annoncée (partie 2)"};
+const APP_COUL = {appris: "var(--s1)", naissance: "var(--s2)", agitation: "var(--s3)"};
+const APP_NOM = {appris: "Réglages réappris chaque mois", naissance: "Naissance (volatilité mêlée après un choc)", agitation: "Agitation annoncée (partie 2)"};
+const nf = (v, d = 2) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toLocaleString("fr-FR", {minimumFractionDigits: d, maximumFractionDigits: d});
+function pasRond(lim, n = 4) { const b = lim / n, e = Math.pow(10, Math.floor(Math.log10(b))); return [1, 2, 2.5, 5, 10].map(k => k * e).find(s => s >= b); }
+function etiquettesSansChevauchement(L, ecart, haut, bas) {
+  L.sort((x, y) => x.y - y.y);
+  for (let i = 1; i < L.length; i++) if (L[i].y - L[i - 1].y < ecart) L[i].y = L[i - 1].y + ecart;
+  const deb = L.length ? L[L.length - 1].y - bas : 0; if (deb > 0) L.forEach(l => l.y -= deb);
+  L.forEach(l => l.y = Math.max(haut, l.y)); return L;
+}
 function apprentissage() {
   const A = D.apprentissage, g = document.getElementById("app-graphe");
   if (!A) { document.getElementById("app").innerHTML = "<p class='note'>Pas encore de données.</p>"; return; }
-  const code = D.actifs[choisi].serie, nom = D.actifs[choisi].nom, P = A.par_actif[code];
-  document.getElementById("app-titre").textContent = nom;
+  const code = D.actifs[choisi].serie, P = A.par_actif[code];
+  document.getElementById("app-titre").textContent = D.actifs[choisi].nom;
   if (!P) { g.innerHTML = ""; document.getElementById("app-note").textContent = "Actif non suivi."; return; }
   const pts = [...P.retro.map(p => ({...p, ph: "r"})), ...P.avant.map(p => ({...p, ph: "a"}))];
   const meth = (A.methodes || []).filter(m => m !== "en_service" && pts.some(p => p[m] != null));
-  const W = 900, H = 300, m = {l: 50, r: 12, t: 12, b: 26};
-  const ys = pts.flatMap(p => meth.map(k => p[k]).filter(v => v != null)).map(v => v * 1000);
-  const lim = Math.max(0.5, ...ys.map(Math.abs));
-  const X = i => m.l + i / Math.max(1, pts.length - 1) * (W - m.l - m.r), Y = v => m.t + (lim - v * 1000) / (2 * lim) * (H - m.t - m.b);
-  let s = `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--texte)" stroke-width="1"/>`;
-  [-lim, -lim / 2, lim / 2, lim].forEach(v => s += `<text x="${m.l - 6}" y="${Y(v / 1000) + 4}" text-anchor="end" font-size="11" fill="var(--doux)">${v.toFixed(1)}</text>`);
+  const W = Math.max(320, document.getElementById("app-zone").clientWidth), etroit = W < 600;
+  const H = etroit ? 260 : 320, m = {l: 48, r: etroit ? 92 : 128, t: 14, b: 40};
+  g.setAttribute("viewBox", `0 0 ${W} ${H}`); g.style.height = H + "px";
+  const vals = pts.flatMap(p => meth.map(k => p[k]).filter(v => v != null)).map(v => v * 1000);
+  const pas = pasRond(Math.max(0.2, ...vals.map(Math.abs)));
+  const hi = Math.ceil(Math.max(0, ...vals) / pas) * pas || pas, lo = Math.floor(Math.min(0, ...vals) / pas) * pas || -pas;
+  const X = i => m.l + i / Math.max(1, pts.length - 1) * (W - m.l - m.r), Y = v => m.t + (hi - v * 1000) / (hi - lo) * (H - m.t - m.b);
+  let s = "";
+  for (let v = lo; v <= hi + 1e-9; v += pas) {
+    const y = m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+    s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}" stroke="var(--trait)" stroke-width="${Math.abs(v) < 1e-9 ? 1.4 : 0.7}" ${Math.abs(v) < 1e-9 ? 'stroke="var(--doux)"' : ""}/>`;
+    s += `<text x="${m.l - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="var(--doux)">${nf(v, pas < 1 ? 1 : 0)}</text>`;
+  }
+  let an = "";
+  pts.forEach((p, i) => { const a = p.jour.slice(0, 4); if (a !== an) { an = a; if (i > 0 || true) s += `<line x1="${X(i)}" x2="${X(i)}" y1="${H - m.b}" y2="${H - m.b + 5}" stroke="var(--doux)"/><text x="${X(i) + 3}" y="${H - m.b + 17}" font-size="11" fill="var(--doux)">${a}</text>`; } });
   const coupe = P.retro.length;
-  if (coupe && P.avant.length) s += `<line x1="${X(coupe - 0.5)}" x2="${X(coupe - 0.5)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--doux)" stroke-dasharray="4 3"/>`;
-  [[0, "start"], [Math.floor(pts.length / 2), "middle"], [pts.length - 1, "end"]].forEach(([i, an]) => pts[i] && (s += `<text x="${X(i)}" y="${H - 8}" text-anchor="${an}" font-size="11" fill="var(--doux)">${esc(pts[i].jour)}</text>`));
-  meth.forEach(k => {
-    const d = pts.map((p, i) => p[k] == null ? null : `${X(i).toFixed(1)},${Y(p[k]).toFixed(1)}`).filter(Boolean).join(" ");
-    s += `<polyline points="${d}" fill="none" stroke="${APP_COUL[k] || "var(--doux)"}" stroke-width="1.8"/>`;
+  if (coupe && P.avant.length) s += `<line x1="${X(coupe - 0.5)}" x2="${X(coupe - 0.5)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--doux)" stroke-dasharray="4 3"/><text x="${X(coupe - 0.5) - 4}" y="${m.t + 10}" text-anchor="end" font-size="11" fill="var(--doux)">passé reconstitué</text><text x="${X(coupe - 0.5) + 4}" y="${m.t + 10}" font-size="11" fill="var(--doux)">en avant</text>`;
+  meth.forEach(k => { const d = pts.map((p, i) => p[k] == null ? null : `${X(i).toFixed(1)},${Y(p[k]).toFixed(1)}`).filter(Boolean).join(" ");
+    s += `<polyline points="${d}" fill="none" stroke="${APP_COUL[k]}" stroke-width="2" stroke-linejoin="round"/>`; });
+  const fins = etiquettesSansChevauchement([{k: "en_service", y: Y(0), v: 0}, ...meth.map(k => { const i = pts.map(p => p[k]).lastIndexOf(pts.map(p => p[k]).filter(v => v != null).pop()); const v = pts[i][k]; return {k, y: Y(v), v, x: X(i)}; })], 15, m.t + 4, H - m.b - 2);
+  fins.forEach(f => {
+    if (f.k !== "en_service") s += `<circle cx="${f.x}" cy="${Y(f.v)}" r="4" fill="${APP_COUL[f.k]}" stroke="var(--panneau)" stroke-width="2"/>`;
+    s += `<text x="${W - m.r + 10}" y="${f.y + 4}" font-size="12" fill="var(--texte)">${f.k === "en_service" ? "brique (0)" : nf(f.v * 1000)}</text>`;
+    if (f.k !== "en_service") s += `<rect x="${W - m.r + 2}" y="${f.y - 1.5}" width="6" height="3" fill="${APP_COUL[f.k]}"/>`;
   });
+  s += `<line id="app-curseur" y1="${m.t}" y2="${H - m.b}" stroke="var(--doux)" stroke-width="1" style="display:none"/><rect id="app-capte" x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}" fill="transparent"/>`;
   g.innerHTML = s;
-  document.getElementById("app-legende").innerHTML = meth.map(k => { const last = [...pts].reverse().find(p => p[k] != null);
-    return `<span style="display:inline-block;margin-right:14px"><span style="display:inline-block;width:14px;height:3px;background:${APP_COUL[k]};vertical-align:middle"></span> ${esc(APP_NOM[k] || k)} : ${last ? (last[k] * 1000).toFixed(2) : "–"}</span>`; }).join("");
+  const bulle = document.getElementById("app-bulle"), cur = document.getElementById("app-curseur"), capte = document.getElementById("app-capte");
+  capte.onmousemove = e => {
+    const r = g.getBoundingClientRect(), x = (e.clientX - r.left) * W / r.width;
+    const i = Math.max(0, Math.min(pts.length - 1, Math.round((x - m.l) / (W - m.l - m.r) * (pts.length - 1)))), p = pts[i];
+    cur.setAttribute("x1", X(i)); cur.setAttribute("x2", X(i)); cur.style.display = "";
+    bulle.innerHTML = `<b>${esc(jourFr(p.jour))}</b> · ${p.ph === "r" ? "passé reconstitué" : "en avant"}<br>${p.n.toLocaleString("fr-FR")} questions notées<br>` +
+      meth.filter(k => p[k] != null).map(k => `<span style="display:inline-block;width:10px;height:3px;background:${APP_COUL[k]};vertical-align:middle"></span> ${esc(APP_NOM[k])} : ${nf(p[k] * 1000)} ‰`).join("<br>");
+    bulle.style.display = "block";
+    const bx = (X(i) / W) * r.width; bulle.style.left = (bx > r.width / 2 ? bx - bulle.offsetWidth - 12 : bx + 12) + "px"; bulle.style.top = "8px";
+  };
+  capte.onmouseleave = () => { bulle.style.display = "none"; cur.style.display = "none"; };
+  document.getElementById("app-legende").innerHTML = meth.map(k => `<span><span style="display:inline-block;width:16px;height:3px;background:${APP_COUL[k]};vertical-align:middle;margin-right:6px"></span>${esc(APP_NOM[k])}</span>`).join("");
   const nr = (P.notees.retro || {}).en_service || 0, na = (P.notees.avant || {}).en_service || 0;
   document.getElementById("app-note").textContent = `${nr.toLocaleString("fr-FR")} questions notées sur le passé reconstitué, ${na.toLocaleString("fr-FR")} en avant (les premières prévisions en avant se notent au bout de 7 jours). Aucun challenger ne remplace la brique sans essai, relecture et décision.`;
+  // réglages appris
   const N = (A.nu[code] || []).filter(r => r["30"] != null), gn = document.getElementById("app-nu");
   if (!N.length) { gn.innerHTML = ""; return; }
-  const vals = N.flatMap(r => ["7", "30", "90"].map(h => r[h]).filter(v => v != null)), hi = Math.max(...vals), lo = Math.min(...vals);
-  const Xn = i => 50 + i / Math.max(1, N.length - 1) * 838, Yn = v => 12 + (hi - v) / Math.max(0.1, hi - lo) * 100;
-  let t2 = `<text x="50" y="10" font-size="11" fill="var(--doux)">degrés de liberté appris chaque mois (queues plus épaisses en bas) — 7 j, 30 j, 90 j</text>`;
-  ["7", "30", "90"].forEach((h, j) => { t2 += `<polyline points="${N.map((r, i) => r[h] == null ? null : `${Xn(i)},${Yn(r[h])}`).filter(Boolean).join(" ")}" fill="none" stroke="var(--accent)" stroke-opacity="${[1, .65, .35][j]}" stroke-width="1.5"/>`; });
-  t2 += `<text x="50" y="135" font-size="11" fill="var(--doux)">${esc(N[0].mois)}</text><text x="888" y="135" text-anchor="end" font-size="11" fill="var(--doux)">${esc(N[N.length - 1].mois)}</text>`;
+  const Hn = etroit ? 170 : 190, mn = {l: 48, r: etroit ? 92 : 128, t: 12, b: 30};
+  gn.setAttribute("viewBox", `0 0 ${W} ${Hn}`); gn.style.height = Hn + "px";
+  const hs = ["7", "30", "90"], tous = N.flatMap(r => hs.map(h => r[h]).filter(v => v != null));
+  const pn = pasRond(Math.max(1, Math.max(...tous) - Math.min(...tous)), 3), hin = Math.ceil(Math.max(...tous) / pn) * pn, lon = Math.max(0, Math.floor(Math.min(...tous) / pn) * pn);
+  const Xn = i => mn.l + i / Math.max(1, N.length - 1) * (W - mn.l - mn.r), Yn = v => mn.t + (hin - v) / Math.max(1e-9, hin - lon) * (Hn - mn.t - mn.b);
+  let t2 = "";
+  for (let v = lon; v <= hin + 1e-9; v += pn) t2 += `<line x1="${mn.l}" x2="${W - mn.r}" y1="${Yn(v)}" y2="${Yn(v)}" stroke="var(--trait)" stroke-width="0.7"/><text x="${mn.l - 8}" y="${Yn(v) + 4}" text-anchor="end" font-size="11" fill="var(--doux)">${v.toLocaleString("fr-FR")}</text>`;
+  let a2 = ""; N.forEach((r, i) => { const a = r.mois.slice(0, 4); if (a !== a2) { a2 = a; t2 += `<line x1="${Xn(i)}" x2="${Xn(i)}" y1="${Hn - mn.b}" y2="${Hn - mn.b + 5}" stroke="var(--doux)"/><text x="${Xn(i) + 3}" y="${Hn - mn.b + 17}" font-size="11" fill="var(--doux)">${a}</text>`; } });
+  const op = {"7": 1, "30": 0.7, "90": 0.45}, dash = {"7": "", "30": "6 3", "90": "2 3"};
+  hs.forEach(h => { t2 += `<polyline points="${N.map((r, i) => r[h] == null ? null : `${Xn(i)},${Yn(r[h])}`).filter(Boolean).join(" ")}" fill="none" stroke="var(--s1)" stroke-opacity="${op[h]}" stroke-dasharray="${dash[h]}" stroke-width="2"/>`; });
+  etiquettesSansChevauchement(hs.map(h => ({h, y: Yn(N[N.length - 1][h]), v: N[N.length - 1][h]})).filter(l => l.v != null), 15, mn.t + 4, Hn - mn.b - 2)
+    .forEach(l => t2 += `<text x="${W - mn.r + 10}" y="${l.y + 4}" font-size="12" fill="var(--texte)">${l.h} j : ${l.v.toLocaleString("fr-FR", {maximumFractionDigits: 1})}</text>`);
   gn.innerHTML = t2;
 }
 
