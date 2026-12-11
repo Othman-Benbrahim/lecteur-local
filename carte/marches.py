@@ -188,11 +188,86 @@ def essai3(bot: Path) -> dict | None:
             "p_moyennes": r.get("p_moyennes"), "vraies": r.get("verification_secondaire_vraies_questions")}
 
 
+def _lire(bot: Path, nom: str) -> dict | None:
+    f = bot / "registre" / f"{nom}.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    except ValueError:
+        return None
+
+
+def _banc(nom: str, delta: float, ic: list, ok: bool) -> dict:
+    """Ligne d'un essai jugé sur le banc de questions de seuil de prix (écart de perte, < 0 = mieux que la brique)."""
+    return {"nom": nom, "delta": delta, "ic": ic, "ok": bool(ok)}
+
+
+def journal(bot: Path) -> list[dict]:
+    """Tous les essais préenregistrés sur les marchés après les trois premiers (2026-12-11), verdict du critère tel quel."""
+    J = []
+    r = _lire(bot, "marches-naissance")
+    if r:
+        b = r["epreuve_apres_choc"]["bras"][0]
+        J.append({"titre": "Naissance des questions (mêler volatilité du mois et de l'année après un choc)", "date": r["calcule"][:10],
+                  "verdict": "critère atteint" if b["gagne"] else "critère non atteint",
+                  "note": "Non mis en service : la relecture indépendante l'a jugé fragile.",
+                  "lignes": [_banc("N1", b["delta"], b["ic"], b["gagne"])]})
+    r = _lire(bot, "marches-chiffres-ronds")
+    if r:
+        b = r["epreuve_seuils_ronds"]["bras"][0]
+        J.append({"titre": "Chiffres ronds (les prix butent-ils sur 100, 50 000 ?)", "date": r["calcule"][:10],
+                  "verdict": "critère atteint" if b["gagne"] else "critère non atteint", "lignes": [_banc("O1", b["delta"], b["ic"], b["gagne"])]})
+    r = _lire(bot, "marches-stablecoins")
+    if r:
+        J.append({"titre": "Argent des stablecoins", "date": r["calcule"][:10], "verdict": "critère non atteint",
+                  "lignes": [_banc(b["id"], b["delta"], b["ic"], b["gagne"]) for b in r["epreuve"]["bras"]]})
+    r = _lire(bot, "marches-humeur")
+    if r:
+        L = [{"nom": k.split("_", 1)[1].replace("_", " "), "texte": f"p après Holm {v['p_holm']}", "ok": v["tient"]}
+             for k, v in r["au_critere"].items()]
+        J.append({"titre": "Humeur des investisseurs (pluie, changement d'heure, nuits longues, football)", "date": r["calcule"][:10],
+                  "verdict": "critère atteint" if any(x["ok"] for x in L) else "critère non atteint", "lignes": L})
+    r = _lire(bot, "marches-bots")
+    if r:
+        L = [{"nom": k.replace("_", " "), "texte": f"pente {v['pente']:+.4g} · p après Holm {v['p_holm']}", "ok": v["tient"]}
+             for k, v in r["partie_a"].items()]
+        b = r["partie_b"]
+        J.append({"titre": "Programmes de marché, famille par famille (partie A) et jugement de foule (partie B)", "date": r["calcule"][:10],
+                  "verdict": f"partie A : {sum(x['ok'] for x in L)} tests sur {len(L)} ; partie B : " + ("critère atteint" if b["tient"] else "critère non atteint"),
+                  "lignes": L + [_banc("Foule (partie B)", b["delta_foule"], b["ic"], b["tient"])]})
+    r = _lire(bot, "marches-agitation")
+    if r:
+        c = r["critere"]
+        J.append({"titre": "Volatilité corrigée par l'agitation annoncée par les programmes", "date": r["calcule"][:10],
+                  "verdict": "critère atteint" if c["gagne"] else "critère non atteint",
+                  "note": "Partie 2 (confirmation sur données neuves) : lecture le 31 mars 2027.",
+                  "lignes": [_banc("Ensemble", c["delta"], c["ic"], c["gagne"])]})
+    r = _lire(bot, "marches-bots-combinaisons")
+    if r:
+        L = [_banc(f"{k} : {' + '.join(v['retenue']['direction'] + v['retenue']['agitation'])}", v["epreuve"]["delta"], v["epreuve"]["ic"], v["gagne"])
+             for k, v in r["categories"].items()]
+        J.append({"titre": "Combinaisons de programmes, catégorie par catégorie", "date": r["calcule"][:10],
+                  "verdict": "critère atteint" if any(x["ok"] for x in L) else "critère non atteint", "lignes": L})
+    r = _lire(bot, "marches-familles")
+    if r:
+        L = [_banc(f"{c} · {f}", v["epreuve"]["delta"], v["epreuve"]["ic"], v["pertinente"])
+             for c, F in r["categories"].items() for f, v in F.items()]
+        J.append({"titre": "Chaque famille de programmes seule, par catégorie", "date": r["calcule"][:10],
+                  "verdict": f"critère atteint pour {sum(x['ok'] for x in L)} test sur {len(L)}",
+                  "note": "En service : NASDAQ, flux du ciblage de volatilité (effet quasi nul).", "lignes": L})
+    r = _lire(bot, "juge-agitation-comptage")
+    if r:
+        J.append({"titre": "Juge informé de l'agitation annoncée", "date": "2026-12-11", "verdict": "arrêté : trop peu de questions",
+                  "lignes": [{"nom": "questions admissibles", "texte": f"{r['admissibles']} (minimum {r['minimum']})", "ok": False}]})
+    for e in J:
+        e["ok"] = any(l.get("ok") for l in e["lignes"])
+    return J
+
+
 def principal(bot: Path) -> dict:
     s = lire_series(bot)
     actifs = [a for a in (actif(c, n, u, p, s[c]) for c, n, u, p in ACTIFS) if a]
     d = {"genere": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "horizon_jours": HORIZON,
-         "actifs": actifs, "essai": essai(bot), "essai2": essai2(bot), "essai3": essai3(bot)}
+         "actifs": actifs, "essai": essai(bot), "essai2": essai2(bot), "essai3": essai3(bot), "journal": journal(bot)}
     SORTIE.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return d
 

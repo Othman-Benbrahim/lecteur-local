@@ -134,6 +134,11 @@ footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
   <div class="bras" id="bras3"></div>
   <p class="note" id="note3"></p>
 
+  <h2>Tous les essais suivants</h2>
+  <p class="intro" style="font-size:14px">Chaque essai est préenregistré et calculé une seule fois ; le verdict affiché est celui du critère, tel quel.
+  Pour les essais jugés sur le banc de questions de prix, la barre montre l'écart de perte avec la brique (à gauche du trait = mieux) et son intervalle à 95 %.</p>
+  <div id="journal"></div>
+
   <footer>Cours : FRED (Réserve fédérale de Saint-Louis), clôtures quotidiennes. Brique : marche au hasard log-normale sur la volatilité des
   30 dernières séances, sans dérive (seuils_prix.py du bot). Aucune cote de marché ni prévision de foule n'entre dans le calcul.
   <span id="genere"></span></footer>
@@ -352,13 +357,33 @@ function essai3() {
   document.getElementById("note3").textContent = v.n ? `Sur ${v.n} vraies questions déjà résolues : réalisé ${Math.round(v.part_oui * 100)} %, brique d'avant ${Math.round(v.p_moyennes.R * 100)} %, nouvelle brique ${Math.round(v.p_moyennes.D1 * 100)} %. Elle reste un peu prudente.` : "";
 }
 
+function journal() {
+  const z = document.getElementById("journal"); const J = D.journal || [];
+  if (!J.length) { z.innerHTML = "<p class='note'>Aucun essai.</p>"; return; }
+  z.innerHTML = J.map(e => {
+    const bancs = e.lignes.filter(l => l.ic);
+    const lim = Math.max(0.0005, ...bancs.flatMap(l => l.ic.map(Math.abs)), ...bancs.map(l => Math.abs(l.delta)));
+    const P = v => 50 + v / lim * 48;
+    const lignes = e.lignes.map(l => {
+      const coul = l.ok ? "var(--oui)" : "var(--doux)";
+      if (!l.ic) return `<div style="font-size:13px;margin:3px 0"><span class="etiq ${l.ok ? "oui" : "non"}">${l.ok ? "tient" : "ne tient pas"}</span> ${esc(l.nom)} <span style="color:var(--doux)">· ${esc(l.texte || "")}</span></div>`;
+      return `<div style="margin:6px 0"><div style="font-size:12.5px">${esc(l.nom)} <span class="etiq ${l.ok ? "oui" : "non"}">${l.ok ? "gagne" : "ne gagne pas"}</span> <span style="color:var(--doux)">${l.delta.toFixed(5)}</span></div>
+        <div class="score"><div class="piste"><span class="zero" style="left:50%"></span>
+        <span class="ic" style="left:${P(l.ic[0])}%;width:${Math.max(0.5, P(l.ic[1]) - P(l.ic[0]))}%;background:${coul};opacity:.5"></span>
+        <span class="pt" style="left:${P(l.delta)}%;background:${coul}"></span></div></div></div>`;
+    }).join("");
+    return `<div class="carte" style="margin-bottom:10px"><h3>${esc(e.titre)} <span class="etiq ${e.ok ? "oui" : "non"}">${esc(e.verdict)}</span></h3>
+      <p style="font-size:12px;color:var(--doux)">calculé le ${esc(e.date)}${e.note ? " · " + esc(e.note) : ""}</p>${lignes}</div>`;
+  }).join("");
+}
+
 fetch("marches.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   D = d;
   if (choisi >= D.actifs.length) choisi = 0;
   document.getElementById("meta").textContent = `${D.actifs.length} actifs · mis à jour le ${new Date(D.genere).toLocaleString("fr-FR", {dateStyle: "medium", timeStyle: "short"})}`;
   document.getElementById("puces").innerHTML = D.actifs.map((a, i) => `<button class="puce" data-i="${i}">${esc(a.nom)}</button>`).join("");
   document.querySelectorAll(".puce").forEach(b => b.onclick = () => { choisi = +b.dataset.i; try { localStorage.setItem("marches-actif", choisi); } catch (e) {} principal(); });
-  principal(); minis(); essai(); essai2(); essai3();
+  principal(); minis(); essai(); essai2(); essai3(); journal();
   let att; addEventListener("resize", () => { clearTimeout(att); att = setTimeout(principal, 150); });
 }).catch(() => { document.getElementById("meta").textContent = "données indisponibles"; });
 </script>
