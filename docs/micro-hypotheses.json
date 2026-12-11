@@ -1,0 +1,253 @@
+{
+ "genere": "2026-12-11 15:21 UTC",
+ "dernier": {
+  "preenregistrement": "preenregistrements/micro-hypotheses.md",
+  "date": "2026-12-11",
+  "calcule": "2026-12-11T15:20Z",
+  "compartiments_avec_serie": 245,
+  "compartiments": 886,
+  "lot1": {
+   "relation": {
+    "testees": 217,
+    "decouverte": 10,
+    "tiennent": 5
+   },
+   "pont": {
+    "testees": 164,
+    "decouverte": 5,
+    "tiennent": 3
+   },
+   "angle_mort": {
+    "testees": 19876,
+    "decouverte": 24,
+    "tiennent": 5
+   }
+  },
+  "lot2_chaines": {
+   "testees": 0,
+   "decouverte": 0,
+   "tiennent": 0
+  },
+  "verifiees": 2,
+  "contestees": 2,
+  "angles_morts_nouveaux": 5,
+  "mesures_manquantes_cherchees": 20,
+  "appels_agents": 25
+ },
+ "statuts": [
+  {
+   "relation": "calendriers-echeances:banques_centrales>marches",
+   "statut": "verifie",
+   "date": "2026-12-11",
+   "note": "micro-hypothèses 2026-12-11 : bis_taux:XM → fred:DFF, retard 0 semaine(s), r découverte +0.39 (n 417), r confirmation +0.59 (n 205), sens écrit ±"
+  },
+  {
+   "relation": "energie-mondiale:climat_regime>climat",
+   "statut": "conteste",
+   "date": "2026-12-11",
+   "note": "micro-hypothèses 2026-12-11 : climat:berlin → meteo:berlin, retard 1 semaine(s), r découverte -0.37 (n 832), r confirmation -0.34 (n 204), sens écrit +"
+  },
+  {
+   "relation": "humain:stress_chronique>attente",
+   "statut": "verifie",
+   "date": "2026-12-11",
+   "note": "micro-hypothèses 2026-12-11 : fred:UNRATE → fred:UMCSENT, retard 0 mois(s), r découverte -0.44 (n 95), r confirmation -0.36 (n 45), sens écrit -"
+  },
+  {
+   "relation": "infrastructures-critiques:chaleur_tempetes>demande",
+   "statut": "conteste",
+   "date": "2026-12-11",
+   "note": "micro-hypothèses 2026-12-11 : meteo:houston → fred:DHHNGSP, retard 0 semaine(s), r découverte -0.37 (n 417), r confirmation -0.23 (n 205), sens écrit +"
+  }
+ ],
+ "ombre": [
+  {
+   "de": "calendriers-echeances:banques_centrales",
+   "vers": "crises-bancaires:regulateurs",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "7 jours",
+   "date": "2026-12-11",
+   "series": [
+    "bis_taux:XM",
+    "fred:DFF"
+   ],
+   "r_decouverte": 0.349,
+   "r_confirmation": 0.266,
+   "n": [
+    416,
+    204
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Plutôt qu’un lien causal direct A→B, il est plus vraisemblable qu’un choc macroéconomique ou une même information (données économiques, tensions financières, coordination entre autorités) entraîne d’abord des décisions/annonces (A) puis, avec un délai, des ajustements du taux effectif (B) — le décalage de 7 jours rend une causalité directe moins probable."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-11 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Réunions des banques centrales et des producteurs → Régulateurs et prêteurs en dernier ressort (même sens)"
+  },
+  {
+   "de": "calendriers-echeances:banques_centrales",
+   "vers": "securite-europeenne:budgets_dette",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "49 jours",
+   "date": "2026-12-11",
+   "series": [
+    "bis_taux:XM",
+    "fred:ECBDFR"
+   ],
+   "r_decouverte": 0.868,
+   "r_confirmation": 0.344,
+   "n": [
+    410,
+    198
+   ],
+   "relecteur": {
+    "avis": "mecanisme_plausible",
+    "explication": "Il est plausible que les décisions/communications des banques centrales et acteurs productifs (taux, orientations sur inflation/production) modifient les coûts d'emprunt et les recettes fiscales, aboutissant à des variations des budgets/dette après quelques semaines; toutefois des causes communes macroéconomiques (chocs de demande/offre) pourraient aussi expliquer le lien, donc confirmation nécess"
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-11 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Réunions des banques centrales et des producteurs → Budgets et dette publique (même sens)"
+  },
+  {
+   "de": "crises-bancaires:regulateurs",
+   "vers": "calendriers-echeances:banques_centrales",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "42 jours",
+   "date": "2026-12-11",
+   "series": [
+    "fred:DFF",
+    "bis_taux:XM"
+   ],
+   "r_decouverte": 0.478,
+   "r_confirmation": 0.236,
+   "n": [
+    411,
+    199
+   ],
+   "relecteur": {
+    "avis": "inconnu",
+    "explication": "Sans détailler la nature exacte et la chaîne causale de la série B (indicateur, calendrier, ou variable économique) et sans tests supplémentaires, on ne peut pas distinguer un effet causal direct, une cause commune ou une simple coïncidence ; il faut au minimum connaissances sur la construction de B et analyses de causalité temporelle pour trancher."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-11 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Régulateurs et prêteurs en dernier ressort → Réunions des banques centrales et des producteurs (même sens)"
+  },
+  {
+   "de": "humain:disponibilite",
+   "vers": "inflation-mondiale:salaires",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "30 jours",
+   "date": "2026-12-11",
+   "series": [
+    "ouvert:attention_crise",
+    "fred:CES0500000003:var12"
+   ],
+   "r_decouverte": 0.65,
+   "r_confirmation": 0.381,
+   "n": [
+    82,
+    46
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Il est plus vraisemblable qu’un choc économique ou événement sous‑jacent (récession, crise sectorielle) provoque à la fois une hausse de la disponibilité/attention puis, avec un délai, des effets sur salaires et emploi ; un lien direct causal simple A→B est possible mais moins convaincant sans preuve de transmission (demande, politique salariale) distincte."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-11 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Disponibilité (ce qui vient à l'esprit : récent, saillant, chargé d'émotion) → Salaires et emploi (même sens)"
+  },
+  {
+   "de": "securite-europeenne:budgets_dette",
+   "vers": "calendriers-echeances:banques_centrales",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "49 jours",
+   "date": "2026-12-11",
+   "series": [
+    "fred:ECBDFR",
+    "bis_taux:XM"
+   ],
+   "r_decouverte": 0.867,
+   "r_confirmation": 0.333,
+   "n": [
+    410,
+    198
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Il est plus plausible qu’un choc macroéconomique (inflation, croissance, crise budgétaire) pilote à la fois les ajustements budgétaires/dette et la fréquence/réaction des réunions de banques centrales et de producteurs ; le délai de 49 jours semble arbitraire et les réunions sont souvent calendarisées à l’avance, donc un lien causal direct A→B est peu probable sans analyse plus poussée."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-11 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Budgets et dette publique → Réunions des banques centrales et des producteurs (même sens)"
+  }
+ ],
+ "mesures": [
+  {
+   "compartiment": "afrique-subsaharienne:demographie_jeunesse",
+   "nom": "Démographie et jeunesse",
+   "date": "2026-12-11",
+   "serie": "Population, ages 0-14 (% of total)",
+   "source": "World Bank (World Development Indicators)",
+   "identifiant": "SP.POP.0014.TO.ZS",
+   "url": "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS",
+   "certitude": "moyenne"
+  },
+  {
+   "compartiment": "afrique-subsaharienne:groupes_armes",
+   "nom": "Groupes armés djihadistes (JNIM, État islamique)",
+   "date": "2026-12-11",
+   "serie": "Nombre mensuel d'événements violents attribués à des groupes djihadistes (p.ex. JNIM, État islamique) – série dérivable depuis ACLED",
+   "source": "ACLED (Armed Conflict Location & Event Data Project)",
+   "identifiant": "aucun identifiant normalisé unique (série à extraire via les filtres/exports ACLED)",
+   "url": "https://www.acleddata.com/data/export-tools/",
+   "certitude": "haute"
+  },
+  {
+   "compartiment": "afrique:sahara_occidental",
+   "nom": "Sahara occidental",
+   "date": "2026-12-11",
+   "serie": "NDVI mensuel (producteur MODIS) — MOD13A3.006",
+   "source": "NASA / USGS LP DAAC (MODIS Vegetation Indices)",
+   "identifiant": "MOD13A3.006",
+   "url": "https://lpdaac.usgs.gov/products/mod13a3v006/",
+   "certitude": "haute"
+  }
+ ],
+ "mesures_sans_proposition": 17,
+ "historique": [
+  {
+   "date": "2026-12-11",
+   "lot1": {
+    "relation": {
+     "testees": 217,
+     "decouverte": 10,
+     "tiennent": 5
+    },
+    "pont": {
+     "testees": 164,
+     "decouverte": 5,
+     "tiennent": 3
+    },
+    "angle_mort": {
+     "testees": 19876,
+     "decouverte": 24,
+     "tiennent": 5
+    }
+   },
+   "chaines": {
+    "testees": 0,
+    "decouverte": 0,
+    "tiennent": 0
+   },
+   "verifiees": 2,
+   "contestees": 2,
+   "angles_morts": 5
+  }
+ ]
+}

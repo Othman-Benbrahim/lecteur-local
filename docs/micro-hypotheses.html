@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micro-hypothèses de la carte</title>
+<style>
+:root{
+  --fond:#f6f5f1;--panneau:#ffffff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;
+  --oui:#2e7d4f;--non:#b23a3a;--attente:#b5651d;--barre:#e9e6dd;--ombre:rgba(0,0,0,.06);--s1:#257de0;--s2:#f47230;--s3:#00b894;
+  --cone1:rgba(47,93,138,.13);--cone2:rgba(47,93,138,.20);--cone3:rgba(47,93,138,.32);--passe:rgba(107,103,93,.13);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
+  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--barre:#2c2b27;--ombre:rgba(0,0,0,.3);--s1:#338ced;--s2:#e76624;--s3:#00a888;
+  --cone1:rgba(127,176,222,.13);--cone2:rgba(127,176,222,.21);--cone3:rgba(127,176,222,.34);--passe:rgba(161,157,146,.14);}}
+:root[data-theme="dark"]{
+  --fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;
+  --oui:#5fbf86;--non:#e07070;--attente:#e0a060;--barre:#2c2b27;--ombre:rgba(0,0,0,.3);--s1:#338ced;--s2:#e76624;--s3:#00a888;
+  --cone1:rgba(127,176,222,.13);--cone2:rgba(127,176,222,.21);--cone3:rgba(127,176,222,.34);--passe:rgba(161,157,146,.14);}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--fond);color:var(--texte);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:baseline;gap:16px;padding:10px 16px;border-bottom:1px solid var(--trait);flex-wrap:wrap;background:var(--panneau)}
+header h1{font-size:17px;margin:0;font-weight:650}
+header .meta{color:var(--doux);font-size:12.5px}
+header a{color:var(--accent);text-decoration:none;font-size:13px;margin-left:auto}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--doux);margin:26px 0 8px;font-weight:600}
+.intro{font-size:15px;max-width:760px;margin:4px 0 14px}
+.intro b{font-weight:600}
+.puces{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.puce{border:1px solid var(--trait);background:var(--panneau);color:var(--texte);border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.puce[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.carte{background:var(--panneau);border:1px solid var(--trait);border-radius:12px;padding:14px;box-shadow:0 1px 2px var(--ombre)}
+.titre-graphe{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.titre-graphe .nom{font-size:18px;font-weight:650}
+.titre-graphe .cours{font-size:18px;font-variant-numeric:tabular-nums}
+.titre-graphe .var{font-size:13px;font-variant-numeric:tabular-nums}
+.var.haut{color:var(--oui)}.var.bas{color:var(--non)}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--doux);font-size:11px;font-family:inherit}
+.tuiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px}
+.tuile{background:var(--fond);border:1px solid var(--trait);border-radius:10px;padding:10px 12px}
+.tuile .v{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
+.tuile .l{font-size:12px;color:var(--doux)}
+.legende{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--doux);margin-top:10px}
+.legende span{display:inline-flex;align-items:center;gap:6px}
+.pastille-l{display:inline-block;width:18px;height:10px;border-radius:3px}
+.lire{font-size:13.5px;color:var(--texte);background:var(--panneau);border:1px solid var(--trait);border-left:3px solid var(--accent);border-radius:8px;padding:10px 14px;margin-top:12px}
+.lire p{margin:4px 0}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.mini .carte{cursor:pointer;padding:10px 12px}
+.mini .carte:hover{border-color:var(--accent)}
+.mini .haut-mini{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.mini .n{font-weight:600}
+.mini .c{font-variant-numeric:tabular-nums;font-size:13px}
+.mini .s{font-size:12px;color:var(--doux);margin-top:4px}
+.bras{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.bras .carte h3{margin:0 0 4px;font-size:14px}
+.bras .carte p{margin:0;font-size:13px;color:var(--doux)}
+.etiq{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11.5px;border:1px solid var(--trait);color:var(--doux);margin-left:6px;white-space:nowrap}
+.etiq.attente{color:var(--attente);border-color:var(--attente)}
+.etiq.oui{color:var(--oui);border-color:var(--oui)}
+.etiq.non{color:var(--non);border-color:var(--non)}
+.score{margin-top:8px}
+.score .piste{position:relative;height:12px;background:var(--barre);border-radius:6px}
+.score .zero{position:absolute;top:-3px;width:2px;height:18px;background:var(--doux)}
+.score .ic{position:absolute;top:3px;height:6px;border-radius:3px}
+.score .pt{position:absolute;top:0;width:12px;height:12px;border-radius:50%;margin-left:-6px}
+.bulle{position:fixed;pointer-events:none;background:var(--panneau);border:1px solid var(--trait);border-radius:6px;padding:5px 8px;font-size:12px;box-shadow:0 2px 6px var(--ombre);display:none;font-variant-numeric:tabular-nums;z-index:5}
+footer{color:var(--doux);font-size:12px;margin:28px 0 10px}
+@media (max-width:600px){main{padding:12px}.tuiles{grid-template-columns:1fr 1fr}.tuile .v{font-size:17px}.titre-graphe .nom,.titre-graphe .cours{font-size:16px}}
+</style>
+<style>
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--trait);vertical-align:top}
+th{color:var(--doux);font-weight:600;font-size:12px}
+.etiq{display:inline-block;border-radius:999px;padding:1px 8px;font-size:11.5px;font-weight:600;border:1px solid currentColor}
+.etiq.oui{color:var(--oui)}.etiq.non{color:var(--non)}.etiq.gris{color:var(--doux)}
+.chiffres{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 4px}
+.chiffre{background:var(--panneau);border:1px solid var(--trait);border-radius:10px;padding:10px 14px;min-width:150px}
+.chiffre b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.chiffre span{font-size:12px;color:var(--doux)}
+.defile{overflow-x:auto}
+.note{font-size:12.5px;color:var(--doux)}
+</style>
+</head>
+<body>
+<header><h1>Micro-hypothèses de la carte</h1><span class="meta" id="meta"></span><a href="index.html">← Carte des écosystèmes</a></header>
+<main>
+  <p class="intro">Chaque semaine, un automate teste les relations de la carte qui ont une série aux deux bouts, les chaînes A → B → C et
+  les <b>angles morts</b> (deux compartiments mesurés sans lien sur la carte). Test : variations d'une période à l'autre, découverte
+  jusqu'à 2022, confirmation depuis 2023, correction pour tests multiples. Rien n'entre dans le bot : un lien confirmé doit encore passer
+  un second test (améliore-t-il les prévisions ?).</p>
+  <div class="chiffres" id="chiffres"></div>
+  <h2>Relations de la carte vérifiées ou contestées par l'automate</h2>
+  <div class="carte defile"><table id="statuts"></table></div>
+  <h2>Angles morts trouvés (ajoutés en « ombre », hors calculs ; à promouvoir ou non)</h2>
+  <div class="carte defile"><table id="ombre"></table></div>
+  <h2>Mesures manquantes proposées par le chercheur (à vérifier avant toute collecte)</h2>
+  <div class="carte defile"><table id="mesures"></table><p class="note" id="mesures-note"></p></div>
+  <h2>Historique des lots</h2>
+  <div class="carte defile"><table id="historique"></table></div>
+</main>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const AVIS = {mecanisme_plausible: ["mécanisme plausible", "oui"], cause_commune: ["cause commune", "non"], coincidence: ["coïncidence", "non"], inconnu: ["inconnu", "gris"], non_relu: ["non relu", "gris"]};
+fetch("micro-hypotheses.json", {cache: "no-store"}).then(r => r.json()).then(D => {
+  document.getElementById("meta").textContent = "mis à jour " + D.genere;
+  const d = D.dernier || {}, l1 = d.lot1 || {};
+  const c = (n, t) => `<div class="chiffre"><b>${n ?? "–"}</b><span>${t}</span></div>`;
+  document.getElementById("chiffres").innerHTML = d.date ? [
+    c((l1.relation || {}).testees, "relations de la carte testées"), c(d.verifiees, "vérifiées au dernier lot"),
+    c(d.contestees, "contestées au dernier lot"), c((l1.angle_mort || {}).testees?.toLocaleString("fr-FR"), "angles morts testés"),
+    c(d.angles_morts_nouveaux, "angles morts trouvés"), c(`${d.compartiments_avec_serie}/${d.compartiments}`, "compartiments mesurés")].join("") : "<p class='note'>Pas encore de lot.</p>";
+  document.getElementById("statuts").innerHTML = "<tr><th>Relation</th><th>Statut</th><th>Mesure</th></tr>" + (D.statuts.map(s =>
+    `<tr><td>${esc(s.relation.replace(">", " → "))}</td><td><span class="etiq ${s.statut === "verifie" ? "oui" : "non"}">${s.statut === "verifie" ? "vérifiée" : "contestée"}</span></td><td class="note">${esc(s.note)}</td></tr>`).join("") || "<tr><td colspan=3 class='note'>Aucune.</td></tr>");
+  document.getElementById("ombre").innerHTML = "<tr><th>De → vers</th><th>Sens, délai</th><th>Corrélation (découverte / confirmation)</th><th>Avis du relecteur</th></tr>" + (D.ombre.map(o => {
+    const a = AVIS[o.relecteur?.avis] || AVIS.inconnu;
+    return `<tr><td>${esc(o.de)} → ${esc(o.vers)}<div class="note">${esc((o.series || []).join(" → "))}</div></td><td>${o.effet === "+" ? "même sens" : "sens opposé"}, ${esc(o.delai)}</td>
+      <td>${(o.r_decouverte ?? 0).toFixed(2)} / ${(o.r_confirmation ?? 0).toFixed(2)}</td><td><span class="etiq ${a[1]}">${a[0]}</span><div class="note">${esc(o.relecteur?.explication)}</div></td></tr>`; }).join("") || "<tr><td colspan=4 class='note'>Aucun.</td></tr>");
+  document.getElementById("mesures").innerHTML = "<tr><th>Compartiment</th><th>Série proposée</th><th>Certitude</th></tr>" + (D.mesures.map(m =>
+    `<tr><td>${esc(m.nom)}<div class="note">${esc(m.compartiment)}</div></td><td>${esc(m.serie)} — ${esc(m.source)} <span class="note">(${esc(m.identifiant)})</span></td><td>${esc(m.certitude)}</td></tr>`).join("") || "<tr><td colspan=3 class='note'>Aucune proposition sûre pour l'instant.</td></tr>");
+  document.getElementById("mesures-note").textContent = `${D.mesures_sans_proposition} compartiments examinés sans proposition sûre (le chercheur n'invente pas d'identifiant).`;
+  document.getElementById("historique").innerHTML = "<tr><th>Lot</th><th>Relations tenues</th><th>Ponts tenus</th><th>Angles morts tenus</th><th>Chaînes tenues</th></tr>" + D.historique.slice().reverse().map(h =>
+    `<tr><td>${esc(h.date)}</td><td>${h.lot1.relation.tiennent} / ${h.lot1.relation.testees}</td><td>${h.lot1.pont.tiennent} / ${h.lot1.pont.testees}</td><td>${h.lot1.angle_mort.tiennent} / ${h.lot1.angle_mort.testees.toLocaleString("fr-FR")}</td><td>${h.chaines.tiennent} / ${h.chaines.testees}</td></tr>`).join("");
+});
+</script>
+</body>
+</html>
