@@ -1,13 +1,13 @@
 {
- "genere_le": "2026-12-12T07:21:08+00:00",
+ "genere_le": "2026-12-12T09:21:07+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 228,
+  "briefs": 238,
   "jours": 11,
   "dernier": "2026-12-12",
   "faits": {
-   "relayé": 348,
-   "vérifié dans la source": 142,
+   "relayé": 364,
+   "vérifié dans la source": 156,
    "affirmé par le média": 70,
    "affirmé par un média d'État": 38,
    "chiffre non retrouvé dans la source": 13
@@ -222,6 +222,46 @@
   {
    "jour": "2026-12-12",
    "publie": "2026-12-12",
+   "url": "https://en.mercopress.com/2026/12/12/us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion-nyt-reports?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "US offers Cuba's leaders exile in Turkey or risk of invasion, NYT reports",
+   "faits": [
+    {
+     "fait": "Les États-Unis ont proposé à six dirigeants cubains de s'exiler au Turquie en échange de leur départ du pouvoir.",
+     "chiffre": "6",
+     "origine": "New York Times",
+     "statut": "relayé (attribué à New York Times)"
+    },
+    {
+     "fait": "Le gouvernement cubain a refusé de céder le pouvoir, selon des sources citées par le New York Times.",
+     "chiffre": "",
+     "origine": "New York Times",
+     "statut": "relayé (attribué à New York Times)"
+    },
+    {
+     "fait": "Le ministre cubain des Affaires étrangères a affirmé que les États-Unis ne changeraient pas leur politique envers Cuba.",
+     "chiffre": "",
+     "origine": "Bruno Rodríguez Parrilla",
+     "statut": "relayé (attribué à Bruno Rodríguez Parrilla)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle des négociations secrètes entre les États-Unis et Cuba, sans confirmation officielle, et souligne les tensions diplomatiques et militaires entre les deux pays.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "Le document ne confirme pas les détails des négociations ni le rôle exact des États-Unis.",
+    "Il ne précise pas si les dirigeants cubains ont réellement reçu l'offre ou si elle est restée hypothétique."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-12",
+   "publie": "2026-12-12",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-extends-darfur-arms-embargo-us-pushes-expand-it",
    "media": "middleeasteye.net",
    "classe": "autre",
@@ -296,6 +336,86 @@
    "limites": [
     "Le document ne confirme pas les détails des trêves ni des échanges de prisonniers.",
     "Il ne précise pas si ces accords ont été respectés ou comment ils ont été négociés."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-12",
+   "publie": "2026-12-11",
+   "url": "https://www.themoscowtimes.com/2026/12/11/trump-says-putin-has-agreed-to-a-holiday-ceasefire-a812512",
+   "media": "themoscowtimes.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Trump Says Putin Has Agreed to a Holiday Ceasefire",
+   "faits": [
+    {
+     "fait": "Donald Trump affirme que Vladimir Poutine a accepté un cessez-le-feu pour les fêtes de fin d'année.",
+     "chiffre": "",
+     "origine": "The Moscow Times",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le cessez-le-feu serait en vigueur du 31 décembre au 2 janvier et du 6 au 8 janvier.",
+     "chiffre": "",
+     "origine": "The Moscow Times",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un échange de prisonniers a également été finalisé lors de la discussion entre Trump et Poutine.",
+     "chiffre": "",
+     "origine": "The Moscow Times",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale des annonces diplomatiques concernant un cessez-le-feu temporaire et un échange de prisonniers, sans préciser leur vérification ou leur mise en œuvre.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Le document ne confirme pas la véracité des déclarations de Trump.",
+    "Il ne précise pas les modalités ou la durée exacte du cessez-le-feu proposé."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-12",
+   "publie": "2026-12-11",
+   "url": "https://www.thehindu.com/news/international/thai-pm-survives-no-confidence-vote/article71802965.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Thai PM survives no-confidence vote",
+   "faits": [
+    {
+     "fait": "Le Premier ministre thaï Anutin Charnvirakul a survécu à un vote de censure au Parlement.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Il a obtenu 346 votes de confiance contre 148 votes contre et 5 abstentions.",
+     "chiffre": "346",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Son parti, Bhumjaithai, a remporté le plus de sièges aux élections générales de février.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que le Premier ministre thaï a survécu à un vote de censure, ce qui signifie qu'il reste en poste pour le moment, malgré des critiques sur la gouvernance et la transparence.",
+   "compartiments": [
+    "politique-interieure:elections",
+    "politique-interieure:partis"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences à long terme de ce vote de censure.",
+    "Il ne mentionne pas les réactions des électeurs ou des citoyens thaïs."
    ],
    "recoupement": null
   },
@@ -394,6 +514,204 @@
      }
     ]
    }
+  },
+  {
+   "jour": "2026-12-12",
+   "publie": "2026-12-11",
+   "url": "https://www.themoscowtimes.com/2026/12/11/russia-launches-military-satellites-from-northern-spaceport-a812508",
+   "media": "themoscowtimes.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Russia Launches Military Satellites From Northern Spaceport",
+   "faits": [
+    {
+     "fait": "La Russie a lancé un missile portant des satellites militaires depuis le cosmodrome de Plesetsk.",
+     "chiffre": "",
+     "origine": "Ministère de la Défense",
+     "statut": "relayé (attribué à Ministère de la Défense)"
+    },
+    {
+     "fait": "Le missile Angara 1.2 a décollé du cosmodrome de Plesetsk en décembre 2026.",
+     "chiffre": "décembre 2026",
+     "origine": "Ministère de la Défense",
+     "statut": "relayé (attribué à Ministère de la Défense)"
+    },
+    {
+     "fait": "Le ministère n’a pas indiqué le nombre de satellites ou leur usage prévu.",
+     "chiffre": "",
+     "origine": "Ministère de la Défense",
+     "statut": "relayé (attribué à Ministère de la Défense)"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale un lancement militaire de satellites, sans préciser leur fonction exacte ou leur impact stratégique.",
+   "compartiments": [
+    "soleil-espace:satellites"
+   ],
+   "limites": [
+    "Le document ne précise pas le nombre de satellites ni leur usage",
+    "Il ne confirme pas les allégations sur un satellite armé nucléaire"
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-12",
+   "publie": "2026-12-12",
+   "url": "https://www.dawn.com/news/2050718/ready-to-quit-assemblies-to-protect-countrys-honour-warns-mqm-p",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Ready to quit assemblies to protect country’s honour, warns MQM-P",
+   "faits": [
+    {
+     "fait": "Le chef du MQM-P, Dr Khalid Maqbool Siddiqui, a critiqué le gouvernement fédéral et le gouvernement du Punjab pour leur silence sur des slogans anti-Pakistan lors de rassemblements à Karachi.",
+     "chiffre": "",
+     "origine": "MQM-P",
+     "statut": "relayé (attribué à MQM-P)"
+    },
+    {
+     "fait": "Le MQM-P menace de quitter les assemblées fédérale et provinciale si on ne lui permet pas de débattre des questions liées à l'honneur et à l'unité du Pakistan.",
+     "chiffre": "",
+     "origine": "MQM-P",
+     "statut": "relayé (attribué à MQM-P)"
+    },
+    {
+     "fait": "Le MQM-P a déclaré qu’il ne souhaitait pas renverser le gouvernement du Premier ministre Shehbaz Sharif.",
+     "chiffre": "",
+     "origine": "MQM-P",
+     "statut": "relayé (attribué à MQM-P)"
+    }
+   ],
+   "ce_que_ca_change": "Le document met en lumière les tensions au sein de la coalition au pouvoir au Pakistan, en soulignant les conflits entre le MQM-P et les gouvernements fédéral et provincial.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "politique-interieure:partis"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences concrètes de la menace de départ du MQM-P des assemblées.",
+    "Il ne mentionne pas les réactions des autres partis politiques concernant ces déclarations."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-12",
+   "publie": "2026-12-12",
+   "url": "https://www.dawn.com/news/2050672/railways-plans-freight-train-to-russia-by-january",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Railways plans freight train to Russia by January",
+   "faits": [
+    {
+     "fait": "Le Pakistan lancera en janvier son premier service ferroviaire de fret vers la Russie, transportant du sel rose himalayen et du riz.",
+     "chiffre": "7 508",
+     "origine": "Pakistan Railways",
+     "statut": "relayé (attribué à Pakistan Railways)"
+    },
+    {
+     "fait": "Un dispositif de signalisation ferroviaire localement développé permettra d'économiser 200 millions de dollars.",
+     "chiffre": "200m",
+     "origine": "Département des signaux des chemins de fer du Pakistan",
+     "statut": "relayé (attribué à Département des signaux des chemins de fer du Pakistan)"
+    },
+    {
+     "fait": "Le projet de liaison ferroviaire avec la Russie a connu des retards en raison de problèmes de sécurité régionale.",
+     "chiffre": "",
+     "origine": "Ministre des chemins de fer Hanif Abbasi",
+     "statut": "relayé (attribué à Ministre des chemins de fer Hanif Abbasi)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que le Pakistan renforce ses liens commerciaux internationaux et développe ses capacités technologiques locales, tout en soulignant les défis sécuritaires qui ont affecté le projet.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur",
+    "sciences-techniques:sorties_modeles"
+   ],
+   "limites": [
+    "Le document ne précise pas les détails des accords commerciaux bilatéraux avec la Russie.",
+    "Il ne mentionne pas les impacts environnementaux ou sociaux liés à l'expansion des chemins de fer."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-12",
+   "publie": "2026-12-11",
+   "url": "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Maldives hit by cyclone for first time in 150 years",
+   "faits": [
+    {
+     "fait": "Un cyclone a touché les Maldives pour la première fois en 150 ans.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Environ 5 000 résidents ont été évacués avant l'arrivée du cyclone.",
+     "chiffre": "5 000",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le président a déclaré un état de catastrophe nationale.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale un événement climatique exceptionnel pour les Maldives, avec des conséquences sur la sécurité et les activités économiques comme le tourisme.",
+   "compartiments": [
+    "climat-extremes:tempetes"
+   ],
+   "limites": [
+    "Le document ne précise pas les dommages matériels exacts causés par le cyclone.",
+    "Il ne mentionne pas les mesures de prévention ou de réparation après l'événement."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-12",
+   "publie": "2026-12-12",
+   "url": "https://www.dawn.com/news/2050674/low-attendance-stalls-national-assembly-business",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Low attendance stalls National Assembly business",
+   "faits": [
+    {
+     "fait": "La séance du National Assembly a été suspendue en raison d'un manque de quorum.",
+     "chiffre": "",
+     "origine": "DAWN.COM",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le speaker a donné au gouvernement du temps pour assurer la présence requise.",
+     "chiffre": "",
+     "origine": "DAWN.COM",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Aucun des huit points à l'ordre du jour du vendredi n'a pu être abordé.",
+     "chiffre": "",
+     "origine": "DAWN.COM",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que l'absence de quorum a empêché la tenue normale des débats au National Assembly et que le gouvernement a été invité à agir pour assurer la participation.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "asie-du-sud:pakistan_interieur"
+   ],
+   "limites": [
+    "Le document ne précise pas les raisons exactes du manque de quorum.",
+    "Il ne mentionne pas les conséquences à long terme de cette absence de quorum sur le fonctionnement du gouvernement."
+   ],
+   "recoupement": null
   },
   {
    "jour": "2026-12-12",
@@ -1014,6 +1332,46 @@
   },
   {
    "jour": "2026-12-12",
+   "publie": "2026-12-12",
+   "url": "https://www.dawn.com/news/2050679/father-cannot-bargain-over-childs-upkeep-sc",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Father cannot bargain over child’s upkeep: SC",
+   "faits": [
+    {
+     "fait": "Le père a demandé la réduction de l'entretien de son fils, mais la Cour suprême a rejeté sa demande.",
+     "chiffre": "",
+     "origine": "Cour suprême du Pakistan",
+     "statut": "relayé (attribué à Cour suprême du Pakistan)"
+    },
+    {
+     "fait": "Le montant de l'entretien fixé par le tribunal est de 30 000 roupies par mois avec une augmentation annuelle de 10 %.",
+     "chiffre": "30 000",
+     "origine": "Cour suprême du Pakistan",
+     "statut": "relayé (attribué à Cour suprême du Pakistan)"
+    },
+    {
+     "fait": "Le père n’a pas divulgué ses revenus réels en Arabie saoudite lors des audiences.",
+     "chiffre": "",
+     "origine": "Cour suprême du Pakistan",
+     "statut": "relayé (attribué à Cour suprême du Pakistan)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document souligne que les tribunaux pakistains ne permettent pas aux pères de négocier l'entretien de leurs enfants, même s'ils ne révèlent pas leurs revenus.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur",
+    "politique-americaine:tribunaux"
+   ],
+   "limites": [
+    "Le document ne mentionne pas les conséquences de cette décision sur d'autres cas similaires.",
+    "Il ne précise pas les réactions des parties impliquées après la décision."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-12",
    "publie": "2026-12-11",
    "url": "https://meduza.io/en/news/2026/12/11/denmark-wanted-tougher-limits-on-visas-for-russian-tourists-euronews-reports-but-the-eu-s-new-sanctions-package-bans-only-russian-soldiers-for-now",
    "media": "meduza.io",
@@ -1169,6 +1527,45 @@
    "limites": [
     "Le document ne précise pas l'impact réel de cette initiative sur les recettes des cinémas.",
     "Il ne mentionne pas la participation du public ou les résultats des matchs diffusés."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-12",
+   "publie": "2026-12-11",
+   "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+   "faits": [
+    {
+     "fait": "Le jeune macaque nommé Punch est décédé à l'âge d'un an dans un hôpital animalier du zoo d'Ichikawa.",
+     "chiffre": "1",
+     "origine": "Ichikawa City Zoological and Botanical Garden",
+     "statut": "relayé (attribué à Ichikawa City Zoological and Botanical Garden)"
+    },
+    {
+     "fait": "Punch était connu pour s'accrocher à un jouet en peluche d'orang-outan provenant d'IKEA.",
+     "chiffre": "",
+     "origine": "The Hindu",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le décès de Punch a été annoncé par le maire local Ko Tanaka lors d'un discours en ligne.",
+     "chiffre": "",
+     "origine": "The Hindu",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document informe sur la mort de Punch, un singe qui avait gagné en popularité en ligne, et sur les circonstances de son décès, sans évaluer l'impact global de cette information.",
+   "compartiments": [
+    "economie-entreprises:entreprises"
+   ],
+   "limites": [
+    "Le document ne précise pas les causes exactes du décès, bien que des examens aient indiqué une infection intestinale.",
+    "Le document ne mentionne pas les réactions ou les conséquences sociales de la mort de Punch."
    ],
    "recoupement": null
   },
