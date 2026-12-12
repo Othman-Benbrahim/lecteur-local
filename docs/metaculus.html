@@ -156,7 +156,8 @@ function blocs(s) {
     : `<div class="vide">Aucune question résolue avec brique pour l'instant.</div>`;
 }
 const LIB_CAUSE = {information_manquante: "information manquante", mauvaise_lecture: "mauvaise lecture",
-  question_mal_comprise: "question mal comprise", malchance: "malchance", bonne_prevision: "bonne prévision", inconnu: "inconnu"};
+  question_mal_comprise: "question mal comprise", pas_de_mise_a_jour: "pas de mise à jour (dysfonctionnement)",
+  decision_programmee_negligee: "décision programmée négligée (dysfonctionnement)", malchance: "malchance", bonne_prevision: "bonne prévision", inconnu: "inconnu"};
 const LIB_PISTE = {recherche: "recherche", lecture: "lecture", calibration: "calibration", question: "question", autre: "autre"};
 function autopsies(a) {
   const z = document.getElementById("autopsies");
@@ -172,6 +173,7 @@ function detailAutopsie(q) {
   if (!a) return "";
   return `<details class="autopsie"><summary><span class="pastille ${a.cause === "bonne_prevision" || a.cause === "malchance" ? "oui" : "attente"}">autopsie : ${esc(LIB_CAUSE[a.cause] || a.cause)}</span></summary>
     <div>${esc(a.explication)}</div>
+    ${a.cause_modele ? `<div><b>Cause corrigée par la règle :</b> le modèle avait dit « ${esc(LIB_CAUSE[a.cause_modele] || a.cause_modele)} », mais les faits datés montrent un mécanisme qui a lâché.</div>` : ""}
     ${a.fait_decisif ? `<div><b>Fait décisif :</b> ${esc(a.fait_decisif)} (dans la justification : ${esc(a.fait_dans_la_justification)})</div>` : ""}
     <div>Raisonnement : ${esc(a.qualite_raisonnement)} · référence ${pc(a.reference)} (${esc(a.reference_origine)}) · gain ${a.gain_sur_reference > 0 ? "+" : ""}${a.gain_sur_reference} points</div>
     ${(a.pistes || []).length ? `<ul>${a.pistes.map(p => `<li>[${esc(LIB_PISTE[p.type] || p.type)}] ${esc(p.piste)}</li>`).join("")}</ul>` : ""}</details>`;
