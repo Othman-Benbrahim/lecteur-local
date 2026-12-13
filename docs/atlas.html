@@ -119,7 +119,7 @@ const FONDS = {
          leg: ["normal ou moins", "×1-1,5", "×1,5-2", "×2-3", "×3 et plus"], titre: "Incendies détectés sur 30 jours, par rapport aux mêmes semaines des années passées"},
   tension: {nom: "Tension qui monte (ACLED)", val: x => x.tension == null ? null : [0, 2, 3, 4][x.tension], bornes: [1, 2, 3, 4],
             leg: ["stable ou en baisse", "", "hausse légère", "hausse marquée", "forte hausse"],
-            titre: "Violence politique des 4 dernières semaines par rapport à l'année d'avant, en 4 crans (aucun chiffre publié)", cite: true},
+            titre: "Violence politique de 4 semaines récentes par rapport à l'année d'avant, en 4 crans (aucun chiffre publié)", cite: true},
   couverture: {nom: "Notre couverture", val: x => x.couverture || 0, bornes: [1, 5, 15, 30],
                leg: ["aucun", "1-4", "5-14", "15-29", "30 et plus"], titre: "Compartiments de notre carte des écosystèmes qui concernent le pays"}};
 let fond = "a_venir";
