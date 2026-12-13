@@ -3,12 +3,20 @@
  "mis_a_jour": "2026-12-13",
  "decisions": [
   {
+   "date": "2026-12-13",
+   "sujet": "Questions possibles : prévoir les questions posées à partir des possibles (proposition n°1)",
+   "source": "preenregistrements/questions-possibles.md",
+   "etat": "en_cours",
+   "fait": "collecte quotidienne des nouvelles questions de Manifold, Polymarket et Kalshi (titres et dates, jamais de cote ; 3 h 13 UTC) ; liste nocturne des possibles (calendrier, attention, seuil, induction) avec tournures apprises, pistes de réponse mécaniques (séries, puits, moteur interne) et témoins scellés ; page possibles.html reliée à la carte (lien dans chaque compartiment) ; mots-clés anglais par le modèle gratuit seul",
+   "reste": "vérifier la première collecte et la première liste ; verdict du test A (validé par l'auteur le 13/12 à 15 h 20) vers le 18 janvier 2027 : 21 listes, 30 nouveaux épisodes, 14 jours de suivi"
+  },
+  {
    "date": "2026-11-27",
    "sujet": "Brief en deux couches (visible, non visible) et signaux faibles",
    "source": "claude/plan-brief-visible-invisible-2026-11-27.md",
    "etat": "en_cours",
    "fait": "couches.py en service (nuage, 3 détecteurs, classement en ombre) ; décisions du 12/12 : pas de places réservées, comparer avant de basculer",
-   "reste": "lire l'essai briefs-classement le 27/12 (rappel) ; corriger le décalage de jours de couches.traites (défaut noté le 12/12)"
+   "reste": "lire l'essai briefs-classement le 27/12 (rappel) ; décalage de jours de couches.traites corrigé le 13/12 (rapprochement sur les briefs de J à J+2) : le recouvrement reste faible (2 sur 304), ce n'était donc pas le décalage"
   },
   {
    "date": "2026-12-02",
@@ -56,7 +64,7 @@
    "source": "claude/plan-briques-manuelles-lettres-2026-12-06.md",
    "etat": "en_cours",
    "fait": "onglet Briques, catégories nocturnes, propositions vérifiées, lettres en service",
-   "reste": "archivage ForecastBench (piste 6) puis familles élargies ; mécanismes par induction (à valider par l'auteur)"
+   "reste": "archivage ForecastBench déjà en service depuis le 6/12 ; mécanismes par induction : repris par la décision « Questions possibles » du 13/12"
   },
   {
    "date": "2026-12-09",
@@ -136,15 +144,23 @@
    "source": "mémoire du projet",
    "etat": "en_cours",
    "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur",
-   "reste": "à la réception de la clé OVH : secret, copie sur le serveur, sonde ; apprendre au compteur le prix de Haiku 5.5"
+   "reste": "à la réception de la clé OVH : secret, copie sur le serveur, sonde ; prix de Haiku 5.5 inscrit dans le compteur le 13/12"
   },
   {
    "date": "2026-12-13",
    "sujet": "Brancher les ressources trouvées par le puits des grises (« branche tout ce que tu peux »), dont ACLED",
    "source": "registre/puits-grises/memoire.json",
    "etat": "en_cours",
-   "fait": "coupures d'internet (IODA, ioda_coupures) et conteneurs de Singapour (data.gov.sg) branchés ; collecte ACLED agrégée écrite (compte Open de l'auteur, serveur seulement)",
-   "reste": "premier passage ACLED : lire les fichiers et en tirer les séries par pays ; brancher sur tous les compartiments « ACLED, à brancher »"
+   "fait": "coupures d'internet (IODA) et conteneurs de Singapour (382 mois) branchés ; ACLED agrégé avec le compte de l'auteur (jeton OAuth, robots.txt respecté), serveur seulement, chaque mardi ; branché sur 7 compartiments (Sahel, Grands Lacs, Inde-Pakistan, Afghanistan-Pakistan, Ormuz force, Gaza, front ukrainien) ; pétrole russe : paiements quotidiens du Russia Fossil Tracker (CREA, depuis 02/2022) sur Économie de guerre russe",
+   "reste": "vérifier les séries ACLED sur le serveur et lire le lot d'hypothèses du dimanche 20/12"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Donner un rôle aux séries de la carte : le bot peut les lire",
+   "source": "alphabet_puits.py",
+   "etat": "fait",
+   "fait": "trois sources ajoutées au catalogue du bot (fossiles russes CREA, ACLED par pays, conteneurs de Singapour), bornées à la date d'information avec retard de publication ; relecture indépendante",
+   "reste": ""
   }
  ]
 }

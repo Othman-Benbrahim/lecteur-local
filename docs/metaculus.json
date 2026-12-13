@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-13T09:20+00:00",
+ "genere_le": "2026-12-13T15:00+00:00",
  "stats": {
-  "questions": 165,
+  "questions": 166,
   "binaires": 66,
-  "ouvertes": 84,
+  "ouvertes": 85,
   "a_relever": 48,
   "resolues": 33,
   "resolues_binaires": 11,
@@ -39,7 +39,7 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-13T04:04Z",
+   "calcule_le": "2026-12-13T10:29Z",
    "autopsies": 11,
    "causes": {
     "pas_de_mise_a_jour": {
@@ -2276,6 +2276,18 @@
    "statut": "ouverte"
   },
   {
+   "id": "47201",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the Japanese 10Y Bond Yield on December 30, 2026?",
+   "url": "https://www.metaculus.com/questions/46947",
+   "echeance": "2026-12-31",
+   "prevision_texte": "médiane ≈ 2.7",
+   "date_prevision": "2026-12-13",
+   "statut": "ouverte"
+  },
+  {
    "id": "43322",
    "type": "numérique",
    "mises_a_jour": 2,
@@ -3709,9 +3721,9 @@
   }
  ],
  "cheminement": {
-  "releves": 47,
+  "releves": 48,
   "releves_ecartes": 5,
-  "questions_relevees": 49,
+  "questions_relevees": 50,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -3724,10 +3736,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00115,
+    "cout_par_question": 0.00113,
     "appels_par_question": 1.1,
     "prix_inconnu": false,
-    "part": 0.0099
+    "part": 0.0098
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -3737,10 +3749,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.01071,
+    "cout_par_question": 0.01074,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0918
+    "part": 0.0928
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -3763,10 +3775,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00355,
+    "cout_par_question": 0.00359,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0304
+    "part": 0.031
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -3776,10 +3788,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00501,
+    "cout_par_question": 0.00502,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.043
+    "part": 0.0434
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -3789,10 +3801,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.02101,
+    "cout_par_question": 0.02099,
     "appels_par_question": 3.0,
     "prix_inconnu": false,
-    "part": 0.1801
+    "part": 0.1813
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -3804,10 +3816,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.0046,
+    "cout_par_question": 0.00451,
     "appels_par_question": 2.4,
     "prix_inconnu": false,
-    "part": 0.0394
+    "part": 0.039
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -3818,10 +3830,10 @@
      "gpt-5-mini",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00013,
+    "cout_par_question": 0.00012,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0011
+    "part": 0.001
    },
    {
     "cle": "bras_m._prevoir_m",
@@ -3831,10 +3843,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00193,
+    "cout_par_question": 0.00189,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0165
+    "part": 0.0163
    },
    {
     "cle": "alphabet_bot._critique",
@@ -3857,10 +3869,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00065,
+    "cout_par_question": 0.00063,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0056
+    "part": 0.0054
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -3873,10 +3885,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00227,
+    "cout_par_question": 0.00223,
     "appels_par_question": 1.3,
     "prix_inconnu": false,
-    "part": 0.0195
+    "part": 0.0193
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -3886,10 +3898,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00125,
+    "cout_par_question": 0.00127,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0107
+    "part": 0.011
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -3901,10 +3913,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00153,
+    "cout_par_question": 0.0015,
     "appels_par_question": 0.9,
     "prix_inconnu": false,
-    "part": 0.0131
+    "part": 0.013
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -3914,10 +3926,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.04569,
+    "cout_par_question": 0.04538,
     "appels_par_question": 3.5,
     "prix_inconnu": false,
-    "part": 0.3918
+    "part": 0.392
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -3927,10 +3939,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00316,
+    "cout_par_question": 0.0031,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0271
+    "part": 0.0268
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -3940,10 +3952,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00572,
+    "cout_par_question": 0.0056,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.049
+    "part": 0.0484
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -3953,10 +3965,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00129,
+    "cout_par_question": 0.00126,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0111
+    "part": 0.0109
    },
    {
     "cle": "main.run_research",
@@ -3968,10 +3980,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00129,
+    "cout_par_question": 0.00126,
     "appels_par_question": 1.8,
     "prix_inconnu": false,
-    "part": 0.0111
+    "part": 0.0109
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -3983,10 +3995,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00504,
-    "appels_par_question": 2.5,
+    "cout_par_question": 0.00493,
+    "appels_par_question": 2.4,
     "prix_inconnu": false,
-    "part": 0.0432
+    "part": 0.0426
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -3996,10 +4008,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 7e-05,
+    "cout_par_question": 6e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0006
+    "part": 0.0005
    },
    {
     "cle": "alphabet_pipeline.nouveau_depart_ombre",
@@ -4009,17 +4021,17 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00032,
+    "cout_par_question": 0.00031,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
     "part": 0.0027
    }
   ],
-  "cout_modele_par_question": 0.1166,
+  "cout_modele_par_question": 0.1158,
   "cout_par_question": {
-   "moyenne": 0.1186,
-   "moyenne_comptee_avant_correction": 0.2028,
-   "n": 156,
+   "moyenne": 0.1183,
+   "moyenne_comptee_avant_correction": 0.202,
+   "n": 157,
    "lignes_corrigees": 111
   },
   "decision": {
@@ -4035,7 +4047,7 @@
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 50,
+    "adresses du texte": 51,
     "keenable": 15
    },
    "recherches_classe_reference": {
