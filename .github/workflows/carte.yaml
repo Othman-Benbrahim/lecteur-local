@@ -39,12 +39,12 @@ jobs:
       - run: python carte/entites.py bot     # 2026-11-25 : vue des entités
       - run: python carte/mecanismes.py bot  # 2026-12-06 : carte des mécanismes (hypothèses du bot)
       - run: python carte/decisions.py bot   # 2026-12-13 : registre des décisions
-      - run: python carte/marches.py bot && python carte/micro.py bot && python carte/actualite.py bot && python carte/possibles.py bot     # 2026-12-10 : laboratoire des marchés (éventails de la brique des prix)
+      - run: python carte/marches.py bot && python carte/micro.py bot && python carte/actualite.py bot && python carte/possibles.py bot && python carte/atlas.py bot     # 2026-12-10 : laboratoire des marchés (éventails de la brique des prix)
       - name: Enregistrer
         run: |
           git config user.name "lecteur-local"
           git config user.email "lecteur-local@users.noreply.github.com"
-          git add docs/donnees.json docs/metaculus.json docs/briefs.json docs/briefs-archives docs/entites.json docs/entites-roles.json docs/mecanismes.json docs/marches.json docs/micro-hypotheses.json docs/actualite.json docs/actualite-verts docs/boursieres-verts docs/decisions.json docs/possibles.json
+          git add docs/donnees.json docs/metaculus.json docs/briefs.json docs/briefs-archives docs/entites.json docs/entites-roles.json docs/mecanismes.json docs/marches.json docs/micro-hypotheses.json docs/actualite.json docs/actualite-verts docs/boursieres-verts docs/decisions.json docs/possibles.json docs/atlas.json
           if ! git diff --cached --quiet; then
             git commit -m "carte du $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull --rebase || true
