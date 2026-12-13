@@ -2,7 +2,7 @@
 
 Extrait automatiquement des fiches du bot, sans classement ajouté. Détail ligne par ligne : `inventaire-fiches.csv`.
 
-- 83 fiches, 886 compartiments (519 sans aucune trace collectée)
+- 83 fiches, 886 compartiments (516 sans aucune trace collectée)
 - 2655 éléments (2542 textes distincts)
 - 536 acteurs (512 distincts) : 370 types génériques (« un média d'État »…), à peupler de noms ; 166 désignés autrement (déjà nommés, ou à relire)
 
@@ -60,14 +60,14 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | fiche | compartiments | éléments | acteurs | compartiments sans trace collectée |
 |---|---|---|---|---|
 | afrique | 9 | 27 | 0 | 5 |
-| afrique-subsaharienne | 15 | 37 | 12 | 12 |
+| afrique-subsaharienne | 15 | 37 | 12 | 10 |
 | alimentation-mondiale | 14 | 59 | 21 | 8 |
 | amerique-latine | 6 | 16 | 0 | 3 |
 | antarctique | 6 | 9 | 0 | 5 |
 | arctique | 6 | 8 | 0 | 5 |
 | asie-centrale | 5 | 8 | 0 | 4 |
 | asie-du-nord-est | 6 | 14 | 4 | 4 |
-| asie-du-sud | 7 | 17 | 4 | 5 |
+| asie-du-sud | 7 | 17 | 4 | 4 |
 | asie-du-sud-est | 6 | 13 | 0 | 3 |
 | australie | 6 | 9 | 0 | 5 |
 | biocenose | 9 | 21 | 1 | 6 |
