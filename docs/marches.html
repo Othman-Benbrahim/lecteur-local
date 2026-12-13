@@ -490,8 +490,8 @@ function bourse() {
   const lignes = B.verts.map(v => `<tr><td>${esc(v.nom)}<div class="note">${esc(v.source)}</div></td><td>${esc(v.cible)}, ${mes(v.mesure)}</td>
     <td>${v.sens === "+" ? "même sens" : "sens opposé"}, ${v.k} ${v.pas === "mois" ? "mois" : "sem."}${v.coupure ? " · coupure propre" : ""}</td>
     <td>${(+v.r_d).toFixed(2)} / ${(+v.r_c).toFixed(2)}</td><td>${n2(v.niveau2)}</td></tr>`).join("");
-  const fich = B.fichiers_recents.map(f => `<a class="puce" style="text-decoration:none;display:inline-block;margin:4px 6px 4px 0" href="${esc(f.fichier)}" download>Télécharger la semaine du ${esc(f.date)} (${f.hypotheses})</a>`).join("");
-  const arch = B.archives.map(f => `<a class="puce" style="text-decoration:none" href="${esc(f.fichier)}" download title="semaine du ${esc(f.date)}">n° ${f.numero}</a>`).join(" ");
+  const fich = B.fichiers_recents.map(f => `<a class="puce" style="text-decoration:none;display:inline-block;margin:4px 6px 4px 0" href="${esc(f.fichier)}" download>${f.sorte === "ressources" ? "Ressources manquantes (grises)" : "Vertes"}, semaine du ${esc(f.date)} (${f.hypotheses})</a>`).join("");
+  const arch = B.archives.map(f => `<a class="puce" style="text-decoration:none" href="${esc(f.fichier)}" download title="${f.sorte === "ressources" ? "ressources manquantes" : "vertes"}, semaine du ${esc(f.date)}">n° ${f.numero}${f.sorte === "ressources" ? " (ressources)" : ""}</a>`).join(" ");
   el.innerHTML = `<div class="tuiles">${T(x.sources, "séries sources")}${T((x.cibles || []).length, "marchés cibles")}${T(x.testees?.toLocaleString("fr-FR"), "testées cette semaine")}
     ${T(c.vert, "vertes")}${T(c.rouge?.toLocaleString("fr-FR"), "rouges")}${T(c.gris, "grises")}${T(x.niveau2_pertinentes, "gain au banc")}</div>
     <div class="carte" style="margin-top:10px;overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:13px">

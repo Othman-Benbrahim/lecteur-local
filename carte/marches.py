@@ -298,10 +298,12 @@ def boursieres(bot: Path) -> dict | None:
     dest = ICI / "docs" / "boursieres-verts"
     dest.mkdir(parents=True, exist_ok=True)
     F = []
-    for f in sorted(d.glob("verts-*.txt")):
-        shutil.copyfile(f, dest / f.name)
-        n = sum(1 for l in f.read_text(encoding="utf-8").splitlines() if l[:1].isdigit())
-        F.append({"date": f.stem.removeprefix("verts-"), "fichier": f"boursieres-verts/{f.name}", "hypotheses": n})
+    for motif, sorte in (("verts-*.txt", "vertes"), ("ressources-*.txt", "ressources")):   # 2026-12-13 : puits des grises
+        for f in sorted(d.glob(motif)):
+            shutil.copyfile(f, dest / f.name)
+            n = sum(1 for l in f.read_text(encoding="utf-8").splitlines() if l[:1].isdigit())
+            F.append({"date": f.stem.split("-", 1)[1], "sorte": sorte, "fichier": f"boursieres-verts/{f.name}", "hypotheses": n})
+    F.sort(key=lambda x: (x["date"], x["sorte"]))
     limite = (datetime.now(timezone.utc).date() - timedelta(days=30)).isoformat()
     arch = [x for x in F if x["date"] < limite]
     for i, x in enumerate(arch, 1):

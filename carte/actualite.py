@@ -27,7 +27,8 @@ def principal(bot: Path, auj: date | None = None) -> dict:
     lots = [x for x in (lire(f) for f in sorted(d.glob("lot-*.json"))) if x]
     VERTS.mkdir(parents=True, exist_ok=True)
     fichiers = []
-    for motif, sorte in (("verts-*.txt", "vertes"), ("propositions-*.txt", "propositions")):
+    for motif, sorte in (("verts-*.txt", "vertes"), ("propositions-*.txt", "propositions"),
+                         ("ressources-*.txt", "ressources")):        # 2026-12-13 : puits des hypothèses grises
         for f in sorted(d.glob(motif)):
             shutil.copyfile(f, VERTS / f.name)
             jour = f.stem.split("-", 1)[1]
