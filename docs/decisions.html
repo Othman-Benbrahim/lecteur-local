@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registre des décisions</title>
+<style>
+:root{--fond:#f6f5f1;--panneau:#fff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;--oui:#2e7d4f;--non:#b23a3a;--attente:#b5651d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--oui:#5fbf86;--non:#e07070;--attente:#e0a060}}
+:root[data-theme="dark"]{--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--oui:#5fbf86;--non:#e07070;--attente:#e0a060}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--fond);color:var(--texte);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:baseline;gap:16px;padding:10px 16px;border-bottom:1px solid var(--trait);flex-wrap:wrap;background:var(--panneau)}
+header h1{font-size:17px;margin:0;font-weight:650}
+header .meta{color:var(--doux);font-size:12.5px}
+header a{color:var(--accent);text-decoration:none;font-size:13px;margin-left:auto}
+main{max-width:900px;margin:0 auto;padding:16px}
+.chiffres{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.chiffre{background:var(--panneau);border:1px solid var(--trait);border-radius:10px;padding:8px 12px;min-width:90px}
+.chiffre b{display:block;font-size:20px}.chiffre span{font-size:12px;color:var(--doux)}
+.d{background:var(--panneau);border:1px solid var(--trait);border-left:4px solid var(--trait);border-radius:10px;padding:10px 12px;margin:8px 0}
+.d.a_faire{border-left-color:var(--non)}.d.en_cours{border-left-color:var(--attente)}.d.attente{border-left-color:var(--accent)}.d.fait{border-left-color:var(--oui)}
+.d h3{font-size:14.5px;margin:0 0 4px}.d .q{font-size:12px;color:var(--doux)}
+.etat{font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin-left:6px;white-space:nowrap}
+.etat.a_faire{color:var(--non)}.etat.en_cours{color:var(--attente)}.etat.attente{color:var(--accent)}.etat.fait{color:var(--oui)}
+.reste{margin-top:4px}.reste b{color:var(--non)}
+details summary{cursor:pointer;color:var(--doux);margin:16px 0 6px}
+</style>
+</head>
+<body>
+<header><h1>Registre des décisions</h1><span class="meta" id="meta"></span><a href="metaculus.html">← Metaculus</a></header>
+<main>
+<p style="color:var(--doux);font-size:13px">Chaque décision que tu as validée, avec ce qui est fait et ce qui reste. Claude relit ce registre au début de chaque séance et le met à jour quand il construit. Ce qui reste à faire est en haut.</p>
+<div class="chiffres" id="chiffres"></div>
+<div id="ouvertes"></div>
+<details><summary>Décisions faites</summary><div id="faites"></div></details>
+</main>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const NOM = {a_faire: "à faire", en_cours: "en cours", attente: "en attente", fait: "fait"};
+const ORDRE = {a_faire: 0, en_cours: 1, attente: 2, fait: 3};
+const carte = d => `<div class="d ${d.etat}"><h3>${esc(d.sujet)}<span class="etat ${d.etat}">${NOM[d.etat] || esc(d.etat)}</span></h3>
+  <div class="q">décidé le ${esc(d.date)} · ${esc(d.source)}</div>
+  ${d.fait ? `<div><b>Fait :</b> ${esc(d.fait)}</div>` : ""}
+  ${d.reste ? `<div class="reste"><b>Reste :</b> ${esc(d.reste)}</div>` : ""}</div>`;
+fetch("decisions.json", {cache: "no-store"}).then(r => r.json()).then(D => {
+  const L = (D.decisions || []).slice().sort((a, b) => (ORDRE[a.etat] ?? 9) - (ORDRE[b.etat] ?? 9) || b.date.localeCompare(a.date));
+  document.getElementById("meta").textContent = "mis à jour le " + (D.mis_a_jour || "–");
+  const n = k => L.filter(d => d.etat === k).length;
+  document.getElementById("chiffres").innerHTML = ["a_faire", "en_cours", "attente", "fait"].map(k =>
+    `<div class="chiffre"><b>${n(k)}</b><span>${NOM[k]}</span></div>`).join("");
+  document.getElementById("ouvertes").innerHTML = L.filter(d => d.etat !== "fait").map(carte).join("") || "<p>Rien d'ouvert.</p>";
+  document.getElementById("faites").innerHTML = L.filter(d => d.etat === "fait").map(carte).join("");
+}).catch(() => { document.getElementById("meta").textContent = "registre indisponible"; });
+</script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+{
+ "role": "Registre des décisions validées par l'auteur (2026-12-13, après la reprévision sur annonce restée inachevée). Claude le relit au début de chaque séance et le met à jour à chaque construction. État : fait, en_cours, a_faire, attente (données ou rappel daté).",
+ "mis_a_jour": "2026-12-13",
+ "decisions": [
+  {
+   "date": "2026-11-27",
+   "sujet": "Brief en deux couches (visible, non visible) et signaux faibles",
+   "source": "claude/plan-brief-visible-invisible-2026-11-27.md",
+   "etat": "en_cours",
+   "fait": "couches.py en service (nuage, 3 détecteurs, classement en ombre) ; décisions du 12/12 : pas de places réservées, comparer avant de basculer",
+   "reste": "lire l'essai briefs-classement le 27/12 (rappel) ; corriger le décalage de jours de couches.traites (défaut noté le 12/12)"
+  },
+  {
+   "date": "2026-12-02",
+   "sujet": "Fiches de procédure par famille de questions",
+   "source": "claude/plan-fiches-procedure-2026-12-02.md",
+   "etat": "a_faire",
+   "fait": "famille 1 : lecture par règles essayée puis rejetée au banc ; la lecture des énoncés passe par le modèle (décision du 11/12, en service)",
+   "reste": "fiches des familles 2 à 4 (conflit, accords, élections, procédures, technologie) jamais construites : reprendre famille par famille, mesure préenregistrée"
+  },
+  {
+   "date": "2026-12-03",
+   "sujet": "Moteur de recherche autonome et délocalisation sur Oracle",
+   "source": "claude/moteur-recherche-decisions-2026-12-03.md",
+   "etat": "fait",
+   "fait": "serveur en service, relais du bot (sans double prévision), moteur et page de recherche, tâches transférées",
+   "reste": ""
+  },
+  {
+   "date": "2026-12-04",
+   "sujet": "Sauvegardes (disque Oracle, données sur Hugging Face) et indicateur de place disque",
+   "source": "mémoire du projet",
+   "etat": "fait",
+   "fait": "tâches sauvegarde_hf et sauvegarde_index ; indicateur sur la page Metaculus",
+   "reste": ""
+  },
+  {
+   "date": "2026-12-05",
+   "sujet": "Z.AI (GLM Flash gratuits) en secours des briefs",
+   "source": "mémoire du projet",
+   "etat": "fait",
+   "fait": "brief.py, verif_zai.py",
+   "reste": ""
+  },
+  {
+   "date": "2026-12-05",
+   "sujet": "Reprévision dès qu'une annonce sort (défaut de Palisades)",
+   "source": "claude/plan-reprevision-sur-annonce-2026-12-05.md",
+   "etat": "en_cours",
+   "fait": "brique 1 : acteurs et sources qui trancheront, notés chaque jour (registre/questions-acteurs.jsonl)",
+   "reste": "briques 2 et 3 en ombre (veille par question, tri) : construites le 13/12 ; une semaine d'observation ; brique 4 (le bot reprévoit) après relecture et accord"
+  },
+  {
+   "date": "2026-12-06",
+   "sujet": "Briques de recherche à la main et lettres d'information",
+   "source": "claude/plan-briques-manuelles-lettres-2026-12-06.md",
+   "etat": "en_cours",
+   "fait": "onglet Briques, catégories nocturnes, propositions vérifiées, lettres en service",
+   "reste": "archivage ForecastBench (piste 6) puis familles élargies ; mécanismes par induction (à valider par l'auteur)"
+  },
+  {
+   "date": "2026-12-09",
+   "sujet": "Ménage de GitHub, tout passe par le serveur",
+   "source": "claude/menage-github-2026-12-09.md",
+   "etat": "fait",
+   "fait": "lots 1 et 2 supprimés (171 → 102 workflows) ; bot lancé par le relais du serveur",
+   "reste": "pistes non décidées : collecte UCDP par cellules et Wikipédia sur le serveur"
+  },
+  {
+   "date": "2026-12-11",
+   "sujet": "Modèle d'évaluation qui apprend (champion et challengers) pour les marchés",
+   "source": "claude/plan-apprentissage-champion-challengers-2026-12-11.md",
+   "etat": "fait",
+   "fait": "tâche apprentissage_marches chaque nuit, réglages réappris chaque mois, courbes sur la page des marchés",
+   "reste": ""
+  },
+  {
+   "date": "2026-12-11",
+   "sujet": "La lecture des énoncés vient du modèle, pas de mots-clés",
+   "source": "mémoire du projet",
+   "etat": "fait",
+   "fait": "lecture des seuils de prix par le modèle, fusionnée après relecture",
+   "reste": ""
+  },
+  {
+   "date": "2026-12-11",
+   "sujet": "Chronos-3 sur ONNX Runtime plutôt que PyTorch",
+   "source": "claude/chronos3-onnx-serveur-2026-12-12.md",
+   "etat": "fait",
+   "fait": "port ONNX, 2 relectures, installé sur le serveur",
+   "reste": ""
+  },
+  {
+   "date": "2026-12-12",
+   "sujet": "Sources osint-catalog, VoCLab exclu de la veille",
+   "source": "claude/osint-catalog-sources-2026-12-12.md",
+   "etat": "en_cours",
+   "fait": "alertes Ukraine, CCC, sanctions UK branchées ; VIEWS gardé comme étalon seulement ; veille/exclus.txt",
+   "reste": "portail GUR (lecture HTML), plus tard"
+  },
+  {
+   "date": "2026-12-12",
+   "sujet": "Veille apprise et propagation des choix (essais préenregistrés)",
+   "source": "preenregistrements/veille-apprise.md",
+   "etat": "attente",
+   "fait": "préenregistrements validés",
+   "reste": "assez de jours de tri : rappel le 18/12"
+  },
+  {
+   "date": "2026-12-12",
+   "sujet": "Point de départ quand une décision est programmée",
+   "source": "claude/resultat-depart-moment-2026-12-12.md",
+   "etat": "fait",
+   "fait": "essai gagné, en service dans le bras M (2 relectures, fenêtre ≤ 262 jours)",
+   "reste": ""
+  },
+  {
+   "date": "2026-12-12",
+   "sujet": "Autopsies : jamais « malchance » quand un mécanisme a lâché",
+   "source": "autopsie.py",
+   "etat": "en_cours",
+   "fait": "causes pas_de_mise_a_jour et decision_programmee_negligee, contrôle par le code ; Palisades et Fed refaites",
+   "reste": "lire les autopsies refaites de Zelensky, MSTR et Ir-192"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Puits des hypothèses grises et pagination de la page d'actualité",
+   "source": "preenregistrements/puits-grises.md",
+   "etat": "fait",
+   "fait": "procédure en service (dimanche 7 h 17 UTC), recherche Keenable, fichier ressources manquantes ; tableau en pages de 15",
+   "reste": "lire le premier fichier"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Tout ce qui repose sur Azure bascule temporairement sur Haiku, puis sur OVH",
+   "source": "mémoire du projet",
+   "etat": "en_cours",
+   "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur",
+   "reste": "à la réception de la clé OVH : secret, copie sur le serveur, sonde ; apprendre au compteur le prix de Haiku 5.5"
+  }
+ ]
+}
