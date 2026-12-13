@@ -1,8 +1,4 @@
 #!/data/data/com.termux/files/usr/bin/bash
-# 2026-12-13 : diagnostic de llm_demo (MNN) quand test_mnn.sh affiche « échec de la mesure ».
-D="$HOME/modeles/mnn/Qwen3-1.7B-MNN"
-for c in config-banc.json config.json; do
-  echo "== avec $c"
-  "$HOME/MNN/build/llm_demo" "$D/$c" "$HOME/modeles/mnn/prompt-256.txt" 2>&1 | tail -15
-done
-echo "== Terminé. Photo de cet écran pour Claude."
+# 2026-12-13 : le diagnostic est fait (llm_demo marche mais n'affiche pas ses vitesses) ; cette ligne de la page
+# lance désormais la mesure de vitesse chronométrée, MNN contre llama.cpp (telephone/vitesse_mnn.py).
+python "$(dirname "$0")/vitesse_mnn.py" "$@"
