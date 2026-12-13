@@ -117,6 +117,9 @@ const FONDS = {
             leg: ["< 0,1 %", "0,1-1 %", "1-5 %", "5-15 %", "15 % et plus"], titre: "Part des tests OONI bloqués sur 30 jours (sites et applications)"},
   feux: {nom: "Feux inhabituels", val: x => x.feux?.rapport ?? null, bornes: [1, 1.5, 2, 3],
          leg: ["normal ou moins", "×1-1,5", "×1,5-2", "×2-3", "×3 et plus"], titre: "Incendies détectés sur 30 jours, par rapport aux mêmes semaines des années passées"},
+  tension: {nom: "Tension qui monte (ACLED)", val: x => x.tension == null ? null : [0, 2, 3, 4][x.tension], bornes: [1, 2, 3, 4],
+            leg: ["stable ou en baisse", "", "hausse légère", "hausse marquée", "forte hausse"],
+            titre: "Violence politique des 4 dernières semaines par rapport à l'année d'avant, en 4 crans (aucun chiffre publié)", cite: true},
   couverture: {nom: "Notre couverture", val: x => x.couverture || 0, bornes: [1, 5, 15, 30],
                leg: ["aucun", "1-4", "5-14", "15-29", "30 et plus"], titre: "Compartiments de notre carte des écosystèmes qui concernent le pays"}};
 let fond = "a_venir";
@@ -130,8 +133,9 @@ Promise.all([fetch("atlas.json", {cache: "no-store"}).then(r => r.json()), fetch
   A = a; PAYS = p; monde = topojson.feature(w, w.objects.countries);
   const c = A.conflit || {};
   $("maj").textContent = `Mis à jour le ${(A.genere || "").slice(0, 10)} · questions possibles du ${A.possibles?.date || "?"} · violence observée en ${c.mois_info || "?"}`;
+  if (!A.tension) document.querySelector('#fonds [data-f="tension"]')?.remove();   // pas encore de crans ACLED
   chiffres(); tests(); dessiner(); legende();
-  $("sources").innerHTML = `Violence observée : morts de la violence organisée (État, groupes armés, contre les civils) comptés par l'UCDP (Uppsala Conflict Data Program, licence CC BY 4.0), chiffres provisoires du mois. La couche de prévision du risque arrivera avec notre nouveau modèle, qui égale le système universitaire VIEWS sur 2022-2025 : notre ancien modèle ne tenait pas la comparaison, il n'est donc pas montré ici. Calendrier : registre des moments (calendriers officiels) et élections (Wikidata). Coupures d'Internet : IODA (Georgia Tech), pays suivis seulement. Censure : OONI (tests de sites et d'applications, mesures confirmées). Feux : détections satellite (NASA FIRMS). Ce qui se prépare et ce qui bouge : <a href="possibles.html">questions possibles</a> du jour ; ${A.possibles?.sans_pays || 0} sur ${A.possibles?.total || 0} ne sont rattachées à aucun pays (thèmes mondiaux) et n'apparaissent pas sur la carte.`;
+  $("sources").innerHTML = `Violence observée : morts de la violence organisée (État, groupes armés, contre les civils) comptés par l'UCDP (Uppsala Conflict Data Program, licence CC BY 4.0), chiffres provisoires du mois. La couche de prévision du risque arrivera avec notre nouveau modèle, qui égale le système universitaire VIEWS sur 2022-2025 : notre ancien modèle ne tenait pas la comparaison, il n'est donc pas montré ici. Calendrier : registre des moments (calendriers officiels) et élections (Wikidata). Coupures d'Internet : IODA (Georgia Tech), pays suivis seulement. Censure : OONI (tests de sites et d'applications, mesures confirmées). Feux : détections satellite (NASA FIRMS). ${A.tension ? `Tension qui monte : ${esc(A.tension.citation)} ; ${esc(A.tension.filtres)} ; ${esc(A.tension.transformation)}. Seul ce cran sort de notre serveur, les données ACLED n'y sont pas. ` : ""}Ce qui se prépare et ce qui bouge : <a href="possibles.html">questions possibles</a> du jour ; ${A.possibles?.sans_pays || 0} sur ${A.possibles?.total || 0} ne sont rattachées à aucun pays (thèmes mondiaux) et n'apparaissent pas sur la carte.`;
 }).catch(e => { $("maj").textContent = "Données indisponibles : " + e; });
 
 function a3De(f) { const x = PAYS[String(f.id).padStart(3, "0")]; return x ? x.a3 : null; }
@@ -190,6 +194,7 @@ function ouvrir(a3, defaut) {
       x.coupures != null ? `Coupures d'Internet : ${x.coupures} jour(s) sur 30` : null,
       x.censure ? `Censure du réseau : ${(100 * x.censure.part).toLocaleString("fr-FR", {maximumFractionDigits: 1})} % des tests bloqués` : null,
       x.feux ? `Feux : ${x.feux.n.toLocaleString("fr-FR")} détections sur 30 jours${x.feux.rapport ? ` (×${x.feux.rapport.toLocaleString("fr-FR")} par rapport à d'habitude)` : ""}` : null,
+      x.tension != null && A.tension ? `Tension (ACLED) : ${A.tension.crans[x.tension]}` : null,
       `Notre couverture : ${x.couverture || 0} compartiment(s) de la carte`].filter(Boolean).map(esc).join("<br>")}</p>
     <h3>Questions possibles</h3>${x.prepare.length ? x.prepare.slice(0, 6).map(e => item(e, "prepare")).join("") : `<p class="vide">Rien de daté ni de soudain pour l'instant.</p>`}
     <h3>Ce qui bouge</h3>${x.bouge.length ? x.bouge.slice(0, 6).map(e => item(e, "bouge")).join("") : `<p class="vide">Aucune série au comportement inhabituel.</p>`}
@@ -199,7 +204,7 @@ function ouvrir(a3, defaut) {
 
 function legende() {
   const F = FONDS[fond];
-  $("legende").innerHTML = `${esc(F.titre)}<div class="barre">${["--r0", "--r1", "--r2", "--r3", "--r4"].map(v => `<span style="background:var(${v})"></span>`).join("")}<span style="background:var(--terre);margin-left:6px"></span></div>${esc(F.leg[0])} → ${esc(F.leg[4])} · gris : pas de donnée<br><span class="pastille" style="background:var(--prepare);width:9px;height:9px"></span> se prépare · <span class="pastille" style="background:var(--bouge);width:9px;height:9px"></span> bouge`;
+  $("legende").innerHTML = `${esc(F.titre)}<div class="barre">${["--r0", "--r1", "--r2", "--r3", "--r4"].map(v => `<span style="background:var(${v})"></span>`).join("")}<span style="background:var(--terre);margin-left:6px"></span></div>${esc(F.leg[0])} → ${esc(F.leg[4])} · gris : pas de donnée<br>${F.cite && A.tension ? `Source : <a href="https://acleddata.com">${esc(A.tension.citation)}</a>, semaines jusqu'au ${esc(A.tension.semaine_fin)} ; données transformées par nous, non approuvées par ACLED<br>` : ""}<span class="pastille" style="background:var(--prepare);width:9px;height:9px"></span> se prépare · <span class="pastille" style="background:var(--bouge);width:9px;height:9px"></span> bouge`;
 }
 
 function chiffres() {

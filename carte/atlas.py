@@ -194,6 +194,33 @@ def feux(bot: Path, a2: dict, auj: date, jours: int = 30) -> dict[str, dict]:
     return out
 
 
+ALIAS_ACLED = {"democratic republic of congo": "COD", "republic of congo": "COG", "ivory coast": "CIV", "eswatini": "SWZ",
+               "east timor": "TLS", "cape verde": "CPV", "kosovo": "XKX", "palestine": "PSE", "turkey": "TUR",
+               "czech republic": "CZE", "north macedonia": "MKD", "macedonia": "MKD", "micronesia": "FSM",
+               "bahamas": "BHS", "gambia": "GMB", "vatican city": "VAT", "caribbean netherlands": "BES",
+               "saint-barthelemy": "BLM", "russia": "RUS", "iran": "IRN", "syria": "SYR", "vietnam": "VNM",
+               "laos": "LAO", "south korea": "KOR", "north korea": "PRK", "bolivia": "BOL", "venezuela": "VEN",
+               "tanzania": "TZA", "moldova": "MDA", "taiwan": "TWN", "brunei": "BRN", "falkland islands": "FLK",
+               "virgin islands, british": "VGB", "virgin islands, u.s.": "VIR", "curacao": "CUW", "reunion": "REU", "saint-martin": "MAF", "united states": "USA", "united kingdom": "GBR"}
+
+
+def tension(T: dict, pays: dict) -> tuple[dict[str, int], list[str]]:
+    """Crans de tension ACLED (0 à 3, seule chose publiée des données ACLED) rattachés aux codes pays de la carte."""
+    noms = {}
+    for v in pays.values():
+        for n in (v.get("en"), v.get("commun"), v.get("fr")):
+            if n:
+                noms.setdefault(n.lower(), v["a3"])
+    out, inconnus = {}, []
+    for nom, k in (T.get("pays") or {}).items():
+        a3 = ALIAS_ACLED.get(nom.lower()) or noms.get(nom.lower())
+        if a3:
+            out[a3] = max(out.get(a3, 0), int(k))
+        else:
+            inconnus.append(nom)
+    return out, sorted(inconnus)
+
+
 def principal(bot: Path) -> dict:
     pays = lire(PAYS, {})
     a3_nom = {v["a3"]: (v.get("commun") or v["fr"]) for v in pays.values()}
@@ -206,7 +233,8 @@ def principal(bot: Path) -> dict:
 
     def fiche(a3):
         return P.setdefault(a3, {"nom": a3_nom.get(a3, a3), "conflit": None, "prepare": [], "bouge": [], "a_venir": [],
-                                 "coupures": None, "censure": None, "feux": None, "couverture": 0})
+                                 "coupures": None, "censure": None, "feux": None, "tension": None,
+                                 "couverture": 0})
     c = lire(bot / "registre" / "brique-conflit" / "carte.json", {}) or {}
     for x in c.get("pays", []):
         fiche(x["iso3"])["conflit"] = {"p": x["p"], "morts": x.get("morts_mois_info")}
@@ -226,6 +254,10 @@ def principal(bot: Path) -> dict:
         fiche(a3)["censure"] = x
     for a3, x in feux(bot, a2, auj).items():
         fiche(a3)["feux"] = x
+    T = lire(bot / "registre" / "acled-tension.json", {}) or {}
+    t_pays, t_inconnus = tension(T, pays)
+    for a3, k in t_pays.items():
+        fiche(a3)["tension"] = k
     for lieux in comp_pays.values():
         for a3 in set(lieux):
             fiche(a3)["couverture"] += 1
@@ -236,6 +268,8 @@ def principal(bot: Path) -> dict:
            "possibles": {"date": (L or {}).get("date"), "total": len((L or {}).get("possibles", [])),
                          "sans_pays": sum(1 for p in (L or {}).get("possibles", [])
                                           if not (set(comp_pays.get(p.get("compartiment"), [])) | pays_du_texte(p.get("nom", ""), motifs)))},
+           "tension": {k: T.get(k) for k in ("titre", "citation", "acces", "semaine_fin", "filtres", "transformation", "crans")}
+                      | {"inconnus": t_inconnus} if T else None,
            "pays": P,
            "tests": {"total": len(V), "gagnes": sum(v["gagne"] is True for v in V), "perdus": sum(v["gagne"] is False for v in V),
                      "liste": V}}
