@@ -14,9 +14,9 @@
    "date": "2026-12-02",
    "sujet": "Fiches de procédure par famille de questions",
    "source": "claude/plan-fiches-procedure-2026-12-02.md",
-   "etat": "a_faire",
-   "fait": "famille 1 : lecture par règles essayée puis rejetée au banc ; la lecture des énoncés passe par le modèle (décision du 11/12, en service)",
-   "reste": "fiches des familles 2 à 4 (conflit, accords, élections, procédures, technologie) jamais construites : reprendre famille par famille, mesure préenregistrée"
+   "etat": "en_cours",
+   "fait": "famille 1 : lecture par règles rejetée, lecture par le modèle (11/12) ; forme réduite validée le 13/12 (6 h 52) : mesure préenregistrée preenregistrements/familles-sans-etapes.md lancée (bras M contre p_S, 5 groupes)",
+   "reste": "verdict de la mesure : construire les fiches des groupes qui perdent, sinon retirer cette décision"
   },
   {
    "date": "2026-12-03",
@@ -46,9 +46,9 @@
    "date": "2026-12-05",
    "sujet": "Reprévision dès qu'une annonce sort (défaut de Palisades)",
    "source": "claude/plan-reprevision-sur-annonce-2026-12-05.md",
-   "etat": "en_cours",
-   "fait": "brique 1 : acteurs et sources qui trancheront, notés chaque jour (registre/questions-acteurs.jsonl)",
-   "reste": "briques 2 et 3 en ombre (veille par question, tri) : construites le 13/12 ; une semaine d'observation ; brique 4 (le bot reprévoit) après relecture et accord"
+   "etat": "fait",
+   "fait": "brique 1 : acteurs notés chaque jour ; briques 2 à 4 appliquées directement le 13/12 (décision de l'auteur, 6 h 26) : veille Keenable 2 fois par jour, tri par le code puis par un petit modèle, file registre/a-reprevoir.jsonl lue par le bot et le relais ; au plus 5 par jour, une par question tous les 3 jours ; ALPHABET_REPREVISION_ANNONCE=0 coupe",
+   "reste": "lire le premier bilan (registre/reprevision.json) et les premières reprévisions"
   },
   {
    "date": "2026-12-06",

@@ -1,17 +1,17 @@
 {
- "genere_le": "2026-12-12T19:20+00:00",
+ "genere_le": "2026-12-13T07:21+00:00",
  "stats": {
   "questions": 165,
   "binaires": 66,
-  "ouvertes": 101,
-  "a_relever": 33,
-  "resolues": 31,
-  "resolues_binaires": 10,
-  "taux_reussite": 0.5,
-  "brier_moyen": 0.326,
-  "score_reference_moyen": -31.43,
+  "ouvertes": 84,
+  "a_relever": 48,
+  "resolues": 33,
+  "resolues_binaires": 11,
+  "taux_reussite": 0.545,
+  "brier_moyen": 0.297,
+  "score_reference_moyen": -20.864,
   "avec_brique": 6,
-  "prochaine_echeance": "2026-12-12",
+  "prochaine_echeance": "2026-12-14",
   "calibration": [
    {
     "tranche": "0-20 %",
@@ -30,34 +30,41 @@
     "n": 2,
     "prevision_moyenne": 0.75,
     "part_oui": 0.5
+   },
+   {
+    "tranche": "80-100 %",
+    "n": 1,
+    "prevision_moyenne": 0.9,
+    "part_oui": 1.0
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-12T17:59Z",
-   "autopsies": 10,
+   "calcule_le": "2026-12-13T04:04Z",
+   "autopsies": 11,
    "causes": {
-    "malchance": {
-     "n": 3,
-     "gain_moyen": -26.6
+    "pas_de_mise_a_jour": {
+     "n": 2,
+     "gain_moyen": -65.0
     },
     "mauvaise_lecture": {
-     "n": 2,
-     "gain_moyen": -12.5
+     "n": 3,
+     "gain_moyen": -25.3
     },
     "bonne_prevision": {
-     "n": 4,
-     "gain_moyen": 52.8
+     "n": 5,
+     "gain_moyen": 61.4
     },
-    "pas_de_mise_a_jour": {
+    "decision_programmee_negligee": {
      "n": 1,
-     "gain_moyen": -60.8
+     "gain_moyen": 83.1
     }
    },
    "types_de_pistes": {
-    "recherche": 10,
-    "calibration": 10,
-    "lecture": 7,
-    "autre": 3
+    "recherche": 11,
+    "calibration": 11,
+    "autre": 4,
+    "lecture": 5,
+    "question": 1
    },
    "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
   },
@@ -66,6 +73,11 @@
     "n": 10,
     "taux_reussite": 0.5,
     "score_reference_moyen": -31.43
+   },
+   "accords (guerres, rencontres, justice…)": {
+    "n": 1,
+    "taux_reussite": 1.0,
+    "score_reference_moyen": 84.8
    }
   }
  },
@@ -104,29 +116,29 @@
    "brier": 0.5625,
    "score_reference": -100.0,
    "autopsie": {
-    "cause": "malchance",
-    "explication": "La justification donnait un argument clair en faveur du déplacement (préférence des leaders, précédents récents) et listait explicitement les scénarios menant à un non‑départ; il n'y avait pas d'annulation publique connue au 16/11. Le refus final semble dû à un évènement de dernière minute ou décision opérationnelle imprévisible pour le modèle.",
-    "fait_decisif": "",
+    "cause": "pas_de_mise_a_jour",
+    "explication": "La prévision s'appuyait sur le statu quo et était plausible à J‑10, mais un fait décisif intervenu après la date de prévision et avant le sommet (annulation ou participation à distance annoncée) n'a pas été intégré. Le bot n'a pas révisé sa probabilité en réaction à cette information nouvelle.",
+    "fait_decisif": "Annonce publique d'une absence/participation à distance de Volodymyr Zelenskyy au Special European Council",
     "fait_dans_la_justification": "non",
-    "qualite_raisonnement": "bonne",
+    "qualite_raisonnement": "moyenne",
     "pistes": [
      {
-      "piste": "Surveiller activement sources officielles et communications de la présidence ukrainienne et du Consilium dans les jours précédant l'événement pour capter une annulation ou changement logistique imminent.",
+      "piste": "Surveiller activement les communiqués officiels (Présidence ukrainienne, Consilium, bureaux des présidents du Conseil/Commission) dans les jours précédant un sommet et vérifier les listes de participants publiées.",
       "type": "recherche"
      },
      {
-      "piste": "Ajuster la pondération du 'risque opérationnel' en période de guerre (évènements de haute volatilité) plutôt que compter surtout sur le statu quo pour les horizons courts.",
+      "piste": "Réduire légèrement la confiance pour des choix dépendant d'événements à court terme en temps de guerre; expliciter un intervalle de probabilité plus large pour refléter le risque élevé de changements de dernière minute.",
       "type": "calibration"
      },
      {
-      "piste": "Documenter et quantifier l'historique des annulations de dernière minute pour déplacements officiels en contexte de conflit afin d'améliorer l'estimation du tail risk.",
-      "type": "lecture"
+      "piste": "Mettre en place des mises à jour automatiques ou des alertes sur annonces de déplacements officiels pour réviser rapidement les prévisions à l'approche de l'échéance.",
+      "type": "autre"
      }
     ],
     "reference": 0.5,
     "reference_origine": "50 %",
     "gain_sur_reference": -69.3,
-    "autopsie_le": "2026-12-07T10:29Z"
+    "autopsie_le": "2026-12-13T04:04Z"
    }
   },
   {
@@ -340,29 +352,29 @@
    "brier": 0.49,
    "score_reference": -73.7,
    "autopsie": {
-    "cause": "malchance",
-    "explication": "La justification a identifié les bons catalyseurs (ventes liées à MSCI, ATM/8‑K, pression BTC) et a estimé un risque non nul; la réalisation d'un de ces scénarios d'impact avant l'échéance relève d'une issue adverse plausible mais prévue. L'événement tombé (close < $100) n'implique pas que le raisonnement était erroné.",
-    "fait_decisif": "Exécution front‑loaded de ventes indices/ATM et/ou mouvement baissier du bitcoin provoquant une baisse >9% avant le 27/11.",
+    "cause": "mauvaise_lecture",
+    "explication": "Le modèle a identifié les bons mécanismes (vente MSCI/ATM, volatilité Bitcoin) mais leur probabilité et impact ont été sous‑estimés : l'option d'un front‑loading important des ventes a été considérée possible plutôt que suffisamment plausible pour augmenter nettement la probabilité. La prévision a donc sous‑pondéré le risque d'exécution rapide de grosses ventes dans une fenêtre de faible liquidité.",
+    "fait_decisif": "",
     "fait_dans_la_justification": "oui",
-    "qualite_raisonnement": "bonne",
+    "qualite_raisonnement": "moyenne",
     "pistes": [
      {
-      "piste": "Mettre en place une surveillance automatisée des 8‑K/filings et des annonces MSCI entre la date de prévision et l'échéance pour capter précocement les signaux de ventes front‑loaded.",
+      "piste": "Surveiller et intégrer systématiquement les dépôts 8‑K/SEC, estimations publiques de volumes d'index et ordres connus entre la date de prévision et l'échéance pour quantifier le risque d'exécution front‑loaded.",
       "type": "recherche"
      },
      {
-      "piste": "Quantifier la probabilité en se fondant sur fréquences historiques d'écarts >=9% sur horizons similaires et sur l'historique de réactions aux suppressions MSCI/ventes ATM pour rendre la probabilité moins heuristique.",
+      "piste": "Réviser la calibration pour actions à forte exposition à un actif volatile et à événements programmés (exclusion d'indice) en augmentant la probabilité de mouvements extrêmes sur courtes fenêtres.",
       "type": "calibration"
      },
      {
-      "piste": "Rechercher explicitement estimations publiques (ex. montants d'ETF/index trackers) et tout calendrier précis d'exécution connu au moment de la prévision pour réduire l'incertitude sur l'ampleur potentielle des ventes.",
+      "piste": "Donner plus de poids au scénario d'exécution rapide (front‑loading) quand des acteurs passifs avec montants significatifs sont explicitement identifiés, surtout en période de faible liquidité (séances raccourcies).",
       "type": "lecture"
      }
     ],
     "reference": 0.5,
     "reference_origine": "50 %",
     "gain_sur_reference": -51.1,
-    "autopsie_le": "2026-12-07T10:29Z"
+    "autopsie_le": "2026-12-13T04:04Z"
    }
   },
   {
@@ -582,29 +594,29 @@
    "brier": 0.0625,
    "score_reference": 58.5,
    "autopsie": {
-    "cause": "malchance",
-    "explication": "Le pronostic était raisonnable compte tenu de la mobilisation des autorités et de la nature détectable des sources, et il a échoué parce qu'aucune confirmation publique n'est parvenue dans la fenêtre courte. La prévision évaluait correctement les facteurs d'accélération et de freinage et la défaite tient à la distribution probabiliste (événement peu probable mais possible).",
-    "fait_decisif": "Aucune confirmation publique émise par la NNRA, le gouvernement fédéral ou les autorités de Rivers State avant le 28 novembre 2026.",
+    "cause": "bonne_prevision",
+    "explication": "La prévision anticipait correctement la forte probabilité d'absence de confirmation publique sur un court délai en dépit de l'action des autorités ; l'issue (NON) est cohérente avec l'estimation basse. Le raisonnement pesait facteurs opérationnels et pratiques de communication de l'NNRA de façon pertinente.",
+    "fait_decisif": "Aucune confirmation publique émise par NNRA/Rivers/fédéral avant la date butoir.",
     "fait_dans_la_justification": "oui",
     "qualite_raisonnement": "bonne",
     "pistes": [
      {
-      "piste": "Suivre systématiquement les canaux officiels NNRA, ministères fédéraux et comptes gouvernementaux d'États pour capter les confirmations rapides ou retours d'information non médiatisés.",
+      "piste": "Surveiller systématiquement comptes officiels NNRA, Rivers State et IAEA et bases de données de communiqués pour construire une série historique de confirmations publiques et estimer mieux les délais typiques de publication.",
       "type": "recherche"
      },
      {
-      "piste": "Recaler la pondération entre probabilité de récupération physique et probabilité de confirmation publique pour courtes fenêtres, en se basant sur historique précis de communications de la NNRA.",
+      "piste": "Tenir un enregistrement des performances passées sur horizons courts (jours–semaines) pour ajuster les probabilités quand le délai est très court et les communications institutionnelles irrégulières.",
       "type": "calibration"
      },
      {
-      "piste": "Clarifier et citer explicitement la définition opérationnelle de « confirmation publique » utilisée (communiqué officiel, déclaration ministérielle, presse gouvernementale) pour éviter ambiguïtés d'interprétation.",
-      "type": "lecture"
+      "piste": "Clarifier à l'avance si les déclarations du licensee ou médias locaux non vérifiés doivent être considérées comme 'confirmation publique' pour réduire l'ambiguïté d'éligibilité des sources.",
+      "type": "question"
      }
     ],
     "reference": 0.5,
     "reference_origine": "50 %",
     "gain_sur_reference": 40.5,
-    "autopsie_le": "2026-12-07T10:29Z"
+    "autopsie_le": "2026-12-13T04:04Z"
    }
   },
   {
@@ -747,29 +759,25 @@
    "brier": 0.5184,
    "score_reference": -83.7,
    "autopsie": {
-    "cause": "bonne_prevision",
-    "explication": "La prévision attribuait une probabilité modérée à une hausse de la médiane en tenant compte de la réunion SEP programmée et du besoin d'un déplacement d'environ +0,25 pt — c'est exactement ce qui s'est produit. Le raisonnement a correctement repéré le mécanisme décisif (la publication du dot plot le 9 décembre) et la probabilité donnée était cohérente avec l'incertitude décrite.",
-    "fait_decisif": "Publication du Summary of Economic Projections (dot plot) du FOMC montrant la médiane 2027 > 4.3%.",
-    "fait_dans_la_justification": "non",
+    "cause": "decision_programmee_negligee",
+    "explication": "La prévision considérait explicitement la réunion programmée du 9 décembre et évaluait le mouvement requis (+≈0,25 pt) pour franchir 4,3%, donc le modèle a identifié correctement le mécanisme. L'événement attendu (SEP/dot plot ajusté au‑dessus de 4,3%) s'est produit malgré la probabilité modérée assignée; c'est une réalisation de faible probabilité, pas une erreur de raisonnement évidente.",
+    "fait_decisif": "La publication du Summary of Economic Projections le 2026-12-09 a montré une médiane pour fin‑2027 au dessus de 4,3%.",
+    "fait_dans_la_justification": "oui",
     "qualite_raisonnement": "bonne",
     "pistes": [
      {
-      "piste": "Surveiller et intégrer plus systématiquement les anticipations du marché et les sondages internes des membres du FOMC dans les jours précédant la SEP.",
-      "type": "recherche"
-     },
-     {
-      "piste": "Ajuster légèrement les probabilités de base quand un événement programmé (SEP) peut produire un saut discret — par exemple augmenter la probabilité de queues si plusieurs membres hawkish sont connus.",
+      "piste": "Ajuster la calibration probabiliste pour mieux refléter la queue droite dans situations où une petite bascule de quelques votants peut inverser le résultat (considérer scénarios conditionnels plus explicites).",
       "type": "calibration"
      },
      {
-      "piste": "Clarifier numériquement le nombre de voix/dots nécessaires pour franchir le seuil afin de mieux quantifier la fragilité du statut quo.",
-      "type": "lecture"
+      "piste": "Surveiller de près, dans les jours précédant la réunion, les déclarations publiques et votes récents des membres clés pour capter des basculements probables qui auraient augmenté la probabilité avant l'échéance.",
+      "type": "recherche"
      }
     ],
     "reference": 0.122,
     "reference_origine": "taux de base annoncé",
     "gain_sur_reference": 83.1,
-    "autopsie_le": "2026-12-12T17:59Z"
+    "autopsie_le": "2026-12-12T20:27Z"
    }
   },
   {
@@ -1241,17 +1249,8 @@
    "echeance": "2026-12-12",
    "prevision_texte": "Another team (49%)",
    "date_prevision": "2026-12-05",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-06",
-     "titre": "Le tournoi de football de l'Atush Cup 2026 instrumentalisé par les médias d'État chinois",
-     "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/"
-    }
-   ],
-   "briefs_compartiments": [
-    "competitions-culture:forme"
-   ]
+   "statut": "résolue",
+   "issue": "Boston Celtics"
   },
   {
    "id": "47092",
@@ -1263,37 +1262,7 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 30",
    "date_prevision": "2026-11-30",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-06",
-     "titre": "Renouveau des combats dans l'est de la RDC près d'Uvira et craintes d'une reprise par les rebelles",
-     "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-07",
-     "titre": "Les États-Unis mènent une nouvelle frappe meurtrière contre un bateau suspect dans la mer des Caraïbes",
-     "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-07",
-     "titre": "Allemagne : livraison accélérée de missiles IRIS-T SLM à l'Ukraine",
-     "url": "https://www.hartpunkt.de/ukraine-deutschland-liefert-kurzfristig-weitere-flugkoerper-iris-t-slm/"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves"
-    },
-    {
-     "jour": "2026-12-11",
-     "titre": "Les revendications de victoires militaires russes contestées et raillées",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/"
-    }
-   ],
-   "briefs_compartiments": [
-    "militaire:forces"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47115",
@@ -1305,7 +1274,7 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 1 000",
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47133",
@@ -1322,7 +1291,7 @@
    "echeance": "2026-12-12",
    "prevision": 0.65,
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47135",
@@ -1334,7 +1303,7 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 1 710",
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47143",
@@ -1351,7 +1320,7 @@
    "echeance": "2026-12-12",
    "prevision": 0.55,
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47144",
@@ -1363,7 +1332,7 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 6",
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47147",
@@ -1380,7 +1349,7 @@
    "echeance": "2026-12-12",
    "prevision": 0.14,
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47148",
@@ -1397,17 +1366,7 @@
    "echeance": "2026-12-12",
    "prevision": 0.35,
    "date_prevision": "2026-12-01",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-11",
-     "titre": "Trump says will extend China trade truce",
-     "url": "https://www.thehindu.com/news/international/trump-says-will-extend-china-trade-truce/article71801264.ece"
-    }
-   ],
-   "briefs_compartiments": [
-    "organisations-internationales:commerce_mondial"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47150",
@@ -1419,7 +1378,7 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 3 800",
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47151",
@@ -1436,7 +1395,7 @@
    "echeance": "2026-12-12",
    "prevision": 0.37,
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47154",
@@ -1448,7 +1407,7 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 61 447",
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47156",
@@ -1460,7 +1419,7 @@
    "echeance": "2026-12-12",
    "prevision_texte": "Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law) (50%)",
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47158",
@@ -1472,39 +1431,7 @@
    "echeance": "2026-12-12",
    "prevision_texte": "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026) (36%)",
    "date_prevision": "2026-12-02",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-05",
-     "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
-     "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
-     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
-     "url": "https://tass.com/world/2231571"
-    },
-    {
-     "jour": "2026-12-10",
-     "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
-     "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans"
-    },
-    {
-     "jour": "2026-12-10",
-     "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
-     "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats"
-    }
-   ],
-   "briefs_compartiments": [
-    "calendriers-echeances:dates_limites",
-    "politique-americaine:congres",
-    "politique-interieure:procedures"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47159",
@@ -1521,39 +1448,7 @@
    "echeance": "2026-12-12",
    "prevision": 0.22,
    "date_prevision": "2026-12-02",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-05",
-     "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
-     "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Sénégal réitère son appui à la CPI face aux sanctions",
-     "url": "https://fr.allafrica.com/stories/202612040533.html"
-    },
-    {
-     "jour": "2026-12-08",
-     "titre": "L'UNHRC demande à la Birmanie de respecter l'arrêt de la CIJ sur le génocide des Rohingyas",
-     "url": "https://www.thehindu.com/news/international/unhrc-adopts-call-for-myanmar-to-comply-with-icj-genocide-ruling/article71789829.ece"
-    },
-    {
-     "jour": "2026-12-10",
-     "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
-     "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans"
-    },
-    {
-     "jour": "2026-12-10",
-     "titre": "US House passes Chinese car ban after lengthy negotiations",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations"
-    }
-   ],
-   "briefs_compartiments": [
-    "calendriers-echeances:dates_limites",
-    "organisations-internationales:justice_internationale",
-    "politique-interieure:procedures"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47160",
@@ -1570,39 +1465,7 @@
    "echeance": "2026-12-12",
    "prevision": 0.43,
    "date_prevision": "2026-12-02",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-05",
-     "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
-     "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
-     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
-     "url": "https://tass.com/world/2231571"
-    },
-    {
-     "jour": "2026-12-10",
-     "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
-     "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans"
-    },
-    {
-     "jour": "2026-12-10",
-     "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
-     "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats"
-    }
-   ],
-   "briefs_compartiments": [
-    "calendriers-echeances:dates_limites",
-    "politique-americaine:congres",
-    "politique-interieure:procedures"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46884",
@@ -1634,11 +1497,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-05",
-     "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
-     "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "EFF analyse les enjeux de MozFest 2026 sur les droits numériques et l'IA",
      "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026"
@@ -1657,6 +1515,11 @@
      "jour": "2026-12-11",
      "titre": "Contre l’idée d’une course à l’IA à somme nulle entre les États-Unis et la Chine",
      "url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Échange de souveraineté française contre investissements allemands dans la défense selon Harmattan AI",
+     "url": "https://legrandcontinent.eu/fr/2026/12/10/le-pdg-de-harmattan-ai-juge-logique-dechanger-de-la-souverainete-sur-la-dissuasion-francaise-contre-des-investissements-allemands-dans-la-defense/"
     }
    ],
    "briefs_compartiments": [
@@ -1828,14 +1691,14 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-05",
-     "titre": "Dangote Petroleum intègre l'indice MSCI Global Standard 15 jours après son introduction en bourse",
-     "url": "https://fr.allafrica.com/stories/202612040619.html"
-    },
-    {
      "jour": "2026-12-08",
      "titre": "Annulation du projet de fusion Tesla-SpaceX en raison d'un désaccord sur les valorisations",
      "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
     }
    ],
    "briefs_compartiments": [
@@ -1876,7 +1739,17 @@
    "echeance": "2026-12-18",
    "prevision_texte": "médiane ≈ 3",
    "date_prevision": "2026-12-04",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "Londres prépare des représailles contre l'Argentine sur le pétrole des Malouines",
+     "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "briefs_compartiments": [
+    "energie-mondiale:decisions"
+   ]
   },
   {
    "id": "47173",
@@ -1891,14 +1764,14 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-05",
-     "titre": "Dangote Petroleum intègre l'indice MSCI Global Standard 15 jours après son introduction en bourse",
-     "url": "https://fr.allafrica.com/stories/202612040619.html"
-    },
-    {
      "jour": "2026-12-08",
      "titre": "Annulation du projet de fusion Tesla-SpaceX en raison d'un désaccord sur les valorisations",
      "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
     }
    ],
    "briefs_compartiments": [
@@ -1999,7 +1872,17 @@
    "echeance": "2026-12-21",
    "prevision_texte": "médiane ≈ 105 000 000",
    "date_prevision": "2026-11-26",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-12",
+     "titre": "China’s cinemas turn to live NBA and esports screenings to offset box office slump",
+     "url": "https://www.scmp.com/business/china-business/article/3377382/chinas-cinemas-turn-live-nba-and-esports-screenings-offset-box-office-slump"
+    }
+   ],
+   "briefs_compartiments": [
+    "medias-diffusion:cinema_series"
+   ]
   },
   {
    "id": "47030",
@@ -2016,7 +1899,17 @@
    "echeance": "2026-12-21",
    "prevision": 0.36,
    "date_prevision": "2026-11-30",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-12",
+     "titre": "China’s cinemas turn to live NBA and esports screenings to offset box office slump",
+     "url": "https://www.scmp.com/business/china-business/article/3377382/chinas-cinemas-turn-live-nba-and-esports-screenings-offset-box-office-slump"
+    }
+   ],
+   "briefs_compartiments": [
+    "medias-diffusion:cinema_series"
+   ]
   },
   {
    "id": "47191",
@@ -2162,11 +2055,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-05",
-     "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
-     "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "La Chine envoie des souris en orbite pour une expérience inédite de mesure sans fil de l'activité cérébrale",
      "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment"
@@ -2185,6 +2073,11 @@
      "jour": "2026-12-09",
      "titre": "Hyon lance un GPU rivalisant avec les produits internationaux",
      "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Contrat de maintenance décennal pour les avions Typhoon de la RAF",
+     "url": "https://ukdefencejournal.org.uk/typhoon-support-deal-to-keep-raf-jets-flying-for-a-decade/"
     }
    ],
    "briefs_compartiments": [
@@ -2217,11 +2110,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-05",
-     "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
-     "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "EFF analyse les enjeux de MozFest 2026 sur les droits numériques et l'IA",
      "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026"
@@ -2240,6 +2128,11 @@
      "jour": "2026-12-11",
      "titre": "Contre l’idée d’une course à l’IA à somme nulle entre les États-Unis et la Chine",
      "url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Échange de souveraineté française contre investissements allemands dans la défense selon Harmattan AI",
+     "url": "https://legrandcontinent.eu/fr/2026/12/10/le-pdg-de-harmattan-ai-juge-logique-dechanger-de-la-souverainete-sur-la-dissuasion-francaise-contre-des-investissements-allemands-dans-la-defense/"
     }
    ],
    "briefs_compartiments": [
@@ -2538,11 +2431,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-05",
-     "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
-     "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "EFF analyse les enjeux de MozFest 2026 sur les droits numériques et l'IA",
      "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026"
@@ -2561,6 +2449,11 @@
      "jour": "2026-12-11",
      "titre": "Contre l’idée d’une course à l’IA à somme nulle entre les États-Unis et la Chine",
      "url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Échange de souveraineté française contre investissements allemands dans la défense selon Harmattan AI",
+     "url": "https://legrandcontinent.eu/fr/2026/12/10/le-pdg-de-harmattan-ai-juge-logique-dechanger-de-la-souverainete-sur-la-dissuasion-francaise-contre-des-investissements-allemands-dans-la-defense/"
     }
    ],
    "briefs_compartiments": [
@@ -2610,6 +2503,16 @@
      "jour": "2026-12-11",
      "titre": "Australia backs Pakistan’s counterterror efforts",
      "url": "https://www.dawn.com/news/2050485/australia-backs-pakistans-counterterror-efforts"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit"
+    },
+    {
+     "jour": "2026-12-13",
+     "titre": "Conclusion des négociations commerciales entre l'Inde et le Canada",
+     "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece"
     }
    ],
    "briefs_compartiments": [
@@ -2746,45 +2649,42 @@
    "echeance": "2027-01-01",
    "prevision": 0.9,
    "date_prevision": "2026-11-25",
-   "statut": "ouverte",
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": true,
+   "brier": 0.01,
+   "score_reference": 84.8,
    "brique": {
     "brique": "accords (guerres, rencontres, justice…)",
     "p_bot": 0.9,
     "p_poste": 0.75,
     "le": "2026-11-25"
    },
-   "briefs": [
-    {
-     "jour": "2026-12-07",
-     "titre": "Medium suspend un compte ayant publié un faux échange Macron-Burnham sur un blocus de Kaliningrad et de la Crimée",
-     "url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea"
-    },
-    {
-     "jour": "2026-12-07",
-     "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
-     "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece"
-    },
-    {
-     "jour": "2026-12-07",
-     "titre": "Trump demande une baisse massive des taux avant la réunion de la Fed",
-     "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-08",
-     "titre": "Trump menace de réduire l'aide à l'Ukraine et de modifier la présence militaire américaine en cas de blocage du budget",
-     "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-10",
-     "titre": "Ukraine, États-Unis et Europe évaluent des négociations de paix avec la Russie",
-     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss"
-    }
-   ],
-   "briefs_compartiments": [
-    "dirigeants-elus:executifs",
-    "politique-americaine:executif",
-    "russie-ukraine:negociations"
-   ]
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La prévision penchait pour le Oui et une conversation téléphonique confirmée a bien eu lieu; le raisonnement s'appuyait sur un signal d'actualité précis et sur la dynamique des contacts. La probabilité élevée était justifiée par l'information disponible à la date.",
+    "fait_decisif": "rapport d'un appel téléphonique entre Trump et Poutine daté du 25 novembre 2026",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Vérifier dès publication l'existence d'autres confirmations indépendantes (agences internationales, déclarations officielles) pour réduire le risque lié à une seule source liée au Kremlin.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Modérer l'intervalle de confiance quand la haute probabilité repose principalement sur un unique rapport non occidental, et expliciter l'impact de scénarios d'erreur de source sur la probabilité finale.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Clarifier systématiquement dans la justification que la fenêtre de résolution commence après une date précise et que les rapports antérieurs doivent être datés et qualifiés pour satisfaire le critère.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.225,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 138.6,
+    "autopsie_le": "2026-12-13T04:04Z"
+   }
   },
   {
    "id": "47017",
@@ -2829,6 +2729,16 @@
      "jour": "2026-12-11",
      "titre": "Australia backs Pakistan’s counterterror efforts",
      "url": "https://www.dawn.com/news/2050485/australia-backs-pakistans-counterterror-efforts"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit"
+    },
+    {
+     "jour": "2026-12-13",
+     "titre": "Conclusion des négociations commerciales entre l'Inde et le Canada",
+     "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece"
     }
    ],
    "briefs_compartiments": [
@@ -3193,11 +3103,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-05",
-     "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
-     "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "La Chine envoie des souris en orbite pour une expérience inédite de mesure sans fil de l'activité cérébrale",
      "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment"
@@ -3216,6 +3121,11 @@
      "jour": "2026-12-09",
      "titre": "Hyon lance un GPU rivalisant avec les produits internationaux",
      "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Contrat de maintenance décennal pour les avions Typhoon de la RAF",
+     "url": "https://ukdefencejournal.org.uk/typhoon-support-deal-to-keep-raf-jets-flying-for-a-decade/"
     }
    ],
    "briefs_compartiments": [
@@ -3293,11 +3203,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-05",
-     "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
-     "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "EFF analyse les enjeux de MozFest 2026 sur les droits numériques et l'IA",
      "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026"
@@ -3316,6 +3221,11 @@
      "jour": "2026-12-11",
      "titre": "Contre l’idée d’une course à l’IA à somme nulle entre les États-Unis et la Chine",
      "url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Échange de souveraineté française contre investissements allemands dans la défense selon Harmattan AI",
+     "url": "https://legrandcontinent.eu/fr/2026/12/10/le-pdg-de-harmattan-ai-juge-logique-dechanger-de-la-souverainete-sur-la-dissuasion-francaise-contre-des-investissements-allemands-dans-la-defense/"
     }
    ],
    "briefs_compartiments": [
@@ -3353,6 +3263,16 @@
      "jour": "2026-12-12",
      "titre": "Le mandat d'Elvira Nabiullina à la tête de la Banque centrale de Russie limité à trois mandats, mais Poutine envisage un quatrième",
      "url": "https://meduza.io/en/feature/2026/12/12/russian-law-limits-central-bank-chief-elvira-nabiullina-to-three-terms-but-putin-has-already-promised-to-back-her-for-a-fourth-a-new-documentary-premiering-on-meduza-tells-her-story"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Denmark wanted tougher limits on visas for Russian tourists, Euronews reports, but the EU’s new sanctions package bans only Russian soldiers for now",
+     "url": "https://meduza.io/en/news/2026/12/11/denmark-wanted-tougher-limits-on-visas-for-russian-tourists-euronews-reports-but-the-eu-s-new-sanctions-package-bans-only-russian-soldiers-for-now"
+    },
+    {
+     "jour": "2026-12-13",
+     "titre": "Demande d'aide d'un historien auprès d'une entité russe sanctionnée",
+     "url": "https://www.occrp.org/en/project/dear-compatriots/a-latvia-based-historian-told-reporters-he-didnt-seek-funding-from-a-sanctioned-russian-organization-shortly-after-he-applied-for-more"
     }
    ],
    "briefs_compartiments": [
@@ -3442,7 +3362,40 @@
    "echeance": "2027-01-03",
    "prevision_texte": "médiane ≈ 68",
    "date_prevision": "2026-12-12",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-08",
+     "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
+     "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Des milliers de manifestants dénoncent les règles électorales au Mexique en 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Rétrospective sur les manifestations de la place Bolotnaïa en 2011",
+     "url": "https://meduza.io/en/feature/2026/12/10/fifteen-years-ago-russia-witnessed-the-most-remarkable-wave-of-civic-protest-in-its-recent-history-this-was-the-bolotnaya-square-movement"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Netanyahu is the master of the political comeback. Will this time be different?",
+     "url": "https://www.middleeasteye.net/news/netanyahu-master-political-comeback-will-time-be-different"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Von der Leyen rules out third term as European Commission chief",
+     "url": "https://tass.com/world/2233331"
+    }
+   ],
+   "briefs_compartiments": [
+    "calendriers-echeances:elections",
+    "dirigeants-elus:mandats_succession",
+    "politique-interieure:dirigeants",
+    "politique-interieure:elections"
+   ]
   },
   {
    "id": "46897",
@@ -3518,11 +3471,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-05",
-     "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
-     "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions"
-    },
-    {
      "jour": "2026-12-06",
      "titre": "Blessures parmi les forces de l'ordre libanaises lors de manifestations du Hezbollah",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
@@ -3541,6 +3489,11 @@
      "jour": "2026-12-10",
      "titre": "US House passes Chinese car ban after lengthy negotiations",
      "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Disciplinary proceedings cannot be initiated one year after retirement: LHC",
+     "url": "https://www.dawn.com/news/2050192/disciplinary-proceedings-cannot-be-initiated-one-year-after-retirement-lhc"
     }
    ],
    "briefs_compartiments": [

@@ -1,35 +1,35 @@
 {
- "genere": "2026-12-12 19:21 UTC",
+ "genere": "2026-12-13 07:21 UTC",
  "dernier": {
   "preenregistrement": "preenregistrements/micro-hypotheses.md",
-  "date": "2026-12-11",
-  "calcule": "2026-12-11T15:20Z",
+  "date": "2026-12-13",
+  "calcule": "2026-12-13T04:01Z",
   "compartiments_avec_serie": 245,
   "compartiments": 886,
   "lot1": {
    "relation": {
     "testees": 217,
-    "decouverte": 10,
-    "tiennent": 5
+    "decouverte": 18,
+    "tiennent": 9
    },
    "pont": {
-    "testees": 164,
-    "decouverte": 5,
-    "tiennent": 3
+    "testees": 165,
+    "decouverte": 7,
+    "tiennent": 4
    },
    "angle_mort": {
-    "testees": 19876,
-    "decouverte": 24,
-    "tiennent": 5
+    "testees": 20652,
+    "decouverte": 150,
+    "tiennent": 9
    }
   },
   "lot2_chaines": {
-   "testees": 0,
-   "decouverte": 0,
-   "tiennent": 0
+   "testees": 1,
+   "decouverte": 1,
+   "tiennent": 1
   },
-  "verifiees": 2,
-  "contestees": 2,
+  "verifiees": 5,
+  "contestees": 3,
   "angles_morts_nouveaux": 5,
   "mesures_manquantes_cherchees": 20,
   "appels_agents": 25
@@ -38,29 +38,184 @@
   {
    "relation": "calendriers-echeances:banques_centrales>marches",
    "statut": "verifie",
-   "date": "2026-12-11",
-   "note": "micro-hypothèses 2026-12-11 : bis_taux:XM → fred:DFF, retard 0 semaine(s), r découverte +0.39 (n 417), r confirmation +0.59 (n 205), sens écrit ±"
+   "date": "2026-12-13",
+   "note": "micro-hypothèses 2026-12-13 : bis_taux:XM → fred:DFF, retard 0 semaine(s), r découverte +0.39 (n 417), r confirmation +0.59 (n 205), sens écrit ±"
   },
   {
    "relation": "energie-mondiale:climat_regime>climat",
    "statut": "conteste",
-   "date": "2026-12-11",
-   "note": "micro-hypothèses 2026-12-11 : climat:berlin → meteo:berlin, retard 1 semaine(s), r découverte -0.37 (n 832), r confirmation -0.34 (n 204), sens écrit +"
+   "date": "2026-12-13",
+   "note": "micro-hypothèses 2026-12-13 : climat:berlin → meteo:berlin, retard 1 semaine(s), r découverte -0.37 (n 832), r confirmation -0.34 (n 204), sens écrit +"
+  },
+  {
+   "relation": "infrastructures-critiques:chaleur_tempetes>demande",
+   "statut": "conteste",
+   "date": "2026-12-13",
+   "note": "micro-hypothèses 2026-12-13 : meteo:houston → fred:DHHNGSP, retard 0 semaine(s), r découverte -0.37 (n 417), r confirmation -0.23 (n 205), sens écrit +"
+  },
+  {
+   "relation": "guerre-levant:israel>iran",
+   "statut": "conteste",
+   "date": "2026-12-13",
+   "note": "micro-hypothèses 2026-12-13 : gestes:ISR:IRN → gestes:IRN:ISR, retard 0 semaine(s), r découverte +0.33 (n 410), r confirmation +0.59 (n 205), sens écrit -"
+  },
+  {
+   "relation": "humain:reciprocite>treve",
+   "statut": "verifie",
+   "date": "2026-12-13",
+   "note": "micro-hypothèses 2026-12-13 : gestes:UKR:RUS → gestes:RUS:UKR, retard 0 semaine(s), r découverte +0.85 (n 410), r confirmation +0.78 (n 205), sens écrit +"
+  },
+  {
+   "relation": "inflation-mondiale:prix_conso>anticipations",
+   "statut": "verifie",
+   "date": "2026-12-13",
+   "note": "micro-hypothèses 2026-12-13 : fred:CPIAUCSL:var12 → fred:T10YIE, retard 0 mois(s), r découverte +0.45 (n 83), r confirmation +0.37 (n 46), sens écrit +"
+  },
+  {
+   "relation": "inflation-mondiale:anticipations>prix_conso",
+   "statut": "verifie",
+   "date": "2026-12-13",
+   "note": "micro-hypothèses 2026-12-13 : fred:T10YIE → fred:CPIAUCSL:var12, retard 0 mois(s), r découverte +0.45 (n 83), r confirmation +0.37 (n 46), sens écrit +"
+  },
+  {
+   "relation": "ormuz:navigation>flux_energie",
+   "statut": "verifie",
+   "date": "2026-12-13",
+   "note": "micro-hypothèses 2026-12-13 : portwatch_long:ormuz:navires → portwatch_long:ormuz:petroliers, retard 0 semaine(s), r découverte +0.91 (n 156), r confirmation +0.99 (n 27), sens écrit +"
   },
   {
    "relation": "humain:stress_chronique>attente",
    "statut": "verifie",
    "date": "2026-12-11",
    "note": "micro-hypothèses 2026-12-11 : fred:UNRATE → fred:UMCSENT, retard 0 mois(s), r découverte -0.44 (n 95), r confirmation -0.36 (n 45), sens écrit -"
-  },
-  {
-   "relation": "infrastructures-critiques:chaleur_tempetes>demande",
-   "statut": "conteste",
-   "date": "2026-12-11",
-   "note": "micro-hypothèses 2026-12-11 : meteo:houston → fred:DHHNGSP, retard 0 semaine(s), r découverte -0.37 (n 417), r confirmation -0.23 (n 205), sens écrit +"
   }
  ],
  "ombre": [
+  {
+   "de": "amerique-latine:violences_criminelles",
+   "vers": "economie-chinoise:exterieur",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "300 jours",
+   "date": "2026-12-13",
+   "series": [
+    "ucdp_mois:MEX",
+    "gestes:USA:CHN"
+   ],
+   "r_decouverte": 0.438,
+   "r_confirmation": 0.711,
+   "n": [
+    84,
+    36
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Il est peu plausible qu’une hausse de violences criminelles en Amérique latine entraîne directement, avec un décalage de 300 jours, une variation parallèle des relations économiques entre USA et Chine ; un facteur commun (par ex. chocs économiques globaux, fluctuations des prix des matières premières ou dynamiques politiques internationales) ou une coïncidence statistique est plus vraisemblable."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-13 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Violences criminelles (Mexique, Colombie, Équateur, Brésil) → Relations économiques extérieures (même sens)"
+  },
+  {
+   "de": "energie-mondiale:decisions",
+   "vers": "dirigeants-elus:mandats_succession",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "180 jours",
+   "date": "2026-12-13",
+   "series": [
+    "sanctions:RU",
+    "successions:monde:changements"
+   ],
+   "r_decouverte": 0.723,
+   "r_confirmation": 0.487,
+   "n": [
+    26,
+    26
+   ],
+   "relecteur": {
+    "avis": "inconnu",
+    "explication": "Avec seulement le décalage et le sens, on ne peut distinguer un effet direct de A vers B d’une cause commune (ex. événements géopolitiques déclenchant d’abord décisions/sanctions puis, six mois après, réaménagements de mandats) ou d’une coïncidence ; il faut contexte institutionnel et tests causaux pour trancher."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-13 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Décisions et conventions → Mandats, limites et successions (même sens)"
+  },
+  {
+   "de": "humain:treve",
+   "vers": "politique-americaine:energie",
+   "sorte": "angle_mort",
+   "effet": "-",
+   "delai": "21 jours",
+   "date": "2026-12-13",
+   "series": [
+    "gestes:RUS:UKR",
+    "fred:DCOILWTICO"
+   ],
+   "r_decouverte": -0.263,
+   "r_confirmation": -0.196,
+   "n": [
+    407,
+    202
+   ],
+   "relecteur": {
+    "avis": "mecanisme_plausible",
+    "explication": "Une amélioration de la trêve/cooperation peut réduire la prime de risque géopolitique sur l'énergie, entraînant une baisse du prix du pétrole avec un délai de quelques semaines; toutefois une cause commune (ex. tournant diplomatique ou choc macro) reste possible et non exclue."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-13 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Trêve et coopération (vivre et laisser vivre, contact, intérêts communs, temps qui efface) → Politique énergétique (sens opposé)"
+  },
+  {
+   "de": "liban-institutions:exterieur",
+   "vers": "afrique:libye",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "60 jours",
+   "date": "2026-12-13",
+   "series": [
+    "gestes:IRN:LBN",
+    "ucdp_mois:LBY"
+   ],
+   "r_decouverte": 0.467,
+   "r_confirmation": 0.552,
+   "n": [
+    92,
+    44
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Un lien causal direct IRN/LBN → Libye à 60 jours paraît peu plausible géographiquement et politiquement ; il est plus vraisemblable qu’un même choc régional ou stratégique (changement de politique d’acteurs externes, crise régionale, variation du soutien international) influence simultanément plusieurs théâtre avec décalages temporels similaires."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-13 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Soutiens et pressions extérieurs → Libye divisée (même sens)"
+  },
+  {
+   "de": "inflation-mondiale:energie",
+   "vers": "inflation-mondiale:anticipations",
+   "sorte": "chaine",
+   "effet": "+",
+   "delai": "immédiat",
+   "date": "2026-12-13",
+   "series": [
+    "fred:DCOILBRENTEU",
+    "fred:T10YIE"
+   ],
+   "r_decouverte": 0.477,
+   "r_confirmation": 0.405,
+   "n": [
+    417,
+    206
+   ],
+   "relecteur": {
+    "avis": "mecanisme_plausible",
+    "explication": "Une hausse du prix de l'énergie affecte rapidement les coûts à la consommation et l'inflation attendue (effet direct sur l'indice des prix, transmission aux anticipations et via les anticipations d'inflation servant de référence pour les salaires et les prix), donc un lien causal de A vers B est plausiblement observable; toutefois des chocs communs macroéconomiques peuvent aussi contribuer."
+   },
+   "meme_fiche": true,
+   "source": "micro-hypothèses 2026-12-13 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Prix de l'énergie → Anticipations d'inflation (même sens), par Prix à la consommation"
+  },
   {
    "de": "calendriers-echeances:banques_centrales",
    "vers": "crises-bancaires:regulateurs",
@@ -217,9 +372,86 @@
    "identifiant": "MOD13A3.006",
    "url": "https://lpdaac.usgs.gov/products/mod13a3v006/",
    "certitude": "haute"
+  },
+  {
+   "compartiment": "climat-extremes:feux",
+   "nom": "Feux de végétation",
+   "date": "2026-12-13",
+   "but": "serie_ancienne",
+   "serie": "MODIS/Terra+Aqua MCD64A1 - Burned Area Monthly Global 500 m (monthly burned area)",
+   "source": "NASA LP DAAC (MODIS Burned Area Product)",
+   "identifiant": "MCD64A1",
+   "url": "https://lpdaac.usgs.gov/products/mcd64a1v006/",
+   "certitude": "haute"
+  },
+  {
+   "compartiment": "epidemies:economie",
+   "nom": "Économie (fermetures, chaînes d'approvisionnement)",
+   "date": "2026-12-13",
+   "but": "serie_ancienne",
+   "serie": "ISM Manufacturing: Purchasing Managers' Index (PMI) - mesure de l'activité manufacturière (impact sur fermetures et chaînes d'approvisionnement)",
+   "source": "Institute for Supply Management (via Federal Reserve Bank of St. Louis - FRED)",
+   "identifiant": "NAPM",
+   "url": "https://fred.stlouisfed.org/series/NAPM",
+   "certitude": "haute"
+  },
+  {
+   "compartiment": "inflation-mondiale:approvisionnement",
+   "nom": "Chaînes d'approvisionnement",
+   "date": "2026-12-13",
+   "but": "serie_ancienne",
+   "serie": "Global Supply Chain Pressure Index (GSCPI)",
+   "source": "Federal Reserve Bank of New York",
+   "identifiant": "GSCPI (Global Supply Chain Pressure Index)",
+   "url": "https://www.newyorkfed.org/research/gscpi",
+   "certitude": "moyenne"
+  },
+  {
+   "compartiment": "liban-institutions:internet_information",
+   "nom": "Information et coupures",
+   "date": "2026-12-13",
+   "but": "serie_ancienne",
+   "serie": "Median download speed (Speedtest Global Index) — Lebanon (monthly)",
+   "source": "Ookla / Speedtest Global Index",
+   "identifiant": "unknown (no public stable series code)",
+   "url": "https://www.speedtest.net/global-index/lebanon",
+   "certitude": "moyenne"
+  },
+  {
+   "compartiment": "ormuz:flux_energie",
+   "nom": "Flux d'énergie",
+   "date": "2026-12-13",
+   "but": "serie_ancienne",
+   "serie": "CERES EBAF Monthly Global TOA Net Radiation (flux d'énergie)",
+   "source": "NASA CERES (Clouds and the Earth's Radiant Energy System, NASA Langley Research Center)",
+   "identifiant": "Je ne connais pas avec certitude un identifiant unique type code FRED pour cette série",
+   "url": "https://ceres.larc.nasa.gov/data/ (produit EBAF mensuel : CERES EBAF - Energy Balanced and Filled)",
+   "certitude": "moyenne"
+  },
+  {
+   "compartiment": "politique-americaine:elections",
+   "nom": "Élections et opinion",
+   "date": "2026-12-13",
+   "but": "serie_ancienne",
+   "serie": "FiveThirtyEight — fichiers de sondages (polls.csv)",
+   "source": "FiveThirtyEight",
+   "identifiant": "projects.fivethirtyeight.com/polls/polls.csv",
+   "url": "https://projects.fivethirtyeight.com/polls/polls.csv",
+   "certitude": "moyenne"
+  },
+  {
+   "compartiment": "russie-ukraine:front",
+   "nom": "Front et opérations",
+   "date": "2026-12-13",
+   "but": "serie_ancienne",
+   "serie": "Nombre mensuel d'événements de violence armée en Ukraine (UCDP GED)",
+   "source": "Uppsala Conflict Data Program (UCDP)",
+   "identifiant": "UCDP GED (Georeferenced Event Dataset)",
+   "url": "https://ucdp.uu.se/downloads/ged/",
+   "certitude": "moyenne"
   }
  ],
- "mesures_sans_proposition": 17,
+ "mesures_sans_proposition": 30,
  "historique": [
   {
    "date": "2026-12-11",
@@ -247,6 +479,34 @@
    },
    "verifiees": 2,
    "contestees": 2,
+   "angles_morts": 5
+  },
+  {
+   "date": "2026-12-13",
+   "lot1": {
+    "relation": {
+     "testees": 217,
+     "decouverte": 18,
+     "tiennent": 9
+    },
+    "pont": {
+     "testees": 165,
+     "decouverte": 7,
+     "tiennent": 4
+    },
+    "angle_mort": {
+     "testees": 20652,
+     "decouverte": 150,
+     "tiennent": 9
+    }
+   },
+   "chaines": {
+    "testees": 1,
+    "decouverte": 1,
+    "tiennent": 1
+   },
+   "verifiees": 5,
+   "contestees": 3,
    "angles_morts": 5
   }
  ]

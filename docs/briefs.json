@@ -1,18 +1,1603 @@
 {
- "genere_le": "2026-12-12T19:20:58+00:00",
+ "genere_le": "2026-12-13T07:21:06+00:00",
  "resume": {
-  "briefs": 328,
-  "jours": 17,
-  "dernier": "2026-12-12",
+  "briefs": 359,
+  "jours": 18,
+  "dernier": "2026-12-13",
   "faits": {
-   "relayé": 484,
-   "vérifié dans la source": 209,
-   "affirmé par le média": 108,
-   "affirmé par un média d'État": 52,
+   "relayé": 526,
+   "vérifié dans la source": 231,
+   "affirmé par le média": 120,
+   "affirmé par un média d'État": 54,
    "chiffre non retrouvé dans la source": 25
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://fr.hespress.com/500164-etats-unis-chine-un-diner-entre-trump-et-xi-jinping-pour-consolider-la-treve-douaniere.html",
+   "media": "hespress.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "États-Unis-Chine : un dîner entre Trump et Xi Jinping pour consolider la trêve douanière",
+   "faits": [
+    {
+     "fait": "La trêve douanière entre les États-Unis et la Chine expire le 10 janvier.",
+     "chiffre": "10 janvier",
+     "origine": "un responsable américain",
+     "statut": "relayé (attribué à un responsable américain)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que les États-Unis et la Chine cherchent à prolonger la trêve douanière, sans viser un règlement global des différends économiques.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "rivalite-sino-americaine:diplomatie"
+   ],
+   "limites": [
+    "Le document ne précise pas si le dîner aboutira à un accord",
+    "Il ne mentionne pas les conséquences d’un échec de la prolongation de la trêve douanière"
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377842/why-g20-meeting-xi-could-give-weakened-trump-chance-cement-his-china-legacy",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Why G20 meeting with Xi could give weakened Trump a chance to cement his China legacy",
+   "faits": [
+    {
+     "fait": "Le sommet G20 entre Trump et Xi pourrait permettre à Trump de consolider son héritage concernant la Chine.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le truce commercial fragile entre les États-Unis et la Chine est sur le point de prendre fin.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les élections intermédiaires ont affaibli la position politique de Trump à Washington.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne que le sommet G20 entre Trump et Xi pourrait être un moment clé pour Trump avant que le Congrès américain ne prenne une position plus dure envers la Chine.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "rivalite-sino-americaine:diplomatie"
+   ],
+   "limites": [
+    "Le document ne précise pas les résultats attendus du sommet ni les positions exactes de Xi Jinping."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377857/trump-tells-zelensky-go-russia-and-get-deal-done-putin",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Trump tells Zelensky to go to Russia and ‘get the deal done’ with Putin",
+   "faits": [
+    {
+     "fait": "Trump a demandé à Zelensky d'aller en Russie pour finaliser un accord avec Poutine.",
+     "chiffre": "",
+     "origine": "Reuters",
+     "statut": "relayé (attribué à Reuters)"
+    },
+    {
+     "fait": "Zelensky a accepté les trêves de Noël proposées par Trump.",
+     "chiffre": "",
+     "origine": "Zelensky",
+     "statut": "relayé (attribué à Zelensky)"
+    },
+    {
+     "fait": "Trump a exprimé sa frustration face à l'absence de paix entre la Russie et l'Ukraine.",
+     "chiffre": "",
+     "origine": "Reuters",
+     "statut": "relayé (attribué à Reuters)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre une tentative de Trump d'impliquer Zelensky dans les négociations avec la Russie, tout en soulignant l'absence de progrès vers un accord de paix.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Le document ne précise pas les détails des propositions de trêve de Noël.",
+    "Il ne mentionne pas la réaction de la Russie à ces propos de Trump."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-11",
+   "url": "https://www.eff.org/deeplinks/2026/12/cfc-back-year",
+   "media": "eff.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Rétablissement de la campagne caritative fédérale américaine pour 2026",
+   "faits": [
+    {
+     "fait": "L'administration américaine de gestion du personnel a réactivé la campagne caritative destinée aux agents publics et retraités jusqu'au 19 février.",
+     "chiffre": "2026",
+     "origine": "eff.org",
+     "statut": "relayé (attribué à eff.org)"
+    },
+    {
+     "fait": "Les contributions collectées via ce programme ont apporté plus de dix-sept mille dollars à l'EFF l'année précédente.",
+     "chiffre": "17 000",
+     "origine": "eff.org",
+     "statut": "relayé (attribué à eff.org)"
+    },
+    {
+     "fait": "Une décision de justice a établi que l'agence fédérale du personnel avait violé la loi en transmettant des dossiers d'employés au DOGE.",
+     "chiffre": "",
+     "origine": "eff.org",
+     "statut": "relayé (attribué à eff.org)"
+    }
+   ],
+   "ce_que_ca_change": "Les agents fédéraux et retraités peuvent de nouveau financer des organisations à but non lucratif par prélèvement sur salaire, malgré les projets antérieurs de fermeture du dispositif.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "societe-droits:libertes_civiques"
+   ],
+   "limites": [
+    "Le document ne précise pas les raisons administratives ayant motivé la réouverture soudaine de la campagne.",
+    "Les détails relatifs à la décision judiciaire concernant la transmission des dossiers au DOGE ne sont pas explicités."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.eff.org/deeplinks/2026/12/cfc-back-year",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "societe-droits:libertes_civiques",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2026",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "17 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Référencement d'un article d'Ahmed Charai sur Gadi Eisenkot",
+   "faits": [
+    {
+     "fait": "L'Atlantic Council mentionne une contribution d'Ahmed Charai pour The National Interest consacrée à Gadi Eisenkot et Benjamin Netanyahu.",
+     "chiffre": "",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale l'existence d'une analyse politique concernant Israël sans en exposer les développements.",
+   "compartiments": [
+    "guerre-levant:israel"
+   ],
+   "limites": [
+    "Le texte complet n'est pas accessible en raison d'un problème technique d'affichage sur le site."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu/",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:israel",
+      "series": [
+       {
+        "adaptateur": "gestes:ISR:IRN",
+        "source": "nombre de gestes d'Israël envers l'Iran (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 13,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "gestes:ISR:LBN",
+        "source": "nombre de gestes d'Israël envers le Liban (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 13,
+        "variation": -2.0,
+        "z": -1.35,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations par jour en Israël (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 77.0,
+        "age_jours": 2,
+        "variation": 5.0,
+        "z": 0.19,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Réaction de Donald Trump après une fusillade mortelle devant une mosquée à Milwaukee",
+   "faits": [
+    {
+     "fait": "Un assaillant de 19 ans a tué une personne et en a blessé une autre devant un centre islamique avant d'être abattu.",
+     "chiffre": "19",
+     "origine": "Police de Milwaukee et médias américains",
+     "statut": "relayé (attribué à Police de Milwaukee et médias américains)"
+    },
+    {
+     "fait": "Donald Trump a qualifié l'attaque de terrible et a félicité le garde de sécurité qui a neutralisé le tireur.",
+     "chiffre": "",
+     "origine": "Donald Trump",
+     "statut": "relayé (attribué à Donald Trump)"
+    },
+    {
+     "fait": "Plusieurs dizaines d'écoles et de mosquées réparties dans 29 États ont récemment reçu des alertes à la bombe.",
+     "chiffre": "29",
+     "origine": "Council on American-Islamic Relations",
+     "statut": "relayé (attribué à Council on American-Islamic Relations)"
+    }
+   ],
+   "ce_que_ca_change": "Le document met en évidence la montée des tensions sécuritaires autour des lieux de culte musulmans et la réaction de l'exécutif face à cet événement violent.",
+   "compartiments": [
+    "politique-americaine:executif",
+    "humain:passage_acte"
+   ],
+   "limites": [
+    "Le document précise qu'aucun lien formel n'est encore établi entre la fusillade et les menaces à la bombe reçues ailleurs.",
+    "Les conclusions définitives de l'enquête conjointe sur les motivations du tireur ne sont pas encore connues."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-13",
+        "valeur": 27.0,
+        "age_jours": 0,
+        "variation": -4.5,
+        "z": 0.04,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-12",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-11",
+        "valeur": 123.0,
+        "age_jours": 2,
+        "variation": 6.0,
+        "z": 0.11,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "humain:passage_acte",
+      "series": [
+       {
+        "adaptateur": "manifestations:US",
+        "source": "manifestations aux États-Unis (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 140.0,
+        "age_jours": 2,
+        "variation": -41.0,
+        "z": -0.62,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations en Israël (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 77.0,
+        "age_jours": 2,
+        "variation": 5.0,
+        "z": 0.19,
+        "anormal": false
+       },
+       {
+        "adaptateur": "hostilites:UA",
+        "source": "hostilités en Ukraine (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 62.0,
+        "age_jours": 2,
+        "variation": 20.0,
+        "z": 0.88,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "19",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "29",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-11",
+   "url": "https://www.themoscowtimes.com/2026/12/11/russians-face-residency-hurdles-in-armenia-after-launch-of-new-migration-portal-a812510",
+   "media": "themoscowtimes.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Russians Face Residency Hurdles in Armenia After Launch of New Migration Portal",
+   "faits": [
+    {
+     "fait": "Depuis le lancement d'un nouveau portail migratoire en Arménie le 1er novembre, les citoyens russes ne peuvent plus demander de permis de résidence avec leur passeport national.",
+     "chiffre": "",
+     "origine": "RBC",
+     "statut": "relayé (attribué à RBC)"
+    },
+    {
+     "fait": "Environ 10 600 permis de résidence ont été délivrés aux étrangers en Arménie au premier semestre 2026.",
+     "chiffre": "10 600",
+     "origine": "The Moscow Times",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les Russes représentent près de 60 % des bénéficiaires de permis de résidence permanente en Arménie.",
+     "chiffre": "60%",
+     "origine": "The Moscow Times",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que les réformes migratoires en Arménie affectent les Russes, en particulier ceux qui fuient la Russie. Cela pourrait les laisser sans statut légal.",
+   "compartiments": [
+    "soleil-espace:satellites"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences exactes pour les Russes sans statut légal.",
+    "Il ne mentionne pas les mesures concrètes que l'Arménie pourrait prendre pour résoudre le problème."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://defence24.com/geopolitics/the-succession-europe-ignores-why-belaruss-next-crisis-will-catch-the-west-unready",
+   "media": "defence24.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Risque d'une succession imprévue en Biélorussie",
+   "faits": [
+    {
+     "fait": "L'Europe concentre actuellement sa vigilance sur les drones et les flux migratoires constatés à la frontière biélorusse.",
+     "chiffre": "",
+     "origine": "defence24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Une passation brutale du pouvoir à Minsk constitue un péril aux retombées plus importantes pour les pays occidentaux.",
+     "chiffre": "",
+     "origine": "defence24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Moscou possède actuellement les leviers d'action et les canaux de communication cruciaux pour orienter l'issue d'une transition biélorusse.",
+     "chiffre": "",
+     "origine": "defence24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que les pays européens risquent de manquer de préparation face à une crise de succession à Minsk, domaine où la Russie détient pour l'instant l'avantage stratégique.",
+   "compartiments": [],
+   "limites": [
+    "L'article n'explique pas comment pourrait s'opérer cette transition politique ni quels éléments précis établissent l'emprise totale de Moscou.",
+    "Aucune donnée précise ne vient étayer l'impréparation supposée des chancelleries occidentales."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://defence24.com/geopolitics/the-succession-europe-ignores-why-belaruss-next-crisis-will-catch-the-west-unready",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Rassemblement de Tommy Robinson à Londres avant sa condamnation",
+   "faits": [
+    {
+     "fait": "Des participants se sont rassemblés à Londres pour un événement de Noël organisé par la figure d'extrême droite Tommy Robinson.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Cette réunion intervient peu avant le prononcé de la peine de l'organisateur pour le harcèlement de journalistes du Daily Mail.",
+     "chiffre": "two",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Des manifestants accusent cet événement d'utiliser le christianisme pour diffuser des discours islamophobes et anti-immigration.",
+     "chiffre": "",
+     "origine": "Des manifestants",
+     "statut": "relayé (attribué à Des manifestants)"
+    }
+   ],
+   "ce_que_ca_change": "Le document fait état d'une mobilisation controversée à Londres autour de Tommy Robinson, alors qu'une sentence judiciaire le visant est imminente.",
+   "compartiments": [
+    "humain:passage_acte"
+   ],
+   "limites": [
+    "Le document ne fournit aucun chiffre sur le nombre de participants présents.",
+    "La date précise du jugement et la position de Tommy Robinson ne sont pas précisées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "humain:passage_acte",
+      "series": [
+       {
+        "adaptateur": "manifestations:US",
+        "source": "manifestations aux États-Unis (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 140.0,
+        "age_jours": 2,
+        "variation": -41.0,
+        "z": -0.62,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations en Israël (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 77.0,
+        "age_jours": 2,
+        "variation": 5.0,
+        "z": 0.19,
+        "anormal": false
+       },
+       {
+        "adaptateur": "hostilites:UA",
+        "source": "hostilités en Ukraine (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 62.0,
+        "age_jours": 2,
+        "variation": 20.0,
+        "z": 0.88,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-10",
+   "url": "https://legrandcontinent.eu/fr/2026/12/10/les-jeunes-europeens-se-considerent-comme-une-generation-sacrifiee/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Perception d'une fracture générationnelle chez les jeunes Européens",
+   "faits": [
+    {
+     "fait": "D'après une enquête d'opinion, la jeunesse en Europe a le sentiment de constituer une génération sacrifiée.",
+     "chiffre": "",
+     "origine": "Le Grand Continent (sondage Eurobazooka)",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Cette étude met en évidence l'existence d'une coupure entre les différentes générations.",
+     "chiffre": "",
+     "origine": "Le Grand Continent (sondage Eurobazooka)",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte l'existence d'un sentiment de sacrifice et d'une fracture générationnelle au sein de la jeunesse européenne, d'après les résultats d'une enquête d'opinion.",
+   "compartiments": [
+    "humain:opinion_publique"
+   ],
+   "limites": [
+    "L'extrait ne fournit aucun chiffre, ni détail méthodologique sur la taille ou la représentativité de l'échantillon.",
+    "Les causes exactes et les manifestations de ce sentiment de sacrifice ne sont pas précisées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://legrandcontinent.eu/fr/2026/12/10/les-jeunes-europeens-se-considerent-comme-une-generation-sacrifiee/",
+    "compartiments": [
+     {
+      "compartiment": "humain:opinion_publique",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://www.dawn.com/news/2050881/flour-gets-costlier-amid-govt-claims-of-ample-supplies",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Pakistan : flambée des prix de la farine malgré les assurances de l'exécutif",
+   "faits": [
+    {
+     "fait": "Le tarif moyen national du sac de farine de blé de 20 kg a progressé de 50,51 % sur un an.",
+     "chiffre": "50.51pc",
+     "origine": "Pakistan Bureau of Statistics (PBS)",
+     "statut": "relayé (attribué à Pakistan Bureau of Statistics (PBS))"
+    },
+    {
+     "fait": "Les meuniers avertissent qu'un manque d'un million de tonnes de blé risque de renchérir encore les prix de détail.",
+     "chiffre": "one million tonnes",
+     "origine": "Progressive Flour Millers Group Pakistan",
+     "statut": "relayé (attribué à Progressive Flour Millers Group Pakistan)"
+    },
+    {
+     "fait": "Le gouvernement soutient que les stocks demeurent abondants et que les marchés locaux ne connaissent aucune perturbation.",
+     "chiffre": "",
+     "origine": "comité de pilotage sur les importations de blé",
+     "statut": "relayé (attribué à comité de pilotage sur les importations de blé)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte illustre une divergence entre les déclarations rassurantes des autorités et les alertes des professionnels du secteur face à la hausse rapide d'une denrée alimentaire de base.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur",
+    "inflation-mondiale:prix_conso"
+   ],
+   "limites": [
+    "Le niveau chiffré exact des stocks publics actuels n'est pas détaillé.",
+    "Les données ne précisent pas les conséquences précises de ces prix sur les ménages les plus défavorisés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.dawn.com/news/2050881/flour-gets-costlier-amid-govt-claims-of-ample-supplies",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "inflation-mondiale:prix_conso",
+      "series": [
+       {
+        "adaptateur": "fred:CPIAUCSL:var12",
+        "source": "indice des prix américain (FRED)",
+        "date": "2026-11-01",
+        "valeur": 3.7325,
+        "age_jours": 42,
+        "variation": -0.34809999999999963,
+        "z": -1.17,
+        "anormal": false
+       },
+       {
+        "adaptateur": "nowcast:variation_mensuelle:CPI",
+        "source": "prévision immédiate de l'inflation (Réserve fédérale de Cleveland)",
+        "date": "2026-12-11",
+        "valeur": 0.09,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "50.51pc",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://www.scmp.com/news/world/americas/article/3377854/nicaragua-president-ortega-hospital-amid-reports-health-crisis",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Nicaragua President Ortega in hospital, amid reports of health crisis",
+   "faits": [
+    {
+     "fait": "Le président Ortega a été hospitalisé dans un état de santé grave selon deux médias indépendants nicaraguayens en exil.",
+     "chiffre": "",
+     "origine": "deux médias indépendants nicaraguayens en exil",
+     "statut": "relayé (attribué à deux médias indépendants nicaraguayens en exil)"
+    },
+    {
+     "fait": "Le président Ortega n’a pas été vu en public depuis plus d’un mois.",
+     "chiffre": "",
+     "origine": "South China Morning Post",
+     "statut": "relayé (attribué à South China Morning Post)"
+    },
+    {
+     "fait": "Le gouvernement nicaraguayen n’a pas commenté la santé du président Ortega.",
+     "chiffre": "",
+     "origine": "South China Morning Post",
+     "statut": "relayé (attribué à South China Morning Post)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document signale l’absence de réaction officielle du gouvernement face à la santé du président Ortega et souligne son absence prolongée en public.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Le document ne précise pas la nature exacte de la maladie du président Ortega.",
+    "Il ne mentionne pas les conséquences politiques potentielles de son hospitalisation."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://tass.com/world/2234171",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Netanyahu annonce une lutte pour le pouvoir après des émeutes à Tel Aviv",
+   "faits": [
+    {
+     "fait": "Des milliers de partisans de Netanyahu manifestent à Tel Aviv contre le gouvernement d'Eisenkot, accusé de dépendre de votes arabes.",
+     "chiffre": "des milliers",
+     "origine": "Netanyahu (via un message sur X)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Les forces de l'ordre utilisent canons à eau, grenades assourdissantes et charges à cheval pour disperser les manifestants.",
+     "chiffre": "24",
+     "origine": "Ynet (cité par le média)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte que Netanyahu présente les émeutes comme le début d'une mobilisation pour retrouver le pouvoir. Il dénonce la composition du gouvernement actuel, jugé minoritairement juif et soutenu par des factions arabes.",
+   "compartiments": [
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Aucun détail sur les revendications précises des manifestants au-delà de leur soutien à Netanyahu.",
+    "Le document ne précise pas l'ampleur réelle des violences ou leur impact sur la stabilité politique."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://tass.com/world/2234171",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "24",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3377864/japans-takaichi-blocked-princess-aiko-throne-now-her-fans-are-fighting-back",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Mobilisation de partisans de la princesse Aiko pour la succession impériale japonaise",
+   "faits": [
+    {
+     "fait": "Des admirateurs de la princesse Aiko se mobilisent pour contester les règles interdisant aux femmes de monter sur le trône.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "La Première ministre Sanae Takaichi a refusé l'ouverture de la succession impériale aux femmes, malgré l'appui de l'opinion publique.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le média, la position de la Première ministre face aux règles de succession déclenche un engagement militant chez les partisans de l'unique enfant de l'empereur.",
+   "compartiments": [
+    "asie-du-nord-est:japon",
+    "dirigeants-elus:mandats_succession"
+   ],
+   "limites": [
+    "L'extrait s'interrompt et ne précise pas les mesures exactes promues par Sanae Takaichi.",
+    "Le document ne fournit aucune donnée chiffrée sur le niveau réel de soutien populaire."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3377864/japans-takaichi-blocked-princess-aiko-throne-now-her-fans-are-fighting-back",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-nord-est:japon",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:mandats_succession",
+      "series": [
+       {
+        "adaptateur": "successions:monde:changements",
+        "source": "nouveaux chefs d'État ou de gouvernement par mois, monde, depuis 2012 (Wikidata ; reconductions exclues)",
+        "date": "2026-11-15",
+        "valeur": 3.0,
+        "age_jours": 28,
+        "variation": 1.0,
+        "z": 0.34,
+        "anormal": false
+       },
+       {
+        "adaptateur": "successions:monde:anciennete:gouvernement",
+        "source": "ancienneté médiane des chefs de gouvernement en poste, années, depuis 2012 (Wikidata)",
+        "date": "2026-11-15",
+        "valeur": 3.08,
+        "age_jours": 28,
+        "variation": 0.03000000000000025,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Manifestations opposées autour du gouvernement Eisenkot à Tel-Aviv",
+   "faits": [
+    {
+     "fait": "Des milliers d'Israéliens ont défilé à Tel-Aviv pour protester contre l'exécutif dirigé par Gadi Eisenkot.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Des heurts ont éclaté entre des manifestants et la police, accompagnés du blocage d'un axe routier majeur.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un rassemblement rival s'est déroulé simultanément afin de saluer l'entrée en fonction du gouvernement d'Eisenkot.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Selon le média, ces rassemblements illustrent de vives tensions de rue en Israël entre détracteurs et partisans du nouveau gouvernement.",
+   "compartiments": [
+    "politique-interieure:contestation",
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "La dépêche ne fournit aucun décompte précis des participants ni le détail des affrontements.",
+    "Le rôle concret de Benyamin Netanyahou dans la mobilisation n'est pas explicité dans le corps du texte."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://www.dawn.com/news/2050777/man-arrested-for-allegedly-hoisting-nationalist-party-flags-on-quaid-i-azam-monument-in-karachis-clifton",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Man arrested for allegedly hoisting nationalist party flags on Quaid-i-Azam monument in Karachi's Clifton",
+   "faits": [
+    {
+     "fait": "Un homme a été arrêté pour avoir hissé des drapeaux d'un parti nationaliste sur le monument du Quaid-i-Azam à Karachi.",
+     "chiffre": "",
+     "origine": "dawn.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un groupe de 12 personnes a été formé pour enquêter sur l'incident et arrêter les personnes impliquées.",
+     "chiffre": "",
+     "origine": "dawn.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "L'homme arrêté a reçu huit appels et messages texte entre 14h14 et 17h45 à l'endroit de l'incident.",
+     "chiffre": "8",
+     "origine": "dawn.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale une arrestation liée à une célébration culturelle, soulignant une possible tension entre les autorités et des groupes politiques. Il mentionne également des incidents mineurs lors de la célébration.",
+   "compartiments": [
+    "politique-interieure:partis",
+    "asie-du-sud:pakistan_interieur"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences judiciaires possibles de l'arrestation.",
+    "Il ne mentionne pas les réactions du parti nationaliste concerné."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Londres prépare des représailles contre l'Argentine sur le pétrole des Malouines",
+   "faits": [
+    {
+     "fait": "Le gouvernement britannique élabore des mesures de rétorsion face aux sanctions argentines ciblant les sociétés pétrolières actives aux îles Malouines.",
+     "chiffre": "",
+     "origine": "The Telegraph",
+     "statut": "relayé (attribué à The Telegraph)"
+    },
+    {
+     "fait": "Le Tribunal international du droit de la mer a rejeté la demande argentine d'interrompre l'exploration du gisement pétrolier Sea Lion.",
+     "chiffre": "18",
+     "origine": "Tribunal international du droit de la mer",
+     "statut": "relayé (attribué à Tribunal international du droit de la mer)"
+    },
+    {
+     "fait": "Le gisement contesté de Sea Lion contiendrait une réserve estimée à 1,7 milliard de barils de pétrole.",
+     "chiffre": "1.7 billion",
+     "origine": "The Telegraph",
+     "statut": "relayé (attribué à The Telegraph)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, Londres envisage de punir les entreprises britanniques qui appliqueraient les sanctions argentines et de saisir des actifs argentins. Les forages restent programmés pour débuter à partir de mars 2027.",
+   "compartiments": [
+    "energie-mondiale:decisions",
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Le texte final des sanctions argentines n'a pas encore été publié.",
+    "L'application effective de la saisie d'avoirs argentins au Royaume-Uni reste au stade d'option à l'étude."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "energie-mondiale:decisions",
+      "series": [
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "listes de sanctions visant la Russie",
+        "date": "2026-12-08",
+        "valeur": 1.0,
+        "age_jours": 5,
+        "variation": -16.0,
+        "z": -0.6,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "18",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "1.7 billion",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://fr.hespress.com/500135-israel-la-poursuite-de-la-colonisation-pourrait-fragiliser-leconomie-alertent-des-experts.html",
+   "media": "hespress.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Israël : la poursuite de la colonisation pourrait fragiliser l’économie alertent des experts",
+   "faits": [
+    {
+     "fait": "Des experts alertent que la poursuite de la colonisation en Cisjordanie pourrait entraîner des sanctions économiques dévastatrices pour Israël.",
+     "chiffre": "",
+     "origine": "Experts",
+     "statut": "relayé (attribué à Experts)"
+    },
+    {
+     "fait": "Des élus démocrates américains ont déposé des propositions de loi visant à imposer des sanctions contre les acteurs de l’expansion coloniale israélienne.",
+     "chiffre": "",
+     "origine": "Élus démocrates",
+     "statut": "relayé (attribué à Élus démocrates)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne les risques économiques liés à la poursuite de la colonisation et les mesures possibles de sanctions internationales. Il met en avant les inquiétudes des experts et des diplomates concernant l’impact sur l’économie et la réputation d’Israël.",
+   "compartiments": [
+    "guerre-levant:israel",
+    "monnaie-pouvoir:sanctions_financieres"
+   ],
+   "limites": [
+    "Le document ne précise pas les mesures concrètes que le gouvernement israélien pourrait prendre pour éviter les sanctions.",
+    "Il ne mentionne pas les réactions potentielles des alliés d’Israël face à ces menaces."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-11",
+   "url": "https://fr.hespress.com/500029-israel-eisenkot-veut-mettre-au-pas-les-colons-violents-netanyahu-ne-desarme-pas.html",
+   "media": "hespress.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Israël : Eisenkot veut mettre au pas les colons violents, Netanyahu ne désarme pas",
+   "faits": [
+    {
+     "fait": "Le nouveau gouvernement israélien dirigé par Gadi Eisenkot a adopté des mesures contre les colons violents.",
+     "chiffre": "",
+     "origine": "hespress.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale un changement de gouvernement en Israël et des mesures prises contre les colons violents, tout en soulignant la tension politique entre Eisenkot et Netanyahu.",
+   "compartiments": [
+    "guerre-levant:israel"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences exactes des mesures prises contre les colons violents.",
+    "Il ne mentionne pas les réactions des Palestiniens ou des pays arabes à ces mesures."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://burkina24.com/2026/12/12/canada-la-police-de-montreal-experimente-des-drones-comme-premiers-repondants/",
+   "media": "burkina24.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Expérimentation de drones d'urgence par la police montréalaise",
+   "faits": [
+    {
+     "fait": "La police de Montréal teste l'usage d'engins volants sans pilote lors de certaines urgences pour un projet pilote d'un an.",
+     "chiffre": "un an",
+     "origine": "Le Service de police de la Ville de Montréal",
+     "statut": "relayé (attribué à Le Service de police de la Ville de Montréal)"
+    },
+    {
+     "fait": "Ces appareils fourniront des données en direct aux patrouilleurs avant même que les effectifs ne parviennent sur les lieux de l'incident.",
+     "chiffre": "",
+     "origine": "La Presse Ca",
+     "statut": "relayé (attribué à La Presse Ca)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, les forces de l'ordre montréalaises disposeront d'un aperçu visuel préalable des zones d'intervention, modifiant ainsi la préparation des équipes avant leur arrivée sur place.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne détaille ni le coût du projet, ni le nombre d'appareils déployés.",
+    "La nature exacte des interventions concernées par ce dispositif n'est pas précisée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://burkina24.com/2026/12/12/canada-la-police-de-montreal-experimente-des-drones-comme-premiers-repondants/",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-10",
+   "url": "https://www.occrp.org/en/project/dear-compatriots/a-latvia-based-historian-told-reporters-he-didnt-seek-funding-from-a-sanctioned-russian-organization-shortly-after-he-applied-for-more",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Demande d'aide d'un historien auprès d'une entité russe sanctionnée",
+   "faits": [
+    {
+     "fait": "L'historien Valery Engel a sollicité l'aide de Pravfond, une organisation russe sanctionnée, pour contester son expulsion de Lettonie.",
+     "chiffre": "",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Cette démarche est intervenue moins d'un mois après avoir nié devant des journalistes avoir requis des financements auprès de cette entité.",
+     "chiffre": "",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Les autorités lettones ont qualifié cet historien russo-israélien de menace pour la sécurité de l'État.",
+     "chiffre": "",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte qu'un individu jugé menaçant pour la sécurité nationale tente de s'appuyer sur un organisme russe sous sanctions afin de contester son renvoi de Lettonie.",
+   "compartiments": [
+    "monnaie-pouvoir:sanctions_financieres"
+   ],
+   "limites": [
+    "Le document ne précise pas l'autorité ayant émis les sanctions visant Pravfond.",
+    "L'issue de la demande de soutien formulée par l'historien n'est pas indiquée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.occrp.org/en/project/dear-compatriots/a-latvia-based-historian-told-reporters-he-didnt-seek-funding-from-a-sanctioned-russian-organization-shortly-after-he-applied-for-more",
+    "compartiments": [
+     {
+      "compartiment": "monnaie-pouvoir:sanctions_financieres",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Conclusion des négociations commerciales entre l'Inde et le Canada",
+   "faits": [
+    {
+     "fait": "Goyal a affirmé que l'accord commercial bilatéral entre l'Inde et le Canada était définitivement conclu.",
+     "chiffre": "",
+     "origine": "Goyal",
+     "statut": "relayé (attribué à Goyal)"
+    },
+    {
+     "fait": "Les deux nations ont officialisé le terme des discussions sur le pacte CEPA à l'occasion du déplacement de Narendra Modi à Ottawa.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, l'Inde et le Canada finalisent les négociations de leur partenariat économique lors d'une visite bilatérale officielle.",
+   "compartiments": [
+    "asie-du-sud:inde_puissance",
+    "dirigeants-elus:diplomatie_personnelle"
+   ],
+   "limites": [
+    "Le texte ne précise pas le contenu exact ni les dispositions du pacte CEPA.",
+    "La date d'entrée en vigueur de l'accord n'est pas indiquée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:inde_puissance",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:diplomatie_personnelle",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://www.scmp.com/news/world/article/3377858/canada-seals-india-trade-deal-after-china-outreach-trump-tariff-threat-looms",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Canada seals India trade deal after China outreach, as Trump tariff threat looms",
+   "faits": [
+    {
+     "fait": "Le Canada et l'Inde ont annoncé un accord de commerce important.",
+     "chiffre": "",
+     "origine": "South China Morning Post",
+     "statut": "relayé (attribué à South China Morning Post)"
+    },
+    {
+     "fait": "L'accord vise à supprimer ou réduire les droits de douane sur plus de 95 % du commerce bilatéral.",
+     "chiffre": "95 %",
+     "origine": "South China Morning Post",
+     "statut": "relayé (attribué à South China Morning Post)"
+    },
+    {
+     "fait": "Les négociations commerciales entre le Canada, l'Inde et les États-Unis sous Donald Trump restent sans résolution.",
+     "chiffre": "",
+     "origine": "South China Morning Post",
+     "statut": "relayé (attribué à South China Morning Post)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que le Canada et l'Inde renforcent leurs liens économiques en raison de tensions commerciales avec les États-Unis.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "politique-americaine:commerce"
+   ],
+   "limites": [
+    "Le document ne précise pas les détails précis de l'accord commercial.",
+    "Il ne mentionne pas les conséquences économiques attendues de cet accord."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://www.dawn.com/news/2050775/ctd-claims-3-ttp-terrorists-planning-to-target-sensitive-institutions-arrested-in-karachi",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "CTD claims 3 TTP terrorists planning to target sensitive institutions arrested in Karachi",
+   "faits": [
+    {
+     "fait": "Trois suspects liés au TTP ont été arrêtés à Karachi pour planifier des attaques contre des institutions sensibles.",
+     "chiffre": "3",
+     "origine": "CTD",
+     "statut": "relayé (attribué à CTD)"
+    },
+    {
+     "fait": "Les trois suspects étaient en contact constant avec leur chef, Qari Munir, basé en Afghanistan.",
+     "chiffre": "",
+     "origine": "CTD",
+     "statut": "relayé (attribué à CTD)"
+    },
+    {
+     "fait": "Des grenades ont été retrouvées sur les personnes arrêtées.",
+     "chiffre": "3",
+     "origine": "CTD",
+     "statut": "relayé (attribué à CTD)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique une opération de sécurité réussie et des liens entre des terroristes pakistano-afghans. Il souligne la persistance des menaces terroristes dans la région.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur",
+    "securite-publique:alertes"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences de l'arrestation ni l'impact sur la sécurité à long terme.",
+    "Il ne mentionne pas les réactions politiques ou internationales à cette arrestation."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-10",
+   "url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "CPHIA 2026 : Les budgets déterminent la souveraineté sanitaire africaine",
+   "faits": [
+    {
+     "fait": "Seuls trois pays africains consacrent au moins 15 % de leur budget national à la santé, vingt-cinq ans après la déclaration d'Abuja.",
+     "chiffre": "15 percent",
+     "origine": "Africa CDC",
+     "statut": "relayé (attribué à Africa CDC)"
+    },
+    {
+     "fait": "Les financements extérieurs en santé devaient reculer d'environ 70 % entre 2021 et 2025, sur fond de hausse des crises sanitaires.",
+     "chiffre": "70 percent",
+     "origine": "Africa CDC",
+     "statut": "relayé (attribué à Africa CDC)"
+    },
+    {
+     "fait": "Plus de dix pays africains ont conclu des protocoles avec les États-Unis liant soutien financier et transmission rapide de données sur les pathogènes.",
+     "chiffre": "10",
+     "origine": "le média",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne que la souveraineté sanitaire africaine dépend d'inscriptions budgétaires nationales réelles, dans un contexte de baisse de l'aide internationale et d'accords bilatéraux contraignants avec les États-Unis.",
+   "compartiments": [
+    "frontieres:etats"
+   ],
+   "limites": [
+    "Le document ne garantit pas que les États appliqueront leurs engagements budgétaires faute de sanctions prévues.",
+    "L'effet concret de ces réformes sur l'état des services de santé n'est pas encore mesuré."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty/",
+    "compartiments": [
+     {
+      "compartiment": "frontieres:etats",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "15 percent",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "70 percent",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "10",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "CDWP clears Rs268.1bn worth of development schemes",
+   "faits": [
+    {
+     "fait": "Le CDWP a approuvé 20 projets de développement d'une valeur de Rs268,1 milliards.",
+     "chiffre": "268.1",
+     "origine": "dawn.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Un projet agricole de Rs69,9 milliards pour le Khyber Pakhtunkhwa a été recommandé au comité Ecnec.",
+     "chiffre": "69.9",
+     "origine": "dawn.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Près de la moitié du coût des projets approuvés directement par le CDWP est destinée à renforcer l'infrastructure de sécurité.",
+     "chiffre": "49%",
+     "origine": "dawn.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document présente une série de projets de développement approuvés par le CDWP, couvrant des secteurs variés comme l'agriculture, la sécurité et l'éducation. Il montre les priorités budgétaires et les financements externes impliqués.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur",
+    "inflation-mondiale:budget"
+   ],
+   "limites": [
+    "Le document ne précise pas les impacts à long terme de ces projets.",
+    "Il ne mentionne pas les éventuels retards ou difficultés d'exécution des projets."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://www.thehindu.com/news/international/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/article71808231.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Belgium’s Prime Minister resigns after failing to break budget deadlock",
+   "faits": [
+    {
+     "fait": "Le Premier ministre belge Bart De Wever a démissionné après avoir échoué à résoudre un blocage budgétaire.",
+     "chiffre": "",
+     "origine": "Le palais royal belge",
+     "statut": "relayé (attribué à Le palais royal belge)"
+    },
+    {
+     "fait": "Le gouvernement de Bart De Wever a échoué à obtenir le soutien des autres partis de la coalition pour ses propositions budgétaires.",
+     "chiffre": "",
+     "origine": "Le palais royal belge",
+     "statut": "relayé (attribué à Le palais royal belge)"
+    },
+    {
+     "fait": "Le déficit belge devrait être réduit de 10 milliards d'euros d'ici 2029.",
+     "chiffre": "10 milliards d'euros",
+     "origine": "Le palais royal belge",
+     "statut": "relayé (attribué à Le palais royal belge)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document indique que le gouvernement belge est en crise à cause d’un blocage budgétaire et que le Premier ministre a démissionné. Il souligne également les défis économiques et politiques auxquels le pays est confronté.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences immédiates de la démission ni si des élections seront organisées.",
+    "Il ne détaille pas les propositions exactes du Premier ministre ni les positions des autres partis de la coalition."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://fr.hespress.com/500127-belgique-le-roi-philippe-accepte-la-demission-du-gouvernement-sur-fond-de-crise-sur-le-budget.html",
+   "media": "hespress.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Belgique: le Roi Philippe accepte la démission du gouvernement sur fond de crise sur le budget",
+   "faits": [
+    {
+     "fait": "Le Roi Philippe a accepté la démission du gouvernement et lui a confié la gestion des affaires courantes.",
+     "chiffre": "",
+     "origine": "le Palais royal",
+     "statut": "relayé (attribué à le Palais royal)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que la crise budgétaire a conduit à la démission du gouvernement et à une transition temporaire de gestion des affaires courantes.",
+   "compartiments": [
+    "dirigeants-elus:departs",
+    "politique-interieure:regime"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences à long terme de cette démission ni les détails des négociations échouées."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-12",
+   "url": "https://www.thehindu.com/news/international/bangladesh-hopeful-of-hostage-release-as-talks-with-insurgents-make-progress/article71807639.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Bangladesh hopeful of hostage release as talks with insurgents make progress",
+   "faits": [
+    {
+     "fait": "Le gouvernement bangladais exprime de l'espoir quant à la libération des trois otages enlevés par le Kuki-Chin National Front.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le Kuki-Chin National Front a montré une attitude positive envers la libération des otages, selon le conseiller en défense du Premier ministre.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le groupe insurgé Kuki-Chin National Front a enlevé trois otages lors d'une attaque le 3 décembre, causant la mort de quatre agents de sécurité bangladais.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que des négociations sont en cours pour la libération des otages, sans préciser de délai ni de résultats concrets.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "humain:croyances"
+   ],
+   "limites": [
+    "Le document ne précise pas le nombre exact de négociations menées ni les résultats des précédentes.",
+    "Il ne mentionne pas la position officielle du gouvernement bangladais concernant les revendications du Kuki-Chin National Front."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-11",
+   "url": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
+   "media": "themoscowtimes.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Accord pour une trêve des fêtes et un échange de prisonniers en Ukraine",
+   "faits": [
+    {
+     "fait": "Le dirigeant russe a consenti à l'instauration d'un cessez-le-feu durant la période des fêtes en Ukraine.",
+     "chiffre": "",
+     "origine": "The Moscow Times",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Donald Trump a affirmé avoir conclu avec Vladimir Poutine un échange de prisonniers négocié lors de précédentes discussions.",
+     "chiffre": "",
+     "origine": "Donald Trump",
+     "statut": "relayé (attribué à Donald Trump)"
+    }
+   ],
+   "ce_que_ca_change": "Le document fait état d'un accord bilatéral prévoyant une suspension temporaire des affrontements et la mise en œuvre d'un échange de détenus.",
+   "compartiments": [
+    "russie-ukraine:negociations",
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne fournit aucun détail sur les dates exactes de la trêve ni sur l'ampleur de l'échange de prisonniers.",
+    "La position et l'accord des autorités ukrainiennes ne sont pas mentionnés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-11-30",
+        "valeur": 28.0,
+        "age_jours": 13,
+        "variation": -10.0,
+        "z": -0.52,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 3365.0,
+        "age_jours": 12,
+        "variation": -6075.0,
+        "z": -1.51,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-13",
+   "publie": "2026-12-13",
+   "url": "https://www.dawn.com/news/2050845/19-arrested-for-defrauding-people-using-amitabhs-show-name",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "19 arrested for defrauding people using Amitabh’s show name",
+   "faits": [
+    {
+     "fait": "19 personnes ont été arrêtées en Punjab pour avoir fraudé des personnes en utilisant le nom d’un programme télévisé d’Amitabh Bachchan.",
+     "chiffre": "19",
+     "origine": "NCCIA Lahore Additional Director Atif Ameer",
+     "statut": "relayé (attribué à NCCIA Lahore Additional Director Atif Ameer)"
+    },
+    {
+     "fait": "Les suspects imitaient Amitabh Bachchan pour annoncer un prix de 10 millions de roupies et demander des frais de traitement.",
+     "chiffre": "",
+     "origine": "NCCIA Lahore Additional Director Atif Ameer",
+     "statut": "relayé (attribué à NCCIA Lahore Additional Director Atif Ameer)"
+    },
+    {
+     "fait": "Un mineur de 16 ans a été arrêté pour avoir tenté de générer des images explicites de mineurs via une IA.",
+     "chiffre": "16",
+     "origine": "NCCIA Lahore Additional Director Atif Ameer",
+     "statut": "relayé (attribué à NCCIA Lahore Additional Director Atif Ameer)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre une opération de lutte contre la cybercriminalité et des fraudes en ligne, impliquant des imitations de personnalités publiques et l'utilisation de l'intelligence artificielle.",
+   "compartiments": [
+    "information-cyber:plateformes",
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le document ne précise pas le montant exact des fraudes commises.",
+    "Il ne mentionne pas les conséquences juridiques ou pénale des personnes arrêtées."
+   ],
+   "recoupement": null
+  },
   {
    "jour": "2026-12-12",
    "publie": "2026-12-12",
@@ -216,7 +1801,23 @@
     "Le document ne précise pas les réactions de la Chine ou des alliés américains à ces accusations.",
     "Il ne fournit pas de preuves concrètes des distorsions du commerce mondial."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:diplomatie_personnelle",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:commerce",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-12",
@@ -256,7 +1857,63 @@
     "Le document ne confirme pas les détails des négociations ni le rôle exact des États-Unis.",
     "Il ne précise pas si les dirigeants cubains ont réellement reçu l'offre ou si elle est restée hypothétique."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://en.mercopress.com/2026/12/12/us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion-nyt-reports?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-12",
+        "valeur": 31.5,
+        "age_jours": 0,
+        "variation": -77.0,
+        "z": -1.35,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-12",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-11",
+        "valeur": 123.0,
+        "age_jours": 1,
+        "variation": 6.0,
+        "z": 0.11,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "6",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "routines:maison_blanche",
+      "source": "publications quotidiennes du site de la Maison-Blanche",
+      "date": "2026-12-10",
+      "valeur": 6.0
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-12",
@@ -296,7 +1953,52 @@
     "Le document ne précise pas les conséquences exactes d'une extension de l'embargo.",
     "Il ne mentionne pas la position d'autres pays non-veto sur l'extension."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-extends-darfur-arms-embargo-us-pushes-expand-it",
+    "compartiments": [
+     {
+      "compartiment": "non-proliferation:conseil_securite",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions:IR",
+        "source": "listes de sanctions (désignations visant l'Iran)",
+        "date": "2026-12-08",
+        "valeur": 25.0,
+        "age_jours": 4,
+        "variation": 15.0,
+        "z": 1.45,
+        "anormal": false
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "listes de sanctions (désignations visant la Russie)",
+        "date": "2026-12-08",
+        "valeur": 1.0,
+        "age_jours": 4,
+        "variation": -16.0,
+        "z": -0.6,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register:tous:Treasury",
+        "source": "textes du Trésor déposés au Federal Register",
+        "date": "2026-12-11",
+        "valeur": 2.0,
+        "age_jours": 1,
+        "variation": -3.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-12",
@@ -336,7 +2038,44 @@
     "Le document ne confirme pas les détails des trêves ni des échanges de prisonniers.",
     "Il ne précise pas si ces accords ont été respectés ou comment ils ont été négociés."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-11-30",
+        "valeur": 28.0,
+        "age_jours": 12,
+        "variation": -10.0,
+        "z": -0.52,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 3365.0,
+        "age_jours": 11,
+        "variation": -6075.0,
+        "z": -1.51,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-12",
@@ -376,7 +2115,44 @@
     "Le document ne confirme pas la véracité des déclarations de Trump.",
     "Il ne précise pas les modalités ou la durée exacte du cessez-le-feu proposé."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.themoscowtimes.com/2026/12/11/trump-says-putin-has-agreed-to-a-holiday-ceasefire-a812512",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-11-30",
+        "valeur": 28.0,
+        "age_jours": 12,
+        "variation": -10.0,
+        "z": -0.52,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 3365.0,
+        "age_jours": 11,
+        "variation": -6075.0,
+        "z": -1.51,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-12",
@@ -416,7 +2192,28 @@
     "Le document ne précise pas les conséquences à long terme de ce vote de censure.",
     "Il ne mentionne pas les réactions des électeurs ou des citoyens thaïs."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.thehindu.com/news/international/thai-pm-survives-no-confidence-vote/article71802965.ece",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:elections",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:partis",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "346",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-12",
@@ -466,31 +2263,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-12-10",
-        "valeur": 181.0,
-        "age_jours": 2,
-        "variation": -10.0,
-        "z": -0.16,
+        "date": "2026-12-11",
+        "valeur": 140.0,
+        "age_jours": 1,
+        "variation": -41.0,
+        "z": -0.62,
         "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-12-10",
-        "valeur": 72.0,
-        "age_jours": 2,
-        "variation": -23.0,
-        "z": -0.86,
+        "date": "2026-12-11",
+        "valeur": 77.0,
+        "age_jours": 1,
+        "variation": 5.0,
+        "z": 0.19,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-12-10",
-        "valeur": 42.0,
-        "age_jours": 2,
-        "variation": -11.0,
-        "z": -0.4,
+        "date": "2026-12-11",
+        "valeur": 62.0,
+        "age_jours": 1,
+        "variation": 20.0,
+        "z": 0.88,
         "anormal": false
        }
       ],
@@ -551,7 +2348,32 @@
     "Le document ne précise pas le nombre de satellites ni leur usage",
     "Il ne confirme pas les allégations sur un satellite armé nucléaire"
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.themoscowtimes.com/2026/12/11/russia-launches-military-satellites-from-northern-spaceport-a812508",
+    "compartiments": [
+     {
+      "compartiment": "soleil-espace:satellites",
+      "series": [
+       {
+        "adaptateur": "tfr:SPACE OPERATIONS",
+        "source": "interdictions de survol pour opérations spatiales (FAA)",
+        "date": "2026-12-12",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": -3.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "décembre 2026",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-12",
@@ -591,7 +2413,23 @@
     "Le document ne précise pas les conséquences concrètes de la menace de départ du MQM-P des assemblées.",
     "Il ne mentionne pas les réactions des autres partis politiques concernant ces déclarations."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.dawn.com/news/2050718/ready-to-quit-assemblies-to-protect-countrys-honour-warns-mqm-p",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:partis",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-12",
@@ -631,7 +2469,43 @@
     "Le document ne précise pas les détails des accords commerciaux bilatéraux avec la Russie.",
     "Il ne mentionne pas les impacts environnementaux ou sociaux liés à l'expansion des chemins de fer."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.dawn.com/news/2050672/railways-plans-freight-train-to-russia-by-january",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "sciences-techniques:sorties_modeles",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 41,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "7 508",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "200m",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-12",
@@ -670,7 +2544,23 @@
     "Le document ne précise pas les dommages matériels exacts causés par le cyclone.",
     "Il ne mentionne pas les mesures de prévention ou de réparation après l'événement."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece",
+    "compartiments": [
+     {
+      "compartiment": "climat-extremes:tempetes",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "5 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-12",
@@ -710,7 +2600,23 @@
     "Le document ne précise pas les raisons exactes du manque de quorum.",
     "Il ne mentionne pas les conséquences à long terme de cette absence de quorum sur le fonctionnement du gouvernement."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.dawn.com/news/2050674/low-attendance-stalls-national-assembly-business",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-12",
@@ -775,12 +2681,12 @@
        {
         "adaptateur": "paire:CN:TW:force",
         "source": "démonstrations de force chinoises envers Taïwan par jour (GDELT)",
-        "date": "2026-12-10",
-        "valeur": 0.0,
-        "age_jours": 2,
-        "variation": -2.0,
-        "z": -1.35,
-        "anormal": false
+        "date": "2026-12-11",
+        "valeur": 4.0,
+        "age_jours": 1,
+        "variation": 4.0,
+        "z": 2.7,
+        "anormal": true
        }
       ],
       "attention": []
@@ -1036,11 +2942,11 @@
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations par jour en Israël (GDELT)",
-        "date": "2026-12-10",
-        "valeur": 72.0,
-        "age_jours": 2,
-        "variation": -23.0,
-        "z": -0.86,
+        "date": "2026-12-11",
+        "valeur": 77.0,
+        "age_jours": 1,
+        "variation": 5.0,
+        "z": 0.19,
         "anormal": false
        }
       ],
@@ -1211,18 +3117,18 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-12-12",
-        "valeur": 62.0,
+        "valeur": 31.5,
         "age_jours": 0,
-        "variation": -46.5,
-        "z": -0.76,
+        "variation": -77.0,
+        "z": -1.35,
         "anormal": false
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "valeur": 1.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -1302,10 +3208,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3004.0,
+        "valeur": 3365.0,
         "age_jours": 11,
-        "variation": -6436.0,
-        "z": -1.61,
+        "variation": -6075.0,
+        "z": -1.51,
         "anormal": false
        }
       ],
@@ -1324,7 +3230,11 @@
      },
      {
       "chiffre": "3 404",
-      "verdict": "non recoupable"
+      "verdict": "cohérent avec la série",
+      "adaptateur": "paire_mois:RU:UA:conflit",
+      "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+      "date": "2026-12-01",
+      "valeur": 3365.0
      }
     ]
    }
@@ -1367,7 +3277,53 @@
     "Le document ne mentionne pas les conséquences de cette décision sur d'autres cas similaires.",
     "Il ne précise pas les réactions des parties impliquées après la décision."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.dawn.com/news/2050679/father-cannot-bargain-over-childs-upkeep-sc",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:tribunaux",
+      "series": [
+       {
+        "adaptateur": "tribunaux:scotus",
+        "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+        "date": "2026-12-11",
+        "valeur": 9.0,
+        "age_jours": 1,
+        "variation": 0.0
+       },
+       {
+        "adaptateur": "tribunaux:cadc",
+        "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+        "date": "2026-12-09",
+        "valeur": 2.0,
+        "age_jours": 3,
+        "variation": 2.0
+       },
+       {
+        "adaptateur": "proces",
+        "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+        "date": "2026-11-01",
+        "valeur": 7.0,
+        "age_jours": 41,
+        "variation": -17.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "30 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-12",
@@ -1407,7 +3363,52 @@
     "Le document ne précise pas les mesures concrètes qui seront prises concernant les visas russes.",
     "Il ne mentionne pas les conséquences possibles de l'absence de restrictions sur les touristes russes."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://meduza.io/en/news/2026/12/11/denmark-wanted-tougher-limits-on-visas-for-russian-tourists-euronews-reports-but-the-eu-s-new-sanctions-package-bans-only-russian-soldiers-for-now",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions_uk:Russia",
+        "source": "désignations britanniques par mois, régime Russie (FCDO, OGL v3, repéré dans osint-catalog, 2026-12-12)",
+        "date": "2026-11-15",
+        "valeur": 20.0,
+        "age_jours": 27,
+        "variation": -49.0,
+        "z": -1.18,
+        "anormal": false
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "désignations de sanctions visant la Russie",
+        "date": "2026-12-08",
+        "valeur": 1.0,
+        "age_jours": 4,
+        "variation": -16.0,
+        "z": -0.6,
+        "anormal": false
+       },
+       {
+        "adaptateur": "sanctions_chine:UA",
+        "source": "mesures de sanction chinoises visant l'Ukraine (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "union-europeenne:sanctions_ue",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-12",
@@ -1463,17 +3464,17 @@
         "adaptateur": "webamon:scans",
         "source": "analyses d'URL suspectes soumises par jour (Webamon, offre gratuite ; comptes seulement)",
         "date": "2026-12-12",
-        "valeur": 241327.0,
+        "valeur": 1268598.5,
         "age_jours": 0,
-        "variation": -128524.0
+        "variation": 898747.5
        },
        {
         "adaptateur": "webamon:new_domains",
         "source": "nouveaux domaines enregistrés par jour (Webamon ; matière première de l'hameçonnage)",
         "date": "2026-12-12",
-        "valeur": 198734.5,
+        "valeur": 541622.5,
         "age_jours": 0,
-        "variation": -335039.5
+        "variation": 7848.5
        },
        {
         "adaptateur": "cyber_kev",
@@ -1481,7 +3482,7 @@
         "date": "2026-12-12",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -1.0
        }
       ],
       "attention": []
@@ -1527,7 +3528,23 @@
     "Le document ne précise pas l'impact réel de cette initiative sur les recettes des cinémas.",
     "Il ne mentionne pas la participation du public ou les résultats des matchs diffusés."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.scmp.com/business/china-business/article/3377382/chinas-cinemas-turn-live-nba-and-esports-screenings-offset-box-office-slump",
+    "compartiments": [
+     {
+      "compartiment": "medias-diffusion:cinema_series",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "36",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-12",
@@ -1566,7 +3583,23 @@
     "Le document ne précise pas les causes exactes du décès, bien que des examens aient indiqué une infection intestinale.",
     "Le document ne mentionne pas les réactions ou les conséquences sociales de la mort de Punch."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-12",
+    "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+    "compartiments": [
+     {
+      "compartiment": "economie-entreprises:entreprises",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "1",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-12",
@@ -1626,10 +3659,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3004.0,
+        "valeur": 3365.0,
         "age_jours": 11,
-        "variation": -6436.0,
-        "z": -1.61,
+        "variation": -6075.0,
+        "z": -1.51,
         "anormal": false
        }
       ],
@@ -1642,18 +3675,18 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-12-12",
-        "valeur": 62.0,
+        "valeur": 31.5,
         "age_jours": 0,
-        "variation": -46.5,
-        "z": -0.76,
+        "variation": -77.0,
+        "z": -1.35,
         "anormal": false
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "valeur": 1.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -1739,10 +3772,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3004.0,
+        "valeur": 3365.0,
         "age_jours": 11,
-        "variation": -6436.0,
-        "z": -1.61,
+        "variation": -6075.0,
+        "z": -1.51,
         "anormal": false
        }
       ],
@@ -1755,18 +3788,18 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-12-12",
-        "valeur": 62.0,
+        "valeur": 31.5,
         "age_jours": 0,
-        "variation": -46.5,
-        "z": -0.76,
+        "variation": -77.0,
+        "z": -1.35,
         "anormal": false
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "valeur": 1.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0,
         "z": 0.0,
         "anormal": false
@@ -1788,7 +3821,11 @@
     "chiffres": [
      {
       "chiffre": "3 404",
-      "verdict": "non recoupable"
+      "verdict": "cohérent avec la série",
+      "adaptateur": "paire_mois:RU:UA:conflit",
+      "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+      "date": "2026-12-01",
+      "valeur": 3365.0
      }
     ]
    }
@@ -1852,10 +3889,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 2191.0,
+        "valeur": 2419.0,
         "age_jours": 10,
-        "variation": -1902.0,
-        "z": -1.96,
+        "variation": -1674.0,
+        "z": -1.73,
         "anormal": false
        }
       ],
@@ -2308,10 +4345,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 2191.0,
+        "valeur": 2419.0,
         "age_jours": 10,
-        "variation": -1902.0,
-        "z": -1.96,
+        "variation": -1674.0,
+        "z": -1.73,
         "anormal": false
        }
       ],
@@ -2629,10 +4666,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3004.0,
+        "valeur": 3365.0,
         "age_jours": 10,
-        "variation": -6436.0,
-        "z": -1.61,
+        "variation": -6075.0,
+        "z": -1.51,
         "anormal": false
        }
       ],
@@ -2706,10 +4743,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3004.0,
+        "valeur": 3365.0,
         "age_jours": 10,
-        "variation": -6436.0,
-        "z": -1.61,
+        "variation": -6075.0,
+        "z": -1.51,
         "anormal": false
        }
       ],
@@ -2783,9 +4820,9 @@
        {
         "adaptateur": "feux:UA",
         "source": "feux actifs en Ukraine (FIRMS, combats et frappes)",
-        "date": "2026-12-10",
-        "valeur": 1.0,
-        "age_jours": 1,
+        "date": "2026-12-11",
+        "valeur": 2.0,
+        "age_jours": 0,
         "variation": 1.0,
         "z": 0.02,
         "anormal": false
@@ -2793,22 +4830,22 @@
        {
         "adaptateur": "feux:RU",
         "source": "feux actifs en Russie (frappes sur l'arrière)",
-        "date": "2026-12-10",
-        "valeur": 221.0,
-        "age_jours": 1,
-        "variation": 7.0,
-        "z": 0.01,
+        "date": "2026-12-11",
+        "valeur": 283.0,
+        "age_jours": 0,
+        "variation": 62.0,
+        "z": 0.17,
         "anormal": false
        },
        {
         "adaptateur": "violations",
         "source": "incidents d'atteinte aux droits recensés par ViolationsWatch (tous pays)",
         "date": "2026-12-11",
-        "valeur": 7.0,
+        "valeur": 48.0,
         "age_jours": 0,
-        "variation": -33.0,
-        "z": -3.06,
-        "anormal": true
+        "variation": 6.0,
+        "z": 0.4,
+        "anormal": false
        }
       ],
       "attention": [
@@ -3408,7 +5445,7 @@
         "date": "2026-12-11",
         "valeur": 9.0,
         "age_jours": 0,
-        "variation": 2.0
+        "variation": 0.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -3755,10 +5792,10 @@
         "adaptateur": "violations:Palestine",
         "source": "incidents recensés en Palestine (ViolationsWatch)",
         "date": "2026-12-11",
-        "valeur": 0.0,
+        "valeur": 4.0,
         "age_jours": 0,
-        "variation": -1.0,
-        "z": -0.67,
+        "variation": 2.0,
+        "z": 1.35,
         "anormal": false
        }
       ],
@@ -4045,11 +6082,11 @@
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations par jour en Israël (GDELT)",
-        "date": "2026-12-10",
-        "valeur": 72.0,
-        "age_jours": 1,
-        "variation": -23.0,
-        "z": -0.86,
+        "date": "2026-12-11",
+        "valeur": 77.0,
+        "age_jours": 0,
+        "variation": 5.0,
+        "z": 0.19,
         "anormal": false
        }
       ],
@@ -4474,10 +6511,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3004.0,
+        "valeur": 3365.0,
         "age_jours": 9,
-        "variation": -6436.0,
-        "z": -1.61,
+        "variation": -6075.0,
+        "z": -1.51,
         "anormal": false
        }
       ],
@@ -4545,10 +6582,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3004.0,
+        "valeur": 3365.0,
         "age_jours": 9,
-        "variation": -6436.0,
-        "z": -1.61,
+        "variation": -6075.0,
+        "z": -1.51,
         "anormal": false
        }
       ],
@@ -4963,10 +7000,10 @@
         "adaptateur": "violations",
         "source": "incidents d'atteinte aux droits recensés par ViolationsWatch (tous pays)",
         "date": "2026-12-10",
-        "valeur": 40.0,
+        "valeur": 42.0,
         "age_jours": 0,
-        "variation": 8.0,
-        "z": 0.59,
+        "variation": 10.0,
+        "z": 0.76,
         "anormal": false
        }
       ],
@@ -5171,10 +7208,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3004.0,
+        "valeur": 3365.0,
         "age_jours": 9,
-        "variation": -6436.0,
-        "z": -1.61,
+        "variation": -6075.0,
+        "z": -1.51,
         "anormal": false
        }
       ],
@@ -6093,10 +8130,10 @@
         "adaptateur": "ooni:RU",
         "source": "mesures OONI de censure en Russie",
         "date": "2026-12-10",
-        "valeur": 0.3586278586278586,
+        "valeur": 0.3585812654280889,
         "age_jours": 0,
-        "variation": -0.015230084195601457,
-        "z": -2.89,
+        "variation": -0.015276677395371197,
+        "z": -2.9,
         "anormal": true
        }
       ],
@@ -6579,6 +8616,16 @@
         "variation": 22.0,
         "z": 0.31,
         "anormal": false
+       },
+       {
+        "adaptateur": "ccc",
+        "source": "manifestations par mois aux États-Unis, relevé du Crowd Counting Consortium (CC0, repéré dans osint-catalog, 2026-12-12)",
+        "date": "2026-04-15",
+        "valeur": 3284.0,
+        "age_jours": 238,
+        "variation": -3336.0,
+        "z": -4.83,
+        "anormal": true
        }
       ],
       "attention": []
@@ -8451,10 +10498,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3004.0,
+        "valeur": 3365.0,
         "age_jours": 6,
-        "variation": -6436.0,
-        "z": -1.61,
+        "variation": -6075.0,
+        "z": -1.51,
         "anormal": false
        }
       ],
@@ -12542,7 +14589,7 @@
         "valeur": 0.0,
         "age_jours": 0,
         "variation": -6.0,
-        "z": -0.58,
+        "z": -0.51,
         "anormal": false
        }
       ],
@@ -14714,10 +16761,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3004.0,
+        "valeur": 3365.0,
         "age_jours": 0,
-        "variation": -6436.0,
-        "z": -1.61,
+        "variation": -6075.0,
+        "z": -1.51,
         "anormal": false
        }
       ],
@@ -17364,7 +19411,7 @@
         "valeur": 2.0,
         "age_jours": 0,
         "variation": -1.0,
-        "z": -0.1,
+        "z": -0.08,
         "anormal": false
        }
       ],
@@ -19701,7 +21748,7 @@
         "date": "2026-11-26",
         "valeur": 1.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -4.0
        }
       ],
       "attention": []
@@ -20349,7 +22396,7 @@
         "date": "2026-11-26",
         "valeur": 1.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -4.0
        }
       ],
       "attention": []
@@ -21086,9 +23133,9 @@
   }
  ],
  "couche_invisible": {
-  "jour": "2026-12-11",
-  "articles": 350,
-  "traites": 37,
+  "jour": "2026-12-12",
+  "articles": 247,
+  "traites": 31,
   "historique_jours": 14,
   "en_ombre_jusqu_au": "2026-12-12",
   "seuils": {
@@ -21099,175 +23146,89 @@
   "alertes": [
    {
     "detecteur": "montee",
-    "terme": "Game Awards",
+    "terme": "Milwaukee",
     "type": "nom",
-    "n_jour": 4,
+    "n_jour": 5,
     "moyenne_ref": 0.25,
-    "titre": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-    "lien": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-    "source": "theverge.com"
-   },
-   {
-    "detecteur": "montee",
-    "terme": "Junta Electoral",
-    "type": "nom",
-    "n_jour": 3,
-    "moyenne_ref": 0.29,
-    "titre": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
-    "lien": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "source": "elpais.com"
-   },
-   {
-    "detecteur": "montee",
-    "terme": "Melilla",
-    "type": "nom",
-    "n_jour": 3,
-    "moyenne_ref": 0.43,
-    "titre": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
-    "lien": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "source": "elpais.com"
-   },
-   {
-    "detecteur": "montee",
-    "terme": "Central",
-    "type": "nom",
-    "n_jour": 3,
-    "moyenne_ref": 0.57,
-    "titre": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
-    "lien": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "source": "elpais.com"
-   },
-   {
-    "detecteur": "montee",
-    "terme": "Linux",
-    "type": "nom",
-    "n_jour": 4,
-    "moyenne_ref": 0.86,
-    "titre": "All the reveals from The Game Awards 2026 for PC / Linux gamers",
-    "lien": "https://www.gamingonlinux.com/2026/12/all-the-reveals-from-the-game-awards-2026-for-pc-linux-gamers/",
-    "source": "gamingonlinux.com"
-   },
-   {
-    "detecteur": "montee",
-    "terme": "Bundestag",
-    "type": "nom",
-    "n_jour": 3,
-    "moyenne_ref": 0.71,
-    "titre": "Deutscher Bundestag - Bundestag hebt Immunität von Steffen Janich auf",
-    "lien": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-immunitaet-1154868",
-    "source": "bundestag.de"
+    "titre": "400+ Mosque Attacks Preceding Today’s Attack on the Islamic Dawah Center in Milwaukee",
+    "lien": "https://www.qasimrashid.com/p/400-mosque-attacks-preceding-todays",
+    "source": "qasimrashid.com"
    },
    {
     "detecteur": "isole",
     "type": "compartiment",
-    "titre": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
-    "lien": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
-    "source": "aljazeera.com",
+    "titre": "Le bitcoin s’effondre à cause des défaillances de sécurité : peut-il tomber à zéro ?",
+    "lien": "https://theconversation.com/le-bitcoin-seffondre-a-cause-des-defaillances-de-securite-peut-il-tomber-a-zero-298531",
+    "source": "theconversation.com",
     "compartiments": [
-     "calendriers-echeances:banques_centrales",
-     "crises-bancaires:marches",
-     "politique-americaine:reserve_federale"
+     "crises-bancaires:cryptomonnaies",
+     "crises-bancaires:seuils_de_prix",
+     "monnaie-pouvoir:monnaies_numeriques"
     ],
-    "terme": "calendriers-echeances:banques_centrales, crises-bancaires:marches, politique-americaine:reserve_federale"
+    "terme": "crises-bancaires:cryptomonnaies, crises-bancaires:seuils_de_prix, monnaie-pouvoir:monnaies_numeriques"
    },
    {
     "detecteur": "isole",
     "type": "compartiment",
-    "titre": "Senate moves closer to averting US government shutdown",
-    "lien": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+    "titre": "Macron calls for Zelensky invite to G20 summit in Miami",
+    "lien": "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/",
+    "source": "kyivindependent.com",
+    "compartiments": [
+     "dirigeants-elus:diplomatie_personnelle",
+     "russie-ukraine:negociations"
+    ],
+    "terme": "dirigeants-elus:diplomatie_personnelle, russie-ukraine:negociations"
+   },
+   {
+    "detecteur": "isole",
+    "type": "compartiment",
+    "titre": "JD Vance warns against socialism, then demands companies share the wealth with workers and give them ownership stakes via stock",
+    "lien": "https://fortune.com/2026/12/12/jd-vance-socialism-wealth-wages-workers-ownership-stakes-stock-trump-accounts/",
+    "source": "fortune.com",
+    "compartiments": [
+     "economie-entreprises:finance_entreprise"
+    ],
+    "terme": "economie-entreprises:finance_entreprise"
+   },
+   {
+    "detecteur": "isole",
+    "type": "compartiment",
+    "titre": "Man jailed for petrol bombing Islington migrant hotel",
+    "lien": "https://www.bbc.co.uk/news/articles/cj4gnyg01e2ro",
     "source": "bbc.co.uk",
     "compartiments": [
-     "calendriers-echeances:dates_limites",
-     "politique-americaine:budget"
+     "energie-mondiale:prix"
     ],
-    "terme": "calendriers-echeances:dates_limites, politique-americaine:budget"
+    "terme": "energie-mondiale:prix"
    },
    {
     "detecteur": "isole",
     "type": "compartiment",
-    "titre": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
-    "lien": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
-    "source": "aljazeera.com",
+    "titre": "Killer H5N1 bird flu is here to stay, a situation scientists call 'unprecedented' | CBC News",
+    "lien": "https://www.cbc.ca/news/health/avian-flu-5-years-in-canada-9.7454897",
+    "source": "cbc.ca",
     "compartiments": [
-     "competitions-culture:classements_force",
-     "competitions-culture:forme"
+     "epidemies:agent"
     ],
-    "terme": "competitions-culture:classements_force, competitions-culture:forme"
+    "terme": "epidemies:agent"
    },
    {
     "detecteur": "isole",
     "type": "compartiment",
-    "titre": "Ousted and in opposition, Benjamin Netanyahu is already plotting his comeback",
-    "lien": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo",
+    "titre": "Move over, James Bond: Canada finally gets its own real-life spies",
+    "lien": "https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo",
     "source": "bbc.co.uk",
     "compartiments": [
-     "dirigeants-elus:departs",
-     "guerre-levant:israel"
+     "inflation-mondiale:budget"
     ],
-    "terme": "dirigeants-elus:departs, guerre-levant:israel"
+    "terme": "inflation-mondiale:budget"
    },
    {
     "detecteur": "isole",
     "type": "compartiment",
-    "titre": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
-    "lien": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions",
-    "source": "aljazeera.com",
-    "compartiments": [
-     "dirigeants-elus:diplomatie_personnelle"
-    ],
-    "terme": "dirigeants-elus:diplomatie_personnelle"
-   },
-   {
-    "detecteur": "isole",
-    "type": "compartiment",
-    "titre": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-    "lien": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-    "source": "nytimes.com",
-    "compartiments": [
-     "economie-entreprises:conjoncture"
-    ],
-    "terme": "economie-entreprises:conjoncture"
-   },
-   {
-    "detecteur": "isole",
-    "type": "compartiment",
-    "titre": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-    "lien": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-    "source": "theverge.com",
-    "compartiments": [
-     "economie-entreprises:defaillances"
-    ],
-    "terme": "economie-entreprises:defaillances"
-   },
-   {
-    "detecteur": "isole",
-    "type": "compartiment",
-    "titre": "Republican US senator facing criticism after displaying 500lb bomb as Christmas ‘tree’ in congressional office",
-    "lien": "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
-    "source": "theguardian.com",
-    "compartiments": [
-     "elections-amerique-latine:partis_gouverneurs",
-     "elections-amerique-latine:scrutins"
-    ],
-    "terme": "elections-amerique-latine:partis_gouverneurs, elections-amerique-latine:scrutins"
-   },
-   {
-    "detecteur": "isole",
-    "type": "compartiment",
-    "titre": "Oil price falls to lowest since August on Iran war peace hopes",
-    "lien": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-    "source": "bbc.co.uk",
-    "compartiments": [
-     "energie-mondiale:decisions"
-    ],
-    "terme": "energie-mondiale:decisions"
-   },
-   {
-    "detecteur": "isole",
-    "type": "compartiment",
-    "titre": "Federal Authorities Raid Headquarters of Shen Yen Dance Group",
-    "lien": "https://www.nytimes.com/2026/12/10/nyregion/shen-yun-investigation-federal-raid.html",
-    "source": "nytimes.com",
+    "titre": "Was der digitale Euro bringen soll",
+    "lien": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+    "source": "tagesschau.de",
     "compartiments": [
      "inflation-mondiale:monnaies",
      "monnaie-pouvoir:dollar_reserve"
@@ -21277,491 +23238,430 @@
    {
     "detecteur": "isole",
     "type": "compartiment",
-    "titre": "Succession d’Antonio Guterres à la tête de l’ONU : Emmanuel Macron, en soutenant discrètement Lana Nusseibeh, la candidate émiratie, irrite le Quai d’Orsay",
-    "lien": "https://www.lemonde.fr/international/article/2026/12/11/succession-d-antonio-guterres-a-la-tete-de-l-onu-emmanuel-macron-en-soutenant-discretement-lana-nusseibeh-la-candidate-emiratie-irrite-le-quai-d-orsay_6820744_3210.html",
-    "source": "lemonde.fr",
+    "titre": "La Junta Electoral Central rechaza todos los recursos de Vox sobre el voto CERA",
+    "lien": "https://www.eldiario.es/politica/junta-electoral-central-rechaza-recursos-vox-voto-cera_1_13732187.html",
+    "source": "eldiario.es",
     "compartiments": [
-     "organisations-internationales:onu"
+     "politique-interieure:coups_transitions"
     ],
-    "terme": "organisations-internationales:onu"
+    "terme": "politique-interieure:coups_transitions"
    },
    {
     "detecteur": "isole",
     "type": "compartiment",
-    "titre": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
-    "lien": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
-    "source": "tagesschau.de",
+    "titre": "Coventry MP Zarah Sultana quits Your Party she founded with Jeremy Corbyn",
+    "lien": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo",
+    "source": "bbc.co.uk",
     "compartiments": [
-     "partis-politiques:adhesion_militantisme"
+     "politique-interieure:partis"
     ],
-    "terme": "partis-politiques:adhesion_militantisme"
+    "terme": "politique-interieure:partis"
    },
    {
     "detecteur": "isole",
     "type": "compartiment",
-    "titre": "Le calcul judiciaire de Marine Le Pen qui oblige le RN à sortir du déni",
-    "lien": "https://www.huffingtonpost.fr/politique/article/le-calcul-judiciaire-de-marine-le-pen-qui-oblige-le-rn-a-sortir-du-deni_372512.html",
-    "source": "huffingtonpost.fr",
-    "compartiments": [
-     "politique-interieure:dirigeants"
-    ],
-    "terme": "politique-interieure:dirigeants"
-   },
-   {
-    "detecteur": "isole",
-    "type": "compartiment",
-    "titre": "One killed in ‘targeted attack’ on Milwaukee Islamic center, police chief says",
-    "lien": "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/",
+    "titre": "FDA found cyclospora at Taylor Farms Mexico site and where lettuce was grown",
+    "lien": "https://www.washingtonpost.com/health/2026/10/02/fda-found-cyclospora-taylor-farms-mexico-site-where-lettuce-was-grown/",
     "source": "washingtonpost.com",
     "compartiments": [
-     "securite-publique:alertes"
+     "sciences-techniques:developpement"
     ],
-    "terme": "securite-publique:alertes"
-   },
-   {
-    "detecteur": "isole",
-    "type": "compartiment",
-    "titre": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-    "lien": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-    "source": "theverge.com",
-    "compartiments": [
-     "surveillance-espionnage:renseignement_etats"
-    ],
-    "terme": "surveillance-espionnage:renseignement_etats"
-   },
-   {
-    "detecteur": "isole",
-    "type": "compartiment",
-    "titre": "Reform’s leader on Bolton council calls disabled resident a ‘scrounger’",
-    "lien": "https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger",
-    "source": "theguardian.com",
-    "compartiments": [
-     "union-europeenne:institutions"
-    ],
-    "terme": "union-europeenne:institutions"
+    "terme": "sciences-techniques:developpement"
    },
    {
     "detecteur": "inattendue",
-    "terme": "accord_general",
+    "terme": "procedure_legislative",
     "type": "famille",
-    "titre": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-    "lien": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-    "source": "theverge.com"
+    "titre": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
+    "lien": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
+    "source": "tagesschau.de"
    },
    {
     "detecteur": "inattendue",
-    "terme": "election",
+    "terme": "action_executive",
     "type": "famille",
-    "titre": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-    "lien": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-    "source": "theverge.com"
-   },
-   {
-    "detecteur": "inattendue",
-    "terme": "entreprise",
-    "type": "famille",
-    "titre": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-    "lien": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-    "source": "theverge.com"
+    "titre": "Trump Expands Use of Political Appointees Across Federal Government",
+    "lien": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+    "source": "nytimes.com"
    }
   ],
   "nuage": [
    {
-    "terme": "Ukraine",
-    "type": "pays",
-    "n": 5,
+    "terme": "Trump",
+    "type": "nom",
+    "n": 9,
     "articles": [
      {
-      "titre": "Car bomb kills Ukrainian general in centre of Kyiv",
-      "lien": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-      "source": "bbc.co.uk"
+      "titre": "Trump appointee at State Department charged with stealing government data",
+      "lien": "https://www.washingtonpost.com/national-security/2026/12/11/trump-appointee-state-department-charged-with-stealing-government-data/",
+      "source": "washingtonpost.com"
      },
      {
-      "titre": "Car explosion rocks central Kyiv, killing 4",
-      "lien": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
-      "source": "kyivindependent.com"
-     },
-     {
-      "titre": "Ukraine reports first successful use of drone swarm technology in combat",
-      "lien": "https://kyivindependent.com/ukraine-reports-first-successful-use-of-drone-swarm-technology-in-combat/",
-      "source": "kyivindependent.com"
-     },
-     {
-      "titre": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
-      "lien": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "titre": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
       "source": "aljazeera.com"
      },
      {
-      "titre": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-      "lien": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+      "titre": "When Trump cut funding for a major Arctic climate report, scientists went rogue and did it anyway | CBC Radio",
+      "lien": "https://www.cbc.ca/radio/asithappens/researchers-call-on-canadian-gov-t-to-step-up-as-sea-ice-melts-oceans-acidify-and-polar-bears-starve-9.7458378",
+      "source": "cbc.ca"
+     },
+     {
+      "titre": "\"Der Boss will dieses Geld\": Trump schickt die \"Prinzessin der Dunkelheit\" zum Kassieren",
+      "lien": "https://www.n-tv.de/wirtschaft/Trump-schickt-die-Prinzessin-der-Dunkelheit-zum-Kassieren-id31627346.html",
+      "source": "n-tv.de"
+     },
+     {
+      "titre": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "lien": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
       "source": "theguardian.com"
-     }
-    ]
-   },
-   {
-    "terme": "Eisenkot",
-    "type": "nom",
-    "n": 4,
-    "articles": [
+     },
      {
-      "titre": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-      "lien": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
+      "titre": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+      "lien": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722",
+      "source": "ft.com"
+     },
+     {
+      "titre": "Trump signs spending bill, averting last-minute government shutdown",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
       "source": "aljazeera.com"
      },
      {
-      "titre": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-      "lien": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
+      "titre": "Pete Hegseth is just a small part of why Trump’s $1.5 trillion pentagon request is ridiculous",
+      "lien": "https://www.motherjones.com/politics/2026/12/pete-hegseth-donald-trump-1-5-trillion-pentagon-budget-request/",
+      "source": "motherjones.com"
+     },
+     {
+      "titre": "US lawmakers give Trump greater control over copyright office",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/us-lawmakers-give-trump-greater-control-over-copyright-office",
       "source": "aljazeera.com"
-     },
-     {
-      "titre": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-      "lien": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
-      "source": "aljazeera.com"
-     },
-     {
-      "titre": "Cosa cambierà in Medio Oriente con il governo Eisenkot",
-      "lien": "https://www.internazionale.it/notizie/salah-hijazi/2026/12/11/israele-governo-eisenkot-medio-oriente",
-      "source": "internazionale.it"
-     }
-    ]
-   },
-   {
-    "terme": "Game Awards",
-    "type": "nom",
-    "n": 4,
-    "articles": [
-     {
-      "titre": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "lien": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "source": "theverge.com"
-     },
-     {
-      "titre": "All the reveals from The Game Awards 2026 for PC / Linux gamers",
-      "lien": "https://www.gamingonlinux.com/2026/12/all-the-reveals-from-the-game-awards-2026-for-pc-linux-gamers/",
-      "source": "gamingonlinux.com"
-     },
-     {
-      "titre": "The Game Awards 2026: All the biggest news and trailers",
-      "lien": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-      "source": "theverge.com"
-     },
-     {
-      "titre": "« Boycottez les jeux Xbox » : le studio de Big Walk profite des Game Awards pour dénoncer Microsoft — Frandroid",
-      "lien": "https://www.frandroid.com/marques/3361033_boycottez-les-jeux-xbox-le-studio-de-big-walk-profite-des-game-awards-pour-denoncer-microsoft",
-      "source": "frandroid.com"
      }
     ]
    },
    {
     "terme": "Israël",
     "type": "pays",
-    "n": 4,
+    "n": 7,
     "articles": [
      {
-      "titre": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
-      "lien": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
-      "source": "nytimes.com"
-     },
-     {
-      "titre": "Le pétrole perd plus de 5 %, plombé par l’IA et les changements politiques en Israël",
-      "lien": "https://www.mediapart.fr/journal/fil-dactualites/111226/le-petrole-perd-plus-de-5-plombe-par-l-ia-et-les-changements-politiques-en-israel",
-      "source": "mediapart.fr"
-     },
-     {
-      "titre": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-      "lien": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
+      "titre": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands",
       "source": "aljazeera.com"
      },
      {
-      "titre": "Israel did not commit genocide alone: Complicity demands consequences",
-      "lien": "https://www.aljazeera.com/opinions/2026/12/11/israel-did-not-commit-genocide-alone-complicity-demands-consequences",
+      "titre": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+      "lien": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza",
       "source": "aljazeera.com"
-     }
-    ]
-   },
-   {
-    "terme": "Linux",
-    "type": "nom",
-    "n": 4,
-    "articles": [
-     {
-      "titre": "All the reveals from The Game Awards 2026 for PC / Linux gamers",
-      "lien": "https://www.gamingonlinux.com/2026/12/all-the-reveals-from-the-game-awards-2026-for-pc-linux-gamers/",
-      "source": "gamingonlinux.com"
      },
      {
-      "titre": "Kinoteka il nuovo player video Qt con supporto HDR per Linux e Windows",
-      "lien": "https://www.linuxeasy.org/kinoteka-il-nuovo-player-video-qt-con-supporto-hdr-per-linux-e-windows/",
-      "source": "linuxeasy.org"
+      "titre": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
+      "lien": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+      "source": "theconversation.com"
      },
      {
-      "titre": "Maginat la distribuzione Linux indipendente costruita da zero con Xfce e SysVinit",
-      "lien": "https://www.linuxeasy.org/maginat-la-distribuzione-linux-indipendente-costruita-da-zero-con-xfce-e-sysvinit/",
-      "source": "linuxeasy.org"
+      "titre": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
+      "source": "aljazeera.com"
      },
      {
-      "titre": "Magnífico l'app open per liberare spazio su Linux",
-      "lien": "https://www.linuxeasy.org/magnifico-lapp-open-per-liberare-spazio-su-linux/",
-      "source": "linuxeasy.org"
+      "titre": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "lien": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "lien": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "Eisenkot appoints Ron Prosor as Israel's new U.S. ambassador",
+      "lien": "https://www.axios.com/2026/12/12/eisenkot-ron-prosor-israel-ambassador-us",
+      "source": "axios.com"
      }
     ]
    },
    {
     "terme": "Russie",
     "type": "pays",
-    "n": 4,
+    "n": 6,
     "articles": [
      {
-      "titre": "Russian glide bomb strikes leave Kherson power plant out of service at least until end of winter",
-      "lien": "https://kyivindependent.com/russian-glide-bomb-strikes-leave-kherson-power-plant-out-of-service-at-least-until-end-of-winter/",
+      "titre": "Russian chemical, power plants under fire in mass Ukrainian drone attack across country, locals say",
+      "lien": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
       "source": "kyivindependent.com"
      },
      {
-      "titre": "Russian attack on public minibus in Zaporizhzhia kills 5, injures 7",
-      "lien": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+      "titre": "General Staff: Russia has lost 1,682,559 troops in Ukraine since Feb. 24, 2022",
+      "lien": "https://kyivindependent.com/general-staff-russia-has-lost-1-682-559-troops-in-ukraine-since-feb-24-2022/",
       "source": "kyivindependent.com"
      },
      {
-      "titre": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
-      "lien": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "titre": "Owner of car in deadly Kyiv car bombing holds Russian citizenship, Slidstvo.Info reports",
+      "lien": "https://kyivindependent.com/owner-of-car-in-deadly-kyiv-car-bombing-holds-russian-citizenship-slidstvo-info-reports/",
+      "source": "kyivindependent.com"
+     },
+     {
+      "titre": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "lien": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Staff says",
+      "lien": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/",
+      "source": "kyivindependent.com"
+     },
+     {
+      "titre": "Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia",
+      "lien": "https://kyivindependent.com/azovstal-defenders-families-suspend-promoting-rallies-across-ukraine-after-russian-attack-in-zaporizhzhia/",
+      "source": "kyivindependent.com"
+     }
+    ]
+   },
+   {
+    "terme": "Ukraine",
+    "type": "pays",
+    "n": 6,
+    "articles": [
+     {
+      "titre": "Russian chemical, power plants under fire in mass Ukrainian drone attack across country, locals say",
+      "lien": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
+      "source": "kyivindependent.com"
+     },
+     {
+      "titre": "General Staff: Russia has lost 1,682,559 troops in Ukraine since Feb. 24, 2022",
+      "lien": "https://kyivindependent.com/general-staff-russia-has-lost-1-682-559-troops-in-ukraine-since-feb-24-2022/",
+      "source": "kyivindependent.com"
+     },
+     {
+      "titre": "A low-profile Ukrainian company making missile drones in Germany",
+      "lien": "https://www.euronews.com/2026/12/12/exclusive-interview-low-profile-ukrainian-drone-company-produces-weapons-in-germany",
+      "source": "euronews.com"
+     },
+     {
+      "titre": "Owner of car in deadly Kyiv car bombing holds Russian citizenship, Slidstvo.Info reports",
+      "lien": "https://kyivindependent.com/owner-of-car-in-deadly-kyiv-car-bombing-holds-russian-citizenship-slidstvo-info-reports/",
+      "source": "kyivindependent.com"
+     },
+     {
+      "titre": "Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Staff says",
+      "lien": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/",
+      "source": "kyivindependent.com"
+     },
+     {
+      "titre": "Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia",
+      "lien": "https://kyivindependent.com/azovstal-defenders-families-suspend-promoting-rallies-across-ukraine-after-russian-attack-in-zaporizhzhia/",
+      "source": "kyivindependent.com"
+     }
+    ]
+   },
+   {
+    "terme": "Milwaukee",
+    "type": "nom",
+    "n": 5,
+    "articles": [
+     {
+      "titre": "400+ Mosque Attacks Preceding Today’s Attack on the Islamic Dawah Center in Milwaukee",
+      "lien": "https://www.qasimrashid.com/p/400-mosque-attacks-preceding-todays",
+      "source": "qasimrashid.com"
+     },
+     {
+      "titre": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "lien": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "États-Unis : une “attaque ciblée” contre une mosquée fait un mort à Milwaukee",
+      "lien": "https://www.courrierinternational.com/article/islamophobie-etats-unis-une-attaque-ciblee-contre-une-mosquee-fait-un-mort-a-milwaukee_294957",
+      "source": "courrierinternational.com"
+     },
+     {
+      "titre": "Milwaukee mosque attack: What we know about the victims, suspect",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman",
       "source": "aljazeera.com"
      },
      {
-      "titre": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-      "lien": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+      "titre": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim",
+      "source": "aljazeera.com"
+     }
+    ]
+   },
+   {
+    "terme": "Serbie",
+    "type": "pays",
+    "n": 5,
+    "articles": [
+     {
+      "titre": "Serbia explosion: Deaths reported and hundreds injured in massive blast at explosives factory",
+      "lien": "https://www.bbc.com/news/live/cv5y1kekj08jt",
+      "source": "bbc.com"
+     },
+     {
+      "titre": "Serbia explosion: Deaths reported and hundreds injured in massive blast at explosives factory",
+      "lien": "https://www.bbc.co.uk/news/live/cv5y1kekj08jt",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "VIDÉOS. Violentes explosions dans une usine d’explosifs en Serbie : environ 300 blessés admis aux urgences, des évacuations ordonnées",
+      "lien": "https://www.sudouest.fr/sante/hopital/videos-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-environ-300-blesses-admis-aux-urgences-des-evacuations-ordonnees-31887931.php",
+      "source": "sudouest.fr"
+     },
+     {
+      "titre": "Más de 700 heridos por varias detonaciones en una fábrica de explosivos en Serbia",
+      "lien": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
+      "source": "elpais.com"
+     },
+     {
+      "titre": "En Serbie, des déflagrations dans une usine d’explosifs font plus de 700 blessés",
+      "lien": "https://www.courrierinternational.com/article/catastrophe-en-serbie-des-deflagrations-dans-une-usine-d-explosifs-font-plus-de-700-blesses_294990",
+      "source": "courrierinternational.com"
+     }
+    ]
+   },
+   {
+    "terme": "Allemagne",
+    "type": "pays",
+    "n": 4,
+    "articles": [
+     {
+      "titre": "A low-profile Ukrainian company making missile drones in Germany",
+      "lien": "https://www.euronews.com/2026/12/12/exclusive-interview-low-profile-ukrainian-drone-company-produces-weapons-in-germany",
+      "source": "euronews.com"
+     },
+     {
+      "titre": "The far right: older people in Spain and Germany find echoes of the past impossible to ignore",
+      "lien": "https://www.theguardian.com/world/2026/dec/12/far-right-older-people-spain-germany-afd-vox-echoes-of-the-past",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "Germany’s far-right says Tesla looking to invest in Saxony-Anhalt",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt",
+      "source": "aljazeera.com"
+     },
+     {
+      "titre": "Tens of thousands rally against far-right AfD across Germany",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
+      "source": "aljazeera.com"
+     }
+    ]
+   },
+   {
+    "terme": "OpenAI",
+    "type": "nom",
+    "n": 4,
+    "articles": [
+     {
+      "titre": "Exclusive: OpenAI will not reveal hardware device in 2026 as planned. CEO Sam Altman says leaks ‘could start to happen’",
+      "lien": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+      "source": "fortune.com"
+     },
+     {
+      "titre": "OpenAI’s new water and power numbers are missing the big picture",
+      "lien": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "theverge.com"
+     },
+     {
+      "titre": "Meet the hackers from Calif that OpenAI and Anthropic turn to first",
+      "lien": "https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12",
+      "source": "businessinsider.com"
+     },
+     {
+      "titre": "OpenAI、最上位モデル「GPT‑6.3 Astra」 1日以上の自律動作、動画・音声を直接理解",
+      "lien": "https://www.watch.impress.co.jp/docs/news/2164298.html",
+      "source": "watch.impress.co.jp"
+     }
+    ]
+   },
+   {
+    "terme": "Palestine",
+    "type": "pays",
+    "n": 4,
+    "articles": [
+     {
+      "titre": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+      "lien": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza",
+      "source": "aljazeera.com"
+     },
+     {
+      "titre": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
+      "source": "aljazeera.com"
+     },
+     {
+      "titre": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "lien": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "lien": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
       "source": "theguardian.com"
      }
     ]
    },
    {
-    "terme": "Trump",
+    "terme": "Sachsen-Anhalt",
     "type": "nom",
     "n": 4,
     "articles": [
      {
-      "titre": "HIV deaths jump 26% in Zambia after Trump aid cuts – shredding Musk’s ‘zero dead’ claim",
-      "lien": "https://www.independent.co.uk/news/world/americas/us-politics/trump-musk-aid-cuts-hiv-aids-doge-b3101152.html",
-      "source": "independent.co.uk"
-     },
-     {
-      "titre": "Trump on Netanyahu's departure: \"It was time\"",
-      "lien": "https://www.axios.com/2026/12/11/trump-netanyahu-eisenkot-israel-international-standing",
-      "source": "axios.com"
-     },
-     {
-      "titre": "Trump asegura que Putin ha accedido a una tregua de Navidad en Ucrania",
-      "lien": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
-      "source": "elpais.com"
-     },
-     {
-      "titre": "Kash Patel Makes Trump 'Honorary Special Agent': VIDEO",
-      "lien": "https://www.comicsands.com/trump-patel-honorary-special-agent",
-      "source": "comicsands.com"
-     }
-    ]
-   },
-   {
-    "terme": "Bundestag",
-    "type": "nom",
-    "n": 3,
-    "articles": [
-     {
-      "titre": "Deutscher Bundestag - Bundestag hebt Immunität von Steffen Janich auf",
-      "lien": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-immunitaet-1154868",
-      "source": "bundestag.de"
-     },
-     {
-      "titre": "Pflegeneuordnungsgesetz: Bundestag beschließt schwarz-rote Pflegereform",
-      "lien": "https://www.zeit.de/politik/deutschland/2026-12/pflegereform-pflegeneuordnungsgesetz-bundestag-carsten-linnemann-pflegeversicherung-gxe",
+      "titre": "Staatskanzleichef in Sachsen-Anhalt: Regiert in der Staatskanzlei in Magdeburg ein langjähriger Neonazi?",
+      "lien": "https://www.zeit.de/politik/deutschland/2026-12/staatskanzlei-chef-sachsen-anhalt-lauren-nothdurft-neonazi-rassenlehre",
       "source": "zeit.de"
      },
      {
-      "titre": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
-      "lien": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
+      "titre": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt",
+      "lien": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html",
+      "source": "tagesschau.de"
+     },
+     {
+      "titre": "Nach AfD-Sieg in Sachsen-Anhalt: Zehntausende demonstrieren gegen AfD-Regierung",
+      "lien": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1",
+      "source": "spiegel.de"
+     },
+     {
+      "titre": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
+      "lien": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
       "source": "tagesschau.de"
      }
     ]
    },
    {
-    "terme": "Congress",
+    "terme": "Christmas",
     "type": "nom",
     "n": 3,
     "articles": [
      {
-      "titre": "More bartenders in Congress, please | Amanda Marcotte",
-      "lien": "https://www.patreon.com/AmandaMarcotte/posts/more-bartenders-177856723",
-      "source": "patreon.com"
+      "titre": "How 2 medieval mothers-turned-mystics transformed Christmas with their visions of the Nativity",
+      "lien": "https://theconversation.com/how-2-medieval-mothers-turned-mystics-transformed-christmas-with-their-visions-of-the-nativity-297101",
+      "source": "theconversation.com"
      },
      {
-      "titre": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-      "lien": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-      "source": "theverge.com"
-     },
-     {
-      "titre": "Blocking ballroom a top priority for new Congress, key lawmaker says",
-      "lien": "https://www.washingtonpost.com/politics/2026/12/11/democrats-plan-early-move-block-trump-ballroom-key-lawmaker-says/",
-      "source": "washingtonpost.com"
-     }
-    ]
-   },
-   {
-    "terme": "Elon Musk",
-    "type": "nom",
-    "n": 3,
-    "articles": [
-     {
-      "titre": "Lewis Hamilton says he will keep speaking up after Elon Musk branded him a 'hypocrite'",
-      "lien": "https://www.bbc.com/sport/formula1/articles/cxyvd2n44mjzo",
-      "source": "bbc.com"
-     },
-     {
-      "titre": "Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting",
-      "lien": "https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/",
-      "source": "404media.co"
-     },
-     {
-      "titre": "Power plants for Elon Musk’s giant datacenter in Tennessee produce plume of air pollution visible from space",
-      "lien": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-      "source": "theguardian.com"
-     }
-    ]
-   },
-   {
-    "terme": "Melilla",
-    "type": "nom",
-    "n": 3,
-    "articles": [
-     {
-      "titre": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
-      "lien": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html",
-      "source": "elpais.com"
-     },
-     {
-      "titre": "De la impunidad de la masacre de Melilla a la normalización de la crueldad en frontera: el caso Mahamat",
-      "lien": "https://www.elsaltodiario.com/melilla/impunidad-masacre-melilla-normalizacion-crueldad-frontera-caso-mahamat",
-      "source": "elsaltodiario.com"
-     },
-     {
-      "titre": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
-      "lien": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html",
-      "source": "elpais.com"
-     }
-    ]
-   },
-   {
-    "terme": "Microsoft",
-    "type": "nom",
-    "n": 3,
-    "articles": [
-     {
-      "titre": "Microsoft、Webサーバー「IIS」の緊急パッチを公開 ～すでに脆弱性を悪用した攻撃も",
-      "lien": "https://forest.watch.impress.co.jp/docs/news/2163868.html",
-      "source": "forest.watch.impress.co.jp"
-     },
-     {
-      "titre": "« Boycottez les jeux Xbox » : le studio de Big Walk profite des Game Awards pour dénoncer Microsoft — Frandroid",
-      "lien": "https://www.frandroid.com/marques/3361033_boycottez-les-jeux-xbox-le-studio-de-big-walk-profite-des-game-awards-pour-denoncer-microsoft",
-      "source": "frandroid.com"
-     },
-     {
-      "titre": "This is Microsoft’s new Windows 11 wallpaper",
-      "lien": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-      "source": "theverge.com"
-     }
-    ]
-   },
-   {
-    "terme": "Netanyahu",
-    "type": "nom",
-    "n": 3,
-    "articles": [
-     {
-      "titre": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-      "lien": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
+      "titre": "Muslims are (allegedly) cancelling Christmas again",
+      "lien": "https://www.aljazeera.com/opinions/2026/12/12/muslims-are-allegedly-cancelling-christmas-again",
       "source": "aljazeera.com"
      },
      {
-      "titre": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-      "lien": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
-      "source": "aljazeera.com"
-     },
-     {
-      "titre": "Trump on Netanyahu's departure: \"It was time\"",
-      "lien": "https://www.axios.com/2026/12/11/trump-netanyahu-eisenkot-israel-international-standing",
-      "source": "axios.com"
+      "titre": "Kroger eviscerated by senator for laying off 3,000 corporate workers before Christmas to move jobs overseas",
+      "lien": "https://www.independent.co.uk/news/world/americas/kroger-ohio-sentator-slams-layoffs-overseas-jobs-b3101630.html",
+      "source": "independent.co.uk"
      }
     ]
    },
    {
-    "terme": "Putin",
-    "type": "nom",
-    "n": 3,
-    "articles": [
-     {
-      "titre": "Conferenza stampa di Putin: niente tregua in Ucraina e minacce alla NATO",
-      "lien": "https://www.valigiablu.it/putin-conferenza-fine-anno-guerra-ucraina-nato/",
-      "source": "valigiablu.it"
-     },
-     {
-      "titre": "Trump asegura que Putin ha accedido a una tregua de Navidad en Ucrania",
-      "lien": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
-      "source": "elpais.com"
-     },
-     {
-      "titre": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
-      "lien": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
-      "source": "aljazeera.com"
-     }
-    ]
-   },
-   {
-    "terme": "ARMORED CORE PRISONER’S",
+    "terme": "Anthropic",
     "type": "nom",
     "n": 2,
     "articles": [
      {
-      "titre": "『アーマード・コア』新作『ARMORED CORE PRISONER’S VIGIL』発表。マルチプレイや協力プレイを含む新作 - AUTOMATON",
-      "lien": "https://automaton-media.com/articles/newsjp/ac6-20261211-484282/",
-      "source": "automaton-media.com"
+      "titre": "Meet the hackers from Calif that OpenAI and Anthropic turn to first",
+      "lien": "https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12",
+      "source": "businessinsider.com"
      },
      {
-      "titre": "『アーマードコア』の新作発表！！！2027年に登場。タイトルは『ARMORED CORE PRISONER’S VIGIL』、荒廃とした世界で、二脚型の機体が暴れ回る映像も公開",
-      "lien": "https://news.denfaminicogamer.jp/news/2612113g",
-      "source": "news.denfaminicogamer.jp"
-     }
-    ]
-   },
-   {
-    "terme": "About",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "lien": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "thehackernews.com"
-     },
-     {
-      "titre": "What does Parks Canada save by cutting search and rescue dog program? About $19K a year | CBC News",
-      "lien": "https://www.cbc.ca/news/canada/calgary/parks-canada-search-and-rescue-dog-program-budget-cuts-9.7454861",
-      "source": "cbc.ca"
-     }
-    ]
-   },
-   {
-    "terme": "Amodei",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Who is Time Person of The Year Dario Amodei?",
-      "lien": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
-      "source": "bbc.co.uk"
-     },
-     {
-      "titre": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act.",
-      "lien": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "impidev.substack.com"
+      "titre": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "techcrunch.com"
      }
     ]
    },
@@ -21771,320 +23671,235 @@
     "n": 2,
     "articles": [
      {
-      "titre": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "lien": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "theverge.com"
+      "titre": "OpenAI、最上位モデル「GPT‑6.3 Astra」 1日以上の自律動作、動画・音声を直接理解",
+      "lien": "https://www.watch.impress.co.jp/docs/news/2164298.html",
+      "source": "watch.impress.co.jp"
      },
      {
-      "titre": "Introducing GPT‑6.3 Astra",
-      "lien": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "openai.com"
+      "titre": "Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場",
+      "lien": "https://pc.watch.impress.co.jp/docs/news/2164296.html",
+      "source": "pc.watch.impress.co.jp"
      }
     ]
    },
    {
-    "terme": "BioShock",
+    "terme": "Bolloré",
     "type": "nom",
     "n": 2,
     "articles": [
      {
-      "titre": "The next BioShock is a new shooter called Memento Mori",
-      "lien": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-      "source": "theverge.com"
-     },
-     {
-      "titre": "BioShock, BioShock 2 and BioShock Infinite get upgraded Legacy Editions and all Steam Deck Verified",
-      "lien": "https://www.gamingonlinux.com/2026/12/bioshock-bioshock-2-and-bioshock-infinite-get-upgraded-legacy-editions-and-all-steam-deck-verified/",
-      "source": "gamingonlinux.com"
-     }
-    ]
-   },
-   {
-    "terme": "Christmas",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Chris Mason: Five days and five big moments for PM before Christmas break",
-      "lien": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo",
-      "source": "bbc.co.uk"
-     },
-     {
-      "titre": "Republican US senator facing criticism after displaying 500lb bomb as Christmas ‘tree’ in congressional office",
-      "lien": "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
-      "source": "theguardian.com"
-     }
-    ]
-   },
-   {
-    "terme": "Deutschland",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "27.000 Menschen in Deutschland in Abschiebehaft",
-      "lien": "https://www.tagesschau.de/investigativ/rbb/abschiebehaft-deutschland-100.html",
-      "source": "tagesschau.de"
-     },
-     {
-      "titre": "Rechtsextreme Regierung in Sachsen-Anhalt: »Die AfD und der Faschismus in Deutschland sind gefährlicher als Donald Trump«",
-      "lien": "https://www.spiegel.de/ausland/demokratie-der-faschismus-in-deutschland-ist-gefaehrlicher-als-donald-trump-und-der-faschismus-in-den-usa-interview-mit-dem-experten-jason-stanley-a-27799508-38ba-49f0-ad48-d7e5d73cd228",
-      "source": "spiegel.de"
-     }
-    ]
-   },
-   {
-    "terme": "Five",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Chris Mason: Five days and five big moments for PM before Christmas break",
-      "lien": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo",
-      "source": "bbc.co.uk"
-     },
-     {
-      "titre": "Apple Wallet: Five of my favorite features for iPhone - 9to5Mac",
-      "lien": "https://9to5mac.com/2026/12/11/apple-wallet-five-features-ive-been-loving-lately/",
-      "source": "9to5mac.com"
-     }
-    ]
-   },
-   {
-    "terme": "Royaume-Uni",
-    "type": "pays",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Brexit is looking more like a mistake. Britain must now decide how it wants to return to Europe",
-      "lien": "https://www.thejournal.ie/readme/uk-ireland-relations-7252945-Dec2026/",
-      "source": "thejournal.ie"
-     },
-     {
-      "titre": "British woman who was world's oldest person dies aged 117",
-      "lien": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo",
-      "source": "bbc.co.uk"
-     }
-    ]
-   },
-   {
-    "terme": "Ginette Kolinka",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Un hommage national va être rendu à Ginette Kolinka, l’une des dernières survivantes françaises de la Shoah",
-      "lien": "https://www.huffingtonpost.fr/france/article/un-hommage-national-va-etre-rendu-a-ginette-kolinka-l-une-des-dernieres-survivantes-francaises-de-la-shoah_372477.html",
-      "source": "huffingtonpost.fr"
-     },
-     {
-      "titre": "Hommage national à Ginette Kolinka : après Trappes, le RN récidive aux Invalides",
-      "lien": "https://www.humanite.fr/societe/antisemitisme/hommage-national-a-ginette-kolinka-apres-trappes-le-rn-recidive-aux-invalides",
+      "titre": "Bolloré attaque Off Investigation : « Il veut étouffer la liberté d'informer » - L'Humanité",
+      "lien": "https://www.humanite.fr/medias/extreme-droite/bollore-attaque-off-investigation-il-veut-etouffer-la-liberte-dinformer",
       "source": "humanite.fr"
-     }
-    ]
-   },
-   {
-    "terme": "Iran",
-    "type": "pays",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Iran war live: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz",
-      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
-      "source": "aljazeera.com"
      },
      {
-      "titre": "Oil price falls to lowest since August on Iran war peace hopes",
-      "lien": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-      "source": "bbc.co.uk"
-     }
-    ]
-   },
-   {
-    "terme": "Jetzt",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Jetzt anwenden: Weitere IIS-Lücke mit ungeplantem Windows-Update",
-      "lien": "https://www.heise.de/news/Admin-Sonderschichten-Weitere-IIS-Luecke-mit-ungeplantem-Windows-Update-11557012.html",
-      "source": "heise.de"
-     },
-     {
-      "titre": "Jetzt spenden!",
-      "lien": "https://fragdenstaat.de/spenden/socials/",
-      "source": "fragdenstaat.de"
-     }
-    ]
-   },
-   {
-    "terme": "Mark Kelly",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Pete Hegseth can’t punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules",
-      "lien": "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers",
-      "source": "cnn.com"
-     },
-     {
-      "titre": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
-      "lien": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders",
-      "source": "pbs.org"
-     }
-    ]
-   },
-   {
-    "terme": "Paris",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Fin des panneaux directionnels à Paris : « Notre signalétique n’est pas un vestige du passé, elle est un outil robuste, universel et accessible à tous »",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/11/fin-des-panneaux-directionnels-a-paris-notre-signaletique-n-est-pas-un-vestige-du-passe-elle-est-un-outil-robuste-universel-et-accessible-a-tous_6820609_3232.html",
-      "source": "lemonde.fr"
-     },
-     {
-      "titre": "La Région Ile-de-France épinglée pour sa gestion de la billetterie des JO de Paris 2024",
-      "lien": "https://www.franceinfo.fr/les-jeux-olympiques/paris-2024/la-region-ile-de-france-epinglee-pour-sa-gestion-de-la-billetterie-des-jo-de-paris-2024_8324715.html",
+      "titre": "L'enseigne Relay affirme \"son attachement à la liberté d'expression\" et \"au pluralisme\" après des actions de militants anti-Bolloré",
+      "lien": "https://www.franceinfo.fr/culture/l-enseigne-relay-affirme-son-attachement-a-la-liberte-d-expression-et-au-pluralisme-apres-des-actions-de-militants-anti-bollore_8326503.html",
       "source": "franceinfo.fr"
      }
     ]
    },
    {
-    "terme": "Pentagon",
-    "type": "nom",
+    "terme": "Chine",
+    "type": "pays",
     "n": 2,
     "articles": [
      {
-      "titre": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "source": "bleepingcomputer.com"
+      "titre": "Reprint of Carney's book Value(s) is weaker on climate, softer on China | CBC News",
+      "lien": "https://www.cbc.ca/news/politics/carney-values-changes-9.7458506",
+      "source": "cbc.ca"
      },
      {
-      "titre": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
-      "lien": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders",
-      "source": "pbs.org"
+      "titre": "UK downplays China’s suggestions of new military ties: What that means",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means",
+      "source": "aljazeera.com"
      }
     ]
    },
    {
-    "terme": "Reform",
+    "terme": "Deaths",
     "type": "nom",
     "n": 2,
     "articles": [
      {
-      "titre": "Reform’s leader on Bolton council calls disabled resident a ‘scrounger’",
-      "lien": "https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger",
+      "titre": "Serbia explosion: Deaths reported and hundreds injured in massive blast at explosives factory",
+      "lien": "https://www.bbc.com/news/live/cv5y1kekj08jt",
+      "source": "bbc.com"
+     },
+     {
+      "titre": "Serbia explosion: Deaths reported and hundreds injured in massive blast at explosives factory",
+      "lien": "https://www.bbc.co.uk/news/live/cv5y1kekj08jt",
+      "source": "bbc.co.uk"
+     }
+    ]
+   },
+   {
+    "terme": "Espagne",
+    "type": "pays",
+    "n": 2,
+    "articles": [
+     {
+      "titre": "The far right: older people in Spain and Germany find echoes of the past impossible to ignore",
+      "lien": "https://www.theguardian.com/world/2026/dec/12/far-right-older-people-spain-germany-afd-vox-echoes-of-the-past",
       "source": "theguardian.com"
      },
      {
-      "titre": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
-      "lien": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
+      "titre": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+      "source": "aljazeera.com"
+     }
+    ]
+   },
+   {
+    "terme": "France",
+    "type": "pays",
+    "n": 2,
+    "articles": [
+     {
+      "titre": "Ma soirée au Canon français, ce banquet trempé de nostalgie qui ébranle la France",
+      "lien": "https://www.courrierinternational.com/article/vu-des-etats-unis-ma-soiree-au-canon-francais-ce-banquet-trempe-de-nostalgie-qui-ebranle-la-france_292110",
+      "source": "courrierinternational.com"
+     },
+     {
+      "titre": "Paris protesters demand French news channel CNews be taken off air",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air",
+      "source": "aljazeera.com"
+     }
+    ]
+   },
+   {
+    "terme": "Federal",
+    "type": "nom",
+    "n": 2,
+    "articles": [
+     {
+      "titre": "Federal agents search Shen Yun compound in Orange County",
+      "lien": "https://midhudsonnews.com/2026/12/12/federal-agents-search-shen-yun-compound-in-orange-county/",
+      "source": "midhudsonnews.com"
+     },
+     {
+      "titre": "Trump Expands Use of Political Appointees Across Federal Government",
+      "lien": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+      "source": "nytimes.com"
+     }
+    ]
+   },
+   {
+    "terme": "Muslim",
+    "type": "nom",
+    "n": 2,
+    "articles": [
+     {
+      "titre": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "lien": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+      "source": "bbc.co.uk"
+     },
+     {
+      "titre": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim",
+      "source": "aljazeera.com"
+     }
+    ]
+   },
+   {
+    "terme": "Poised",
+    "type": "nom",
+    "n": 2,
+    "articles": [
+     {
+      "titre": "Poised in Winter’s Stillness",
+      "lien": "https://www.smartphonography.club/2026/12/poised-in-winters-stillness/?utm_source=mastodon&utm_medium=jetpack_social",
+      "source": "smartphonography.club"
+     },
+     {
+      "titre": "The Texas Democrat Poised to Unwind Ken Paxton’s Legacy",
+      "lien": "https://www.politico.com/news/magazine/2026/12/12/nathan-johnson-texas-ag-ken-paxton-legacy-01201461",
+      "source": "politico.com"
+     }
+    ]
+   },
+   {
+    "terme": "Puigdemont",
+    "type": "nom",
+    "n": 2,
+    "articles": [
+     {
+      "titre": "Puigdemont regresa a Catalunya nueve años después: \"El referéndum y la proclamación de independencia fueron actos legítimos\"",
+      "lien": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html",
+      "source": "eldiario.es"
+     },
+     {
+      "titre": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+      "source": "aljazeera.com"
+     }
+    ]
+   },
+   {
+    "terme": "US Senate",
+    "type": "nom",
+    "n": 2,
+    "articles": [
+     {
+      "titre": "US Senate passes short-term measure to avoid government shutdown",
+      "lien": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+      "source": "theguardian.com"
+     },
+     {
+      "titre": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "lien": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+      "source": "aljazeera.com"
+     }
+    ]
+   },
+   {
+    "terme": "Week",
+    "type": "nom",
+    "n": 2,
+    "articles": [
+     {
+      "titre": "He told his family he might die in jail. The next day, he did | This Week in India # 50",
+      "lien": "https://fascisminindia.substack.com/p/he-told-his-family-he-might-die-in",
+      "source": "fascisminindia.substack.com"
+     },
+     {
+      "titre": "Top Stories: iOS 27.3 Next Week, Apple's Early 2027 Release Plans, and More",
+      "lien": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/",
+      "source": "macrumors.com"
+     }
+    ]
+   },
+   {
+    "terme": "Zehntausende",
+    "type": "nom",
+    "n": 2,
+    "articles": [
+     {
+      "titre": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+      "lien": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
       "source": "tagesschau.de"
-     }
-    ]
-   },
-   {
-    "terme": "Rise",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Rise of US delivery drones spurs record noise complaints, DIY flight trackers",
-      "lien": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-      "source": "arstechnica.com"
      },
      {
-      "titre": "COVID Continues to Rise to High Levels in US: Update for December 11, 2026",
-      "lien": "https://medium.com/@augieray_66704/covid-continues-to-rise-to-high-levels-in-us-update-for-december-11-2026-11407b4bd6ad",
-      "source": "medium.com"
-     }
-    ]
-   },
-   {
-    "terme": "Sachsen-Anhalt",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Rechtsextreme Regierung in Sachsen-Anhalt: »Die AfD und der Faschismus in Deutschland sind gefährlicher als Donald Trump«",
-      "lien": "https://www.spiegel.de/ausland/demokratie-der-faschismus-in-deutschland-ist-gefaehrlicher-als-donald-trump-und-der-faschismus-in-den-usa-interview-mit-dem-experten-jason-stanley-a-27799508-38ba-49f0-ad48-d7e5d73cd228",
+      "titre": "Nach AfD-Sieg in Sachsen-Anhalt: Zehntausende demonstrieren gegen AfD-Regierung",
+      "lien": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1",
       "source": "spiegel.de"
-     },
-     {
-      "titre": "logo! on Instagram: \"Wer lernt mit wem? Welche Themen stehen im Lehrplan? 🤔 Die neue Regierung in Sachsen-Anhalt plant Veränderungen an Schulen. Was sich dadurch für Kinder und Jugendliche in diesem Bundesland ändern könnte, erfahrt ihr im Post. #SachsenAnhalt #Schulpolitik #ZDFlogo\"",
-      "lien": "https://www.instagram.com/p/Dgz-i63m-Yr/",
-      "source": "instagram.com"
      }
     ]
    },
    {
-    "terme": "VIGIL",
+    "terme": "Zelenskyy",
     "type": "nom",
     "n": 2,
     "articles": [
      {
-      "titre": "『アーマード・コア』新作『ARMORED CORE PRISONER’S VIGIL』発表。マルチプレイや協力プレイを含む新作 - AUTOMATON",
-      "lien": "https://automaton-media.com/articles/newsjp/ac6-20261211-484282/",
-      "source": "automaton-media.com"
+      "titre": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "lien": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+      "source": "theguardian.com"
      },
      {
-      "titre": "『アーマードコア』の新作発表！！！2027年に登場。タイトルは『ARMORED CORE PRISONER’S VIGIL』、荒廃とした世界で、二脚型の機体が暴れ回る映像も公開",
-      "lien": "https://news.denfaminicogamer.jp/news/2612113g",
-      "source": "news.denfaminicogamer.jp"
-     }
-    ]
-   },
-   {
-    "terme": "Walk",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "lien": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "source": "theverge.com"
-     },
-     {
-      "titre": "« Boycottez les jeux Xbox » : le studio de Big Walk profite des Game Awards pour dénoncer Microsoft — Frandroid",
-      "lien": "https://www.frandroid.com/marques/3361033_boycottez-les-jeux-xbox-le-studio-de-big-walk-profite-des-game-awards-pour-denoncer-microsoft",
-      "source": "frandroid.com"
-     }
-    ]
-   },
-   {
-    "terme": "Windows",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Kinoteka il nuovo player video Qt con supporto HDR per Linux e Windows",
-      "lien": "https://www.linuxeasy.org/kinoteka-il-nuovo-player-video-qt-con-supporto-hdr-per-linux-e-windows/",
-      "source": "linuxeasy.org"
-     },
-     {
-      "titre": "This is Microsoft’s new Windows 11 wallpaper",
-      "lien": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-      "source": "theverge.com"
-     }
-    ]
-   },
-   {
-    "terme": "Xbox",
-    "type": "nom",
-    "n": 2,
-    "articles": [
-     {
-      "titre": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "lien": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "source": "theverge.com"
-     },
-     {
-      "titre": "« Boycottez les jeux Xbox » : le studio de Big Walk profite des Game Awards pour dénoncer Microsoft — Frandroid",
-      "lien": "https://www.frandroid.com/marques/3361033_boycottez-les-jeux-xbox-le-studio-de-big-walk-profite-des-game-awards-pour-denoncer-microsoft",
-      "source": "frandroid.com"
+      "titre": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+      "lien": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722",
+      "source": "ft.com"
      }
     ]
    }
