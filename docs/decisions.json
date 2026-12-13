@@ -118,17 +118,17 @@
    "date": "2026-12-12",
    "sujet": "Autopsies : jamais « malchance » quand un mécanisme a lâché",
    "source": "autopsie.py",
-   "etat": "en_cours",
-   "fait": "causes pas_de_mise_a_jour et decision_programmee_negligee, contrôle par le code ; Palisades et Fed refaites",
-   "reste": "lire les autopsies refaites de Zelensky, MSTR et Ir-192"
+   "etat": "fait",
+   "fait": "causes pas_de_mise_a_jour et decision_programmee_negligee, contrôle par le code ; Palisades et Fed refaites ; Zelensky → pas de mise à jour, MSTR → mauvaise lecture, Ir-192 → bonne prévision",
+   "reste": ""
   },
   {
    "date": "2026-12-13",
    "sujet": "Puits des hypothèses grises et pagination de la page d'actualité",
    "source": "preenregistrements/puits-grises.md",
-   "etat": "fait",
+   "etat": "attente",
    "fait": "procédure en service (dimanche 7 h 17 UTC), recherche Keenable, fichier ressources manquantes ; tableau en pages de 15",
-   "reste": "lire le premier fichier"
+   "reste": "6 propositions du 13/12 traitées : 2 branchées, ACLED en cours, 3 refusées (raisons dans la mémoire du puits)"
   },
   {
    "date": "2026-12-13",
@@ -137,6 +137,14 @@
    "etat": "en_cours",
    "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur",
    "reste": "à la réception de la clé OVH : secret, copie sur le serveur, sonde ; apprendre au compteur le prix de Haiku 5.5"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Brancher les ressources trouvées par le puits des grises (« branche tout ce que tu peux »), dont ACLED",
+   "source": "registre/puits-grises/memoire.json",
+   "etat": "en_cours",
+   "fait": "coupures d'internet (IODA, ioda_coupures) et conteneurs de Singapour (data.gov.sg) branchés ; collecte ACLED agrégée écrite (compte Open de l'auteur, serveur seulement)",
+   "reste": "premier passage ACLED : lire les fichiers et en tirer les séries par pays ; brancher sur tous les compartiments « ACLED, à brancher »"
   }
  ]
 }
