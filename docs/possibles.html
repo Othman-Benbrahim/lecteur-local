@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions possibles</title>
+<style>
+:root{--fond:#f6f5f1;--panneau:#fff;--trait:#d9d6cc;--texte:#1d1c19;--doux:#6b675d;--accent:#2f5d8a;--oui:#2e7d4f;--non:#b23a3a;--attente:#b5651d;--violet:#6a4c93}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--oui:#5fbf86;--non:#e07070;--attente:#e0a060;--violet:#b39ddb}}
+:root[data-theme="dark"]{--fond:#151513;--panneau:#1f1f1c;--trait:#3a3934;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--oui:#5fbf86;--non:#e07070;--attente:#e0a060;--violet:#b39ddb}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--fond);color:var(--texte);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:baseline;gap:16px;padding:10px 16px;border-bottom:1px solid var(--trait);flex-wrap:wrap;background:var(--panneau)}
+header h1{font-size:17px;margin:0;font-weight:650}
+header .meta{color:var(--doux);font-size:12.5px}
+header nav{margin-left:auto;display:flex;gap:12px}
+header a,main a{color:var(--accent);text-decoration:none}
+main{max-width:960px;margin:0 auto;padding:16px}
+.aide{color:var(--doux);font-size:13px}
+.chiffres{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chiffre{background:var(--panneau);border:1px solid var(--trait);border-radius:10px;padding:8px 12px;min-width:96px}
+.chiffre b{display:block;font-size:20px}.chiffre span{font-size:12px;color:var(--doux)}
+.filtres{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filtres button{font:inherit;font-size:13px;border:1px solid var(--trait);background:var(--panneau);color:var(--texte);border-radius:999px;padding:3px 12px;cursor:pointer}
+.filtres button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+input[type=search]{font:inherit;padding:5px 10px;border:1px solid var(--trait);border-radius:8px;background:var(--panneau);color:var(--texte);min-width:220px}
+.p{background:var(--panneau);border:1px solid var(--trait);border-left:4px solid var(--trait);border-radius:10px;padding:10px 12px;margin:8px 0}
+.p.calendrier{border-left-color:var(--accent)}.p.attention{border-left-color:var(--attente)}.p.seuil{border-left-color:var(--non)}.p.induction{border-left-color:var(--violet)}
+.p h3{font-size:14.5px;margin:0 0 2px}
+.mec{font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin-left:6px;white-space:nowrap}
+.mec.calendrier{color:var(--accent)}.mec.attention{color:var(--attente)}.mec.seuil{color:var(--non)}.mec.induction{color:var(--violet)}
+.q{font-size:12.5px;color:var(--doux)}
+.t{margin:4px 0;font-style:italic}
+.pistes{font-size:12.5px;margin-top:4px}
+.pistes b{font-weight:600}
+.vu{color:var(--oui);font-weight:600}
+table{border-collapse:collapse;width:100%;background:var(--panneau);font-size:13px}
+th,td{border-bottom:1px solid var(--trait);padding:5px 8px;text-align:left}
+th{color:var(--doux);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.pages{display:flex;gap:4px;flex-wrap:wrap;margin:12px 0}
+.pages button{font:inherit;font-size:13px;min-width:30px;border:1px solid var(--trait);background:var(--panneau);color:var(--texte);border-radius:6px;cursor:pointer}
+.pages button[aria-current="page"]{border-color:var(--accent);color:var(--accent);font-weight:700}
+h2{font-size:15.5px;margin:22px 0 6px}
+</style>
+</head>
+<body>
+<header><h1>Questions possibles</h1><span class="meta" id="meta"></span>
+<nav><a href="index.html">← Carte des écosystèmes</a><a href="recherche.html">Recherche</a><a href="decisions.html">Décisions</a></nav></header>
+<main>
+<p class="aide">Chaque nuit, les sujets qui ont déjà l'allure d'une question, avant qu'elle soit posée. Quatre mécanismes : <b>calendrier</b> (un moment daté dans les 30 jours), <b>attention</b> (un sujet en forte hausse dans nos sources), <b>seuil</b> (la série d'un compartiment saute ou touche son extrême de deux ans) et <b>induction</b> (un lien vérifié de la carte A → B se déclenche : B devient probable). Les tournures sont apprises sur les questions réellement posées (Manifold, Polymarket, Kalshi ; jamais Metaculus). Les pistes de réponse sont mécaniques, sans modèle : séries et puits de données, articles du moteur interne. <a id="prereg" href="#">Préenregistrement</a>.</p>
+<div class="chiffres" id="chiffres"></div>
+<h2>Comparaison avec les questions réellement posées</h2>
+<p class="aide" id="aideComp"></p>
+<div id="comparaison"></div>
+<h2>Possibles du jour</h2>
+<div class="filtres" id="filtres"></div>
+<input type="search" id="filtre" placeholder="Filtrer (sujet, mot-clé, série)" aria-label="Filtrer">
+<div id="liste"></div>
+<div class="pages" id="pages"></div>
+<h2>Questions collectées par jour</h2>
+<div id="collecte"></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const lire = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
+const NOMS = {calendrier: "calendrier", attention: "attention", seuil: "seuil", induction: "induction"};
+const PAR_PAGE = 15;
+let D = null, filtreMec = "", page = 1, pistes = {};
+
+function lienCarte(c) { return c ? `<a href="index.html#c=${encodeURIComponent(c)}">↗ voir le compartiment sur la carte</a>` : ""; }
+
+function carte(p) {
+  const s = p.serie;
+  const serie = s ? `<div><b>Série</b> ${esc(s.adaptateur)} : ${esc(s.valeur)} au ${esc(s.dernier)} · saut z ${esc(s.z)}${s.extreme ? " · extrême de deux ans (" + esc(s.extreme) + ")" : ""}</div>` : "";
+  const pu = p.puits || {};
+  const autres = (pu.series || []).filter(x => !s || x.adaptateur !== s.adaptateur).map(x => esc(x.adaptateur)).join(", ");
+  const puits = (autres || (pu.catalogue || []).length) ? `<div><b>Puits de données</b> ${autres ? "séries du compartiment : " + autres : ""}${autres && (pu.catalogue || []).length ? " · " : ""}${(pu.catalogue || []).length ? "catalogue du bot : " + pu.catalogue.map(esc).join(", ") : ""}</div>` : "";
+  const art = p.articles_17j == null ? "" : `<div><b>Moteur interne</b> ${p.articles_17j} article(s) en 17 jours${(pistes[p.id] || []).length ? " :" : ""}${(pistes[p.id] || []).map(a => `<br>· <a href="${esc(a.lien)}" target="_blank" rel="noopener">${esc(a.titre)}</a> <span class="q">${esc(a.date)}</span>`).join("")}</div>`;
+  const vu = (D.comparaison.deja_vus || []).find(r => r.id === p.id);
+  const vue = vu ? `<div class="vu">Déjà posée : ${vu.exemples.map(e => esc(e.plateforme) + " — « " + esc(e.titre) + " » (" + esc(e.cree) + ")").join(" ; ")}</div>` : "";
+  const formes = (p.formes_apprises || []).length ? ` · formes apprises : ${p.formes_apprises.map(f => esc(f[0]) + " ×" + f[1]).join(", ")}` : "";
+  return `<div class="p ${esc(p.mecanisme)}"><h3>${esc(p.nom)}<span class="mec ${esc(p.mecanisme)}">${NOMS[p.mecanisme] || esc(p.mecanisme)}</span></h3>
+    <div class="q">${p.nouveau ? "<b>nouveau</b> · " : ""}${esc(p.pourquoi)}${p.jusquau ? " · jusqu'au " + esc(p.jusquau) : ""} · mots : ${(p.mots || []).map(esc).join(", ")}${formes}</div>
+    ${(p.tournures || []).map(t => `<div class="t">${esc(t)}</div>`).join("")}
+    <div class="pistes">${serie}${puits}${art}${p.source_resolution ? `<div><b>Source qui tranchera</b> ${esc(p.source_resolution)}</div>` : ""}${lienCarte(p.compartiment)}</div>${vue}</div>`;
+}
+
+function afficher() {
+  const L = (D.liste.possibles || []), f = $("filtre").value.trim().toLowerCase();
+  const P = L.filter(p => (!filtreMec || p.mecanisme === filtreMec) && (!f || JSON.stringify([p.nom, p.mots, p.pourquoi, p.serie, p.compartiment, p.declencheur]).toLowerCase().includes(f)));
+  const n = Math.max(1, Math.ceil(P.length / PAR_PAGE)); page = Math.min(page, n);
+  $("liste").innerHTML = P.length ? P.slice((page - 1) * PAR_PAGE, page * PAR_PAGE).map(carte).join("") : `<p class="aide">Aucun possible ne correspond.</p>`;
+  $("pages").innerHTML = n > 1 ? Array.from({length: n}, (_, i) => `<button type="button" data-p="${i + 1}"${i + 1 === page ? ' aria-current="page"' : ""}>${i + 1}</button>`).join("") : "";
+}
+
+function comparaison() {
+  const C = D.comparaison || {}, M = C.par_mecanisme || {}, T = C.temoins || {};
+  $("aideComp").textContent = `Part des possibles suivis d'au moins une vraie question dans les 14 jours, sur les ${C.listes_completes || 0} liste(s) dont le suivi est complet. Les témoins sont des compartiments tirés au hasard le jour même : ils disent ce que donnerait le hasard. Descriptif ; le verdict est celui du préenregistrement (au moins 21 listes).`;
+  const ligne = (nom, x) => { const n = x.possibles || 0, s = x.suivis || 0; return `<tr><td>${esc(nom)}</td><td class="n">${n}</td><td class="n">${s}</td><td class="n">${n ? Math.round(100 * s / n) + " %" : "–"}</td></tr>`; };
+  const lignes = Object.keys(NOMS).filter(k => M[k]).map(k => ligne(k, M[k])).join("") + (T.possibles ? ligne("témoins (hasard)", T) : "");
+  $("comparaison").innerHTML = lignes ? `<table><tr><th>Mécanisme</th><th>Possibles</th><th>Suivis d'une question</th><th>Part</th></tr>${lignes}</table>` : `<p class="aide">Pas encore de liste au suivi complet (il faut 14 jours après la liste).</p>`;
+}
+
+fetch("possibles.json", {cache: "no-store"}).then(r => r.json()).then(async d => {
+  D = d; D.liste = D.liste || {}; D.comparaison = D.comparaison || {};
+  $("prereg").href = D.preenregistrement || "#";
+  const C = D.liste.comptes || {};
+  $("meta").textContent = D.liste.date ? "liste du " + D.liste.date : "pas encore de liste";
+  $("chiffres").innerHTML = [["calendrier", C.calendrier], ["attention", C.attention], ["seuil", C.seuil], ["induction", C.induction],
+    ["nouveaux épisodes", C.nouveaux_episodes], ["séries récentes", C.series_recentes], ["liens vérifiés", C.liens_verifies], ["questions collectées", C.questions_externes_connues]]
+    .map(([k, v]) => `<div class="chiffre"><b>${v ?? "–"}</b><span>${esc(k)}</span></div>`).join("");
+  $("filtres").innerHTML = [["", "tous"], ...Object.keys(NOMS).map(k => [k, k])].map(([k, n]) => `<button type="button" data-m="${k}" aria-pressed="${k === filtreMec}">${n}</button>`).join("");
+  const Q = D.questions_externes || [];
+  $("collecte").innerHTML = Q.length ? `<table><tr><th>Jour</th><th>Manifold</th><th>Polymarket</th><th>Kalshi</th></tr>${Q.slice().reverse().map(x => `<tr><td>${esc(x.date)}</td><td class="n">${x.manifold || 0}</td><td class="n">${x.polymarket || 0}</td><td class="n">${x.kalshi || 0}</td></tr>`).join("")}</table>` : `<p class="aide">Collecte pas encore commencée.</p>`;
+  comparaison();
+  const m = (location.hash.match(/c=([^&]+)/) || [])[1];
+  if (m) $("filtre").value = decodeURIComponent(m);
+  afficher();
+  const cle = lire("recherche_cle"), base = lire("recherche_base");
+  if (cle && base) {       // titres des articles du moteur interne : privés, servis par le serveur avec la clé
+    try { const r = await fetch(base + "/api/possibles", {headers: {"X-Cle": cle}}); if (r.ok) { pistes = (await r.json()).pistes || {}; afficher(); } } catch (e) {}
+  }
+}).catch(() => { $("meta").textContent = "données indisponibles (possibles.json)"; });
+$("filtres").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; filtreMec = b.dataset.m; page = 1;
+  for (const x of $("filtres").children) x.setAttribute("aria-pressed", String(x === b)); afficher(); });
+$("filtre").addEventListener("input", () => { page = 1; afficher(); });
+$("pages").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; page = +b.dataset.p; afficher(); window.scrollTo({top: $("liste").offsetTop - 10}); });
+</script>
+</body>
+</html>
