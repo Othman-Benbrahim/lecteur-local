@@ -28,6 +28,15 @@ input{width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px soli
 <p class="alerte"><a href="decisions.html">Registre des décisions</a> : ce que tu as validé, ce qui est fait, ce qui reste.</p>
 <p class="doux">Touche « Copier », puis dans Termux : appui long → Coller → Entrée. Une commande à la fois ; attends l'invite <code>$</code> avant la suivante. Aucune clé ni aucun secret sur cette page.</p>
 
+<h2>Test de MNN (13 décembre) — dans Termux</h2>
+<p class="doux">Le test de vitesse a compilé MNN et téléchargé les modèles, mais les mesures ont échoué. Ce diagnostic montre ce que dit le programme : photo de l'écran pour Claude.</p>
+<div class="cmd"><code>cd ~/noeud &amp;&amp; git pull &amp;&amp; bash telephone/mnn_diag.sh</code><button>Copier</button></div>
+<p class="doux">Le test complet (relancer seulement quand Claude le dit) :</p>
+<div class="cmd"><code>cd ~/noeud &amp;&amp; git pull &amp;&amp; bash telephone/test_mnn.sh</code><button>Copier</button></div>
+<p><b>Protection contre la fermeture</b> (depuis l'ordinateur, après <code>adb connect</code>) : Termux:API et ntfy.</p>
+<div class="cmd"><code>adb shell cmd deviceidle whitelist +com.termux +com.termux.api +io.heckel.ntfy</code><button>Copier</button></div>
+<div class="cmd"><code>adb shell am get-standby-bucket com.termux.api</code><button>Copier</button></div>
+
 <h2>Grand nettoyage de MagicOS (depuis l'ordinateur)</h2>
 <p class="doux">10 décembre. Tout se fait depuis l'<b>ordinateur</b>, comme le 9 décembre. Retraits réversibles (« pour ton profil ») : rien n'est effacé du système, tout peut être remis.</p>
 <p><b>1. Connexion</b> (comme hier). Sur le téléphone : Options pour les développeurs → Débogage sans fil → « Associer l'appareil avec un code ». Sur l'ordinateur, en remplaçant par ce qui est affiché :</p>
