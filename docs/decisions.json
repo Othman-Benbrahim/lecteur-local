@@ -14,9 +14,9 @@
    "date": "2026-12-02",
    "sujet": "Fiches de procédure par famille de questions",
    "source": "claude/plan-fiches-procedure-2026-12-02.md",
-   "etat": "en_cours",
-   "fait": "famille 1 : lecture par règles rejetée, lecture par le modèle (11/12) ; forme réduite validée le 13/12 (6 h 52) : mesure préenregistrée preenregistrements/familles-sans-etapes.md lancée (bras M contre p_S, 5 groupes)",
-   "reste": "verdict de la mesure : construire les fiches des groupes qui perdent, sinon retirer cette décision"
+   "etat": "retire",
+   "fait": "mesure préenregistrée faite le 13/12 (registre/banc-familles-etapes.json, 2,67 $) : dans aucun des 5 groupes le bras M ne fait pire que le point de départ mécanique ; il fait mieux sur élections (δ −0,24, IC [−0,49 ; −0,03]). Règle de l'auteur : « s'ils ne passent pas, on vire » → décision retirée",
+   "reste": ""
   },
   {
    "date": "2026-12-03",
@@ -48,7 +48,7 @@
    "source": "claude/plan-reprevision-sur-annonce-2026-12-05.md",
    "etat": "fait",
    "fait": "brique 1 : acteurs notés chaque jour ; briques 2 à 4 appliquées directement le 13/12 (décision de l'auteur, 6 h 26) : veille Keenable 2 fois par jour, tri par le code puis par un petit modèle, file registre/a-reprevoir.jsonl lue par le bot et le relais ; au plus 5 par jour, une par question tous les 3 jours ; ALPHABET_REPREVISION_ANNONCE=0 coupe",
-   "reste": "lire le premier bilan (registre/reprevision.json) et les premières reprévisions"
+   "reste": "1er passage (13/12) : 0 question examinée, 32 fermées aux prévisions, 24 échues, 0 question ouverte sur Metaculus ce dimanche ; vérifier au prochain lot de questions ouvertes que la file se remplit (sinon la liste ouverte est vide par erreur)"
   },
   {
    "date": "2026-12-06",
