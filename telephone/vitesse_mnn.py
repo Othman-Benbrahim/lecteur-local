@@ -45,16 +45,39 @@ def gguf(taille: str) -> Path | None:
     return L[0] if L else None
 
 
-def llama(taille: str, prompt: Path, n: int) -> tuple[float, str]:
-    return chrono(["llama-cli", "-m", str(gguf(taille)), "-f", str(prompt), "-n", str(n), "-t", "4", "-no-cnv",
-                   "--no-warmup", "-c", "1024", "--temp", "0"])
-
-
-def jetons(sortie: str) -> tuple[int | None, int | None]:
-    """Mots-unités lus et écrits, d'après les temps affichés par llama.cpp."""
-    lu = re.search(r"prompt eval time\s*=.*?/\s*(\d+)\s*tokens", sortie)
-    ecrit = re.search(r"\beval time\s*=.*?/\s*(\d+)\s*runs", sortie)
-    return (int(lu.group(1)) if lu else None), (int(ecrit.group(1)) if ecrit else None)
+def llama_serveur(taille: str) -> dict:
+    """llama.cpp (llama-server, comme essai_extraction) : le serveur donne lui-même le nombre de mots-unités et ses
+    vitesses (le llama-cli récent n'accepte plus le mode non interactif)."""
+    import urllib.request
+    p = subprocess.Popen(["llama-server", "-m", str(gguf(taille)), "-t", "4", "-c", "2048", "--port", "8099",
+                          "--host", "127.0.0.1"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    def post(chemin, d):
+        r = urllib.request.Request("http://127.0.0.1:8099" + chemin, data=json.dumps(d).encode(),
+                                   headers={"Content-Type": "application/json"})
+        return json.loads(urllib.request.urlopen(r, timeout=900).read())
+    try:
+        t = time.time()
+        while time.time() - t < 300:
+            try:
+                urllib.request.urlopen("http://127.0.0.1:8099/health", timeout=5)
+                break
+            except Exception:
+                time.sleep(2)
+        charge = time.time() - t
+        texte = LONG.read_text(encoding="utf-8")
+        lu = len(post("/tokenize", {"content": texte})["tokens"])
+        post("/completion", {"prompt": "Bonjour", "n_predict": 1})                       # échauffement
+        r = post("/completion", {"prompt": texte, "n_predict": N - 1, "cache_prompt": False, "temperature": 0,
+                                 "ignore_eos": True})
+        tm = r.get("timings") or {}
+        return {"lu": lu, "chargement": charge, "lecture": tm.get("prompt_per_second"),
+                "ecriture": tm.get("predicted_per_second"), "ecrit": tm.get("predicted_n")}
+    finally:
+        p.terminate()
+        try:
+            p.wait(timeout=20)
+        except Exception:
+            p.kill()
 
 
 def mesure(nom, f, taille) -> dict:
@@ -66,6 +89,10 @@ def mesure(nom, f, taille) -> dict:
 
 def principal() -> int:
     COURT.write_text("Bonjour\n", encoding="utf-8")
+    if LONG.exists():          # consigne qui fait écrire longtemps (sinon MNN s'arrête tôt et l'écriture est faussée)
+        LONG.write_text(LONG.read_text(encoding="utf-8").replace("Résume ce texte en une phrase.",
+                                                                   "Recopie ce texte mot pour mot, en entier."),
+                        encoding="utf-8")
     if not DEMO.exists():
         print("llm_demo absent : lancer d'abord test_mnn.sh")
         return 1
@@ -74,18 +101,19 @@ def principal() -> int:
             print(f"Qwen3 {taille} : un des deux modèles manque, sauté")
             continue
         print(f"\n== Qwen3 {taille} (4 cœurs) — quelques minutes", flush=True)
-        L = mesure("llama.cpp Q4_0", llama, taille)
-        lu, ecrit = jetons(L["sortie"])
-        if not lu:
-            print("llama.cpp n'a pas affiché ses temps : photo pour Claude")
-            print(L["sortie"][-800:])
+        L = llama_serveur(taille)
+        if not L.get("lecture"):
+            print("llama.cpp n'a pas donné ses vitesses : photo pour Claude")
             continue
-        R = [L, mesure("MNN 4 bits", mnn, taille)]
-        for x in R:
-            lecture = lu / max(x["t1"] - x["t0"], 1e-6)
-            ecriture = (ecrit or N - 1) / max(x["t2"] - x["t1"], 1e-6)
-            print(f"{x['moteur']:16s} chargement {x['t0']:5.1f} s · lecture {lecture:6.1f} · écriture {ecriture:5.1f} "
-                  f"mots-unités/s", flush=True)
+        lu = L["lu"]
+        print(f"{'llama.cpp Q4_0':16s} chargement {L['chargement']:5.1f} s · lecture {L['lecture']:6.1f} · écriture "
+              f"{L['ecriture']:5.1f} mots-unités/s", flush=True)
+        x = mesure("MNN 4 bits", mnn, taille)
+        lecture = lu / max(x["t1"] - x["t0"], 1e-6)
+        ecriture = (N - 1) / max(x["t2"] - x["t1"], 1e-6)
+        print(f"{'MNN 4 bits':16s} chargement {x['t0']:5.1f} s · lecture {lecture:6.1f} · écriture {ecriture:5.1f} "
+              f"mots-unités/s (chronométré ; si MNN s'arrête avant {N} mots-unités, l'écriture est sous-estimée)", flush=True)
+        ecrit = L["ecrit"]
         print(f"(texte : {lu} mots-unités ; écrits : {ecrit})")
     print("\n== Terminé. Photo de cet écran pour Claude.")
     return 0
