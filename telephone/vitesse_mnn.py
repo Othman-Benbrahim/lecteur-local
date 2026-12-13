@@ -41,7 +41,7 @@ def mnn(taille: str, prompt: Path, n: int) -> tuple[float, str]:
 
 
 def gguf(taille: str) -> Path | None:
-    L = sorted(M.glob(f"*{taille}*Q4_0.gguf"))
+    L = sorted(M.glob(f"*-{taille}-*Q4_0.gguf"))     # « -4B- » : ne pas prendre le 14B
     return L[0] if L else None
 
 
