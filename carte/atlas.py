@@ -14,10 +14,12 @@ Plus la liste des tests préenregistrés du dépôt et leur verdict, gagnés com
 """
 from __future__ import annotations
 
+import csv
 import json
 import re
+import statistics
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent.parent
@@ -93,15 +95,118 @@ def verdicts(bot: Path) -> list[dict]:
     return out
 
 
+def _csv(f: Path) -> list[dict]:
+    try:
+        return list(csv.DictReader(f.open(encoding="utf-8")))
+    except OSError:
+        return []
+
+
+def a_venir(bot: Path, a2: dict, auj: date, jours: int = 30) -> dict[str, list[dict]]:
+    """Élections et décisions datées des 30 prochains jours, par pays (calendrier des moments et des élections)."""
+    fin, out = (auj + timedelta(days=jours)).isoformat(), {}
+    for r in _csv(bot / "registre" / "moments.csv"):
+        if auj.isoformat() <= r["date"] <= fin and r["pays"] in a2:
+            out.setdefault(a2[r["pays"]], []).append({"date": r["date"], "nom": lisible(r["evenement"]), "famille": r["famille"]})
+    vus = {(a3, e["date"]) for a3, L in out.items() for e in L if e["famille"] == "Élection"}
+    for r in _csv(bot / "registre" / "elections.csv"):
+        if auj.isoformat() <= r["date"] <= fin and r["pays"] in a2 and (a2[r["pays"]], r["date"]) not in vus:
+            nom = r["nom"] if not re.fullmatch(r"Q\d+", r["nom"] or "") else "Élection"
+            out.setdefault(a2[r["pays"]], []).append({"date": r["date"], "nom": nom, "famille": "Élection"})
+    for k, L in out.items():
+        L.sort(key=lambda e: e["date"])
+        groupes = {}  # plusieurs statistiques publiées le même jour : une seule ligne
+        for e in L:
+            cle = (e["date"], e["famille"]) if e["famille"] == "Statistique publiée" else (e["date"], e["famille"], e["nom"])
+            g = groupes.setdefault(cle, dict(e, nom=[]))
+            g["nom"].append(e["nom"])
+        out[k] = [dict(g, nom=", ".join(dict.fromkeys(g["nom"]))) for g in groupes.values()]
+    return out
+
+
+ACCENTS = {"economie": "économie", "detail": "détail", "pmi": "PMI", "pib": "PIB", "ipc": "IPC", "credit": "crédit",
+           "echanges": "échanges", "salaries": "salariés", "energie": "énergie", "metaux": "métaux", "importes": "importés"}
+
+
+def lisible(nom: str) -> str:
+    """Un nom interne (« prix_logements ») devient lisible (« Prix logements ») ; un vrai nom reste tel quel."""
+    if not re.fullmatch(r"[a-z0-9_]+", nom or ""):
+        return nom
+    mots = [ACCENTS.get(m, m) for m in nom.split("_")]
+    t = " ".join(mots)
+    return t[:1].upper() + t[1:]
+
+
+def coupures(bot: Path, a2: dict, auj: date, jours: int = 30) -> dict[str, int]:
+    """Jours des 30 derniers où l'Internet du pays est tombé sous 90 % de sa médiane des 7 jours d'avant (IODA, BGP)."""
+    par = {}
+    for r in _csv(bot / "registre" / "reserve" / "ioda.csv"):
+        if r["serie"].startswith("bgp:"):
+            par.setdefault(r["serie"].split(":")[-1], []).append((r["jour"], float(r["valeur"])))
+    debut, out = (auj - timedelta(days=jours)).isoformat(), {}
+    for p, L in par.items():
+        if p not in a2:
+            continue
+        L.sort()
+        n = 0
+        for i in range(7, len(L)):
+            med = statistics.median(v for _, v in L[i - 7:i])
+            n += L[i][0] >= debut and med > 0 and L[i][1] < 0.9 * med
+        out[a2[p]] = n
+    return out
+
+
+def censure(bot: Path, a2: dict, auj: date, jours: int = 30) -> dict[str, dict]:
+    """Part des mesures OONI des 30 derniers jours confirmées comme bloquées (censure du réseau)."""
+    debut, agg = (auj - timedelta(days=jours)).isoformat(), {}
+    for r in _csv(bot / "registre" / "ooni-censure.csv"):
+        if r["jour"] >= debut and r["pays"] in a2:
+            x = agg.setdefault(a2[r["pays"]], [0, 0])
+            x[0] += int(r["mesures"] or 0)
+            x[1] += int(r["confirmees"] or 0)
+    return {k: {"part": round(c / m, 4), "mesures": m} for k, (m, c) in agg.items() if m >= 30}
+
+
+def feux(bot: Path, a2: dict, auj: date, jours: int = 30) -> dict[str, dict]:
+    """Détections d'incendies des 30 derniers jours, rapportées à la moyenne des mêmes semaines des années passées."""
+    debut = auj - timedelta(days=jours)
+    recents, passe = {}, {}
+    for f in ("feux.csv", "feux-historique.csv"):
+        for r in _csv(bot / "registre" / f):
+            if r["pays"] not in a2:
+                continue
+            j = date.fromisoformat(r["jour"])
+            v = float(r["detections"] or 0)
+            if debut < j <= auj:
+                recents[a2[r["pays"]]] = recents.get(a2[r["pays"]], 0) + v
+            elif j.year < auj.year:
+                try:
+                    j2 = j.replace(year=auj.year)
+                except ValueError:
+                    continue
+                if debut < j2 <= auj:
+                    passe.setdefault(a2[r["pays"]], {}).setdefault(j.year, 0)
+                    passe[a2[r["pays"]]][j.year] += v
+    out = {}
+    for k, n in recents.items():
+        moy = statistics.mean(passe[k].values()) if passe.get(k) else None
+        out[k] = {"n": int(n), "rapport": round(n / moy, 2) if moy else None}
+    return out
+
+
 def principal(bot: Path) -> dict:
     pays = lire(PAYS, {})
     a3_nom = {v["a3"]: (v.get("commun") or v["fr"]) for v in pays.values()}
+    a2 = {v["a2"]: v["a3"] for v in pays.values() if v.get("a2")}
+    a2["UK"] = "GBR"
+    auj = datetime.now(timezone.utc).date()
     motifs = motif_pays(pays)
     comp_pays = {n["id"]: n.get("pays") or [] for n in (lire(DONNEES, {}) or {}).get("noeuds", []) if n.get("sorte") == "compartiment"}
     P = {}
 
     def fiche(a3):
-        return P.setdefault(a3, {"nom": a3_nom.get(a3, a3), "conflit": None, "prepare": [], "bouge": []})
+        return P.setdefault(a3, {"nom": a3_nom.get(a3, a3), "conflit": None, "prepare": [], "bouge": [], "a_venir": [],
+                                 "coupures": None, "censure": None, "feux": None, "couverture": 0})
     c = lire(bot / "registre" / "brique-conflit" / "carte.json", {}) or {}
     for x in c.get("pays", []):
         fiche(x["iso3"])["conflit"] = {"p": x["p"], "morts": x.get("morts_mois_info")}
@@ -113,6 +218,17 @@ def principal(bot: Path) -> dict:
              "tournure": (p.get("tournures") or [""])[0], "nouveau": bool(p.get("nouveau"))}
         for a3 in lieux:
             fiche(a3)["bouge" if p["mecanisme"] in ("seuil", "induction") else "prepare"].append(e)
+    for a3, ev in a_venir(bot, a2, auj).items():
+        fiche(a3)["a_venir"] = ev[:12]
+    for a3, n in coupures(bot, a2, auj).items():
+        fiche(a3)["coupures"] = n
+    for a3, x in censure(bot, a2, auj).items():
+        fiche(a3)["censure"] = x
+    for a3, x in feux(bot, a2, auj).items():
+        fiche(a3)["feux"] = x
+    for lieux in comp_pays.values():
+        for a3 in set(lieux):
+            fiche(a3)["couverture"] += 1
     V = verdicts(bot)
     out = {"genere": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
            "conflit": {"mois_info": c.get("mois_info"), "mois_cible": c.get("mois_cible"), "modele": c.get("modele"),
