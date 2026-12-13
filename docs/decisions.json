@@ -4,6 +4,38 @@
  "decisions": [
   {
    "date": "2026-12-13",
+   "sujet": "Tout local : se passer de Gemini (écriture par Qwen3 4B Q4_0, relecture par un second modèle local d'une autre famille, banc des dossiers sur le modèle local, alerte ntfy)",
+   "source": "conversation du 13/12, 19 h 52-19 h 53",
+   "etat": "attente",
+   "fait": "validé par l'auteur puis mis en attente (« il faut s'occuper de la mise en veille et MNN en attendant ») ; banc des dossiers suspendu dans la crontab pour ne rien sceller avec Gemini",
+   "reste": "passer le petit modèle en Q4_0 ; second modèle local de relecture ; banc des dossiers : amender le préenregistrement (A et B par le modèle local) avant toute prévision, puis réactiver ; mots-clés par le modèle local ; alerte ntfy si aucun modèle local ne démarre"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Étalon VIEWS : la brique de conflit face aux prévisions VIEWS faites à l'avance (proposition n°2)",
+   "source": "preenregistrements/etalon-views.md (validé à 17 h 35)",
+   "etat": "en_cours",
+   "fait": "définition « dich » vérifiée (au moins 25 morts par pays-mois) ; banc_views.py écrit et essayé sur données factices ; 1er passage invalide (vérité = total UCDP au lieu de la violence d'État), marqué comme tel ; amendement option a validé à 18 h 43 ; verdict (passage unique, 18 h 03 UTC) : NE TIENT PAS — Brier brique 0,0469, VIEWS 0,0303, persistance 0,0435, matrice 0,0556 ; écart +0,0166 [+0,0046 ; +0,0330] ; déclenchements à égalité ; candidats (19 h 39 UTC) : C2 tient la route (Brier 0,0290 contre VIEWS 0,0303 ; borne haute +0,0011), C3 aussi, C1 non (+0,0023)",
+   "reste": "décision préenregistrée : C2 remplace la brique en ombre ; préenregistrement de confirmation sur 2026 à soumettre à l'auteur"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Rendre les questions possibles productives : n°1 dossiers prêts, n°2 taux de base notés hors Metaculus, n°3 angles morts vers la chasse aux sources",
+   "source": "preenregistrements/dossiers-possibles.md (validé à 16 h 43)",
+   "etat": "en_cours",
+   "fait": "n°1 dossiers mécaniques gardés 30 jours (privé) et recherche par mots-clés ; n°1+n°2 banc quotidien sur Manifold (A Gemini, B Gemini + dossiers, C taux de base), issues seules relevées ; n°3 trois angles morts par jour envoyés à la découverte de sources, modèle gratuit seul ; état du banc affiché sur la page des questions possibles",
+   "reste": "verdict n°1 à 100 questions résolues (dossier dans le bot si B gagne, avec relecture indépendante) ; verdict n°2 à 50 (taux de base dans le dossier si C gagne)"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Banc des hypothèses d'actualité alimenté par les questions possibles (seuil, calendrier) ; tout le banc sans modèle payant",
+   "source": "preenregistrements/hypotheses-actualite.md (ajout du 13/12, 16 h 08)",
+   "etat": "en_cours",
+   "fait": "sujets seuil (nouveaux épisodes, 7 jours, 20 au plus) et calendrier (10 au plus) ajoutés aux pics ; compartiment source jamais pris deux fois ; origine affichée et comptée ; relectures par Gemini seul (DECOUVERTE_MODELES forcé)",
+   "reste": "lire le premier lot avec ces sujets (dimanche 20/12, 5 h 17 UTC)"
+  },
+  {
+   "date": "2026-12-13",
    "sujet": "Questions possibles : prévoir les questions posées à partir des possibles (proposition n°1)",
    "source": "preenregistrements/questions-possibles.md",
    "etat": "en_cours",
