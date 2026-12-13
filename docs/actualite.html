@@ -146,7 +146,7 @@ function tableau() {
     const att = l.attendu ? ` <span class="note">(attendu ${esc(l.attendu)})</span>` : "";
     const mes = l.r_d != null && l.couleur !== "gris" ? `r ${(+l.r_d).toFixed(2)} / ${l.r_c != null ? (+l.r_c).toFixed(2) : "–"}` : "";
     return `<tr class="l-${l.couleur}"><td><i class="pastille ${l.couleur}"></i>${NOM[l.couleur]}<div class="note">${esc(l.raison || (l.deja_mesuree ? "mesurée le " + l.deja_mesuree : ""))}</div></td>
-      <td>${esc(l.sujet)}<div class="note">×${esc(l.rapport)}</div></td>
+      <td>${esc(l.sujet)}<div class="note">${l.origine && l.origine !== "pic" ? (l.origine === "seuil" ? "seuil (série qui saute)" : "calendrier (moment daté)") + ' · <a href="possibles.html">questions possibles</a>' : "×" + esc(l.rapport)}</div></td>
       <td>${esc(l.nom_de)} → ${esc(l.nom_vers || "…")}<div class="note">${esc([l.serie_de, l.serie_vers].filter(Boolean).join(" → "))}</div></td>
       <td>${l.vers && l.sens ? sens + ", " + esc(l.delai || "–") + att : "–" + att}</td><td class="note">${mes}</td></tr>`; }).join("") || "<tr><td colspan=5 class='note'>Aucune ligne.</td></tr>");
 }
@@ -155,7 +155,7 @@ fetch("actualite.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   document.getElementById("meta").textContent = "mis à jour " + D.genere;
   const x = D.dernier || {}, n = x.compte || {};
   const c = (v, t) => `<div class="chiffre"><b>${v ?? "–"}</b><span>${t}</span></div>`;
-  document.getElementById("chiffres").innerHTML = x.date ? [c(x.sujets, "sujets en pic"), c(x.sujets_rattaches, "rattachés à la carte"),
+  document.getElementById("chiffres").innerHTML = x.date ? [c(x.sujets, "sujets (pics, seuils, calendrier)"), c(x.sujets_rattaches, "rattachés à la carte"),
     c(x.gabarits, "gabarits"), c(x.sujets_hors_carte, "hors carte"), c(n.vert, "vertes"), c(n.rouge, "rouges"), c(n.gris, "grises")].join("") : "<p class='note'>Pas encore de lot.</p>";
   const lib = f => f.sorte === "ressources" ? `Ressources manquantes (hypothèses grises), semaine du ${esc(f.date)} (${f.hypotheses})`
     : f.sorte === "propositions" ? `Propositions de catégories, semaine du ${esc(f.date)} (${f.hypotheses})`
