@@ -36,7 +36,15 @@ def principal(bot: Path) -> dict:
                 p = json.loads(l).get("plateforme", "?")
                 n[p] = n.get(p, 0) + 1
         par_jour.append({"date": f.stem, **n})
-    out = {"liste": derniere or {}, "comparaison": comp, "historique": historique, "questions_externes": par_jour,
+    bd = bot / "registre" / "banc-dossiers"           # 2026-12-13 : banc des dossiers prêts et des taux de base
+    jl = lambda f: [json.loads(l) for l in f.read_text(encoding="utf-8").splitlines() if l.strip()] if f.exists() else []  # noqa: E731
+    P, R = jl(bd / "previsions.jsonl"), jl(bd / "resolutions.jsonl")
+    issues = {r["id"]: r.get("issue") for r in R}
+    banc = {"scellees": len(P), "avec_taux_de_base": sum(x.get("C") is not None for x in P),
+            "resolues": sum(issues.get(x["id"]) in (0, 1) for x in P), "verdicts": lire(bd / "mesure.json") or {},
+            "dernieres": [{k: x.get(k) for k in ("titre", "cree", "cloture", "A", "B", "C")} | {"issue": issues.get(x["id"])}
+                          for x in P[-15:]][::-1]}
+    out = {"banc": banc, "liste": derniere or {}, "comparaison": comp, "historique": historique, "questions_externes": par_jour,
            "preenregistrement": "https://github.com/Othman-Benbrahim/metac-bot-template/blob/main/preenregistrements/questions-possibles.md"}
     SORTIE.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     return out

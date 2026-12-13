@@ -53,6 +53,9 @@ h2{font-size:15.5px;margin:22px 0 6px}
 <h2>Comparaison avec les questions réellement posées</h2>
 <p class="aide" id="aideComp"></p>
 <div id="comparaison"></div>
+<h2>Banc : nos dossiers et nos taux de base aident-ils ?</h2>
+<p class="aide">Sur les nouvelles questions oui/non de Manifold qui correspondent à un dossier écrit avant elles : <b>A</b> = modèle gratuit seul, <b>B</b> = le même avec nos dossiers, <b>C</b> = taux de base mécanique (quand le titre porte un seuil chiffré). Prévisions scellées le jour même, notées à la résolution (issue seule, jamais de cote). Verdicts préenregistrés : 100 questions résolues pour B, 50 pour C.</p>
+<div id="banc"></div>
 <h2>Possibles du jour</h2>
 <div class="filtres" id="filtres"></div>
 <input type="search" id="filtre" placeholder="Filtrer (sujet, mot-clé, série)" aria-label="Filtrer">
@@ -115,6 +118,12 @@ fetch("possibles.json", {cache: "no-store"}).then(r => r.json()).then(async d =>
   const Q = D.questions_externes || [];
   $("collecte").innerHTML = Q.length ? `<table><tr><th>Jour</th><th>Manifold</th><th>Polymarket</th><th>Kalshi</th></tr>${Q.slice().reverse().map(x => `<tr><td>${esc(x.date)}</td><td class="n">${x.manifold || 0}</td><td class="n">${x.polymarket || 0}</td><td class="n">${x.kalshi || 0}</td></tr>`).join("")}</table>` : `<p class="aide">Collecte pas encore commencée.</p>`;
   comparaison();
+  const B = D.banc || {}, pc = v => v == null ? "–" : Math.round(100 * v) + " %";
+  const V = B.verdicts || {};
+  const verdict = k => V[k] ? (k === "verdict_1" ? (V[k].B_gagne ? "B gagne" : "B ne gagne pas") : (V[k].C_gagne ? "C gagne" : "C ne gagne pas")) + " (" + esc(V[k].rendu_le) + ")" : "pas encore";
+  $("banc").innerHTML = `<div class="chiffres"><div class="chiffre"><b>${B.scellees || 0}</b><span>questions scellées</span></div><div class="chiffre"><b>${B.avec_taux_de_base || 0}</b><span>avec taux de base</span></div><div class="chiffre"><b>${B.resolues || 0}</b><span>résolues</span></div></div>
+    <p class="aide">Verdict n°1 (dossiers) : ${verdict("verdict_1")} · Verdict n°2 (taux de base) : ${verdict("verdict_2")}</p>` +
+    ((B.dernieres || []).length ? `<table><tr><th>Question</th><th>A</th><th>B</th><th>C</th><th>Issue</th></tr>${B.dernieres.map(x => `<tr><td>${esc(x.titre)}<div class="q">créée le ${esc(x.cree)}${x.cloture ? " · échéance " + esc(x.cloture) : ""}</div></td><td class="n">${pc(x.A)}</td><td class="n">${pc(x.B)}</td><td class="n">${pc(x.C)}</td><td>${x.issue === 1 ? "oui" : x.issue === 0 ? "non" : "–"}</td></tr>`).join("")}</table>` : "");
   const m = (location.hash.match(/c=([^&]+)/) || [])[1];
   if (m) $("filtre").value = decodeURIComponent(m);
   afficher();
