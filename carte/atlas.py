@@ -440,7 +440,7 @@ def principal(bot: Path) -> dict:
         return P.setdefault(a3, {"nom": a3_nom.get(a3, a3), "conflit": None, "prepare": [], "bouge": [], "a_venir": [],
                                  "coupures": None, "censure": None, "feux": None, "tension": None,
                                  "couverture": 0, "relations": None, "militaire": None, "manifs": None,
-                                 "alimentaire": None, "sujets": []})
+                                 "alimentaire": None, "sujets": [], "risque": None})
     c = lire(bot / "registre" / "brique-conflit" / "carte.json", {}) or {}
     for x in c.get("pays", []):
         fiche(x["iso3"])["conflit"] = {"p": x["p"], "morts": x.get("morts_mois_info")}
@@ -481,6 +481,10 @@ def principal(bot: Path) -> dict:
         fiche(a3)["sujets"] = x[:6]
     for a3, x in P.items():
         x["cartes"] = cartes_alphabet(x, a3, traits)
+    c2 = lire(bot / "registre" / "brique-conflit-c2" / "carte.json", {}) or {}
+    if c2.get("verdict_partie_a") != "ne tient pas":    # retrait prévu par c2-confirmation-2026.md
+        for x in c2.get("pays", []):
+            fiche(x["iso3"])["risque"] = x["p"]
     V = verdicts(bot)
     out = {"genere": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
            "conflit": {"mois_info": c.get("mois_info"), "mois_cible": c.get("mois_cible"), "modele": c.get("modele"),
@@ -490,6 +494,8 @@ def principal(bot: Path) -> dict:
                                           if not (set(comp_pays.get(p.get("compartiment"), [])) | pays_du_texte(p.get("nom", ""), motifs)))},
            "tension": {k: T.get(k) for k in ("titre", "citation", "acces", "semaine_fin", "filtres", "transformation", "crans")}
                       | {"inconnus": t_inconnus} if T else None,
+           "risque": {k: c2.get(k) for k in ("titre", "mois_info", "mois_cible", "modele", "verdict_partie_a")}
+                     if c2 and c2.get("verdict_partie_a") != "ne tient pas" else None,
            "liens": traits,
            "ecosystemes": ecos,
            "manifs_semaine_fin": next(iter(M.values()))["semaine_fin"] if M else None,
