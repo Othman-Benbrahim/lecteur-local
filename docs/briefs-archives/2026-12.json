@@ -1,19 +1,1116 @@
 {
- "genere_le": "2026-12-13T19:21:06+00:00",
+ "genere_le": "2026-12-14T07:20:56+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 269,
-  "jours": 12,
-  "dernier": "2026-12-13",
+  "briefs": 285,
+  "jours": 13,
+  "dernier": "2026-12-14",
   "faits": {
-   "relayé": 406,
-   "vérifié dans la source": 178,
-   "affirmé par le média": 82,
-   "affirmé par un média d'État": 40,
+   "affirmé par un média d'État": 42,
+   "relayé": 430,
+   "vérifié dans la source": 187,
+   "affirmé par le média": 88,
    "chiffre non retrouvé dans la source": 13
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-14",
+   "url": "https://tass.com/world/2234363",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Trump évoque un possible durcissement des opérations militaires contre l'Iran",
+   "faits": [
+    {
+     "fait": "Donald Trump a évoqué la possibilité d'intensifier les opérations militaires américaines contre l'Iran",
+     "chiffre": "",
+     "origine": "Donald Trump (président des États-Unis)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Il a suggéré une action offensive pour « tout régler » dans le conflit avec l'Iran",
+     "chiffre": "",
+     "origine": "Donald Trump (président des États-Unis)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Ce propos de Trump indique une possible escalade militaire américaine envers l'Iran, sans préciser les modalités ou les conséquences. Il s'inscrit dans un contexte de tensions persistantes entre les deux pays.",
+   "compartiments": [
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "Aucun détail sur les moyens ou le calendrier des opérations envisagées",
+    "Aucune confirmation d'une décision officielle ou d'un plan concret"
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://tass.com/world/2234363",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-14",
+        "valeur": 12.0,
+        "age_jours": 0,
+        "variation": -16.857,
+        "z": -0.19,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-12",
+        "valeur": 1.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-11",
+        "valeur": 123.0,
+        "age_jours": 3,
+        "variation": 6.0,
+        "z": 0.11,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-14",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Tensions entre l'Iran et les États-Unis",
+   "faits": [
+    {
+     "fait": "Le corps des Gardiens de la révolution islamique affirme avoir mené une attaque au Koweït.",
+     "chiffre": "",
+     "origine": "Corps des Gardiens de la révolution islamique",
+     "statut": "relayé (attribué à Corps des Gardiens de la révolution islamique)"
+    },
+    {
+     "fait": "Donald Trump déclare que les États-Unis pourraient lancer une offensive.",
+     "chiffre": "",
+     "origine": "Donald Trump",
+     "statut": "relayé (attribué à Donald Trump)"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale une revendication d'action militaire iranienne au Koweït et l'éventualité d'une riposte offensive formulée par les autorités américaines.",
+   "compartiments": [
+    "guerre-levant:iran",
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "Aucun détail n'est fourni concernant la nature, la date ou les dégâts de l'attaque au Koweït.",
+    "Le document ne précise pas le contexte ni les modalités de l'offensive évoquée par Donald Trump."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:iran",
+      "series": [
+       {
+        "adaptateur": "gestes:IRN:ISR",
+        "source": "nombre de gestes de l'Iran envers Israël (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 1.0,
+        "age_jours": 14,
+        "variation": -1.0,
+        "z": -0.34,
+        "anormal": false
+       },
+       {
+        "adaptateur": "ooni:IR",
+        "source": "coupures et censure d'internet en Iran (OONI)",
+        "date": "2026-12-12",
+        "valeur": 0.16025641025641027,
+        "age_jours": 2,
+        "variation": 0.04008473643666778,
+        "z": 1.52,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire:IL:IR:force",
+        "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 0.0,
+        "age_jours": 3,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-14",
+        "valeur": 12.0,
+        "age_jours": 0,
+        "variation": -16.857,
+        "z": -0.19,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-12",
+        "valeur": 1.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-11",
+        "valeur": 123.0,
+        "age_jours": 3,
+        "variation": 6.0,
+        "z": 0.11,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-11",
+   "url": "https://fr.allafrica.com/stories/202612110382.html",
+   "media": "allafrica.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Présentation du film « Le Testament » : une comédie sur les querelles d'héritage en Afrique",
+   "faits": [
+    {
+     "fait": "Le film met en scène quatre enfants d'un riche planteur dont la succession déclenche rivalités et rebondissements, explorant les tensions autour de l'héritage et de la transmission du patrimoine.",
+     "chiffre": "",
+     "origine": "allAfrica.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "La coproductrice sénégalaise Angèle Diabang souligne l'importance des partenariats entre pays africains pour renforcer la compétitivité du cinéma continental.",
+     "chiffre": "",
+     "origine": "allAfrica.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que le cinéma africain peut aborder des sujets sociaux comme les querelles d'héritage par le rire, tout en illustrant le potentiel des coproductions transnationales pour développer l'industrie cinématographique du continent.",
+   "compartiments": [
+    "famille-genre:heritage"
+   ],
+   "limites": [
+    "Aucun détail sur les recettes ou la réception critique du film.",
+    "Aucune donnée chiffrée sur l'impact des coproductions dans le cinéma africain."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://fr.allafrica.com/stories/202612110382.html",
+    "compartiments": [
+     {
+      "compartiment": "famille-genre:heritage",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-14",
+   "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Mobilisation ordonnée par Xi Jinping après un séisme meurtrier au Gansu",
+   "faits": [
+    {
+     "fait": "Un séisme survenu dans le nord-ouest de la Chine a causé la mort de plusieurs dizaines de personnes et piégé des résidents.",
+     "chiffre": "39",
+     "origine": "scmp.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le tremblement de terre a atteint une magnitude de 5,8 et une profondeur de dix kilomètres dans le Gansu.",
+     "chiffre": "5.8",
+     "origine": "China Earthquake Networks Centre",
+     "statut": "relayé (attribué à China Earthquake Networks Centre)"
+    },
+    {
+     "fait": "Depuis les États-Unis où il assiste au G20, le dirigeant chinois Xi Jinping a ordonné d'engager tous les moyens de secours.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le président chinois a demandé une intervention d'urgence générale pour tenter de secourir les habitants sinistrés dans la province touchée.",
+   "compartiments": [
+    "relief-et-montagnes:seismes_volcans",
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document n'indique pas le nombre de blessés ou de personnes prises au piège.",
+    "L'étendue précise des dégâts matériels n'est pas détaillée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china",
+    "compartiments": [
+     {
+      "compartiment": "relief-et-montagnes:seismes_volcans",
+      "series": [
+       {
+        "adaptateur": "seismes:m6",
+        "source": "séismes de magnitude 6 et plus, par jour (catalogue USGS)",
+        "date": "2026-12-12",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "39",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "5.8",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-14",
+   "url": "https://www.dawn.com/news/2051109/ppp-seeks-truth-reconciliation-commission-for-political-stability",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Le PPP préconise une commission vérité et réconciliation pour stabiliser la vie politique pakistanaise",
+   "faits": [
+    {
+     "fait": "Le PPP suggère d'instaurer une commission de vérité et réconciliation afin d'apaiser les tensions entre partis et préserver la démocratie.",
+     "chiffre": "",
+     "origine": "Nisar Khuhro, président du PPP pour le Sindh",
+     "statut": "relayé (attribué à Nisar Khuhro, président du PPP pour le Sindh)"
+    },
+    {
+     "fait": "Le parti réaffirme son refus catégorique de toute scission territoriale de la province du Sindh face aux revendications du MQM-P.",
+     "chiffre": "",
+     "origine": "Nisar Khuhro, président du PPP pour le Sindh",
+     "statut": "relayé (attribué à Nisar Khuhro, président du PPP pour le Sindh)"
+    },
+    {
+     "fait": "Les autorités fédérales auraient retranché une somme conséquente sur l'enveloppe budgétaire dévolue à la province du Sindh.",
+     "chiffre": "Rs400bn",
+     "origine": "Nisar Khuhro, président du PPP pour le Sindh",
+     "statut": "relayé (attribué à Nisar Khuhro, président du PPP pour le Sindh)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, cette proposition et le rejet ferme de nouveaux découpages provinciaux illustrent les frictions croissantes entre le PPP, ses rivaux locaux et le pouvoir fédéral.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur",
+    "politique-interieure:partis"
+   ],
+   "limites": [
+    "Le document ne donne pas les réactions du MQM-P ni celles du gouvernement fédéral face à ces critiques.",
+    "Les modalités concrètes de mise en place de la commission suggérée ne sont pas précisées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://www.dawn.com/news/2051109/ppp-seeks-truth-reconciliation-commission-for-political-stability",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:partis",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "Rs400bn",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-11",
+   "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+   "faits": [
+    {
+     "fait": "Le Nasdaq a mis en place des séances de négociation 23 heures sur 24 pour élargir l'accès aux marchés boursiers mondiaux.",
+     "chiffre": "23/5",
+     "origine": "Adena Friedman",
+     "statut": "relayé (attribué à Adena Friedman)"
+    },
+    {
+     "fait": "Une part notable des volumes d'actions américaines s'échange déjà en dehors des heures habituelles de marché, principalement de gré à gré.",
+     "chiffre": "10 percent to 15 percent",
+     "origine": "Adena Friedman",
+     "statut": "relayé (attribué à Adena Friedman)"
+    },
+    {
+     "fait": "Plus de 800 milliards de dollars d'actifs sont rattachés au Nasdaq 100, qui affiche un taux de rendement annualisé composé d'environ 14 %.",
+     "chiffre": "$800 billion",
+     "origine": "Adena Friedman",
+     "statut": "relayé (attribué à Adena Friedman)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, Nasdaq cherche à capter les flux d'échanges internationaux en continu tout en discutant avec la SEC pour alléger les contraintes réglementaires pesant sur les entreprises cotées.",
+   "compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ],
+   "limites": [
+    "La retranscription s'interrompt brutalement avant la fin du propos sur la régulation.",
+    "Le document ne fournit pas de données chiffrées sur la participation institutionnelle aux nouveaux horaires."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+    "compartiments": [
+     {
+      "compartiment": "crises-bancaires:marches",
+      "series": [
+       {
+        "adaptateur": "fred:DTWEXBGS",
+        "source": "indice large du dollar (FRED)",
+        "date": "2026-12-04",
+        "valeur": 124.5892,
+        "age_jours": 10,
+        "variation": -0.026199999999988677,
+        "z": -0.07,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "economie-entreprises:finance_entreprise",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "23/5",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "10 percent to 15 percent",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "$800 billion",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-13",
+   "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "La commémoration de l'incendie meurtrier de Tai Po à Hong Kong devient un enjeu de sécurité nationale",
+   "faits": [
+    {
+     "fait": "L’incendie du complexe Wang Fuk Court a fait 168 morts et déplacé plus de 4 600 personnes en novembre 2025.",
+     "chiffre": "168; 4 600",
+     "origine": "Hong Kong Free Press",
+     "statut": "relayé (attribué à Hong Kong Free Press)"
+    },
+    {
+     "fait": "Des pétitionnaires et militants ont été arrêtés pour « intention séditieuse » après avoir réclamé des comptes au gouvernement sur la gestion de la crise.",
+     "chiffre": "",
+     "origine": "Hong Kong Free Press",
+     "statut": "relayé (attribué à Hong Kong Free Press)"
+    },
+    {
+     "fait": "Les médias locaux ont censuré des reportages sur l’anniversaire de l’incendie, qualifiant le sujet de « question de sécurité nationale ».",
+     "chiffre": "",
+     "origine": "BBC et ReNews",
+     "statut": "relayé (attribué à BBC et ReNews)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre comment les autorités hongkongaises ont restreint les commémorations et les critiques liées à l’incendie de Tai Po, en invoquant la sécurité nationale. Il souligne aussi la censure des médias locaux et les arrestations de militants.",
+   "compartiments": [
+    "information-cyber:censure",
+    "securite-publique:alertes"
+   ],
+   "limites": [
+    "Le document ne précise pas si les arrestations ont été suivies de condamnations.",
+    "Il ne détaille pas les preuves avancées par les autorités pour justifier les restrictions."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:censure",
+      "series": [
+       {
+        "adaptateur": "ooni:IR",
+        "source": "mesures OONI de censure en Iran",
+        "date": "2026-12-12",
+        "valeur": 0.16025641025641027,
+        "age_jours": 2,
+        "variation": 0.04008473643666778,
+        "z": 1.52,
+        "anormal": false
+       },
+       {
+        "adaptateur": "ooni:RU",
+        "source": "mesures OONI de censure en Russie",
+        "date": "2026-12-12",
+        "valeur": 0.33844953173777315,
+        "age_jours": 2,
+        "variation": -0.014668049169386688,
+        "z": -2.78,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:alertes",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "168; 4 600",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-11",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "media": "cisa.gov",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "La CISA intègre une nouvelle faille exploitée activement à son catalogue",
+   "faits": [
+    {
+     "fait": "L'agence CISA a ajouté au catalogue des vulnérabilités exploitées une nouvelle faille identifiée sous la référence CVE-2026-140097 concernant Vite.",
+     "chiffre": "CVE-2026-140097",
+     "origine": "CISA",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "La directive 26-04 oblige les agences fédérales civiles à corriger en priorité les failles majeures présentes sur leurs actifs publics.",
+     "chiffre": "26-04",
+     "origine": "CISA",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les administrations concernées doivent contrôler si des attaquants ont compromis leurs systèmes avant la mise en œuvre du correctif de sécurité.",
+     "chiffre": "",
+     "origine": "CISA",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que les agences fédérales doivent prioriser le traitement de cette menace selon leur exposition, tandis que les autres entités sont invitées à s'en inspirer.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne précise pas l'ampleur ni les cibles des attaques exploitant déjà cette faille.",
+    "Aucun calendrier précis avec des échéances chiffrées de correction n'est mentionné."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "CVE-2026-140097",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "26-04",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-13",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-press-association-calls-eisenkot-allow-foreign-journalists-gaza",
+   "media": "middleeasteye.net",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "L'Association de la presse étrangère réclame l'accès des médias internationaux à Gaza",
+   "faits": [
+    {
+     "fait": "L'organisation représentant les médias étrangers réclame la levée d'une interdiction inédite empêchant les journalistes de se rendre dans la bande de Gaza.",
+     "chiffre": "",
+     "origine": "L'Association de la presse étrangère (FPA)",
+     "statut": "relayé (attribué à L'Association de la presse étrangère (FPA))"
+    },
+    {
+     "fait": "L'association appelle le Premier ministre Gadi Eisenkot à respecter ses promesses concernant la liberté de la presse en autorisant ces accès.",
+     "chiffre": "",
+     "origine": "L'Association de la presse étrangère (FPA)",
+     "statut": "relayé (attribué à L'Association de la presse étrangère (FPA))"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, les médias étrangers accentuent la pression sur les autorités israéliennes afin qu'elles ouvrent Gaza aux journalistes internationaux.",
+   "compartiments": [
+    "guerre-levant:israel",
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne mentionne aucune réaction officielle de Gadi Eisenkot ou de son gouvernement.",
+    "Les conditions et les justifications initiales du blocage de l'accès à Gaza ne sont pas détaillées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-press-association-calls-eisenkot-allow-foreign-journalists-gaza",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:israel",
+      "series": [
+       {
+        "adaptateur": "gestes:ISR:IRN",
+        "source": "nombre de gestes d'Israël envers l'Iran (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 14,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "gestes:ISR:LBN",
+        "source": "nombre de gestes d'Israël envers le Liban (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 14,
+        "variation": -2.0,
+        "z": -1.35,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations par jour en Israël (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 77.0,
+        "age_jours": 3,
+        "variation": 5.0,
+        "z": 0.19,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-13",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-others-injured-israeli-strike-jabalia-northern",
+   "media": "middleeasteye.net",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Frappe aérienne israélienne meurtrière sur le camp de Jabalia à Gaza",
+   "faits": [
+    {
+     "fait": "Un bombardement aérien israélien sur le camp de réfugiés de Jabalia a tué deux Palestiniens et fait plusieurs blessés.",
+     "chiffre": "Two",
+     "origine": "Middle East Eye",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Des appareils israéliens ont visé un rassemblement d'habitants à proximité de l'établissement hospitalier Yemen Al-Saeed.",
+     "chiffre": "",
+     "origine": "Wafa",
+     "statut": "relayé (attribué à Wafa)"
+    }
+   ],
+   "ce_que_ca_change": "Le document fait état d'une attaque aérienne ayant fait des victimes civiles aux abords immédiats d'un hôpital dans le nord de la bande de Gaza.",
+   "compartiments": [
+    "guerre-levant:gaza"
+   ],
+   "limites": [
+    "Le nombre précis ainsi que l'état de santé des blessés ne sont pas communiqués.",
+    "La version ou confirmation des autorités militaires israéliennes n'est pas fournie."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-others-injured-israeli-strike-jabalia-northern",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:gaza",
+      "series": [
+       {
+        "adaptateur": "acled:Palestine:violence",
+        "source": "ACLED, événements de violence politique par semaine (compte Open, données agrégées gardées sur le serveur ; 2026-12-13)",
+        "date": "2026-11-28",
+        "valeur": 195.0,
+        "age_jours": 16,
+        "variation": -112.0,
+        "z": -4.76,
+        "anormal": true
+       },
+       {
+        "adaptateur": "violations:Palestine",
+        "source": "incidents recensés en Palestine (ViolationsWatch)",
+        "date": "2026-12-13",
+        "valeur": 4.0,
+        "age_jours": 1,
+        "variation": 1.0,
+        "z": 0.67,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-13",
+   "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/",
+   "media": "ukdefencejournal.org.uk",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
+   "faits": [
+    {
+     "fait": "Des Bérets verts américains et des artilleurs britanniques ont guidé au laser des attaques sur l'île de Garvie.",
+     "chiffre": "",
+     "origine": "UK Defence Journal",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Un chasseur Typhoon de la Royal Air Force a effectué des frappes réelles lors d'un entraînement de soutien aérien rapproché.",
+     "chiffre": "",
+     "origine": "UK Defence Journal",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte une coopération opérationnelle directe entre les forces spéciales américaines et britanniques pour guider des tirs aériens.",
+   "compartiments": [
+    "militaire:doctrines",
+    "militaire:forces"
+   ],
+   "limites": [
+    "La date de cet entraînement n'est pas précisée.",
+    "Le document ne fournit aucun détail sur le bilan matériel ou les munitions employées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/",
+    "compartiments": [
+     {
+      "compartiment": "militaire:doctrines",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-12",
+   "url": "https://meduza.io/en/news/2026/12/12/lenkom-president-mark-varshaver-79-steps-down-citing-his-health-after-one-of-the-theater-s-own-executives-reportedly-accused-him-of-fraud",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Démission du président du théâtre Lenkom visé par une enquête pour fraude",
+   "faits": [
+    {
+     "fait": "Âgé de 79 ans, Mark Varshaver a démissionné de la présidence du théâtre Lenkom en invoquant des soucis de santé.",
+     "chiffre": "79",
+     "origine": "TASS et Kommersant",
+     "statut": "relayé (attribué à TASS et Kommersant)"
+    },
+    {
+     "fait": "Une procédure pénale pour fraude le vise à la suite d'un signalement déposé par un cadre dirigeant du théâtre.",
+     "chiffre": "",
+     "origine": "Kommersant",
+     "statut": "relayé (attribué à Kommersant)"
+    },
+    {
+     "fait": "L'ensemble de ses avoirs a été bloqué et il fait l'objet d'une interdiction de quitter la ville sans autorisation.",
+     "chiffre": "",
+     "origine": "une source citée par Kommersant",
+     "statut": "relayé (attribué à une source citée par Kommersant)"
+    }
+   ],
+   "ce_que_ca_change": "Le théâtre Lenkom perd son président sur fond d'accusations financières internes et de contraintes judiciaires directes imposées à son ancien dirigeant.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne précise pas la teneur exacte des faits de fraude reprochés.",
+    "L'identité du cadre ayant porté plainte demeure inconnue."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://meduza.io/en/news/2026/12/12/lenkom-president-mark-varshaver-79-steps-down-citing-his-health-after-one-of-the-theater-s-own-executives-reportedly-accused-him-of-fraud",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "79",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-14",
+   "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Décès de l'ancien Premier ministre canadien Paul Martin à 88 ans",
+   "faits": [
+    {
+     "fait": "L'ancien dirigeant canadien Paul Martin est mort à l'âge de 88 ans, ont annoncé ses trois fils dimanche.",
+     "chiffre": "88",
+     "origine": "ses fils",
+     "statut": "relayé (attribué à ses fils)"
+    },
+    {
+     "fait": "Premier ministre de 2003 à 2006, il avait auparavant éliminé le déficit fédéral canadien lorsqu'il dirigeait le ministère des Finances.",
+     "chiffre": "2003",
+     "origine": "The Associated Press",
+     "statut": "relayé (attribué à The Associated Press)"
+    },
+    {
+     "fait": "Il a joué un rôle déterminant dans la création en 1999 du forum du G20, dont il fut le tout premier président.",
+     "chiffre": "1999",
+     "origine": "The Associated Press",
+     "statut": "relayé (attribué à The Associated Press)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte rappelle l'influence de Paul Martin sur l'économie canadienne et sur l'architecture financière mondiale avec la création du G20, alors que les dirigeants internationaux préparent un nouveau sommet.",
+   "compartiments": [
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "La cause du décès de Paul Martin n'est pas précisée dans l'article."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "88",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "2003",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "1999",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-14",
+   "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Décès de l'ancien Premier ministre canadien Paul Martin",
+   "faits": [
+    {
+     "fait": "L'ancien chef du gouvernement canadien Paul Martin s'est éteint à l'âge de 88 ans.",
+     "chiffre": "88",
+     "origine": "sa famille",
+     "statut": "relayé (attribué à sa famille)"
+    },
+    {
+     "fait": "Les raisons de son décès n'ont pas été rendues publiques.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale la disparition d'un ancien dirigeant canadien sans détailler les circonstances de sa mort ni les suites de cette annonce.",
+   "compartiments": [
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "La cause précise du décès n'est pas communiquée.",
+    "La date et le lieu de la disparition ne sont pas mentionnés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "88",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-13",
+   "url": "https://elpais.com/internacional/2026-12-13/lana-nusseibeh-la-candidata-emirati-de-trump-a-la-onu-manchada-por-la-guerra-de-sudan.html",
+   "media": "elpais.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Blocage britannique sur la candidature émiratie soutenue par Washington à l'ONU",
+   "faits": [
+    {
+     "fait": "Soutenue par Washington et Moscou pour diriger l'ONU, la candidate émiratie de 48 ans fait face au veto du Royaume-Uni.",
+     "chiffre": "48",
+     "origine": "elpais.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Londres bloque cette désignation en raison des accusations d'aide financière apportée par les Émirats arabes unis aux rebelles soudanais.",
+     "chiffre": "",
+     "origine": "elpais.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les désaccords entre membres permanents du Conseil de sécurité ont contraint l'organisation à annuler le scrutin initialement programmé cette semaine.",
+     "chiffre": "",
+     "origine": "elpais.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, les vetos croisés des membres permanents bloquent la succession du secrétaire général et risquent de plonger l'ONU dans une crise inédite.",
+   "compartiments": [
+    "organisations-internationales:conseil_securite",
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "L'article ne permet pas de savoir si le gouvernement britannique cédera aux pressions américaines lors du sommet du G20.",
+    "La réalité du soutien militaire et financier émirati aux milices soudanaises, rejeté par Abou Dabi, n'est pas formellement démontrée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://elpais.com/internacional/2026-12-13/lana-nusseibeh-la-candidata-emirati-de-trump-a-la-onu-manchada-por-la-guerra-de-sudan.html",
+    "compartiments": [
+     {
+      "compartiment": "organisations-internationales:conseil_securite",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-14",
+        "valeur": 12.0,
+        "age_jours": 0,
+        "variation": -16.857,
+        "z": -0.19,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-12",
+        "valeur": 1.0,
+        "age_jours": 2,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-11",
+        "valeur": 123.0,
+        "age_jours": 3,
+        "variation": 6.0,
+        "z": 0.11,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "48",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-14",
+   "publie": "2026-12-11",
+   "url": "https://www.occrp.org/en/news/spyware-company-founder-says-greek-intelligence-service-bought-predator-software",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Achat du logiciel espion Predator par le renseignement grec selon le fondateur d'Intellexa",
+   "faits": [
+    {
+     "fait": "Le dirigeant d'Intellexa a déclaré devant la justice que le service d'espionnage grec utilisait exclusivement son outil de surveillance.",
+     "chiffre": "",
+     "origine": "Tal Dilian, fondateur d'Intellexa",
+     "statut": "relayé (attribué à Tal Dilian, fondateur d'Intellexa)"
+    },
+    {
+     "fait": "Ce dispositif a servi à surveiller des journalistes, des responsables politiques et d'autres personnes.",
+     "chiffre": "",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "La Cour suprême de Grèce avait auparavant écarté toute implication pénale de l'agence de renseignement et des cadres de l'État.",
+     "chiffre": "",
+     "origine": "La Cour suprême grecque",
+     "statut": "relayé (attribué à La Cour suprême grecque)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, ces aveux devant la cour d'appel contredisent l'exonération pénale accordée antérieurement aux services de renseignement grecs dans cette affaire d'espionnage.",
+   "compartiments": [
+    "surveillance-espionnage:renseignement_etats",
+    "surveillance-espionnage:industrie_intrusion"
+   ],
+   "limites": [
+    "Le texte ne fournit pas de preuves documentaires corroborant les déclarations du fondateur d'Intellexa.",
+    "L'identité exacte des personnes ciblées n'est pas précisée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-14",
+    "url": "https://www.occrp.org/en/news/spyware-company-founder-says-greek-intelligence-service-bought-predator-software",
+    "compartiments": [
+     {
+      "compartiment": "surveillance-espionnage:renseignement_etats",
+      "series": [],
+      "attention": [
+       {
+        "adaptateur": "rss_matiere:interceptions",
+        "source": "articles qui nomment les interceptions légales (FISA, section 702, écoutes, surveillance de masse), par jour ; flux suivis : Citizen Lab, EFF, The Record, Googl",
+        "date": "2026-12-13",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0
+       }
+      ]
+     },
+     {
+      "compartiment": "surveillance-espionnage:industrie_intrusion",
+      "series": [],
+      "attention": [
+       {
+        "adaptateur": "rss_matiere:spyware",
+        "source": "articles qui nomment un logiciel espion ou un vendeur (Pegasus, Predator, Paragon, NSO, Intellexa, Candiru, sans clic), par jour ; flux suivis : Citizen Lab, EF",
+        "date": "2026-12-13",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0
+       }
+      ]
+     }
+    ],
+    "chiffres": []
+   }
+  },
   {
    "jour": "2026-12-13",
    "publie": "2026-12-12",
@@ -40,7 +1137,49 @@
     "Le document ne précise pas si le dîner aboutira à un accord",
     "Il ne mentionne pas les conséquences d’un échec de la prolongation de la trêve douanière"
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://fr.hespress.com/500164-etats-unis-chine-un-diner-entre-trump-et-xi-jinping-pour-consolider-la-treve-douaniere.html",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "rivalite-sino-americaine:diplomatie",
+      "series": [
+       {
+        "adaptateur": "gestes:USA:CHN",
+        "source": "GDELT, nombre de gestes des États-Unis envers la Chine",
+        "date": "2026-11-30",
+        "valeur": 30.0,
+        "age_jours": 13,
+        "variation": 13.0,
+        "z": 0.8,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:CN:US:conflit",
+        "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 2419.0,
+        "age_jours": 12,
+        "variation": -1674.0,
+        "z": -1.73,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "10 janvier",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-13",
@@ -79,7 +1218,44 @@
    "limites": [
     "Le document ne précise pas les résultats attendus du sommet ni les positions exactes de Xi Jinping."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3377842/why-g20-meeting-xi-could-give-weakened-trump-chance-cement-his-china-legacy",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "rivalite-sino-americaine:diplomatie",
+      "series": [
+       {
+        "adaptateur": "gestes:USA:CHN",
+        "source": "GDELT, nombre de gestes des États-Unis envers la Chine",
+        "date": "2026-11-30",
+        "valeur": 30.0,
+        "age_jours": 13,
+        "variation": 13.0,
+        "z": 0.8,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:CN:US:conflit",
+        "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 2419.0,
+        "age_jours": 12,
+        "variation": -1674.0,
+        "z": -1.73,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-13",
@@ -119,7 +1295,44 @@
     "Le document ne précise pas les détails des propositions de trêve de Noël.",
     "Il ne mentionne pas la réaction de la Russie à ces propos de Trump."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377857/trump-tells-zelensky-go-russia-and-get-deal-done-putin",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-11-30",
+        "valeur": 28.0,
+        "age_jours": 13,
+        "variation": -10.0,
+        "z": -0.52,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 3365.0,
+        "age_jours": 12,
+        "variation": -6075.0,
+        "z": -1.51,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-13",
@@ -303,10 +1516,10 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-12-13",
-        "valeur": 27.0,
+        "valeur": 28.857,
         "age_jours": 0,
-        "variation": -4.5,
-        "z": 0.04,
+        "variation": -2.6430000000000007,
+        "z": 0.07,
         "anormal": false
        },
        {
@@ -376,7 +1589,11 @@
      },
      {
       "chiffre": "29",
-      "verdict": "non recoupable"
+      "verdict": "cohérent avec la série",
+      "adaptateur": "avions:US",
+      "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+      "date": "2026-12-13",
+      "valeur": 28.857
      }
     ]
    }
@@ -418,7 +1635,36 @@
     "Le document ne précise pas les conséquences exactes pour les Russes sans statut légal.",
     "Il ne mentionne pas les mesures concrètes que l'Arménie pourrait prendre pour résoudre le problème."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.themoscowtimes.com/2026/12/11/russians-face-residency-hurdles-in-armenia-after-launch-of-new-migration-portal-a812510",
+    "compartiments": [
+     {
+      "compartiment": "soleil-espace:satellites",
+      "series": [
+       {
+        "adaptateur": "tfr:SPACE OPERATIONS",
+        "source": "interdictions de survol pour opérations spatiales (FAA)",
+        "date": "2026-12-12",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": -3.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "10 600",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "60%",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-13",
@@ -707,7 +1953,23 @@
     "Le document ne précise pas la nature exacte de la maladie du président Ortega.",
     "Il ne mentionne pas les conséquences politiques potentielles de son hospitalisation."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.scmp.com/news/world/americas/article/3377854/nicaragua-president-ortega-hospital-amid-reports-health-crisis",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-13",
@@ -923,7 +2185,28 @@
     "Le document ne précise pas les conséquences judiciaires possibles de l'arrestation.",
     "Il ne mentionne pas les réactions du parti nationaliste concerné."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.dawn.com/news/2050777/man-arrested-for-allegedly-hoisting-nationalist-party-flags-on-quaid-i-azam-monument-in-karachis-clifton",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:partis",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "8",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-13",
@@ -1033,7 +2316,54 @@
     "Le document ne précise pas les mesures concrètes que le gouvernement israélien pourrait prendre pour éviter les sanctions.",
     "Il ne mentionne pas les réactions potentielles des alliés d’Israël face à ces menaces."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://fr.hespress.com/500135-israel-la-poursuite-de-la-colonisation-pourrait-fragiliser-leconomie-alertent-des-experts.html",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:israel",
+      "series": [
+       {
+        "adaptateur": "gestes:ISR:IRN",
+        "source": "nombre de gestes d'Israël envers l'Iran (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 13,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "gestes:ISR:LBN",
+        "source": "nombre de gestes d'Israël envers le Liban (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 13,
+        "variation": -2.0,
+        "z": -1.35,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations par jour en Israël (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 77.0,
+        "age_jours": 2,
+        "variation": 5.0,
+        "z": 0.19,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "monnaie-pouvoir:sanctions_financieres",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-13",
@@ -1060,7 +2390,49 @@
     "Le document ne précise pas les conséquences exactes des mesures prises contre les colons violents.",
     "Il ne mentionne pas les réactions des Palestiniens ou des pays arabes à ces mesures."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://fr.hespress.com/500029-israel-eisenkot-veut-mettre-au-pas-les-colons-violents-netanyahu-ne-desarme-pas.html",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:israel",
+      "series": [
+       {
+        "adaptateur": "gestes:ISR:IRN",
+        "source": "nombre de gestes d'Israël envers l'Iran (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 13,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "gestes:ISR:LBN",
+        "source": "nombre de gestes d'Israël envers le Liban (GDELT)",
+        "date": "2026-11-30",
+        "valeur": 0.0,
+        "age_jours": 13,
+        "variation": -2.0,
+        "z": -1.35,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations par jour en Israël (GDELT)",
+        "date": "2026-12-11",
+        "valeur": 77.0,
+        "age_jours": 2,
+        "variation": 5.0,
+        "z": 0.19,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-13",
@@ -1236,7 +2608,28 @@
     "Le document ne précise pas les détails précis de l'accord commercial.",
     "Il ne mentionne pas les conséquences économiques attendues de cet accord."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.scmp.com/news/world/article/3377858/canada-seals-india-trade-deal-after-china-outreach-trump-tariff-threat-looms",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:commerce",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "95 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-13",
@@ -1276,7 +2669,32 @@
     "Le document ne précise pas les conséquences de l'arrestation ni l'impact sur la sécurité à long terme.",
     "Il ne mentionne pas les réactions politiques ou internationales à cette arrestation."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.dawn.com/news/2050775/ctd-claims-3-ttp-terrorists-planning-to-target-sensitive-institutions-arrested-in-karachi",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:alertes",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "3",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "3",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-13",
@@ -1379,7 +2797,47 @@
     "Le document ne précise pas les impacts à long terme de ces projets.",
     "Il ne mentionne pas les éventuels retards ou difficultés d'exécution des projets."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "inflation-mondiale:budget",
+      "series": [
+       {
+        "adaptateur": "fred:DGS10",
+        "source": "taux américain à 10 ans (FRED)",
+        "date": "2026-12-10",
+        "valeur": 4.93,
+        "age_jours": 3,
+        "variation": 0.009999999999999787,
+        "z": 0.22,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "268.1",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "69.9",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "49%",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-13",
@@ -1419,7 +2877,28 @@
     "Le document ne précise pas les conséquences immédiates de la démission ni si des élections seront organisées.",
     "Il ne détaille pas les propositions exactes du Premier ministre ni les positions des autres partis de la coalition."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.thehindu.com/news/international/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/article71808231.ece",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "10 milliards d'euros",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-13",
@@ -1446,7 +2925,23 @@
    "limites": [
     "Le document ne précise pas les conséquences à long terme de cette démission ni les détails des négociations échouées."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://fr.hespress.com/500127-belgique-le-roi-philippe-accepte-la-demission-du-gouvernement-sur-fond-de-crise-sur-le-budget.html",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:departs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:regime",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-13",
@@ -1486,7 +2981,23 @@
     "Le document ne précise pas le nombre exact de négociations menées ni les résultats des précédentes.",
     "Il ne mentionne pas la position officielle du gouvernement bangladais concernant les revendications du Kuki-Chin National Front."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.thehindu.com/news/international/bangladesh-hopeful-of-hostage-release-as-talks-with-insurgents-make-progress/article71807639.ece",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "humain:croyances",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-13",
@@ -1597,7 +3108,32 @@
     "Le document ne précise pas le montant exact des fraudes commises.",
     "Il ne mentionne pas les conséquences juridiques ou pénale des personnes arrêtées."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-13",
+    "url": "https://www.dawn.com/news/2050845/19-arrested-for-defrauding-people-using-amitabhs-show-name",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:plateformes",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "19",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "16",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-12",
@@ -4819,6 +6355,16 @@
       "compartiment": "russie-ukraine:front",
       "series": [
        {
+        "adaptateur": "acled:Ukraine:violence",
+        "source": "ACLED, événements de violence politique par semaine (compte Open, données agrégées gardées sur le serveur ; 2026-12-13)",
+        "date": "2026-11-28",
+        "valeur": 1733.0,
+        "age_jours": 13,
+        "variation": -20.0,
+        "z": -0.35,
+        "anormal": false
+       },
+       {
         "adaptateur": "feux:UA",
         "source": "feux actifs en Ukraine (FIRMS, combats et frappes)",
         "date": "2026-12-11",
@@ -4836,16 +6382,6 @@
         "age_jours": 0,
         "variation": 62.0,
         "z": 0.17,
-        "anormal": false
-       },
-       {
-        "adaptateur": "violations",
-        "source": "incidents d'atteinte aux droits recensés par ViolationsWatch (tous pays)",
-        "date": "2026-12-11",
-        "valeur": 48.0,
-        "age_jours": 0,
-        "variation": 6.0,
-        "z": 0.4,
         "anormal": false
        }
       ],
@@ -4984,10 +6520,10 @@
        {
         "adaptateur": "certificats",
         "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "valeur": 2.0,
-        "age_jours": 1,
-        "variation": -4.0
+        "age_jours": 0,
+        "variation": 0.0
        }
       ],
       "attention": []
@@ -5790,14 +7326,24 @@
       "compartiment": "guerre-levant:gaza",
       "series": [
        {
+        "adaptateur": "acled:Palestine:violence",
+        "source": "ACLED, événements de violence politique par semaine (compte Open, données agrégées gardées sur le serveur ; 2026-12-13)",
+        "date": "2026-11-28",
+        "valeur": 195.0,
+        "age_jours": 13,
+        "variation": -112.0,
+        "z": -4.76,
+        "anormal": true
+       },
+       {
         "adaptateur": "violations:Palestine",
         "source": "incidents recensés en Palestine (ViolationsWatch)",
         "date": "2026-12-11",
-        "valeur": 4.0,
+        "valeur": 5.0,
         "age_jours": 0,
-        "variation": 2.0,
-        "z": 1.35,
-        "anormal": false
+        "variation": 3.0,
+        "z": 2.02,
+        "anormal": true
        }
       ],
       "attention": []
@@ -6978,6 +8524,16 @@
       "compartiment": "russie-ukraine:front",
       "series": [
        {
+        "adaptateur": "acled:Ukraine:violence",
+        "source": "ACLED, événements de violence politique par semaine (compte Open, données agrégées gardées sur le serveur ; 2026-12-13)",
+        "date": "2026-11-28",
+        "valeur": 1733.0,
+        "age_jours": 12,
+        "variation": -20.0,
+        "z": -0.35,
+        "anormal": false
+       },
+       {
         "adaptateur": "feux:UA",
         "source": "feux actifs en Ukraine (FIRMS, combats et frappes)",
         "date": "2026-12-10",
@@ -6995,16 +8551,6 @@
         "age_jours": 0,
         "variation": 7.0,
         "z": 0.01,
-        "anormal": false
-       },
-       {
-        "adaptateur": "violations",
-        "source": "incidents d'atteinte aux droits recensés par ViolationsWatch (tous pays)",
-        "date": "2026-12-10",
-        "valeur": 42.0,
-        "age_jours": 0,
-        "variation": 10.0,
-        "z": 0.76,
         "anormal": false
        }
       ],
@@ -10875,7 +12421,18 @@
     "compartiments": [
      {
       "compartiment": "asie-du-sud:inde_pakistan",
-      "series": [],
+      "series": [
+       {
+        "adaptateur": "acled:India+Pakistan:violence",
+        "source": "ACLED (événements de violence politique ; usage selon conditions, clé personnelle)",
+        "date": "2026-11-28",
+        "valeur": 137.0,
+        "age_jours": 9,
+        "variation": -9.0,
+        "z": -0.51,
+        "anormal": false
+       }
+      ],
       "attention": []
      },
      {
@@ -12981,7 +14538,7 @@
       "adaptateur": "cyber_nvd:critiques",
       "source": "failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)",
       "date": "2026-11-01",
-      "valeur": 39.0
+      "valeur": 41.0
      }
     ]
    }

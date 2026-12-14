@@ -1,35 +1,41 @@
 {
- "genere_le": "2026-12-13T19:21+00:00",
+ "genere_le": "2026-12-14T07:20+00:00",
  "stats": {
-  "questions": 168,
-  "binaires": 67,
-  "ouvertes": 87,
-  "a_relever": 48,
-  "resolues": 33,
-  "resolues_binaires": 11,
-  "taux_reussite": 0.545,
-  "brier_moyen": 0.297,
-  "score_reference_moyen": -20.864,
+  "questions": 180,
+  "binaires": 68,
+  "ouvertes": 99,
+  "a_relever": 3,
+  "resolues": 78,
+  "resolues_binaires": 33,
+  "taux_reussite": 0.727,
+  "brier_moyen": 0.193,
+  "score_reference_moyen": 15.803,
   "avec_brique": 6,
   "prochaine_echeance": "2026-12-14",
   "calibration": [
    {
     "tranche": "0-20 %",
-    "n": 1,
-    "prevision_moyenne": 0.08,
-    "part_oui": 1.0
+    "n": 6,
+    "prevision_moyenne": 0.147,
+    "part_oui": 0.333
    },
    {
     "tranche": "20-40 %",
-    "n": 7,
-    "prevision_moyenne": 0.276,
-    "part_oui": 0.429
+    "n": 18,
+    "prevision_moyenne": 0.271,
+    "part_oui": 0.222
+   },
+   {
+    "tranche": "40-60 %",
+    "n": 5,
+    "prevision_moyenne": 0.44,
+    "part_oui": 0.2
    },
    {
     "tranche": "60-80 %",
-    "n": 2,
-    "prevision_moyenne": 0.75,
-    "part_oui": 0.5
+    "n": 3,
+    "prevision_moyenne": 0.717,
+    "part_oui": 0.667
    },
    {
     "tranche": "80-100 %",
@@ -70,14 +76,14 @@
   },
   "par_brique": {
    "sans brique (prévision du bot)": {
-    "n": 10,
-    "taux_reussite": 0.5,
-    "score_reference_moyen": -31.43
+    "n": 31,
+    "taux_reussite": 0.71,
+    "score_reference_moyen": 11.958
    },
    "accords (guerres, rencontres, justice…)": {
-    "n": 1,
+    "n": 2,
     "taux_reussite": 1.0,
-    "score_reference_moyen": 84.8
+    "score_reference_moyen": 75.4
    }
   }
  },
@@ -723,7 +729,8 @@
    "echeance": "2026-12-10",
    "prevision_texte": "médiane ≈ 5.42",
    "date_prevision": "2026-11-30",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "5.3"
   },
   {
    "id": "47009",
@@ -803,7 +810,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 3 150 000",
    "date_prevision": "2026-11-30",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "2939000.0"
   },
   {
    "id": "47093",
@@ -815,7 +823,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 880",
    "date_prevision": "2026-11-30",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "692.0"
   },
   {
    "id": "47108",
@@ -832,7 +841,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.4,
    "date_prevision": "2026-11-30",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.16,
+   "score_reference": 26.3
   },
   {
    "id": "47109",
@@ -844,7 +857,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 190",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "110.0"
   },
   {
    "id": "47110",
@@ -861,7 +875,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.3,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.09,
+   "score_reference": 48.5
   },
   {
    "id": "47111",
@@ -873,7 +891,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 60",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "69.0"
   },
   {
    "id": "47112",
@@ -890,7 +909,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.27,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0729,
+   "score_reference": 54.6
   },
   {
    "id": "47113",
@@ -902,7 +925,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 3.8",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "3.2"
   },
   {
    "id": "47114",
@@ -914,7 +938,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 4",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "0.0"
   },
   {
    "id": "47117",
@@ -926,7 +951,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 160",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "158.0"
   },
   {
    "id": "47119",
@@ -943,7 +969,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.22,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0484,
+   "score_reference": 64.2
   },
   {
    "id": "47121",
@@ -955,7 +985,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "Kp 3.00, 3.33 or 3.67 (42%)",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "Kp 2.67 or lower"
   },
   {
    "id": "47123",
@@ -967,7 +998,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 3",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "1.0"
   },
   {
    "id": "47125",
@@ -979,7 +1011,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 0.25",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "0.0"
   },
   {
    "id": "47127",
@@ -996,7 +1029,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.2,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.04,
+   "score_reference": 67.8
   },
   {
    "id": "47129",
@@ -1008,7 +1045,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 8.8",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "8.06"
   },
   {
    "id": "47131",
@@ -1020,7 +1058,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 2.4",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "2.097"
   },
   {
    "id": "47137",
@@ -1054,7 +1093,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.42,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.1764,
+   "score_reference": 21.4
   },
   {
    "id": "47139",
@@ -1071,7 +1114,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.4,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.16,
+   "score_reference": 26.3
   },
   {
    "id": "47140",
@@ -1083,7 +1130,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 0.015",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "0.00675"
   },
   {
    "id": "47141",
@@ -1100,7 +1148,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.18,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0324,
+   "score_reference": 71.4
   },
   {
    "id": "47142",
@@ -1117,7 +1169,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.18,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0324,
+   "score_reference": 71.4
   },
   {
    "id": "47145",
@@ -1129,7 +1185,8 @@
    "echeance": "2026-12-11",
    "prevision_texte": "médiane ≈ 70.2",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "70.3"
   },
   {
    "id": "47146",
@@ -1146,7 +1203,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.38,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.1444,
+   "score_reference": 31.0
   },
   {
    "id": "47149",
@@ -1163,7 +1224,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.2,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.04,
+   "score_reference": 67.8
   },
   {
    "id": "47152",
@@ -1180,7 +1245,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.12,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0144,
+   "score_reference": 81.6
   },
   {
    "id": "47153",
@@ -1197,7 +1266,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.18,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.6724,
+   "score_reference": -147.4
   },
   {
    "id": "47155",
@@ -1214,7 +1287,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.21,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever",
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0441,
+   "score_reference": 66.0,
    "brique": {
     "brique": "accords (guerres, rencontres, justice…)",
     "p_bot": 0.21,
@@ -1237,7 +1314,11 @@
    "echeance": "2026-12-11",
    "prevision": 0.23,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0529,
+   "score_reference": 62.3
   },
   {
    "id": "47064",
@@ -1262,7 +1343,8 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 30",
    "date_prevision": "2026-11-30",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "17.0"
   },
   {
    "id": "47115",
@@ -1274,7 +1356,8 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 1 000",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "940.0"
   },
   {
    "id": "47133",
@@ -1291,7 +1374,11 @@
    "echeance": "2026-12-12",
    "prevision": 0.65,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": true,
+   "brier": 0.1225,
+   "score_reference": 37.9
   },
   {
    "id": "47135",
@@ -1303,7 +1390,8 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 1 710",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "1680.0"
   },
   {
    "id": "47143",
@@ -1320,7 +1408,11 @@
    "echeance": "2026-12-12",
    "prevision": 0.55,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": false,
+   "brier": 0.3025,
+   "score_reference": -15.2
   },
   {
    "id": "47144",
@@ -1332,7 +1424,8 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 6",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "5.0"
   },
   {
    "id": "47147",
@@ -1349,7 +1442,11 @@
    "echeance": "2026-12-12",
    "prevision": 0.14,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0196,
+   "score_reference": 78.2
   },
   {
    "id": "47148",
@@ -1366,7 +1463,11 @@
    "echeance": "2026-12-12",
    "prevision": 0.35,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.1225,
+   "score_reference": 37.9
   },
   {
    "id": "47150",
@@ -1378,7 +1479,8 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 3 800",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "3692.0"
   },
   {
    "id": "47151",
@@ -1395,7 +1497,11 @@
    "echeance": "2026-12-12",
    "prevision": 0.37,
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.3969,
+   "score_reference": -43.4
   },
   {
    "id": "47154",
@@ -1407,7 +1513,8 @@
    "echeance": "2026-12-12",
    "prevision_texte": "médiane ≈ 61 447",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "46930.0"
   },
   {
    "id": "47156",
@@ -1419,7 +1526,8 @@
    "echeance": "2026-12-12",
    "prevision_texte": "Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law) (50%)",
    "date_prevision": "2026-12-01",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "Neither chamber has passed FY2027 NDAA compromise text"
   },
   {
    "id": "47158",
@@ -1431,7 +1539,8 @@
    "echeance": "2026-12-12",
    "prevision_texte": "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026) (36%)",
    "date_prevision": "2026-12-02",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)"
   },
   {
    "id": "47159",
@@ -1448,7 +1557,11 @@
    "echeance": "2026-12-12",
    "prevision": 0.22,
    "date_prevision": "2026-12-02",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0484,
+   "score_reference": 64.2
   },
   {
    "id": "47160",
@@ -1465,7 +1578,11 @@
    "echeance": "2026-12-12",
    "prevision": 0.43,
    "date_prevision": "2026-12-02",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.3249,
+   "score_reference": -21.8
   },
   {
    "id": "46884",
@@ -1664,7 +1781,18 @@
    "echeance": "2026-12-18",
    "prevision_texte": "médiane ≈ 1.5",
    "date_prevision": "2026-12-04",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
+    }
+   ],
+   "briefs_compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ]
   },
   {
    "id": "47168",
@@ -1676,7 +1804,17 @@
    "echeance": "2026-12-18",
    "prevision_texte": "médiane ≈ 3.75",
    "date_prevision": "2026-12-04",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "CDWP clears Rs268.1bn worth of development schemes",
+     "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes"
+    }
+   ],
+   "briefs_compartiments": [
+    "inflation-mondiale:budget"
+   ]
   },
   {
    "id": "47169",
@@ -1699,10 +1837,17 @@
      "jour": "2026-12-12",
      "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
      "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
     }
    ],
    "briefs_compartiments": [
-    "economie-entreprises:entreprises"
+    "crises-bancaires:marches",
+    "economie-entreprises:entreprises",
+    "economie-entreprises:finance_entreprise"
    ]
   },
   {
@@ -1715,7 +1860,18 @@
    "echeance": "2026-12-18",
    "prevision_texte": "médiane ≈ 0.8",
    "date_prevision": "2026-12-04",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
+    }
+   ],
+   "briefs_compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ]
   },
   {
    "id": "47171",
@@ -1727,7 +1883,17 @@
    "echeance": "2026-12-18",
    "prevision_texte": "médiane ≈ 5.1",
    "date_prevision": "2026-12-04",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "CDWP clears Rs268.1bn worth of development schemes",
+     "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes"
+    }
+   ],
+   "briefs_compartiments": [
+    "inflation-mondiale:budget"
+   ]
   },
   {
    "id": "47172",
@@ -1745,9 +1911,16 @@
      "jour": "2026-12-13",
      "titre": "Londres prépare des représailles contre l'Argentine sur le pétrole des Malouines",
      "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
     }
    ],
    "briefs_compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise",
     "energie-mondiale:decisions"
    ]
   },
@@ -1772,10 +1945,17 @@
      "jour": "2026-12-12",
      "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
      "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
     }
    ],
    "briefs_compartiments": [
-    "economie-entreprises:entreprises"
+    "crises-bancaires:marches",
+    "economie-entreprises:entreprises",
+    "economie-entreprises:finance_entreprise"
    ]
   },
   {
@@ -1788,7 +1968,18 @@
    "echeance": "2026-12-18",
    "prevision_texte": "médiane ≈ 26",
    "date_prevision": "2026-12-04",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
+    }
+   ],
+   "briefs_compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ]
   },
   {
    "id": "46885",
@@ -1832,11 +2023,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
-     "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
      "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece"
@@ -1855,6 +2041,11 @@
      "jour": "2026-12-10",
      "titre": "Moscou critique l'attitude européenne vis-à-vis des négociations sur l'Ukraine",
      "url": "https://tass.com/politics/2232173"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+     "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost"
     }
    ],
    "briefs_compartiments": [
@@ -1949,6 +2140,71 @@
    "statut": "ouverte"
   },
   {
+   "id": "47319",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI observations from 05:00 to 23:59 UTC on 24 December 2026?",
+   "url": "https://www.metaculus.com/questions/47068",
+   "echeance": "2026-12-24",
+   "prevision_texte": "médiane ≈ 33",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47322",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-14",
+     0.6
+    ]
+   ],
+   "titre": "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
+   "url": "https://www.metaculus.com/questions/47071",
+   "echeance": "2026-12-24",
+   "prevision": 0.6,
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47324",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many HPAI cases in poultry and other captive birds will England have confirmed in the 2026-27 season by 24 December 2026?",
+   "url": "https://www.metaculus.com/questions/47073",
+   "echeance": "2026-12-24",
+   "prevision_texte": "médiane ≈ 31",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47329",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will the Paraguay River level at Asunción be on 24 December 2026?",
+   "url": "https://www.metaculus.com/questions/47078",
+   "echeance": "2026-12-24",
+   "prevision_texte": "médiane ≈ 8.1",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47330",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will the Treasury General Account balance be for the week ended December 23, 2026, as reported in the H.4.1 released December 24, 2026?",
+   "url": "https://www.metaculus.com/questions/47079",
+   "echeance": "2026-12-24",
+   "prevision_texte": "médiane ≈ 890",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
    "id": "47075",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -1978,6 +2234,66 @@
    "statut": "ouverte"
   },
   {
+   "id": "47320",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many combined total yards will the Packers and Bears gain in their Christmas Day game on December 25, 2026?",
+   "url": "https://www.metaculus.com/questions/47069",
+   "echeance": "2026-12-25",
+   "prevision_texte": "médiane ≈ 740",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47323",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will Deribit's ETH-USD delivery price be on 25 December 2026?",
+   "url": "https://www.metaculus.com/questions/47072",
+   "echeance": "2026-12-25",
+   "prevision_texte": "médiane ≈ 1 531",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47325",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What volcano alert level will USGS HVO list for Kīlauea in the daily update issued on December 25, 2026?",
+   "url": "https://www.metaculus.com/questions/47074",
+   "echeance": "2026-12-25",
+   "prevision_texte": "WATCH (70%)",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47327",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will the ETH/BTC ratio be at Deribit's 25 December 2026 quarterly settlement?",
+   "url": "https://www.metaculus.com/questions/47076",
+   "echeance": "2026-12-25",
+   "prevision_texte": "médiane ≈ 0.0325",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47328",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will the minimum temperature at Central Park be on December 24, 2026?",
+   "url": "https://www.metaculus.com/questions/47077",
+   "echeance": "2026-12-25",
+   "prevision_texte": "médiane ≈ 40",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
    "id": "47196",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -2001,11 +2317,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Renouveau des combats dans l'est de la RDC près d'Uvira et craintes d'une reprise par les rebelles",
-     "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "Les États-Unis mènent une nouvelle frappe meurtrière contre un bateau suspect dans la mer des Caraïbes",
      "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
@@ -2024,11 +2335,41 @@
      "jour": "2026-12-11",
      "titre": "Les revendications de victoires militaires russes contestées et raillées",
      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Cyberattaque visant le commandement militaire américain",
+     "url": "https://defence24.com/defence-policy/us-military-command-targeted-in-a-cyberattack-by-hackers"
     }
    ],
    "briefs_compartiments": [
+    "militaire:doctrines",
     "militaire:forces"
    ]
+  },
+  {
+   "id": "47321",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What percent of the 1991–2020 median will Upper Colorado River Basin snowpack be on December 25, 2026?",
+   "url": "https://www.metaculus.com/questions/47070",
+   "echeance": "2026-12-26",
+   "prevision_texte": "médiane ≈ 102",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47326",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "Which model will be ranked #1 in the Overall category of LMArena's Text Arena leaderboard as of December 26, 2026?",
+   "url": "https://www.metaculus.com/questions/47075",
+   "echeance": "2026-12-26",
+   "prevision_texte": "Gemini 4 Carbon (Google, any reasoning level) (44%)",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
   },
   {
    "id": "47013",
@@ -2178,7 +2519,18 @@
    "echeance": "2026-12-29",
    "prevision_texte": "Microsoft (49%)",
    "date_prevision": "2026-11-27",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
+    }
+   ],
+   "briefs_compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ]
   },
   {
    "id": "47079",
@@ -2285,7 +2637,17 @@
    "echeance": "2026-12-31",
    "prevision_texte": "médiane ≈ 4.5",
    "date_prevision": "2026-12-07",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "CDWP clears Rs268.1bn worth of development schemes",
+     "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes"
+    }
+   ],
+   "briefs_compartiments": [
+    "inflation-mondiale:budget"
+   ]
   },
   {
    "id": "47201",
@@ -2297,7 +2659,17 @@
    "echeance": "2026-12-31",
    "prevision_texte": "médiane ≈ 2.7",
    "date_prevision": "2026-12-13",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "CDWP clears Rs268.1bn worth of development schemes",
+     "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes"
+    }
+   ],
+   "briefs_compartiments": [
+    "inflation-mondiale:budget"
+   ]
   },
   {
    "id": "43322",
@@ -2514,11 +2886,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
-     "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    },
-    {
      "jour": "2026-12-08",
      "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
      "url": "https://tass.com/politics/2230855"
@@ -2561,11 +2928,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
-     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
-    },
-    {
      "jour": "2026-12-08",
      "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
      "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html"
@@ -2584,6 +2946,11 @@
      "jour": "2026-12-09",
      "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
      "url": "https://tass.com/world/2231571"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
+     "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats"
     }
    ],
    "briefs_compartiments": [
@@ -2633,7 +3000,17 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 7.6",
    "date_prevision": "2026-11-24",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "CDWP clears Rs268.1bn worth of development schemes",
+     "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes"
+    }
+   ],
+   "briefs_compartiments": [
+    "inflation-mondiale:budget"
+   ]
   },
   {
    "id": "46896",
@@ -2740,11 +3117,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
-     "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    },
-    {
      "jour": "2026-12-08",
      "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
      "url": "https://tass.com/politics/2230855"
@@ -2779,17 +3151,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "Lucas Pinheiro Braathen (49%)",
    "date_prevision": "2026-11-29",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-06",
-     "titre": "Le tournoi de football de l'Atush Cup 2026 instrumentalisé par les médias d'État chinois",
-     "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/"
-    }
-   ],
-   "briefs_compartiments": [
-    "competitions-culture:forme"
-   ]
+   "statut": "ouverte"
   },
   {
    "id": "47020",
@@ -2839,16 +3201,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Débat sur le développement d'un missile balistique sol-sol de 2 500 km en Europe",
-     "url": "https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Renouveau des combats dans l'est de la RDC près d'Uvira et craintes d'une reprise par les rebelles",
-     "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "Les États-Unis mènent une nouvelle frappe meurtrière contre un bateau suspect dans la mer des Caraïbes",
      "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
@@ -2862,9 +3214,20 @@
      "jour": "2026-12-08",
      "titre": "Drones Geran-5 russes : composants américains et production massive malgré les sanctions",
      "url": "https://defence24.com/industry/russian-geran-5-packed-with-american-electronics-drone-production-reaches-thousands"
+    },
+    {
+     "jour": "2026-12-09",
+     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
+     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Les revendications de victoires militaires russes contestées et raillées",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/"
     }
    ],
    "briefs_compartiments": [
+    "militaire:doctrines",
     "militaire:forces",
     "militaire:technologies"
    ]
@@ -3055,11 +3418,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "SpaceX lance une fusée transportant des satellites pour une reconnaissance spatiale militaire américaine",
-     "url": "https://tass.com/science/2230231"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "La Chine envoie des souris en orbite pour une expérience inédite de mesure sans fil de l'activité cérébrale",
      "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment"
@@ -3078,6 +3436,11 @@
      "jour": "2026-12-11",
      "titre": "L'Allemagne prépare le lancement de satellites de surveillance et de brouillage d'ici 2028",
      "url": "https://tass.com/science/2233347"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Russia Launches Military Satellites From Northern Spaceport",
+     "url": "https://www.themoscowtimes.com/2026/12/11/russia-launches-military-satellites-from-northern-spaceport-a812508"
     }
    ],
    "briefs_compartiments": [
@@ -3172,7 +3535,18 @@
    "echeance": "2027-01-01",
    "prevision": 0.1,
    "date_prevision": "2026-12-09",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
+    }
+   ],
+   "briefs_compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ]
   },
   {
    "id": "47087",
@@ -3379,7 +3753,22 @@
    "echeance": "2027-01-01",
    "prevision": 0.28,
    "date_prevision": "2026-12-13",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-08",
+     "titre": "Annulation du projet de fusion Tesla-SpaceX en raison d'un désaccord sur les valorisations",
+     "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
+    }
+   ],
+   "briefs_compartiments": [
+    "economie-entreprises:entreprises"
+   ]
   },
   {
    "id": "47029",
@@ -3391,7 +3780,18 @@
    "echeance": "2027-01-02",
    "prevision_texte": "médiane ≈ 210",
    "date_prevision": "2026-11-30",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
+    }
+   ],
+   "briefs_compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ]
   },
   {
    "id": "47183",
@@ -3512,11 +3912,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Blessures parmi les forces de l'ordre libanaises lors de manifestations du Hezbollah",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-10",
      "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
      "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans"
@@ -3535,11 +3930,17 @@
      "jour": "2026-12-10",
      "titre": "Disciplinary proceedings cannot be initiated one year after retirement: LHC",
      "url": "https://www.dawn.com/news/2050192/disciplinary-proceedings-cannot-be-initiated-one-year-after-retirement-lhc"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Rétrospective sur les manifestations de la place Bolotnaïa en 2011",
+     "url": "https://meduza.io/en/feature/2026/12/10/fifteen-years-ago-russia-witnessed-the-most-remarkable-wave-of-civic-protest-in-its-recent-history-this-was-the-bolotnaya-square-movement"
     }
    ],
    "briefs_compartiments": [
     "politique-interieure:contestation",
-    "politique-interieure:procedures"
+    "politique-interieure:procedures",
+    "politique-interieure:regime"
    ]
   },
   {
@@ -3654,16 +4055,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Dislocation de la coalition politique centristes autour de Macron",
-     "url": "https://legrandcontinent.eu/fr/2026/12/05/lexplosion-de-la-coalition-macron-est-en-cours/"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
-     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "Trump demande une baisse massive des taux avant la réunion de la Fed",
      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss"
@@ -3677,6 +4068,16 @@
      "jour": "2026-12-08",
      "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
      "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Des milliers de manifestants dénoncent les règles électorales au Mexique en 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-09",
+     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
+     "url": "https://tass.com/world/2231571"
     }
    ],
    "briefs_compartiments": [
@@ -3750,9 +4151,9 @@
   }
  ],
  "cheminement": {
-  "releves": 49,
+  "releves": 58,
   "releves_ecartes": 5,
-  "questions_relevees": 52,
+  "questions_relevees": 64,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -3765,10 +4166,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00109,
-    "appels_par_question": 1.1,
+    "cout_par_question": 0.00088,
+    "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0095
+    "part": 0.0081
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -3778,10 +4179,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.01079,
+    "cout_par_question": 0.01097,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0943
+    "part": 0.1014
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -3791,10 +4192,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00025,
+    "cout_par_question": 0.0002,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0022
+    "part": 0.0018
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -3804,10 +4205,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00354,
+    "cout_par_question": 0.00342,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0309
+    "part": 0.0316
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -3817,10 +4218,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00499,
+    "cout_par_question": 0.00503,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0436
+    "part": 0.0465
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -3830,10 +4231,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.02082,
+    "cout_par_question": 0.02086,
     "appels_par_question": 3.0,
     "prix_inconnu": false,
-    "part": 0.182
+    "part": 0.1928
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -3845,10 +4246,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00458,
-    "appels_par_question": 2.4,
+    "cout_par_question": 0.00391,
+    "appels_par_question": 2.1,
     "prix_inconnu": false,
-    "part": 0.04
+    "part": 0.0361
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -3859,10 +4260,10 @@
      "gpt-5-mini",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00012,
+    "cout_par_question": 0.0001,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.001
+    "part": 0.0009
    },
    {
     "cle": "bras_m._prevoir_m",
@@ -3872,10 +4273,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00193,
-    "appels_par_question": 0.6,
+    "cout_par_question": 0.0017,
+    "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0169
+    "part": 0.0157
    },
    {
     "cle": "alphabet_bot._critique",
@@ -3898,10 +4299,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00065,
+    "cout_par_question": 0.00055,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0057
+    "part": 0.0051
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -3914,10 +4315,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00222,
-    "appels_par_question": 1.3,
+    "cout_par_question": 0.0025,
+    "appels_par_question": 1.5,
     "prix_inconnu": false,
-    "part": 0.0194
+    "part": 0.0231
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -3927,10 +4328,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00125,
+    "cout_par_question": 0.00137,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0109
+    "part": 0.0127
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -3942,10 +4343,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00144,
+    "cout_par_question": 0.00132,
     "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.0126
+    "part": 0.0122
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -3955,10 +4356,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.04479,
-    "appels_par_question": 3.4,
+    "cout_par_question": 0.04202,
+    "appels_par_question": 3.2,
     "prix_inconnu": false,
-    "part": 0.3916
+    "part": 0.3885
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -3968,10 +4369,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00298,
-    "appels_par_question": 0.2,
+    "cout_par_question": 0.00242,
+    "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0261
+    "part": 0.0224
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -3981,10 +4382,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00539,
+    "cout_par_question": 0.00467,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0471
+    "part": 0.0432
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -3994,10 +4395,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00121,
+    "cout_par_question": 0.0011,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0106
+    "part": 0.0102
    },
    {
     "cle": "main.run_research",
@@ -4009,10 +4410,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00121,
+    "cout_par_question": 0.00098,
     "appels_par_question": 1.8,
     "prix_inconnu": false,
-    "part": 0.0106
+    "part": 0.0091
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -4024,10 +4425,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00474,
-    "appels_par_question": 2.3,
+    "cout_par_question": 0.00386,
+    "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.0414
+    "part": 0.0357
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -4037,7 +4438,7 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 6e-05,
+    "cout_par_question": 5e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
     "part": 0.0005
@@ -4050,10 +4451,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.0003,
+    "cout_par_question": 0.00024,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0026
+    "part": 0.0022
    },
    {
     "cle": "alphabet_bot._lecture_prix",
@@ -4063,88 +4464,88 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 3e-05,
+    "cout_par_question": 2e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0003
+    "part": 0.0002
    }
   ],
-  "cout_modele_par_question": 0.1144,
+  "cout_modele_par_question": 0.1082,
   "cout_par_question": {
-   "moyenne": 0.1178,
-   "moyenne_comptee_avant_correction": 0.2004,
-   "n": 159,
+   "moyenne": 0.1152,
+   "moyenne_comptee_avant_correction": 0.1921,
+   "n": 171,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 75,
+   "questions": 76,
    "bras_poste": {
     "modèle seul (bras A)": 26,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 47
+    "modèle guidé par l'alphabet (bras M)": 48
    },
-   "avec_brique": 49
+   "avec_brique": 50
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 53,
+    "adresses du texte": 65,
     "keenable": 15
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 55
+    "keenable": 58
    },
    "puits_sources": {
     "wayback": 36,
     "wikipedia": 12,
-    "fred": 2,
+    "fred": 3,
     "wikidata_poste": 3,
     "federal_register": 2,
     "sanctions_us": 1,
     "sanctions_ue": 1
    },
-   "questions_avec_puits": 34
+   "questions_avec_puits": 35
   }
  },
  "sante_collectes": {
-  "date": "2026-12-13T18:47Z",
+  "date": "2026-12-14T07:03Z",
   "compte": {
    "absent": 0,
-   "vide": 0,
-   "retard": 4,
-   "partiel": 8,
-   "attente": 1,
-   "ok": 74
+   "vide": 1,
+   "retard": 0,
+   "partiel": 2,
+   "attente": 0,
+   "ok": 84
   },
   "alertes_bot": [],
   "serveur": {
    "disque": {
-    "date": "2026-12-13T04:23Z",
+    "date": "2026-12-14T04:36Z",
     "total_octets": 102888095744,
-    "utilise_octets": 13138784256,
-    "libre_octets": 89732534272,
-    "part_utilisee": 0.128,
+    "utilise_octets": 13370212352,
+    "libre_octets": 89501106176,
+    "part_utilisee": 0.13,
     "alerte": false,
     "dossiers": {
-     "~/alphabet/metac-bot-template": 1574469176,
-     "~/alphabet/bot-relais": 1143313049,
-     "~/alphabet/bot-relais-marqueur": 548751678,
+     "~/alphabet/metac-bot-template": 1648519110,
+     "~/alphabet/bot-relais": 1146964658,
+     "~/alphabet/bot-relais-marqueur": 552177833,
      "~/alphabet/emo": 451984529,
-     "~/alphabet/lecteur-local": 221464142,
-     "~/alphabet/journaux": 2923630,
-     "~/.cache": 3730425962,
-     "~/.local/share/uv": 91230588
+     "~/alphabet/lecteur-local": 251209082,
+     "~/alphabet/journaux": 3221516,
+     "~/.cache": 3732454437,
+     "~/.local/share/uv": 91234041
     }
    },
    "sauvegarde": {
-    "date": "2026-12-13T04:23Z",
+    "date": "2026-12-14T04:36Z",
     "etat": "ok",
-    "fichiers": 1690,
-    "octets": 529380548,
+    "fichiers": 1752,
+    "octets": 532700429,
     "dossiers": [
      "registre",
      "briefs",
@@ -4153,18 +4554,11 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.6,
+   "sauvegarde_age_jours": 0.1,
    "alerte": false
   },
   "total": 87,
   "bot": [
-   {
-    "nom": "gdelt_bigquery",
-    "etat": "partiel",
-    "alimente": [
-     "GDELT des questions ouvertes (recherche)"
-    ]
-   },
    {
     "nom": "collecte_elections",
     "etat": "ok",
@@ -4208,236 +4602,41 @@
     "alimente": [
      "sondages (traduction_regles, bras M)"
     ]
+   },
+   {
+    "nom": "gdelt_bigquery",
+    "etat": "ok",
+    "alimente": [
+     "GDELT des questions ouvertes (recherche)"
+    ]
    }
   ],
   "problemes": [
    {
-    "nom": "gdelt_bigquery",
+    "nom": "banc_dossiers",
     "lieu": "serveur",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": true,
-    "fichiers": [
-     {
-      "fichier": "registre/gdelt-dyades-carte.json",
-      "etat": "retard",
-      "age_jours": 6.6
-     }
-    ]
-   },
-   {
-    "nom": "collecte_eia",
-    "lieu": "serveur",
-    "etat": "retard",
+    "etat": "vide",
     "rythme_jours": 1.0,
     "bot": false,
     "fichiers": [
      {
-      "fichier": "registre/eia.csv",
-      "etat": "retard",
-      "age_jours": 3.8
-     }
-    ]
-   },
-   {
-    "nom": "collecte_matieres",
-    "lieu": "serveur",
-    "etat": "retard",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/matieres",
-      "etat": "retard",
-      "age_jours": 10.7
-     }
-    ]
-   },
-   {
-    "nom": "collecte_prix_alimentaires",
-    "lieu": "serveur",
-    "etat": "retard",
-    "rythme_jours": 7.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/prix-alimentaires.csv",
-      "etat": "retard",
-      "age_jours": 23.1
-     }
-    ]
-   },
-   {
-    "nom": "donnees_gjp",
-    "lieu": "serveur",
-    "etat": "retard",
-    "rythme_jours": 0.041666666666666664,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "donnees/gjp-revisions/CITATION.cff",
-      "etat": "retard",
-      "age_jours": 8.4
-     },
-     {
-      "fichier": "donnees/gjp-revisions/LICENSE.md",
-      "etat": "retard",
-      "age_jours": 8.4
-     },
-     {
-      "fichier": "donnees/gjp-revisions/README.md",
-      "etat": "retard",
-      "age_jours": 8.4
-     },
-     {
-      "fichier": "donnees/gjp-revisions/data_dictionary.csv",
-      "etat": "retard",
-      "age_jours": 8.4
-     },
-     {
-      "fichier": "registre/gjp-schema.json",
-      "etat": "retard",
-      "age_jours": 8.3
-     }
-    ]
-   },
-   {
-    "nom": "briefs",
-    "lieu": "serveur",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/treves-journal.jsonl",
-      "etat": "retard",
-      "age_jours": 5.6
-     }
-    ]
-   },
-   {
-    "nom": "collecte_gdelt",
-    "lieu": "serveur",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/gdelt-chine-sanctions.csv",
-      "etat": "retard",
-      "age_jours": 3.9
-     }
-    ]
-   },
-   {
-    "nom": "collecte_hackernews",
-    "lieu": "serveur",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/hackernews",
-      "etat": "absent",
-      "age_jours": null
-     },
-     {
-      "fichier": "registre/hackernews-releves.csv",
-      "etat": "absent",
+      "fichier": "registre/banc-dossiers",
+      "etat": "vide",
       "age_jours": null
      }
     ]
    },
    {
-    "nom": "collecte_portwatch",
+    "nom": "collecte_sanctions",
     "lieu": "serveur",
     "etat": "partiel",
     "rythme_jours": 1.0,
     "bot": false,
     "fichiers": [
      {
-      "fichier": "registre/portwatch-detroits.csv",
+      "fichier": "registre/sanctions.csv",
       "etat": "retard",
-      "age_jours": 4.9
-     },
-     {
-      "fichier": "registre/portwatch-ports.csv",
-      "etat": "retard",
-      "age_jours": 4.9
-     }
-    ]
-   },
-   {
-    "nom": "collecte_rss",
-    "lieu": "serveur",
-    "etat": "partiel",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/anticipation",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/calendrier-eurostat.csv",
-      "etat": "retard",
-      "age_jours": 4.3
-     },
-     {
-      "fichier": "registre/moments.csv",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/rss-accord.csv",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/rss-comptes.csv",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/rss-familles-vus.txt",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/rss-familles.csv",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/rss-matieres.csv",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/rss-regions.csv",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/rss-sante.csv",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/rss-titres.csv",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/rss-trois-codeurs.csv",
-      "etat": "retard",
-      "age_jours": 3.9
-     },
-     {
-      "fichier": "registre/rss-vus.txt",
-      "etat": "retard",
-      "age_jours": 3.9
+      "age_jours": 3.4
      }
     ]
    },
@@ -4451,38 +4650,17 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 11.8
+      "age_jours": 12.3
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 11.8
-     }
-    ]
-   },
-   {
-    "nom": "lecture_cartes",
-    "lieu": "serveur",
-    "etat": "partiel",
-    "rythme_jours": 7.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/cartes",
-      "etat": "retard",
-      "age_jours": 19.2
+      "age_jours": 12.3
      }
     ]
    }
   ],
   "attente": [
-   {
-    "nom": "banc_dossiers",
-    "lieu": "serveur",
-    "fichiers": [
-     "registre/banc-dossiers"
-    ]
-   },
    {
     "nom": "reprevision",
     "lieu": "serveur",
@@ -4493,29 +4671,29 @@
   ]
  },
  "suivi": {
-  "date": "2026-12-13T18:48Z",
+  "date": "2026-12-14T07:03Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
-  "questions": 11,
+  "questions": 33,
   "M_contre_A": {
-   "n": 3,
-   "ecart_brier_M_moins_A": 0.0908,
-   "p_valeur_tout_moment": 0.9905,
+   "n": 22,
+   "ecart_brier_M_moins_A": -0.1344,
+   "p_valeur_tout_moment": 0.4851,
    "tranche": false,
    "verdict": "pas encore tranché"
   },
   "brier_contre_50": {
-   "n": 11,
-   "brier_moyen": 0.297,
+   "n": 33,
+   "brier_moyen": 0.1935,
    "p_valeur_tout_moment": 0.7448,
    "tranche": false,
    "verdict": "pas encore tranché"
   },
   "taux_reussite": {
-   "n": 11,
-   "taux": 0.545,
+   "n": 33,
+   "taux": 0.727,
    "intervalle_95_tout_moment": [
-    0.149,
+    0.5,
     0.876
    ]
   }

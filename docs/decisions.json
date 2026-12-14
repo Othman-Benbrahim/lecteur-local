@@ -4,11 +4,35 @@
  "decisions": [
   {
    "date": "2026-12-13",
+   "sujet": "Atlas des possibles : page publique, carte du monde pour le grand public",
+   "source": "conversation du 13/12, 21 h 35 et 21 h 42",
+   "etat": "en_cours",
+   "fait": "lecteur-local docs/atlas.html (carte/atlas.py, régénérée chaque nuit) : violence observée (UCDP), ce qui se prépare, ce qui bouge, fiche par pays, tests préenregistrés gagnés et perdus ; sans service extérieur ; mobile et thème sombre ; 21 h 52 « rajoute tout ce qui est possible » : six fonds au choix (ce qui arrive dans les 30 jours, violence, coupures d'Internet IODA, censure OONI, feux inhabituels FIRMS, notre couverture), noms internes rendus lisibles. Non ajoutés : ports et détroits (pas par pays), ACLED (licence, reste sur le serveur)",
+   "reste": "couche « risque de conflit » quand le modèle C2 remplacera la brique en ombre ; capture animée pour le README ; nom public du projet et renommage du compte (anonymat, vers début janvier)"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Après la fin des crédits OVH (13 janvier 2027) : Gemini probablement modèle principal du bot",
+   "source": "conversation du 13/12, 21 h 28",
+   "etat": "attente",
+   "fait": "noté : précision de l'auteur, pas encore décidé ; Gemini a été retiré le 13/12 des tâches gratuites et du relais par défaut, cela ne touche pas ce choix",
+   "reste": "vers le 13/01/2027 : l'auteur décide ; si oui, Gemini en principal dans la chaîne du bot (alphabet_modeles), relecture indépendante et suite avant la mise en ligne ; les tâches gratuites restent sur les modèles locaux"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Les trois chantiers dans l'ordre : MNN sur le Honor, llama.cpp sur Ampere, profilage de la suite",
+   "source": "conversation du 13/12, 19 h 34",
+   "etat": "fait",
+   "fait": "MNN : mesuré sur le Honor (même texte, 4 cœurs) — 1,7 B égal à llama.cpp (lecture 109 contre 100, écriture 13,8 des deux côtés) ; 4 B lecture 64 contre 40 (8/12), écriture égale ; arrêté par l'auteur (« gain quasi nul ») ; Ampere : Q4_0 +46 % en lecture, +19 % en écriture sur 2 cœurs, Docker absent ; profilage : cache des CSV du registre (lignes en lecture seule, 40 Mo au plus) et YAML en C, suite 18,5 → 10,9 min, puis 7,8 min (tests des combinaisons de bots et des propriétés allégés)",
+   "reste": "Q4_0 du serveur : avec le passage au tout local (en attente)"
+  },
+  {
+   "date": "2026-12-13",
    "sujet": "Tout local : se passer de Gemini (écriture par Qwen3 4B Q4_0, relecture par un second modèle local d'une autre famille, banc des dossiers sur le modèle local, alerte ntfy)",
    "source": "conversation du 13/12, 19 h 52-19 h 53",
-   "etat": "attente",
-   "fait": "validé par l'auteur puis mis en attente (« il faut s'occuper de la mise en veille et MNN en attendant ») ; banc des dossiers suspendu dans la crontab pour ne rien sceller avec Gemini",
-   "reste": "passer le petit modèle en Q4_0 ; second modèle local de relecture ; banc des dossiers : amender le préenregistrement (A et B par le modèle local) avant toute prévision, puis réactiver ; mots-clés par le modèle local ; alerte ntfy si aucun modèle local ne démarre"
+   "etat": "en_cours",
+   "fait": "lancé le 13/12 à 20 h 51 : modeles_locaux.py (écrivain Qwen3 4B Q4_0, relecteur Gemma 3 4B Q4_0, alerte ntfy si échec) ; mots-clés des possibles, banc des dossiers (A et B), angles morts, relectures et vérifications du banc des hypothèses passent par eux ; préenregistrements amendés avant toute prévision ; banc des dossiers réactivé ; essai sur le serveur réussi (écrivain démarré en 20 s, réponse en 7 s ; relecteur 22 s et 4 s ; fichiers effacés) ; 21 h 15 (auteur) : Gemini retiré du relais par défaut, remplacé en dernier secours par Qwen de la passerelle (crédits gratuits)",
+   "reste": "vérifier le premier banc des dossiers (4 h 37 UTC) et le lot des hypothèses du dimanche 20/12"
   },
   {
    "date": "2026-12-13",
@@ -193,6 +217,46 @@
    "etat": "fait",
    "fait": "trois sources ajoutées au catalogue du bot (fossiles russes CREA, ACLED par pays, conteneurs de Singapour), bornées à la date d'information avec retard de publication ; relecture indépendante",
    "reste": ""
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Collectes en retard (liste de l'auteur, 22 h 05)",
+   "source": "conversation du 13/12, 22 h 05 et 22 h 13 « les retards »",
+   "etat": "en_cours",
+   "fait": "vraie panne : collecte_rss n'enregistrait plus rien depuis le 10/12 (rss-villes.csv suivi depuis le score de nuit, FICHIERS=\"registre\", mais hors FICHIERS de collecte_rss : « cannot pull with rebase ») ; corrigé (fichier ajouté ; tache.sh signale et remet les fichiers modifiés hors liste au lieu de bloquer) ; relance réussie le 13/12 à 21 h 26 UTC. Le reste n'est pas une panne : EIA, matières, prix alimentaires, PortWatch (FMI arrêté au 6/12), cartes (pas de nouvelle version UCDP) n'ont rien de nouveau ; Telegram : liste Whittaker injoignable ; Hacker News : robots.txt refuse ; GJP : jeu ponctuel ; contrôle de santé ajusté (22 h 30 « tu ne l'as pas encore fait ? ») : rythme propre des sources lentes (EIA, matières, prix alimentaires, PortWatch, cartes, calendrier Eurostat, gestes GDELT, sanctions chinoises, trêves, tennis en trêve), tolérance R + max(3, R/2) au lieu de 2,5 R, jeu GJP figé retiré, Hacker News arrêtée (robots.txt) ; tache.sh sort en code 3 quand des fichiers sont oubliés (visible sans bloquer l'envoi) ; relecture indépendante appliquée",
+   "reste": "Telegram : liste Whittaker injoignable depuis 11 jours (vraie panne de la source, laissée signalée) ; score de nuit : FICHIERS=\"registre\" trop large, à remplacer par une liste explicite ; donnees_gjp tourne chaque heure, à retirer quand le téléchargement est fini"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Atlas : couche « Tension qui monte (ACLED) », interprétation publiée sans les données",
+   "source": "conversation du 13/12, 21 h 59 et 22 h 01 « oui, merci »",
+   "etat": "fait",
+   "fait": "tension_acled.py (serveur, mardi 10 h 47 après la collecte) : un cran 0-3 par pays, changement des 4 semaines récentes (la plus récente écartée) contre les 52 d'avant, aucun chiffre ; régions en retard ou mal datées sans cran ; citation ACLED (date d'accès, filtres, transformation) dans le fichier et sur la légende ; collecte_acled : colonne région, journal sans ligne de données ; deux relectures indépendantes appliquées ; couche de l'Atlas cachée tant que rien n'est publié ; premier passage (13/12) : de petits nombres donnaient de fausses fortes hausses, seuils ajoutés (au moins 10 événements et 5 de plus qu'à l'habitude) ; couche en ligne, semaines jusqu'au 21/11 (retard des données agrégées ACLED)",
+   "reste": "un pays entré tard dans une région ancienne peut montrer une fausse hausse (noté par la relecture, non traité)"
+  },
+  {
+   "date": "2026-12-14",
+   "sujet": "Téléphone : reprise après les coupures de nuit de l'opérateur",
+   "source": "conversation du 14/12, 2 h 49-2 h 53 (« la deuxième solution me semble correcte »)",
+   "etat": "fait",
+   "fait": "nuit.sh : sans Internet après les essais de reconnexion du Wi-Fi, aucune tâche n'est tentée (pas de faux échec ni de notification) ; si la sauvegarde de la nuit était due, elle est notée (~/.rattrapage) et lancée au premier réveil où le réseau revient, à toute heure ; brief_relais.py : réseau coupé en cours de relais → arrêt sans marquer le jour comme fait, articles restants repris au réveil suivant (fenêtre 5 h-10 h)",
+   "reste": "flux relus par le téléphone (20 h-22 h) : pas de rattrapage si la coupure couvre toute la fenêtre (le serveur collecte quand même à 22 h 05)"
+  },
+  {
+   "date": "2026-12-14",
+   "sujet": "Atlas plus riche (au-delà de la violence et des catastrophes)",
+   "source": "conversation du 13/12, 22 h 11 « on peut faire mieux » ; 14/12, 6 h 29 « tu peux faire ça ? »",
+   "etat": "fait",
+   "fait": "thèmes dans l'interface (calendrier, conflits, liens entre pays, société, économie, Internet et environnement, couverture) ; liens entre pays (GDELT, paires mensuelles : volume et part de conflit, 2 derniers mois contre les 6 d'avant, traits sur la carte) ; usage de la force et coopération militaire sur 30 jours (GDELT) ; manifestations en hausse (GDELT, 4 crans) ; inflation alimentaire (Banque mondiale RTFP) ; statistiques à paraître ; sujets des briefs par écosystème ; ports et détroits (FMI PortWatch, trafic de la semaine contre les 8 d'avant) ; noms de pays courts en français ; cartes de l'alphabet par pays (14/12, 6 h 37 « je valide ») : règle mécanique sur les signaux déjà calculés — PÉRIODICITÉ = rendez-vous récurrent dans les 30 jours, SEUIL = série qui saute ou tension ACLED ≥ hausse marquée, CONTRAINTE = censure ≥ 5 % ou ≥ 5 jours de coupure, RÉSEAU = lien en hausse d'au moins 50 %, ÉMERGENCE = question nouvelle ; aucune lecture par un modèle ; thème « Cartes de l'alphabet » et pourquoi dans la fiche",
+   "reste": "« accords » : rss-accord.csv mesure l'accord entre codeurs, pas des traités — la coopération passe par GDELT ; manifestations : table FIPS de secours (environ 150 pays)"
+  },
+  {
+   "date": "2026-12-14",
+   "sujet": "Confirmation de C2 sur 2026 et couche « Risque le mois prochain » de l'Atlas",
+   "source": "préenregistrement c2-confirmation-2026.md, validé le 14/12 à 6 h 43 (« Oui, ensuite ? »)",
+   "etat": "en_cours",
+   "fait": "banc_c2_2026.py (partie A, un seul passage, gardes : CSV UCDP relu avec la façon de lire actuelle, aucun mois de 2026 absent) ; brique_c2.py (prévision du mois suivant, lundi 6 h 35 après la lecture UCDP ; retrait automatique si la partie A dit « ne tient pas ») ; couche Atlas cachée tant que rien n'est calculé ; correctif UCDP trouvé avant tout calcul : le fichier du mois remplaçait le cumul de l'année pour les événements codés en retard (Ukraine, septembre 2026 : 1 mort au lieu de plusieurs milliers ; 10 pays) — le cumul passe devant ; relecture indépendante appliquée ; 14/12 : UCDP relu (Ukraine septembre 2026 : 6 202 morts au lieu de 1) ; partie A, un seul passage (registre/banc-c2-2026-a.json) : « meilleure » — Brier C2 0,0339 contre VIEWS 0,0561 (persistance 0,0579), écart −0,0222, intervalle 95 % [−0,0360 ; −0,0111], 1 260 pays-mois, 10 mois, aucun mois retiré ; à noter sans changer le verdict : VIEWS fait bien moins bien qu'en 2022-2025 (0,030), à comprendre ; couche « Risque le mois prochain » en ligne sur l'Atlas (novembre 2026)",
+   "reste": "partie B vers mi-2027 (UCDP définitif 2026), verdict de confirmation ; comprendre pourquoi VIEWS tombe à 0,056 en 2026 (publications, colonne, vérité provisoire) sans retoucher la partie A"
   }
  ]
 }
