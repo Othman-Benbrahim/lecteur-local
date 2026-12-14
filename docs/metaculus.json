@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-14T09:21+00:00",
+ "genere_le": "2026-12-14T18:03+00:00",
  "stats": {
-  "questions": 182,
-  "binaires": 68,
-  "ouvertes": 101,
+  "questions": 193,
+  "binaires": 72,
+  "ouvertes": 112,
   "a_relever": 3,
   "resolues": 78,
   "resolues_binaires": 33,
@@ -45,20 +45,20 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-13T10:29Z",
-   "autopsies": 11,
+   "calcule_le": "2026-12-14T11:09Z",
+   "autopsies": 21,
    "causes": {
     "pas_de_mise_a_jour": {
-     "n": 2,
-     "gain_moyen": -65.0
+     "n": 3,
+     "gain_moyen": -54.1
     },
     "mauvaise_lecture": {
-     "n": 3,
-     "gain_moyen": -25.3
+     "n": 5,
+     "gain_moyen": -15.6
     },
     "bonne_prevision": {
-     "n": 5,
-     "gain_moyen": 61.4
+     "n": 12,
+     "gain_moyen": 21.8
     },
     "decision_programmee_negligee": {
      "n": 1,
@@ -66,10 +66,10 @@
     }
    },
    "types_de_pistes": {
-    "recherche": 11,
-    "calibration": 11,
-    "autre": 4,
-    "lecture": 5,
+    "recherche": 21,
+    "calibration": 21,
+    "autre": 10,
+    "lecture": 9,
     "question": 1
    },
    "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
@@ -845,7 +845,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.16,
-   "score_reference": 26.3
+   "score_reference": 26.3,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La probabilité postée (40% pour YES, donc 60% pour NO implicite) reflétait correctement que la situation était proche du seuil et pouvait basculer; le marché a finalement évolué vers un NO. Le raisonnement reconnaissait les événements clés (FOMC, CPI, réouverture 30Y) et les scénarios possibles des deux côtés.",
+    "fait_decisif": "CPI de novembre plus faible que prévu, allégeant les pressions sur les taux longs",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Surveiller et intégrer les attentes de marché (prévisions d'inflation et de dot plot) plus finement en jours proches de l'échéance pour quantifier l'impact probable en points de base.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Comparer systématiquement les probabilités combinées (arm M vs model A) et recalibrer le mélange si un des composants diverge régulièrement en log loss.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Programmer une mise à jour explicite après les événements datés (FOMC, CPI, enchères) afin d'ajuster la probabilité avant la résolution.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.216,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -26.7,
+    "autopsie_le": "2026-12-14T11:08Z"
+   }
   },
   {
    "id": "47109",
@@ -879,7 +904,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.09,
-   "score_reference": 48.5
+   "score_reference": 48.5,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La prévision (30% pour une clôture >₹540) était du côté correct puisque l'action n'a pas dépassé ce seuil. Le raisonnement a intégré les signaux clés (GMP, fourchette d'offre, risques de demande) et a donné une probabilité prudente et défendable.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Affiner la conversion historique du GMP en probabilité de clôture > seuil en utilisant une base de données d'IPO indiennes récentes pour mieux calibrer les pourcentages.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Collecter systématiquement les données intrajournalières d'anciennes cotations IPO (ouverture, peak, clôture) pour estimer la probabilité de déclin depuis l'ouverture quand le GMP signale un premium modéré.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Préciser et communiquer un modèle de sensibilité (si GMP baisse de X% ou si volatilité du marché Y, la probabilité chute de Z points) pour rendre les jugements plus transparents et révisables entre publication et échéance.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.15,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -19.4,
+    "autopsie_le": "2026-12-14T11:08Z"
+   }
   },
   {
    "id": "47111",
@@ -913,7 +963,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0729,
-   "score_reference": 54.6
+   "score_reference": 54.6,
+   "autopsie": {
+    "cause": "mauvaise_lecture",
+    "explication": "La justification reconnaît que les bookmakers faisaient des Patriots modestes favoris mais lui donne peu de poids, produisant une probabilité nettement plus basse que le signal de marché et que l'analyse 'model-alone' contenue dans le dossier. La décision de réduire la probabilité à 27% semble trop influencée par des facteurs défavorables (blessures, courte semaine) déjà notés mais insuffisamment pondérés contre l'avantage de terrain et les cotes du marché.",
+    "fait_decisif": "Les bookmakers rendaient les Patriots modestes favoris (~4.5–5.5 pts) le 2026-12-01",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Accorder un poids explicite et quantifié au signal du marché (cotes/point spread) dans la synthèse finale afin d'éviter d'écarter trop fortement l'information collective.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Calibrer la méthode 'situational-alphabet' contre exemples passés : vérifier que ses cartes n'ont pas systématiquement tendance à sous-pondérer les favoris market-impliés.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Vérifier rapidement rapports d'entraînement et statuts de joueurs clés entre la publication et le match (p.ex. blessures nouvelles sur la courte semaine) et mettre à jour si nécessaire.",
+      "type": "recherche"
+     }
+    ],
+    "reference": 0.277,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 1.0,
+    "autopsie_le": "2026-12-14T11:08Z"
+   }
   },
   {
    "id": "47113",
@@ -973,7 +1048,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0484,
-   "score_reference": 64.2
+   "score_reference": 64.2,
+   "autopsie": {
+    "cause": "mauvaise_lecture",
+    "explication": "Le bot avait identifié l’impeachment et la controverse comme facteurs mais a sous‑pesé leur potentiel de provoquer une chute nette d’approbation entre le relevé précédent et le terrain. La prévision misait trop sur la stabilité et sur une possible petite remontée due au terrain, alors que l'impact négatif a été massif.",
+    "fait_decisif": "Forte réaction négative du public aux événements autour de l’impeachment et de la controverse Han Jun‑ho, entraînant un plongeon de l’approbation à 35%.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Surveiller et intégrer des indicateurs à haute fréquence (sondages journaliers, tendances médias sociaux, couverture presse) dans les jours précédant le terrain pour capter des ruptures rapides d’opinion.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Revoir la pondération des scénarios négatifs : quand des événements polarisants sont en cours, augmenter le poids des scénarios de chute rapide plutôt que de s’appuyer principalement sur la stabilité du statut quo.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Élargir les distributions d’incertitude près de seuils serrés (±1–2 points) pour mieux refléter le risque de mouvements brusques lors d’événements politiques imprévisibles.",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.198,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -2.8,
+    "autopsie_le": "2026-12-14T11:08Z"
+   }
   },
   {
    "id": "47121",
@@ -1033,7 +1133,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.04,
-   "score_reference": 67.8
+   "score_reference": 67.8,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La prévision donnait une faible probabilité (20%) à un close >₹111 et l'issue a été NON, donc le jugement probabiliste était cohérent et raisonnable au moment de la prévision. Le raisonnement avait pris en compte le GMP modeste et les risques structurels des IPO 2026, des facteurs qui expliquent l'issue.",
+    "fait_decisif": "Listing plat le 2026-12-09 puis glissement du cours après la mise en marché.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Inclure systématiquement les niveaux de souscription par catégorie et les allocations anchor/QIB disponibles avant la date de prévision.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Documenter et calibrer formellement l'écart entre ‘model-alone’ et le modèle M pour mieux justifier l'ajustement appliqué aux probabilités finales.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Préciser nettement l'hypothèse sur le prix d'introduction (₹112–113) vs le seuil ₹111 et expliciter l'impact de variantes (listage à ₹111, ₹112, etc.) sur la probabilité finale.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.14,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -7.2,
+    "autopsie_le": "2026-12-14T11:08Z"
+   }
   },
   {
    "id": "47129",
@@ -1097,7 +1222,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.1764,
-   "score_reference": 21.4
+   "score_reference": 21.4,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La prévision penchait pour NO (58% NO) et la justification listait clairement les scénarios conduisant à un refus ou à un report, ce qui correspond au résultat. Le raisonnement a pris en compte le calendrier et les objections plausibles.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Inclure une vérification automatique du docket judiciaire et des comptes rendus d'audience dans les jours précédant l'échéance pour capter tout certificat d'ordonnance ou minute de décision.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Calibrer l'écart entre le taux de base public (9%) et l'estimation finale en explicitant pourquoi et quand s'écarter fortement du taux de base.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Préciser dans la justification le seuil exact considéré comme 'entrée d'ordre' (docketing signé vs. ordonnance orale) pour éviter ambiguïtés sur l'échéance.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.093,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -44.7,
+    "autopsie_le": "2026-12-14T11:08Z"
+   }
   },
   {
    "id": "47139",
@@ -1118,7 +1268,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.16,
-   "score_reference": 26.3
+   "score_reference": 26.3,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La prévision évaluait correctement la faible fenêtre temporelle et les frictions diplomatiques et penchait (implicitement) vers l'issue NO; aucun élément publiquement vérifiable n'est intervenu avant la date butoir pour contredire cette estimation. La perte est cohérente avec la probabilité attribuée.",
+    "fait_decisif": "Aucune annonce publique d'une date précise pour un round quadrilatéral n'a été faite avant le 2026-12-11.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Mettre en place une surveillance automatisée des communiqués officiels (US, Russie, Ukraine, institutions européennes) pour capter les annonces de date entre la prévision et l'échéance.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Calibrer les probabilités en distinguant mieux probabilité qu'une date soit annoncée avant l'échéance (court délai) vs probabilité qu'une rencontre ait lieu avant une date donnée (plages temporelles).",
+      "type": "calibration"
+     },
+     {
+      "piste": "Documenter explicitement les acteurs dont l'accord public est requis (p. ex. quel acteur européen) pour clarifier les frictions et rendre l'analyse plus vérifiable.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": 18.2,
+    "autopsie_le": "2026-12-14T11:08Z"
+   }
   },
   {
    "id": "47140",
@@ -1152,7 +1327,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0324,
-   "score_reference": 71.4
+   "score_reference": 71.4,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La décision clé (absence d'engagement explicite avant la conférence) était publique et correctement pesée; le résultat No est cohérent avec les obstacles, le court délai et la rhétorique officielle cités. La probabilité basse (18%) reflétait raisonnablement ces éléments malgré un taux de base plus élevé.",
+    "fait_decisif": "Le Kremlin répétait qu'« aucune décision » n'avait été prise et Poutine est finalement intervenu par vidéolien au G20, ne déclarant pas qu'il se rendrait personnellement à Miami.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Surveiller de plus près les signes logistiques (visa, sécurité, déplacements présidentiels) dans les jours qui précèdent la conférence pour capter des changements de dernière minute.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Comparer explicitement l'estimation au taux de base et documenter pourquoi s'en écarte autant pour améliorer la communication du degré de conviction.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Préciser l'effet des déclarations conditionnelles (ex. « si les conditions le permettent ») sur la résolution Yes/No pour éviter ambiguïtés d'interprétation.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.466,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 42.9,
+    "autopsie_le": "2026-12-14T11:09Z"
+   }
   },
   {
    "id": "47142",
@@ -1173,7 +1373,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0324,
-   "score_reference": 71.4
+   "score_reference": 71.4,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La prévision donnait une faible probabilité (18%) à l'adoption d'ici le 11/12 en s'appuyant sur le calendrier serré et la forte concurrence pour le temps de parole ; le résultat NON confirme que l'estimation du risque de report était justifiée. Le raisonnement a pris en compte les éléments programmés et les obstacles procéduraux pertinents.",
+    "fait_decisif": "Aucune mise au vote final de l'Assemblée nationale n'a eu lieu pendant la séance achevée le 11 décembre 2026.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Surveiller et citer explicitement les ordres du jour quotidiens et les comptes rendus de séance pour détecter en temps réel les signes d'un report de scrutin.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Calibrer les probabilités par rapport à l'historique des textes similaires soumis en procédure accélérée pour mieux quantifier l'impact des conflits d'agenda.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Préciser dans la justification les seuils conditionnels (ex. si le gouvernement fixe une date de scrutin alors probabilité X) pour rendre la mise à jour plus directe.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.102,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -9.1,
+    "autopsie_le": "2026-12-14T11:09Z"
+   }
   },
   {
    "id": "47145",
@@ -1207,7 +1432,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.1444,
-   "score_reference": 31.0
+   "score_reference": 31.0,
+   "autopsie": {
+    "cause": "pas_de_mise_a_jour",
+    "explication": "La prévision reposait sur des tendances récentes et des catalyseurs plausibles ; cependant, le jour J les sorties ont été modestes (~$41M) — un résultat peu probable mais non contradictoire avec le raisonnement connu à la date. Rien d'évident et vérifiable avant l'échéance n'indiquait cette petite valeur exacte.",
+    "fait_decisif": "Volumes nets réels des ETF spot BTC le 10 décembre ≈ −$41M (pas de sortie massive > $400M).",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Surveiller et intégrer sources en temps réel (rapports intrajournée, activité des APs, gros ordres) pour ajuster la probabilité dans les jours proches de l'échéance.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Calibrer davantage les probabilités selon la fréquence empirique de jours >$400M malgré les séries de sorties : traduire les tendances en probabilités conditionnelles plus conservatrices.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Ajouter un scénario explicite d'absence d'un grand AP ou d'absence de panique intrajournalière pour expliciter la possibilité d'une petite sortie même en période très négative.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.144,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -32.3,
+    "autopsie_le": "2026-12-14T11:09Z"
+   }
   },
   {
    "id": "47149",
@@ -2217,6 +2467,35 @@
    "statut": "ouverte"
   },
   {
+   "id": "47337",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-14",
+     0.28
+    ]
+   ],
+   "titre": "Will currency in circulation exceed $2,535 billion in the H.4.1 released December 24, 2026?",
+   "url": "https://www.metaculus.com/questions/47086",
+   "echeance": "2026-12-24",
+   "prevision": 0.28,
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47338",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?",
+   "url": "https://www.metaculus.com/questions/47087",
+   "echeance": "2026-12-24",
+   "prevision_texte": "€84.00 to less than €86.00 (40%)",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
    "id": "47075",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -2318,6 +2597,76 @@
    "statut": "ouverte"
   },
   {
+   "id": "47333",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will the ICE Brent February 2027 futures settlement price be on 24 December 2026?",
+   "url": "https://www.metaculus.com/questions/47082",
+   "echeance": "2026-12-25",
+   "prevision_texte": "médiane ≈ 90",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47334",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the highest number of outage queues (черги) in Ukrenergo's announced hourly outage schedules for 25 December 2026?",
+   "url": "https://www.metaculus.com/questions/47083",
+   "echeance": "2026-12-25",
+   "prevision_texte": "médiane ≈ 3.5",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47335",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-14",
+     0.34
+    ]
+   ],
+   "titre": "Will an M4.0 or larger earthquake occur within 175 km of the 30 November 2026 M7.4 Aleutian epicenter between 2026-12-24 00:00 UTC and 2026-12-25 12:00 UTC?",
+   "url": "https://www.metaculus.com/questions/47084",
+   "echeance": "2026-12-25",
+   "prevision": 0.34,
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47336",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-14",
+     0.08
+    ]
+   ],
+   "titre": "Will SpaceXAI release Grok 4.8 to its public API before December 26, 2026?",
+   "url": "https://www.metaculus.com/questions/47085",
+   "echeance": "2026-12-25",
+   "prevision": 0.08,
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47341",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will Avengers: Doomsday gross domestically on Christmas Eve (December 24, 2026)?",
+   "url": "https://www.metaculus.com/questions/47090",
+   "echeance": "2026-12-25",
+   "prevision_texte": "médiane ≈ 33",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
    "id": "47196",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -2392,6 +2741,47 @@
    "url": "https://www.metaculus.com/questions/47075",
    "echeance": "2026-12-26",
    "prevision_texte": "Gemini 4 Carbon (Google, any reasoning level) (44%)",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47339",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-14",
+     0.32
+    ]
+   ],
+   "titre": "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
+   "url": "https://www.metaculus.com/questions/47088",
+   "echeance": "2026-12-26",
+   "prevision": 0.32,
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47340",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "Who will be sworn in as Yunlin County magistrate on December 25, 2026?",
+   "url": "https://www.metaculus.com/questions/47089",
+   "echeance": "2026-12-26",
+   "prevision_texte": "Liu Chien-kuo (劉建國) (79%)",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47342",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the total precipitation recorded at Brest-Guipavas on 25 December 2026 (mm)?",
+   "url": "https://www.metaculus.com/questions/47091",
+   "echeance": "2026-12-26",
+   "prevision_texte": "médiane ≈ 15",
    "date_prevision": "2026-12-14",
    "statut": "ouverte"
   },
@@ -3763,6 +4153,18 @@
    "statut": "ouverte"
   },
   {
+   "id": "47202",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many days will Colorado City experience rain during the last 10 days of 2026?",
+   "url": "https://www.metaculus.com/questions/46948",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ 2.5",
+   "date_prevision": "2026-12-14",
+   "statut": "ouverte"
+  },
+  {
    "id": "47220",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -4175,9 +4577,9 @@
   }
  ],
  "cheminement": {
-  "releves": 60,
+  "releves": 67,
   "releves_ecartes": 5,
-  "questions_relevees": 66,
+  "questions_relevees": 77,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -4190,10 +4592,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00086,
+    "cout_par_question": 0.00073,
     "appels_par_question": 1.1,
     "prix_inconnu": false,
-    "part": 0.008
+    "part": 0.0068
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -4203,10 +4605,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.01102,
+    "cout_par_question": 0.01097,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.102
+    "part": 0.1028
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -4216,10 +4618,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00019,
+    "cout_par_question": 0.00017,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0018
+    "part": 0.0016
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -4229,10 +4631,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00338,
+    "cout_par_question": 0.00336,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0313
+    "part": 0.0315
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -4242,10 +4644,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00503,
+    "cout_par_question": 0.00512,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0466
+    "part": 0.048
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -4255,10 +4657,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.02076,
+    "cout_par_question": 0.02081,
     "appels_par_question": 3.0,
     "prix_inconnu": false,
-    "part": 0.1922
+    "part": 0.195
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -4270,10 +4672,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.0038,
-    "appels_par_question": 2.0,
+    "cout_par_question": 0.00389,
+    "appels_par_question": 2.1,
     "prix_inconnu": false,
-    "part": 0.0352
+    "part": 0.0365
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -4284,10 +4686,10 @@
      "gpt-5-mini",
      "mistral-small:latest"
     ],
-    "cout_par_question": 9e-05,
+    "cout_par_question": 8e-05,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0008
+    "part": 0.0007
    },
    {
     "cle": "bras_m._prevoir_m",
@@ -4297,10 +4699,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00165,
-    "appels_par_question": 0.5,
+    "cout_par_question": 0.00179,
+    "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0153
+    "part": 0.0168
    },
    {
     "cle": "alphabet_bot._critique",
@@ -4308,10 +4710,11 @@
     "phase": "6. Contrôle",
     "nature": "modèle",
     "modeles": [
-     "grok-4.7"
+     "grok-4.7",
+     "qwen3.8:27b"
     ],
     "cout_par_question": 0.0,
-    "appels_par_question": 0.3,
+    "appels_par_question": 0.4,
     "prix_inconnu": true,
     "part": 0.0
    },
@@ -4323,10 +4726,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00054,
+    "cout_par_question": 0.00055,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.005
+    "part": 0.0052
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -4339,10 +4742,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00261,
-    "appels_par_question": 1.6,
+    "cout_par_question": 0.00257,
+    "appels_par_question": 1.5,
     "prix_inconnu": false,
-    "part": 0.0242
+    "part": 0.0241
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -4352,10 +4755,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00139,
+    "cout_par_question": 0.00135,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0129
+    "part": 0.0127
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -4367,10 +4770,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00162,
+    "cout_par_question": 0.00158,
     "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.015
+    "part": 0.0148
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -4380,10 +4783,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.04211,
-    "appels_par_question": 3.2,
+    "cout_par_question": 0.04038,
+    "appels_par_question": 3.0,
     "prix_inconnu": false,
-    "part": 0.3899
+    "part": 0.3784
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -4393,10 +4796,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00235,
+    "cout_par_question": 0.00243,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0218
+    "part": 0.0228
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -4406,10 +4809,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00453,
-    "appels_par_question": 0.3,
+    "cout_par_question": 0.00509,
+    "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.0419
+    "part": 0.0477
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -4419,10 +4822,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00106,
+    "cout_par_question": 0.00113,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0098
+    "part": 0.0106
    },
    {
     "cle": "main.run_research",
@@ -4434,10 +4837,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00096,
+    "cout_par_question": 0.00082,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.0089
+    "part": 0.0077
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -4449,10 +4852,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00374,
-    "appels_par_question": 1.8,
+    "cout_par_question": 0.0032,
+    "appels_par_question": 1.6,
     "prix_inconnu": false,
-    "part": 0.0346
+    "part": 0.03
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -4462,10 +4865,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 5e-05,
+    "cout_par_question": 4e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0005
+    "part": 0.0004
    },
    {
     "cle": "alphabet_pipeline.nouveau_depart_ombre",
@@ -4475,10 +4878,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00024,
+    "cout_par_question": 0.00063,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0022
+    "part": 0.0059
    },
    {
     "cle": "alphabet_bot._lecture_prix",
@@ -4494,45 +4897,46 @@
     "part": 0.0002
    }
   ],
-  "cout_modele_par_question": 0.108,
+  "cout_modele_par_question": 0.1067,
   "cout_par_question": {
-   "moyenne": 0.1149,
-   "moyenne_comptee_avant_correction": 0.1908,
-   "n": 173,
+   "moyenne": 0.1139,
+   "moyenne_comptee_avant_correction": 0.1854,
+   "n": 184,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 76,
+   "questions": 80,
    "bras_poste": {
     "modèle seul (bras A)": 26,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 48
+    "modèle guidé par l'alphabet (bras M)": 52
    },
-   "avec_brique": 50
+   "avec_brique": 54
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 68,
+    "adresses du texte": 79,
     "keenable": 15
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 58
+    "keenable": 69
    },
    "puits_sources": {
-    "wayback": 36,
+    "wayback": 40,
     "wikipedia": 12,
-    "fred": 3,
+    "fred": 4,
     "wikidata_poste": 3,
     "federal_register": 2,
     "sanctions_us": 1,
-    "sanctions_ue": 1
+    "sanctions_ue": 1,
+    "usgs_seismes": 1
    },
-   "questions_avec_puits": 35
+   "questions_avec_puits": 38
   }
  },
  "sante_collectes": {
