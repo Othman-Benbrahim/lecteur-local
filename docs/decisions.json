@@ -198,9 +198,9 @@
    "date": "2026-12-13",
    "sujet": "Tout ce qui repose sur Azure bascule temporairement sur Haiku, puis sur OVH",
    "source": "mémoire du projet",
-   "etat": "en_cours",
-   "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur",
-   "reste": "à la réception de la clé OVH : secret, copie sur le serveur, sonde ; prix de Haiku 5.5 inscrit dans le compteur le 13/12"
+   "etat": "fait",
+   "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur ; 14/12, 15 h 06 : abonnement OVH activé par l'auteur, nouvelle clé dans le secret OVH_AI_ENDPOINTS_ACCESS_TOKEN, copiée sur le serveur ; sonde : gpt-oss-120b et Mistral-Small-3.2 répondent (33 modèles proposés, dont DeepSeek-V4.1-Flash, Qwen3.5-397B, Qwen3.8-27B) ; ordre en place : Azure → OVH → Haiku → OpenRouter",
+   "reste": "prix de Haiku 5.5 inscrit dans le compteur le 13/12"
   },
   {
    "date": "2026-12-13",
@@ -257,6 +257,14 @@
    "etat": "en_cours",
    "fait": "banc_c2_2026.py (partie A, un seul passage, gardes : CSV UCDP relu avec la façon de lire actuelle, aucun mois de 2026 absent) ; brique_c2.py (prévision du mois suivant, lundi 6 h 35 après la lecture UCDP ; retrait automatique si la partie A dit « ne tient pas ») ; couche Atlas cachée tant que rien n'est calculé ; correctif UCDP trouvé avant tout calcul : le fichier du mois remplaçait le cumul de l'année pour les événements codés en retard (Ukraine, septembre 2026 : 1 mort au lieu de plusieurs milliers ; 10 pays) — le cumul passe devant ; relecture indépendante appliquée ; 14/12 : UCDP relu (Ukraine septembre 2026 : 6 202 morts au lieu de 1) ; partie A, un seul passage (registre/banc-c2-2026-a.json) : « meilleure » — Brier C2 0,0339 contre VIEWS 0,0561 (persistance 0,0579), écart −0,0222, intervalle 95 % [−0,0360 ; −0,0111], 1 260 pays-mois, 10 mois, aucun mois retiré ; à noter sans changer le verdict : VIEWS fait bien moins bien qu'en 2022-2025 (0,030), à comprendre ; couche « Risque le mois prochain » en ligne sur l'Atlas (novembre 2026) ; diagnostic VIEWS 2026 (demande de l'auteur, 8 h 32 ; registre/diag-views-2026.json, sans verdict) : notre lecture de VIEWS est cohérente (bonne publication chaque mois, colonne main_dich, 126 pays) ; VIEWS a changé de génération de modèle (fatalities002 → fatalities003) à partir de la cible décembre 2025 ; depuis, il surestime (probabilité moyenne 0,18 contre 15 % de mois positifs) et fait souvent moins bien que la persistance ; la victoire de C2 est donc réelle face au VIEWS actuel",
    "reste": "partie B vers mi-2027 (UCDP définitif 2026), verdict de confirmation ; "
+  },
+  {
+   "date": "2026-12-14",
+   "sujet": "Micro-hypothèses : filtres contre les faux positifs, et mesure GSCPI retenue",
+   "source": "conversation du 14/12, 15 h 20 (« ça évitera les faux positifs ; si tu retiens quelque chose parmi toutes ces propositions, je te laisse le rajouter »)",
+   "etat": "fait",
+   "fait": "ajout au préenregistrement micro-hypotheses.md : F1 même quantité non testée (série transformée, gestes A→B/B→A, trafic d'un même port ou détroit PortWatch, même lieu par deux sources météo, même taux par deux sources), F2 retard 0 → « co-mouvement » (jamais à rebours), F3 mesure proposée gardée si son adresse répond (motif sinon, retirée des pistes) ; page micro-hypothèses : co-mouvement affiché, mesures rejetées retirées ; retenu : GSCPI (Fed de New York, mensuel depuis 1998) en première série de « Chaînes d'approvisionnement » (collecte_gscpi.py, mercredi 23 h 41) ; relecture indépendante appliquée (règle de lieu limitée à PortWatch, préfixes PortWatch unifiés, statuts déjà écrits jamais réécrits, openpyxl) ; GSCPI collecté sur le serveur le 14/12 : 347 mois, de janvier 1998 à novembre 2026 (la Fed sert un ancien .xls sous le nom .xlsx, dates en texte)",
+   "reste": "premier lot avec les filtres (prochain passage) ; non retenus : trêve Russie-Ukraine → pétrole reste en ombre, sans promotion"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T18:03+00:00",
+ "genere_le": "2026-12-14T19:21+00:00",
  "stats": {
   "questions": 193,
   "binaires": 72,
@@ -4940,14 +4940,14 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-14T07:03Z",
+  "date": "2026-12-14T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 1,
    "retard": 0,
-   "partiel": 2,
+   "partiel": 4,
    "attente": 0,
-   "ok": 84
+   "ok": 83
   },
   "alertes_bot": [],
   "serveur": {
@@ -4982,10 +4982,10 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
-  "total": 87,
+  "total": 88,
   "bot": [
    {
     "nom": "collecte_elections",
@@ -5055,6 +5055,39 @@
     ]
    },
    {
+    "nom": "apprentissage_marches",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 1.0,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
+      "etat": "retard",
+      "age_jours": 3.2
+     },
+     {
+      "fichier": "registre/apprentissage/reglages.json",
+      "etat": "retard",
+      "age_jours": 3.2
+     }
+    ]
+   },
+   {
+    "nom": "collecte_agro",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 1.0,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "registre/secheresse-usdm.csv",
+      "etat": "retard",
+      "age_jours": 3.5
+     }
+    ]
+   },
+   {
     "nom": "collecte_sanctions",
     "lieu": "serveur",
     "etat": "partiel",
@@ -5064,7 +5097,7 @@
      {
       "fichier": "registre/sanctions.csv",
       "etat": "retard",
-      "age_jours": 3.4
+      "age_jours": 3.9
      }
     ]
    },
@@ -5078,12 +5111,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 12.3
+      "age_jours": 12.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 12.3
+      "age_jours": 12.8
      }
     ]
    }
@@ -5099,7 +5132,7 @@
   ]
  },
  "suivi": {
-  "date": "2026-12-14T07:03Z",
+  "date": "2026-12-14T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 33,
