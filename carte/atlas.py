@@ -396,6 +396,34 @@ def nom_court(nom: str, a3: str) -> str:
     return NOMS_COURTS.get(a3) or nom.split(",")[0].split(" (")[0]
 
 
+def cartes_alphabet(x: dict, a3: str, traits: list[dict]) -> list[dict]:
+    """Cartes de l'alphabet actives pour un pays, règle mécanique validée par l'auteur (14/12, 6 h 37 « je valide ») ;
+    seulement des signaux déjà calculés, aucune lecture par un modèle."""
+    out = []
+    if x.get("a_venir"):
+        e = x["a_venir"][0]
+        out.append({"carte": "PÉRIODICITÉ", "pourquoi": f"rendez-vous récurrent : {e['nom']} ({e['date']})"
+                    + (f", et {len(x['a_venir']) - 1} autre(s) dans les 30 jours" if len(x["a_venir"]) > 1 else "")})
+    sauts = [e for e in x.get("bouge", []) if e.get("mecanisme") == "seuil"]
+    if sauts or (x.get("tension") or 0) >= 2:
+        out.append({"carte": "SEUIL", "pourquoi": f"série qui vient de sauter : {sauts[0]['nom']}" if sauts
+                    else "tension ACLED en hausse marquée ou forte"})
+    cens, coup = (x.get("censure") or {}).get("part") or 0, x.get("coupures") or 0
+    if cens >= 0.05 or coup >= 5:
+        out.append({"carte": "CONTRAINTE", "pourquoi": " ; ".join(t for t in (
+            f"{round(100 * cens)} % des tests de connexion bloqués" if cens >= 0.05 else "",
+            f"{coup} jours de coupure d'Internet sur 30" if coup >= 5 else "") if t)})
+    hausse = [t for t in traits if a3 in (t["a"], t["b"]) and (t.get("rythme") or 0) >= 1.5]
+    if hausse:
+        t = max(hausse, key=lambda t: t["rythme"])
+        autre = t["b"] if t["a"] == a3 else t["a"]
+        out.append({"carte": "RÉSEAU", "pourquoi": f"lien avec {autre} en hausse (×{t['rythme']:.1f} en volume)".replace(".", ","), "avec": autre})
+    nouv = [e for e in x.get("prepare", []) + x.get("bouge", []) if e.get("nouveau")]
+    if nouv:
+        out.append({"carte": "ÉMERGENCE", "pourquoi": f"question nouvelle : {nouv[0]['nom']}"})
+    return out
+
+
 def principal(bot: Path) -> dict:
     pays = lire(PAYS, {})
     a3_nom = {v["a3"]: nom_court(v["fr"], v["a3"]) for v in pays.values()}
@@ -451,6 +479,8 @@ def principal(bot: Path) -> dict:
         fiche(a3)["alimentaire"] = x
     for a3, x in sujets(bot, a2, auj).items():
         fiche(a3)["sujets"] = x[:6]
+    for a3, x in P.items():
+        x["cartes"] = cartes_alphabet(x, a3, traits)
     V = verdicts(bot)
     out = {"genere": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
            "conflit": {"mois_info": c.get("mois_info"), "mois_cible": c.get("mois_cible"), "modele": c.get("modele"),

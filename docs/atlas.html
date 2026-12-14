@@ -28,7 +28,7 @@ a{color:var(--accent)}
 .pastille{width:12px;height:12px;border-radius:50%;display:inline-block}
 .scene{max-width:1180px;margin:12px auto 0;padding:0 16px;display:grid;grid-template-columns:1fr 340px;gap:16px}
 @media (max-width:900px){.scene{grid-template-columns:1fr}}
-.carte{background:var(--mer);border:1px solid var(--trait);border-radius:14px;overflow:hidden;position:relative;touch-action:none}
+.carte{background:var(--mer);border:1px solid var(--trait);border-radius:14px;overflow:hidden;position:relative;touch-action:none;align-self:start}
 .carte svg{display:block;width:100%;height:auto}
 .pays{fill:var(--terre);stroke:var(--frontiere);stroke-width:.5;cursor:pointer;transition:opacity .15s}
 .pays:hover{opacity:.82}
@@ -139,10 +139,12 @@ const FONDS = {
             leg: ["< 0,1 %", "0,1-1 %", "1-5 %", "5-15 %", "15 % et plus"], titre: "Part des tests OONI bloqués sur 30 jours (sites et applications)"},
   feux: {theme: "reseau", nom: "Feux inhabituels", val: x => x.feux?.rapport ?? null, bornes: [1, 1.5, 2, 3],
          leg: ["normal ou moins", "×1-1,5", "×1,5-2", "×2-3", "×3 et plus"], titre: "Incendies détectés sur 30 jours, par rapport aux mêmes semaines des années passées"},
+  cartes: {theme: "alphabet", nom: "Cartes actives", val: x => (x.cartes || []).length, bornes: [1, 2, 3, 4],
+           leg: ["aucune", "1", "2", "3", "4 ou 5"], titre: "Cartes de l'alphabet actives par pays (périodicité, seuil, contrainte, réseau, émergence), selon une règle mécanique ; touche un pays pour le pourquoi"},
   couverture: {theme: "nous", nom: "Notre couverture", val: x => x.couverture || 0, bornes: [1, 5, 15, 30],
                leg: ["aucun", "1-4", "5-14", "15-29", "30 et plus"], titre: "Compartiments de notre carte des écosystèmes qui concernent le pays"}};
 const THEMES = {calendrier: "Calendrier", conflits: "Conflits", liens: "Liens entre pays", societe: "Société", economie: "Économie",
-                reseau: "Internet et environnement", nous: "Notre couverture"};
+                reseau: "Internet et environnement", alphabet: "Cartes de l'alphabet", nous: "Notre couverture"};
 let theme = "calendrier";
 let fond = "a_venir";
 let A, PAYS, monde, choisi = null;
@@ -157,7 +159,7 @@ Promise.all([fetch("atlas.json", {cache: "no-store"}).then(r => r.json()), fetch
   $("maj").textContent = `Mis à jour le ${(A.genere || "").slice(0, 10)} · questions possibles du ${A.possibles?.date || "?"} · violence observée en ${c.mois_info || "?"}`;
   boutonsFonds();
   chiffres(); tests(); dessiner(); legende();
-  $("sources").innerHTML = `Violence observée : morts de la violence organisée (État, groupes armés, contre les civils) comptés par l'UCDP (Uppsala Conflict Data Program, licence CC BY 4.0), chiffres provisoires du mois. La couche de prévision du risque arrivera avec notre nouveau modèle, qui égale le système universitaire VIEWS sur 2022-2025 : notre ancien modèle ne tenait pas la comparaison, il n'est donc pas montré ici. Calendrier : registre des moments (calendriers officiels) et élections (Wikidata). Coupures d'Internet : IODA (Georgia Tech), pays suivis seulement. Censure : OONI (tests de sites et d'applications, mesures confirmées). Feux : détections satellite (NASA FIRMS). ${A.tension ? `Tension qui monte : ${esc(A.tension.citation)} ; ${esc(A.tension.filtres)} ; ${esc(A.tension.transformation)}. Seul ce cran sort de notre serveur, les données ACLED n'y sont pas. ` : ""}Liens, usage de la force, coopération militaire et manifestations : GDELT (projet GDELT, données ouvertes), comptes de gestes rapportés par la presse mondiale, non de faits vérifiés un à un ; manifestations jusqu'à la semaine du ${esc(A.manifs_semaine_fin || "?")}. Inflation alimentaire : Banque mondiale, prix alimentaires en temps réel (RTFP, données ouvertes). Ports et détroits : FMI PortWatch (passages de navires repérés par satellite). Sujets : nos briefs, classés par écosystème de la carte. Ce qui se prépare et ce qui bouge : <a href="possibles.html">questions possibles</a> du jour ; ${A.possibles?.sans_pays || 0} sur ${A.possibles?.total || 0} ne sont rattachées à aucun pays (thèmes mondiaux) et n'apparaissent pas sur la carte.`;
+  $("sources").innerHTML = `Violence observée : morts de la violence organisée (État, groupes armés, contre les civils) comptés par l'UCDP (Uppsala Conflict Data Program, licence CC BY 4.0), chiffres provisoires du mois. La couche de prévision du risque arrivera avec notre nouveau modèle, qui égale le système universitaire VIEWS sur 2022-2025 : notre ancien modèle ne tenait pas la comparaison, il n'est donc pas montré ici. Calendrier : registre des moments (calendriers officiels) et élections (Wikidata). Coupures d'Internet : IODA (Georgia Tech), pays suivis seulement. Censure : OONI (tests de sites et d'applications, mesures confirmées). Feux : détections satellite (NASA FIRMS). ${A.tension ? `Tension qui monte : ${esc(A.tension.citation)} ; ${esc(A.tension.filtres)} ; ${esc(A.tension.transformation)}. Seul ce cran sort de notre serveur, les données ACLED n'y sont pas. ` : ""}Liens, usage de la force, coopération militaire et manifestations : GDELT (projet GDELT, données ouvertes), comptes de gestes rapportés par la presse mondiale, non de faits vérifiés un à un ; manifestations jusqu'à la semaine du ${esc(A.manifs_semaine_fin || "?")}. Inflation alimentaire : Banque mondiale, prix alimentaires en temps réel (RTFP, données ouvertes). Ports et détroits : FMI PortWatch (passages de navires repérés par satellite). Sujets : nos briefs, classés par écosystème de la carte. Cartes de l'alphabet : règle mécanique sur les signaux ci-dessus (périodicité = rendez-vous récurrent dans les 30 jours ; seuil = série qui vient de sauter ou tension ACLED en hausse marquée ; contrainte = au moins 5 % de tests bloqués ou 5 jours de coupure ; réseau = lien en hausse d'au moins 50 % ; émergence = question nouvelle), aucune lecture par un modèle. Ce qui se prépare et ce qui bouge : <a href="possibles.html">questions possibles</a> du jour ; ${A.possibles?.sans_pays || 0} sur ${A.possibles?.total || 0} ne sont rattachées à aucun pays (thèmes mondiaux) et n'apparaissent pas sur la carte.`;
 }).catch(e => { $("maj").textContent = "Données indisponibles : " + e; });
 
 function a3De(f) { const x = PAYS[String(f.id).padStart(3, "0")]; return x ? x.a3 : null; }
@@ -254,6 +256,7 @@ function ouvrir(a3, defaut) {
       x.manifs != null ? `Manifestations : ${["stables ou en baisse", "hausse légère", "hausse marquée", "forte hausse"][x.manifs]} (GDELT)` : null,
       x.alimentaire ? `Prix alimentaires : ${x.alimentaire.inflation >= 0 ? "+" : ""}${x.alimentaire.inflation.toLocaleString("fr-FR")} % sur un an (${x.alimentaire.mois})` : null,
       `Notre couverture : ${x.couverture || 0} compartiment(s) de la carte`].filter(Boolean).map(esc).join("<br>")}</p>
+    ${(x.cartes || []).length ? `<h3>Cartes de l'alphabet</h3>${x.cartes.map(c => `<div class="item"><b>${esc(c.carte)}</b><small>${esc(c.avec ? c.pourquoi.replace(c.avec, nomDe(c.avec)) : c.pourquoi)}</small></div>`).join("")}` : ""}
     ${(x.sujets || []).length ? `<h3>De quoi parlent nos briefs (30 jours)</h3><p style="font-size:14px;margin:0">${x.sujets.map(([e, n]) => `${esc(A.ecosystemes?.[e] || e)} : ${n}`).join("<br>")}</p>` : ""}
     ${(() => { const L = (A.liens || []).filter(l => l.a === a3 || l.b === a3).slice(0, 5); return L.length ? `<h3>Liens les plus suivis</h3><p style="font-size:14px;margin:0">${L.map(l => `${esc(nomDe(l.a === a3 ? l.b : l.a))} : ${l.evenements.toLocaleString("fr-FR")} gestes, ${pc(l.conflit)} de conflit`).join("<br>")}</p>` : ""; })()}
     <h3>Questions possibles</h3>${x.prepare.length ? x.prepare.slice(0, 6).map(e => item(e, "prepare")).join("") : `<p class="vide">Rien de daté ni de soudain pour l'instant.</p>`}
