@@ -114,7 +114,7 @@ fetch("micro-hypotheses.json", {cache: "no-store"}).then(r => r.json()).then(D =
     c(d.contestees, "contestées au dernier lot"), c((l1.angle_mort || {}).testees?.toLocaleString("fr-FR"), "angles morts testés"),
     c(d.angles_morts_nouveaux, "angles morts trouvés"), c(`${d.compartiments_avec_serie}/${d.compartiments}`, "compartiments mesurés")].join("") : "<p class='note'>Pas encore de lot.</p>";
   document.getElementById("statuts").innerHTML = "<tr><th>Relation</th><th>Statut</th><th>Mesure</th></tr>" + (D.statuts.map(s =>
-    `<tr><td>${esc(s.relation.replace(">", " → "))}</td><td><span class="etiq ${s.statut === "verifie" ? "oui" : "non"}">${s.statut === "verifie" ? "vérifiée" : "contestée"}</span></td><td class="note">${esc(s.note)}</td></tr>`).join("") || "<tr><td colspan=3 class='note'>Aucune.</td></tr>");
+    `<tr><td>${esc(s.relation.replace(">", " → "))}</td><td><span class="etiq ${s.statut === "verifie" ? "oui" : s.statut === "co_mouvement" ? "" : "non"}">${s.statut === "verifie" ? "vérifiée" : s.statut === "co_mouvement" ? "co-mouvement (sans sens)" : "contestée"}</span></td><td class="note">${esc(s.note)}</td></tr>`).join("") || "<tr><td colspan=3 class='note'>Aucune.</td></tr>");
   document.getElementById("ombre").innerHTML = "<tr><th>De → vers</th><th>Sens, délai</th><th>Corrélation (découverte / confirmation)</th><th>Avis du relecteur</th></tr>" + (D.ombre.map(o => {
     const a = AVIS[o.relecteur?.avis] || AVIS.inconnu;
     return `<tr><td>${esc(o.de)} → ${esc(o.vers)}<div class="note">${esc((o.series || []).join(" → "))}</div></td><td>${o.effet === "+" ? "même sens" : "sens opposé"}, ${esc(o.delai)}</td>

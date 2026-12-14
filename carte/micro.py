@@ -31,8 +31,10 @@ def principal(bot: Path) -> dict:
     return {"genere": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
             "dernier": lire(d / "dernier.json"),
             "statuts": statuts, "ombre": sorted(A["ombre"], key=lambda o: o.get("date", ""), reverse=True),
-            "mesures": [m for m in mm if m.get("identifiant") and m.get("certitude") in ("haute", "moyenne")],
+            "mesures": [m for m in mm if m.get("identifiant") and m.get("certitude") in ("haute", "moyenne")
+                        and not m.get("rejetee")],
             "mesures_sans_proposition": sum(1 for m in mm if not m.get("identifiant") or m.get("certitude") == "faible"),
+            "mesures_rejetees": sum(1 for m in mm if m.get("rejetee")),     # 2026-12-14 : adresse qui ne répond pas
             "historique": [{"date": l["date"], "lot1": l["lot1"], "chaines": l["lot2_chaines"], "verifiees": l["verifiees"],
                             "contestees": l["contestees"], "angles_morts": l["angles_morts_nouveaux"]} for l in lots if l]}
 
