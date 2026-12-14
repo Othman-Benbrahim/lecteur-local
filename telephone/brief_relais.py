@@ -120,6 +120,18 @@ def modele() -> Path | None:
     return None
 
 
+def en_ligne() -> bool:
+    """Internet répond-il ? Deux sites indépendants, comme nuit.sh (2026-12-14 : coupures de nuit de l'opérateur)."""
+    import urllib.request
+    for u in ("https://cloudflare.com/cdn-cgi/trace", "https://www.google.com/generate_204"):
+        try:
+            urllib.request.urlopen(u, timeout=10).close()
+            return True
+        except Exception:
+            continue
+    return False
+
+
 def principal() -> int:
     forcer = os.environ.get("FORCER") == "1"
     preparer_depot()
@@ -152,6 +164,7 @@ def principal() -> int:
     srv = subprocess.Popen(["llama-server", "-m", str(m), "--jinja", "-t", "4", "-c", "8192", "--port", str(bt.PORT)],
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     faits = 0
+    coupe = False   # 2026-12-14 : réseau coupé pendant le relais → on s'arrête sans marquer le jour comme fait
     try:
         if not bt.attendre():
             print("le modèle n'a pas démarré")
@@ -161,6 +174,10 @@ def principal() -> int:
                 print("heure limite atteinte")
                 break
             brut = bt.lire(a["url"])
+            if not brut and not en_ligne():
+                print("réseau coupé : relais interrompu, repris au prochain réveil (toutes les 15 minutes)", flush=True)
+                coupe = True
+                break
             if not brut:
                 print(f"illisible (laissé au serveur) : {a['media']}", flush=True)
                 continue
@@ -201,6 +218,8 @@ def principal() -> int:
             srv.kill()
         deposer()
         subprocess.run(["termux-wake-unlock"], capture_output=True)
+    if coupe:
+        return 0                                        # pas de « fait » : les articles restants seront repris
     fait.write_text(f"{faits} briefs\n", encoding="utf-8")
     print(f"=== fin du relais : {faits} briefs", flush=True)
     return 0

@@ -3,6 +3,7 @@
 # (termux-job-scheduler) ; ne travaille vraiment qu'une fois par nuit :
 #   - entre 1 h et 5 h du matin si la dernière réussite date de plus de 18 heures ;
 #   - à toute heure si elle date de plus de 36 heures (téléphone resté éteint, panne) ;
+#   - à toute heure, dès le retour d'Internet, si la nuit a été manquée pour coupure du réseau (2026-12-14) ;
 #   - toujours si FORCER=1.
 # D'abord il met à jour ses propres scripts depuis le dépôt public, puis il lance taches.sh (liste fixe de tâches).
 set -u
@@ -27,6 +28,14 @@ if ! en_ligne; then
   echo "$(date '+%Y-%m-%d %H:%M:%S') Wi-Fi : $r" >> "$HOME/noeud-wifi.txt"
   tail -n 200 "$HOME/noeud-wifi.txt" > "$HOME/noeud-wifi.tmp" 2>/dev/null && mv "$HOME/noeud-wifi.tmp" "$HOME/noeud-wifi.txt"
   [ -d "$VERROU" ] || termux-wake-unlock 2>/dev/null || true   # pas pendant un travail en cours (verrou)
+  # 2026-12-14 : coupures de nuit de l'opérateur (box hors ligne). Sans réseau, aucune tâche ne peut réussir : on
+  # n'essaie rien (pas de faux échec ni de notification), et si le travail de la nuit était dû, on le note pour le
+  # rattraper au premier réveil où Internet revient, à n'importe quelle heure.
+  if ! en_ligne; then
+    d=$(sed -n 's/^derniere_reussite_epoch=//p' "$ETAT" 2>/dev/null)
+    [ $(( $(date +%s) - ${d:-0} )) -gt $((18 * 3600)) ] && date '+%Y-%m-%d %H:%M' > "$HOME/.rattrapage"
+    exit 0
+  fi
 fi
 
 # 2026-12-09 : relais des briefs (telephone/brief_relais.py), entre 5 h et 10 h, une fois par jour, en arrière-plan
@@ -53,7 +62,8 @@ maintenant=$(date +%s)
 age=$(( maintenant - ${derniere:-0} ))
 heure=$(date +%H)
 if [ "${FORCER:-0}" != 1 ]; then
-  if ! { [ "$age" -gt $((36 * 3600)) ] || { [ "$age" -gt $((18 * 3600)) ] && [ "$heure" -ge 1 ] && [ "$heure" -lt 5 ]; }; }; then
+  if ! { [ "$age" -gt $((36 * 3600)) ] || { [ "$age" -gt $((18 * 3600)) ] && [ "$heure" -ge 1 ] && [ "$heure" -lt 5 ]; } \
+         || { [ -e "$HOME/.rattrapage" ] && [ "$age" -gt $((18 * 3600)) ]; }; }; then
     exit 0
   fi
 fi
@@ -76,5 +86,6 @@ else
   travail >> "$JOURNAL" 2>&1
 fi
 code=$?
+[ "$code" = 0 ] && rm -f "$HOME/.rattrapage"           # nuit rattrapée
 [ -f "$JOURNAL" ] && tail -c 200000 "$JOURNAL" > "$JOURNAL.tmp" 2>/dev/null && mv "$JOURNAL.tmp" "$JOURNAL"
 exit $code
