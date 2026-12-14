@@ -221,20 +221,198 @@ def tension(T: dict, pays: dict) -> tuple[dict[str, int], list[str]]:
     return out, sorted(inconnus)
 
 
+# ——— 2026-12-14 (« tu peux faire ça ? », 6 h 29) : liens, manifestations, économie, sujets, routes du commerce ———
+
+def liens(bot: Path, a2: dict, auj: date, n_max: int = 70) -> tuple[list[dict], dict[str, dict]]:
+    """Paires de pays dans l'actualité (GDELT, comptes mensuels) : les 2 derniers mois contre les 6 d'avant.
+    Retourne les traits les plus fournis et, par pays, la part de conflit dans ses relations."""
+    lignes = _csv(bot / "registre" / "gdelt-paires-mois.csv")
+    mois = sorted({r["mois"] for r in lignes})
+    if len(mois) < 8:
+        return [], {}
+    recents, passes = set(mois[-2:]), set(mois[-8:-2])
+    P: dict[tuple[str, str], list[float]] = {}
+    for r in lignes:
+        a, b = a2.get(r["a"]), a2.get(r["b"])
+        if not a or not b or a == b or r["mois"] not in recents | passes:
+            continue
+        k = tuple(sorted((a, b)))
+        v = P.setdefault(k, [0, 0, 0, 0])
+        e, c = float(r["evenements"] or 0), float(r["conflit"] or 0)
+        if r["mois"] in recents:
+            v[0] += e; v[1] += c
+        else:
+            v[2] += e; v[3] += c
+    traits = []
+    par_pays: dict[str, list[float]] = {}
+    for (a, b), (e, c, e0, c0) in P.items():
+        for x in (a, b):
+            t = par_pays.setdefault(x, [0, 0])
+            t[0] += e; t[1] += c
+        if e < 20:
+            continue
+        part, part0 = c / e, (c0 / e0 if e0 else None)
+        rythme = (e / 2) / (e0 / 6) if e0 else None
+        traits.append({"a": a, "b": b, "evenements": int(e), "conflit": round(part, 2),
+                       "conflit_avant": round(part0, 2) if part0 is not None else None,
+                       "rythme": round(rythme, 2) if rythme else None})
+    traits.sort(key=lambda t: -t["evenements"])
+    pays = {x: {"part_conflit": round(c / e, 2), "evenements": int(e)} for x, (e, c) in par_pays.items() if e >= 30}
+    return traits[:n_max], pays
+
+
+def force_et_cooperation(bot: Path, a2: dict, auj: date, jours: int = 30) -> dict[str, dict]:
+    """Par pays (acteur ou cible) : actes de coopération militaire et d'usage de la force (GDELT, 30 jours)."""
+    debut = (auj - timedelta(days=jours)).isoformat()
+    out: dict[str, dict] = {}
+    for r in _csv(bot / "registre" / "gdelt-paires-jour.csv"):
+        if r["jour"] < debut:
+            continue
+        for code in (r["a"], r["b"]):
+            x = a2.get(code)
+            if x:
+                d = out.setdefault(x, {"coop_mil": 0, "force": 0})
+                d["coop_mil"] += int(float(r["coop_mil"] or 0)); d["force"] += int(float(r["force"] or 0))
+    return out
+
+
+def fips_iso(bot: Path) -> dict[str, str]:
+    """Table FIPS 10-4 → ISO 2 lettres reprise du bot (collecte_gdelt.FIPS_SECOURS, lue sans l'importer)."""
+    import ast
+    src = (bot / "collecte_gdelt.py").read_text(encoding="utf-8")
+    for n in ast.parse(src).body:
+        if isinstance(n, ast.Assign) and getattr(n.targets[0], "id", "") == "FIPS_SECOURS":
+            t = ast.literal_eval(n.value)
+            t.update({"RI": "RS", "MJ": "ME", "OD": "SS"})
+            return t
+    return {}
+
+
+def manifestations(bot: Path, a2: dict, fips: dict) -> dict[str, dict]:
+    """Par pays : manifestations des 4 dernières semaines (GDELT, lieu de l'action) contre les 52 d'avant, en crans."""
+    S: dict[str, dict[str, float]] = {}
+    for r in _csv(bot / "registre" / "gdelt-manifestations-semaines.csv"):
+        iso = fips.get(r["pays"])
+        x = a2.get(iso) if iso else None
+        if x:
+            S.setdefault(x, {})[r["semaine"]] = S.get(x, {}).get(r["semaine"], 0) + float(r["manifs"] or 0)
+    sem = sorted({s for d in S.values() for s in d})
+    if len(sem) < 57:
+        return {}
+    rec, avant = sem[-5:-1], sem[-57:-5]                # dernière semaine écartée (souvent incomplète)
+    out = {}
+    for x, d in S.items():
+        n = sum(d.get(s, 0) for s in rec)
+        m = sum(d.get(s, 0) for s in avant) / len(avant) * 4
+        if n < 10 or n - m < 5:
+            k = 0
+        else:
+            r = (n + 1) / (m + 1)
+            k = sum(r >= t for t in (1.25, 1.75, 2.5))
+        out[x] = {"cran": k, "semaine_fin": rec[-1]}
+    return out
+
+
+def inflation_alimentaire(bot: Path, a2: dict) -> dict[str, dict]:
+    """Par pays : dernière inflation annuelle des prix alimentaires (Banque mondiale, RTFP), version la plus récente."""
+    der: dict[str, dict] = {}
+    for r in _csv(bot / "registre" / "prix-alimentaires.csv"):
+        x = a2.get(r["pays"])
+        if not x or not r.get("inflation"):
+            continue
+        cle = (r["version"], r["mois"])
+        if x not in der or cle > der[x]["_cle"]:
+            der[x] = {"_cle": cle, "inflation": round(float(r["inflation"]), 1), "mois": r["mois"]}
+    return {x: {"inflation": d["inflation"], "mois": d["mois"]} for x, d in der.items()}
+
+
+def sujets(bot: Path, a2: dict, auj: date, jours: int = 30) -> dict[str, list]:
+    """Par pays : écosystèmes des briefs des 30 derniers jours (nombre de briefs), du plus au moins fréquent."""
+    debut = (auj - timedelta(days=jours)).isoformat()
+    out: dict[str, dict[str, int]] = {}
+    f = bot / "briefs" / "journal.jsonl"
+    if not f.exists():
+        return {}
+    for l in f.read_text(encoding="utf-8").splitlines():
+        try:
+            d = json.loads(l)
+        except ValueError:
+            continue
+        if (d.get("jour") or "") < debut or d.get("statut", "ok") != "ok":
+            continue
+        ecos = {c.split(":")[0] for c in d.get("compartiments") or []}
+        for code in d.get("pays") or []:
+            x = a2.get(code)
+            if x:
+                for e in ecos:
+                    out.setdefault(x, {})[e] = out.get(x, {}).get(e, 0) + 1
+    return {x: sorted(v.items(), key=lambda t: -t[1]) for x, v in out.items()}
+
+
+LIEUX_COMMERCE = {   # coordonnées approchées (longitude, latitude)
+    "ports": {"bandar_abbas": ("Bandar Abbas", 56.28, 27.18), "jebel_ali": ("Jebel Ali", 55.03, 25.01),
+              "los_angeles": ("Los Angeles", -118.26, 33.73), "rotterdam": ("Rotterdam", 4.05, 51.95),
+              "shanghai": ("Shanghai", 121.9, 30.63), "singapour": ("Singapour", 103.84, 1.26)},
+    "detroits": {"bab_el_mandeb": ("Bab el-Mandeb", 43.33, 12.58), "bonne_esperance": ("Cap de Bonne-Espérance", 18.47, -34.36),
+                 "bosphore": ("Bosphore", 29.05, 41.12), "malacca": ("Malacca", 100.5, 3.0),
+                 "ormuz": ("Ormuz", 56.45, 26.57), "panama": ("Canal de Panama", -79.68, 9.12),
+                 "suez": ("Canal de Suez", 32.35, 30.6), "taiwan": ("Détroit de Taïwan", 119.6, 24.3)},
+}
+
+
+def commerce(bot: Path) -> list[dict]:
+    """Ports et détroits (FMI PortWatch) : passages des 7 derniers jours contre les 8 semaines d'avant."""
+    out = []
+    for genre, fichier, col in (("ports", "portwatch-ports.csv", "escales"), ("detroits", "portwatch-detroits.csv", "navires")):
+        S: dict[str, dict[str, float]] = {}
+        for r in _csv(bot / "registre" / fichier):
+            nom = r.get("port") or r.get("detroit")
+            try:
+                S.setdefault(nom, {})[r["jour"]] = float(r[col] or 0)
+            except (TypeError, ValueError):
+                continue
+        for nom, d in S.items():
+            if nom not in LIEUX_COMMERCE[genre]:
+                continue
+            jours = sorted(d)
+            if len(jours) < 63:
+                continue
+            rec, avant = jours[-7:], jours[-63:-7]
+            m7 = sum(d[j] for j in rec) / 7
+            m56 = sum(d[j] for j in avant) / 56
+            lib, lon, lat = LIEUX_COMMERCE[genre][nom]
+            out.append({"id": nom, "nom": lib, "genre": "port" if genre == "ports" else "détroit", "lon": lon, "lat": lat,
+                        "par_jour": round(m7, 1), "ecart": round(m7 / m56 - 1, 3) if m56 else None, "jusquau": jours[-1]})
+    return out
+
+
+NOMS_COURTS = {"KOR": "Corée du Sud", "PRK": "Corée du Nord", "COD": "RD Congo", "COG": "Congo", "VNM": "Viêt Nam",
+               "LAO": "Laos", "TWN": "Taïwan", "PSE": "Palestine", "MKD": "Macédoine du Nord", "FSM": "Micronésie",
+               "VGB": "Îles Vierges britanniques", "VIR": "Îles Vierges américaines"}
+
+
+def nom_court(nom: str, a3: str) -> str:
+    """« Russie, Fédération de » → « Russie » ; quelques noms ambigus fixés à la main."""
+    return NOMS_COURTS.get(a3) or nom.split(",")[0].split(" (")[0]
+
+
 def principal(bot: Path) -> dict:
     pays = lire(PAYS, {})
-    a3_nom = {v["a3"]: (v.get("commun") or v["fr"]) for v in pays.values()}
+    a3_nom = {v["a3"]: nom_court(v["fr"], v["a3"]) for v in pays.values()}
     a2 = {v["a2"]: v["a3"] for v in pays.values() if v.get("a2")}
     a2["UK"] = "GBR"
     auj = datetime.now(timezone.utc).date()
     motifs = motif_pays(pays)
-    comp_pays = {n["id"]: n.get("pays") or [] for n in (lire(DONNEES, {}) or {}).get("noeuds", []) if n.get("sorte") == "compartiment"}
+    noeuds = (lire(DONNEES, {}) or {}).get("noeuds", [])
+    comp_pays = {n["id"]: n.get("pays") or [] for n in noeuds if n.get("sorte") == "compartiment"}
+    ecos = {n["fiche"]: n.get("fiche_nom") or n["fiche"] for n in noeuds if n.get("sorte") == "compartiment" and n.get("fiche")}
     P = {}
 
     def fiche(a3):
         return P.setdefault(a3, {"nom": a3_nom.get(a3, a3), "conflit": None, "prepare": [], "bouge": [], "a_venir": [],
                                  "coupures": None, "censure": None, "feux": None, "tension": None,
-                                 "couverture": 0})
+                                 "couverture": 0, "relations": None, "militaire": None, "manifs": None,
+                                 "alimentaire": None, "sujets": []})
     c = lire(bot / "registre" / "brique-conflit" / "carte.json", {}) or {}
     for x in c.get("pays", []):
         fiche(x["iso3"])["conflit"] = {"p": x["p"], "morts": x.get("morts_mois_info")}
@@ -261,6 +439,18 @@ def principal(bot: Path) -> dict:
     for lieux in comp_pays.values():
         for a3 in set(lieux):
             fiche(a3)["couverture"] += 1
+    traits, rel = liens(bot, a2, auj)
+    for a3, x in rel.items():
+        fiche(a3)["relations"] = x
+    for a3, x in force_et_cooperation(bot, a2, auj).items():
+        fiche(a3)["militaire"] = x
+    M = manifestations(bot, a2, fips_iso(bot))
+    for a3, x in M.items():
+        fiche(a3)["manifs"] = x["cran"]
+    for a3, x in inflation_alimentaire(bot, a2).items():
+        fiche(a3)["alimentaire"] = x
+    for a3, x in sujets(bot, a2, auj).items():
+        fiche(a3)["sujets"] = x[:6]
     V = verdicts(bot)
     out = {"genere": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
            "conflit": {"mois_info": c.get("mois_info"), "mois_cible": c.get("mois_cible"), "modele": c.get("modele"),
@@ -270,6 +460,10 @@ def principal(bot: Path) -> dict:
                                           if not (set(comp_pays.get(p.get("compartiment"), [])) | pays_du_texte(p.get("nom", ""), motifs)))},
            "tension": {k: T.get(k) for k in ("titre", "citation", "acces", "semaine_fin", "filtres", "transformation", "crans")}
                       | {"inconnus": t_inconnus} if T else None,
+           "liens": traits,
+           "ecosystemes": ecos,
+           "manifs_semaine_fin": next(iter(M.values()))["semaine_fin"] if M else None,
+           "commerce": commerce(bot),
            "pays": P,
            "tests": {"total": len(V), "gagnes": sum(v["gagne"] is True for v in V), "perdus": sum(v["gagne"] is False for v in V),
                      "liste": V}}

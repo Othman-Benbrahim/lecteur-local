@@ -7,11 +7,11 @@
 <meta name="description" content="Ce que nos calculs voient venir dans le monde : risque de conflit, questions qui se préparent, séries qui bougent. Mis à jour chaque nuit, avec nos tests gagnés et perdus.">
 <style>
 :root{--fond:#f4f2ec;--panneau:#ffffff;--trait:#dcd8cc;--texte:#1b1a17;--doux:#686458;--accent:#2f5d8a;--mer:#e8edf1;--terre:#e6e2d6;--frontiere:#ffffff;
-  --r0:#f3e5c9;--r1:#ecc58f;--r2:#df9a5c;--r3:#c96a3b;--r4:#9e3d24;--prepare:#2f5d8a;--bouge:#7b4fa0;--oui:#2e7d4f;--non:#b23a3a;--neutre:#8a8578}
+  --r0:#f3e5c9;--r1:#ecc58f;--r2:#df9a5c;--r3:#c96a3b;--r4:#9e3d24;--prepare:#2f5d8a;--bouge:#7b4fa0;--oui:#2e7d4f;--non:#b23a3a;--neutre:#8a8578;--port:#1f7a7a}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fond:#121212;--panneau:#1c1c1a;--trait:#34332f;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--mer:#161b20;--terre:#2a2925;--frontiere:#121212;
-  --r0:#4a3d2a;--r1:#7a5a33;--r2:#a8713f;--r3:#d08a4c;--r4:#f0ad6c;--prepare:#7fb0de;--bouge:#b99ad8;--oui:#5fbf86;--non:#e07070;--neutre:#8f8b80}}
+  --r0:#4a3d2a;--r1:#7a5a33;--r2:#a8713f;--r3:#d08a4c;--r4:#f0ad6c;--prepare:#7fb0de;--bouge:#b99ad8;--oui:#5fbf86;--non:#e07070;--neutre:#8f8b80;--port:#5ec4c4}}
 :root[data-theme="dark"]{--fond:#121212;--panneau:#1c1c1a;--trait:#34332f;--texte:#ecebe6;--doux:#a19d92;--accent:#7fb0de;--mer:#161b20;--terre:#2a2925;--frontiere:#121212;
-  --r0:#4a3d2a;--r1:#7a5a33;--r2:#a8713f;--r3:#d08a4c;--r4:#f0ad6c;--prepare:#7fb0de;--bouge:#b99ad8;--oui:#5fbf86;--non:#e07070;--neutre:#8f8b80}
+  --r0:#4a3d2a;--r1:#7a5a33;--r2:#a8713f;--r3:#d08a4c;--r4:#f0ad6c;--prepare:#7fb0de;--bouge:#b99ad8;--oui:#5fbf86;--non:#e07070;--neutre:#8f8b80;--port:#5ec4c4}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--accent)}
@@ -34,6 +34,8 @@ a{color:var(--accent)}
 .pays:hover{opacity:.82}
 .pays.choisi{stroke:var(--texte);stroke-width:1.4}
 .point{cursor:pointer;stroke:var(--fond);stroke-width:1.2}
+.lien{fill:none;stroke-linecap:round;cursor:pointer;opacity:.75}.lien:hover{opacity:1}
+.port{cursor:pointer;stroke:var(--fond);stroke-width:1.2}
 .legende{position:absolute;left:12px;bottom:12px;background:var(--panneau);border:1px solid var(--trait);border-radius:10px;padding:8px 10px;font-size:12px;color:var(--doux);max-width:calc(100% - 24px)}
 .legende .barre{display:flex;margin:4px 0 2px}
 .legende .barre span{width:28px;height:10px}
@@ -68,14 +70,17 @@ section > p{color:var(--doux);margin:0 0 12px;max-width:780px}
 <body>
 <div class="tete">
   <h1>Atlas des possibles</h1>
-  <p>Ce que nos calculs voient venir dans le monde : les élections et décisions des 30 prochains jours, les questions qui se préparent, les séries qui viennent de bouger, la violence, les coupures et la censure d'Internet, les feux inhabituels. Tout est recalculé chaque nuit par nos propres programmes, sans prévision de foule ni cote de paris, et chaque test est écrit avant d'être calculé, qu'il gagne ou qu'il perde.</p>
+  <p>Ce que nos calculs voient venir dans le monde : les élections et décisions des 30 prochains jours, les questions qui se préparent, les séries qui viennent de bouger, la violence et la tension, les liens entre pays, les manifestations, les prix alimentaires, le trafic des ports et des détroits, les coupures et la censure d'Internet, les feux inhabituels. Tout est recalculé chaque nuit par nos propres programmes, sans prévision de foule ni cote de paris, et chaque test est écrit avant d'être calculé, qu'il gagne ou qu'il perde.</p>
   <div class="maj" id="maj"></div>
 </div>
 
-<div class="couches" id="fonds" role="radiogroup" aria-label="Colorer les pays selon"><span class="titre-couches">Colorer les pays selon</span></div>
+<div class="couches" id="themes" role="radiogroup" aria-label="Thème"><span class="titre-couches">Thème</span></div>
+<div class="couches" id="fonds" role="radiogroup" aria-label="Colorer les pays selon"><span class="titre-couches">Couleur des pays</span></div>
 <div class="couches" id="couches" role="group" aria-label="Points sur la carte"><span class="titre-couches">Points</span>
   <button type="button" data-c="prepare" aria-pressed="true"><span class="pastille" style="background:var(--prepare)"></span>Ce qui se prépare</button>
   <button type="button" data-c="bouge" aria-pressed="true"><span class="pastille" style="background:var(--bouge)"></span>Ce qui bouge</button>
+  <button type="button" data-c="liens" aria-pressed="false"><span class="pastille" style="background:var(--non);border-radius:2px;height:4px"></span>Liens entre pays</button>
+  <button type="button" data-c="commerce" aria-pressed="true"><span class="pastille" style="background:var(--port);border-radius:2px"></span>Ports et détroits</button>
 </div>
 
 <div class="scene">
@@ -104,24 +109,41 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const pc = p => p == null ? "–" : (p < 0.01 ? "< 1 %" : Math.round(100 * p) + " %");
 const MEC = {calendrier: "date prévue", attention: "en hausse dans l'actualité", seuil: "série qui saute", induction: "effet attendu d'un lien vérifié"};
-const couches = {prepare: true, bouge: true};
+const couches = {prepare: true, bouge: true, liens: false, commerce: true};
 // fonds de carte : une mesure par pays, ses paliers et sa légende ; « null » = pas de donnée (gris)
 const FONDS = {
-  a_venir: {nom: "Ce qui arrive (30 jours)", val: x => (x.a_venir?.length || 0) + (x.prepare?.length || 0), bornes: [1, 2, 4, 8],
+  a_venir: {theme: "calendrier", nom: "Ce qui arrive (30 jours)", val: x => (x.a_venir?.length || 0) + (x.prepare?.length || 0), bornes: [1, 2, 4, 8],
             leg: ["rien", "1", "2-3", "4-7", "8 et plus"], titre: "Élections, décisions et questions possibles des 30 prochains jours"},
-  conflit: {nom: "Violence observée", val: x => x.conflit ? (x.conflit.morts || 0) : null, bornes: [1, 25, 250, 1000],
+  conflit: {theme: "conflits", nom: "Violence observée", val: x => x.conflit ? (x.conflit.morts || 0) : null, bornes: [1, 25, 250, 1000],
             leg: ["0", "1-24", "25-249", "250-999", "1 000 et plus"], titre: "Morts de la violence organisée le dernier mois connu (UCDP)"},
-  coupures: {nom: "Coupures d'Internet", val: x => x.coupures, bornes: [1, 2, 5, 10],
-             leg: ["aucune", "1 jour", "2-4", "5-9", "10 jours et plus"], titre: "Jours de coupure d'Internet sur 30 jours (IODA ; pays suivis seulement)"},
-  censure: {nom: "Censure du réseau", val: x => x.censure ? x.censure.part : null, bornes: [0.001, 0.01, 0.05, 0.15],
-            leg: ["< 0,1 %", "0,1-1 %", "1-5 %", "5-15 %", "15 % et plus"], titre: "Part des tests OONI bloqués sur 30 jours (sites et applications)"},
-  feux: {nom: "Feux inhabituels", val: x => x.feux?.rapport ?? null, bornes: [1, 1.5, 2, 3],
-         leg: ["normal ou moins", "×1-1,5", "×1,5-2", "×2-3", "×3 et plus"], titre: "Incendies détectés sur 30 jours, par rapport aux mêmes semaines des années passées"},
-  tension: {nom: "Tension qui monte (ACLED)", val: x => x.tension == null ? null : [0, 2, 3, 4][x.tension], bornes: [1, 2, 3, 4],
+  tension: {theme: "conflits", nom: "Tension qui monte (ACLED)", val: x => x.tension == null ? null : [0, 2, 3, 4][x.tension], bornes: [1, 2, 3, 4],
             leg: ["stable ou en baisse", "", "hausse légère", "hausse marquée", "forte hausse"],
             titre: "Violence politique de 4 semaines récentes par rapport à l'année d'avant, en 4 crans (aucun chiffre publié)", cite: true},
-  couverture: {nom: "Notre couverture", val: x => x.couverture || 0, bornes: [1, 5, 15, 30],
+  force: {theme: "conflits", nom: "Usage de la force (30 jours)", val: x => x.militaire ? x.militaire.force : null, bornes: [1, 5, 20, 100],
+          leg: ["aucun", "1-4", "5-19", "20-99", "100 et plus"], titre: "Actes d'usage de la force entre États où le pays est acteur ou cible, sur 30 jours (GDELT)"},
+  relations: {theme: "liens", nom: "Relations tendues", val: x => x.relations ? x.relations.part_conflit : null, bornes: [0.1, 0.2, 0.3, 0.45],
+              leg: ["< 10 % de conflit", "10-20 %", "20-30 %", "30-45 %", "45 % et plus"], titre: "Part des gestes de conflit dans les relations du pays avec les autres, 2 derniers mois (GDELT)", liens: true},
+  coop: {theme: "liens", nom: "Coopération militaire (30 jours)", val: x => x.militaire ? x.militaire.coop_mil : null, bornes: [1, 3, 10, 30],
+         leg: ["aucune", "1-2", "3-9", "10-29", "30 et plus"], titre: "Actes de coopération militaire avec d'autres États, sur 30 jours (GDELT)", liens: true},
+  manifs: {theme: "societe", nom: "Manifestations en hausse", val: x => x.manifs == null ? null : [0, 2, 3, 4][x.manifs], bornes: [1, 2, 3, 4],
+           leg: ["stables ou en baisse", "", "hausse légère", "hausse marquée", "forte hausse"], titre: "Manifestations de 4 semaines récentes par rapport à l'année d'avant (GDELT, lieu de l'action)"},
+  sujets: {theme: "societe", nom: "De quoi parlent nos briefs", val: x => (x.sujets || []).reduce((s, e) => s + e[1], 0) || null, bornes: [1, 3, 8, 20],
+           leg: ["rien", "1-2", "3-7", "8-19", "20 et plus"], titre: "Mentions du pays dans nos briefs des 30 derniers jours, par écosystème (touche un pays pour le détail)"},
+  alimentaire: {theme: "economie", nom: "Inflation alimentaire", val: x => x.alimentaire ? x.alimentaire.inflation : null, bornes: [3, 6, 10, 20],
+                leg: ["moins de 3 %", "3-6 %", "6-10 %", "10-20 %", "20 % et plus"], titre: "Hausse des prix alimentaires sur un an, dernier mois connu (Banque mondiale, prix en temps réel ; 65 pays suivis)"},
+  stats: {theme: "economie", nom: "Statistiques à paraître", val: x => (x.a_venir || []).filter(e => /statisti|banque centrale|BCE|Fed/i.test(e.famille + " " + e.nom)).length || null, bornes: [1, 2, 4, 8],
+          leg: ["aucune", "1", "2-3", "4-7", "8 et plus"], titre: "Statistiques officielles et décisions de banque centrale des 30 prochains jours"},
+  coupures: {theme: "reseau", nom: "Coupures d'Internet", val: x => x.coupures, bornes: [1, 2, 5, 10],
+             leg: ["aucune", "1 jour", "2-4", "5-9", "10 jours et plus"], titre: "Jours de coupure d'Internet sur 30 jours (IODA ; pays suivis seulement)"},
+  censure: {theme: "reseau", nom: "Censure du réseau", val: x => x.censure ? x.censure.part : null, bornes: [0.001, 0.01, 0.05, 0.15],
+            leg: ["< 0,1 %", "0,1-1 %", "1-5 %", "5-15 %", "15 % et plus"], titre: "Part des tests OONI bloqués sur 30 jours (sites et applications)"},
+  feux: {theme: "reseau", nom: "Feux inhabituels", val: x => x.feux?.rapport ?? null, bornes: [1, 1.5, 2, 3],
+         leg: ["normal ou moins", "×1-1,5", "×1,5-2", "×2-3", "×3 et plus"], titre: "Incendies détectés sur 30 jours, par rapport aux mêmes semaines des années passées"},
+  couverture: {theme: "nous", nom: "Notre couverture", val: x => x.couverture || 0, bornes: [1, 5, 15, 30],
                leg: ["aucun", "1-4", "5-14", "15-29", "30 et plus"], titre: "Compartiments de notre carte des écosystèmes qui concernent le pays"}};
+const THEMES = {calendrier: "Calendrier", conflits: "Conflits", liens: "Liens entre pays", societe: "Société", economie: "Économie",
+                reseau: "Internet et environnement", nous: "Notre couverture"};
+let theme = "calendrier";
 let fond = "a_venir";
 let A, PAYS, monde, choisi = null;
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
@@ -133,9 +155,9 @@ Promise.all([fetch("atlas.json", {cache: "no-store"}).then(r => r.json()), fetch
   A = a; PAYS = p; monde = topojson.feature(w, w.objects.countries);
   const c = A.conflit || {};
   $("maj").textContent = `Mis à jour le ${(A.genere || "").slice(0, 10)} · questions possibles du ${A.possibles?.date || "?"} · violence observée en ${c.mois_info || "?"}`;
-  if (!A.tension) document.querySelector('#fonds [data-f="tension"]')?.remove();   // pas encore de crans ACLED
+  boutonsFonds();
   chiffres(); tests(); dessiner(); legende();
-  $("sources").innerHTML = `Violence observée : morts de la violence organisée (État, groupes armés, contre les civils) comptés par l'UCDP (Uppsala Conflict Data Program, licence CC BY 4.0), chiffres provisoires du mois. La couche de prévision du risque arrivera avec notre nouveau modèle, qui égale le système universitaire VIEWS sur 2022-2025 : notre ancien modèle ne tenait pas la comparaison, il n'est donc pas montré ici. Calendrier : registre des moments (calendriers officiels) et élections (Wikidata). Coupures d'Internet : IODA (Georgia Tech), pays suivis seulement. Censure : OONI (tests de sites et d'applications, mesures confirmées). Feux : détections satellite (NASA FIRMS). ${A.tension ? `Tension qui monte : ${esc(A.tension.citation)} ; ${esc(A.tension.filtres)} ; ${esc(A.tension.transformation)}. Seul ce cran sort de notre serveur, les données ACLED n'y sont pas. ` : ""}Ce qui se prépare et ce qui bouge : <a href="possibles.html">questions possibles</a> du jour ; ${A.possibles?.sans_pays || 0} sur ${A.possibles?.total || 0} ne sont rattachées à aucun pays (thèmes mondiaux) et n'apparaissent pas sur la carte.`;
+  $("sources").innerHTML = `Violence observée : morts de la violence organisée (État, groupes armés, contre les civils) comptés par l'UCDP (Uppsala Conflict Data Program, licence CC BY 4.0), chiffres provisoires du mois. La couche de prévision du risque arrivera avec notre nouveau modèle, qui égale le système universitaire VIEWS sur 2022-2025 : notre ancien modèle ne tenait pas la comparaison, il n'est donc pas montré ici. Calendrier : registre des moments (calendriers officiels) et élections (Wikidata). Coupures d'Internet : IODA (Georgia Tech), pays suivis seulement. Censure : OONI (tests de sites et d'applications, mesures confirmées). Feux : détections satellite (NASA FIRMS). ${A.tension ? `Tension qui monte : ${esc(A.tension.citation)} ; ${esc(A.tension.filtres)} ; ${esc(A.tension.transformation)}. Seul ce cran sort de notre serveur, les données ACLED n'y sont pas. ` : ""}Liens, usage de la force, coopération militaire et manifestations : GDELT (projet GDELT, données ouvertes), comptes de gestes rapportés par la presse mondiale, non de faits vérifiés un à un ; manifestations jusqu'à la semaine du ${esc(A.manifs_semaine_fin || "?")}. Inflation alimentaire : Banque mondiale, prix alimentaires en temps réel (RTFP, données ouvertes). Ports et détroits : FMI PortWatch (passages de navires repérés par satellite). Sujets : nos briefs, classés par écosystème de la carte. Ce qui se prépare et ce qui bouge : <a href="possibles.html">questions possibles</a> du jour ; ${A.possibles?.sans_pays || 0} sur ${A.possibles?.total || 0} ne sont rattachées à aucun pays (thèmes mondiaux) et n'apparaissent pas sur la carte.`;
 }).catch(e => { $("maj").textContent = "Données indisponibles : " + e; });
 
 function a3De(f) { const x = PAYS[String(f.id).padStart(3, "0")]; return x ? x.a3 : null; }
@@ -148,6 +170,8 @@ function dessiner() {
   const proj = d3.geoNaturalEarth1().fitExtent([[6, 6], [L - 6, H - 6]], {type: "Sphere"});
   const chemin = d3.geoPath(proj), g = svg.append("g");
   g.append("path").attr("d", chemin({type: "Sphere"})).attr("fill", css("--mer"));
+  svg.append("clipPath").attr("id", "sphere").append("path").attr("d", chemin({type: "Sphere"}));
+  g.attr("clip-path", "url(#sphere)");
   g.selectAll("path.pays").data(monde.features).join("path").attr("class", "pays").attr("d", chemin)
     .style("fill", f => { const x = A.pays[a3De(f)]; const F = FONDS[fond]; return x ? teinte(F.val(x), F.bornes) : null; })
     .classed("choisi", f => a3De(f) && a3De(f) === choisi)
@@ -163,14 +187,44 @@ function dessiner() {
     if (couches.prepare && x.prepare.length) pts.push({a3, cx: cx - 4, cy, n: x.prepare.length, c: css("--prepare")});
     if (couches.bouge && x.bouge.length) pts.push({a3, cx: cx + 4, cy, n: x.bouge.length, c: css("--bouge")});
   }
+  // liens entre pays (GDELT) : épaisseur = nombre de gestes, couleur = part de conflit
+  if (couches.liens) {
+    const centre = {};
+    for (const f of monde.features) { const a3 = a3De(f); if (a3) centre[a3] = d3.geoCentroid(f); }
+    const max = d3.max(A.liens || [], l => l.evenements) || 1;
+    const coul = l => css(l.conflit >= 0.35 ? "--non" : l.conflit >= 0.2 ? "--neutre" : "--accent");
+    g.selectAll("path.lien").data((A.liens || []).filter(l => centre[l.a] && centre[l.b]).slice(0, 30)).join("path").attr("class", "lien")
+      .attr("d", l => {   // courbe simple entre les deux pays (lisible ; pas le grand cercle, qui passe par le pôle)
+        const [x1, y1] = proj(centre[l.a]), [x2, y2] = proj(centre[l.b]), d = Math.hypot(x2 - x1, y2 - y1);
+        return `M${x1},${y1} Q${(x1 + x2) / 2},${(y1 + y2) / 2 - 0.18 * d} ${x2},${y2}`; })
+      .attr("stroke", coul).attr("stroke-width", l => 0.8 + 5 * Math.sqrt(l.evenements / max))
+      .on("mousemove", (ev, l) => bulleTexte(ev, `<b>${esc(nomDe(l.a))} – ${esc(nomDe(l.b))}</b><br>${l.evenements.toLocaleString("fr-FR")} gestes en 2 mois (GDELT)<br>conflit : ${pc(l.conflit)}${l.conflit_avant != null ? ` (avant : ${pc(l.conflit_avant)})` : ""}${l.rythme ? `<br>rythme : ×${l.rythme.toLocaleString("fr-FR")} par rapport aux 6 mois d'avant` : ""}`))
+      .on("mouseleave", () => { $("bulle").style.display = "none"; });
+  }
   g.selectAll("circle.point").data(pts).join("circle").attr("class", "point").attr("cx", d => d.cx).attr("cy", d => d.cy)
     .attr("r", d => 4 + 2.5 * Math.sqrt(d.n)).attr("fill", d => d.c)
     .on("mousemove", (ev, d) => bulle(ev, d.a3)).on("mouseleave", () => { $("bulle").style.display = "none"; })
     .on("click", (ev, d) => ouvrir(d.a3));
+  // ports et détroits (FMI PortWatch) : carré = port, losange = détroit ; couleur = trafic de la semaine contre les 8 d'avant
+  if (couches.commerce) {
+    const C = (A.commerce || []).map(c => ({...c, xy: proj([c.lon, c.lat])}));
+    g.selectAll("rect.port").data(C).join("rect").attr("class", "port")
+      .attr("x", c => c.xy[0] - 5).attr("y", c => c.xy[1] - 5).attr("width", 10).attr("height", 10)
+      .attr("transform", c => c.genre === "détroit" ? `rotate(45 ${c.xy[0]} ${c.xy[1]})` : null)
+      .attr("fill", c => css(c.ecart == null ? "--neutre" : c.ecart <= -0.15 ? "--non" : c.ecart >= 0.15 ? "--oui" : "--port"))
+      .on("mousemove", (ev, c) => bulleTexte(ev, `<b>${esc(c.nom)}</b> (${esc(c.genre)})<br>${c.par_jour.toLocaleString("fr-FR")} ${c.genre === "port" ? "escales" : "passages"} par jour la dernière semaine${c.ecart != null ? `<br>${c.ecart >= 0 ? "+" : ""}${Math.round(100 * c.ecart)} % par rapport aux 8 semaines d'avant` : ""}<br><small>jusqu'au ${esc(c.jusquau)} · FMI PortWatch</small>`))
+      .on("mouseleave", () => { $("bulle").style.display = "none"; });
+  }
   svg.call(d3.zoom().scaleExtent([1, 8]).translateExtent([[0, 0], [L, H]]).on("zoom", ev => g.attr("transform", ev.transform)));
 }
 
 function nomDe(a3, defaut) { return A.pays[a3]?.nom || Object.values(PAYS).find(x => x.a3 === a3)?.fr || defaut || a3 || "?"; }
+
+function bulleTexte(ev, html) {
+  const b = $("bulle"), r = $("carte").getBoundingClientRect();
+  b.innerHTML = html; b.style.display = "block";
+  b.style.left = Math.min(ev.clientX - r.left + 12, r.width - 250) + "px"; b.style.top = (ev.clientY - r.top + 12) + "px";
+}
 
 function bulle(ev, a3, f) {
   const b = $("bulle"), x = A.pays[a3], r = $("carte").getBoundingClientRect();
@@ -195,7 +249,13 @@ function ouvrir(a3, defaut) {
       x.censure ? `Censure du réseau : ${(100 * x.censure.part).toLocaleString("fr-FR", {maximumFractionDigits: 1})} % des tests bloqués` : null,
       x.feux ? `Feux : ${x.feux.n.toLocaleString("fr-FR")} détections sur 30 jours${x.feux.rapport ? ` (×${x.feux.rapport.toLocaleString("fr-FR")} par rapport à d'habitude)` : ""}` : null,
       x.tension != null && A.tension ? `Tension (ACLED) : ${A.tension.crans[x.tension]}` : null,
+      x.relations ? `Relations avec les autres pays : ${pc(x.relations.part_conflit)} de gestes de conflit en 2 mois (GDELT)` : null,
+      x.militaire ? `30 jours : ${x.militaire.force} acte(s) d'usage de la force, ${x.militaire.coop_mil} de coopération militaire (GDELT)` : null,
+      x.manifs != null ? `Manifestations : ${["stables ou en baisse", "hausse légère", "hausse marquée", "forte hausse"][x.manifs]} (GDELT)` : null,
+      x.alimentaire ? `Prix alimentaires : ${x.alimentaire.inflation >= 0 ? "+" : ""}${x.alimentaire.inflation.toLocaleString("fr-FR")} % sur un an (${x.alimentaire.mois})` : null,
       `Notre couverture : ${x.couverture || 0} compartiment(s) de la carte`].filter(Boolean).map(esc).join("<br>")}</p>
+    ${(x.sujets || []).length ? `<h3>De quoi parlent nos briefs (30 jours)</h3><p style="font-size:14px;margin:0">${x.sujets.map(([e, n]) => `${esc(A.ecosystemes?.[e] || e)} : ${n}`).join("<br>")}</p>` : ""}
+    ${(() => { const L = (A.liens || []).filter(l => l.a === a3 || l.b === a3).slice(0, 5); return L.length ? `<h3>Liens les plus suivis</h3><p style="font-size:14px;margin:0">${L.map(l => `${esc(nomDe(l.a === a3 ? l.b : l.a))} : ${l.evenements.toLocaleString("fr-FR")} gestes, ${pc(l.conflit)} de conflit`).join("<br>")}</p>` : ""; })()}
     <h3>Questions possibles</h3>${x.prepare.length ? x.prepare.slice(0, 6).map(e => item(e, "prepare")).join("") : `<p class="vide">Rien de daté ni de soudain pour l'instant.</p>`}
     <h3>Ce qui bouge</h3>${x.bouge.length ? x.bouge.slice(0, 6).map(e => item(e, "bouge")).join("") : `<p class="vide">Aucune série au comportement inhabituel.</p>`}
     <p style="margin-top:14px;font-size:13px"><a href="possibles.html">Toutes les questions possibles →</a></p>`;
@@ -204,7 +264,7 @@ function ouvrir(a3, defaut) {
 
 function legende() {
   const F = FONDS[fond];
-  $("legende").innerHTML = `${esc(F.titre)}<div class="barre">${["--r0", "--r1", "--r2", "--r3", "--r4"].map(v => `<span style="background:var(${v})"></span>`).join("")}<span style="background:var(--terre);margin-left:6px"></span></div>${esc(F.leg[0])} → ${esc(F.leg[4])} · gris : pas de donnée<br>${F.cite && A.tension ? `Source : <a href="https://acleddata.com">${esc(A.tension.citation)}</a>, semaines jusqu'au ${esc(A.tension.semaine_fin)} ; données transformées par nous, non approuvées par ACLED<br>` : ""}<span class="pastille" style="background:var(--prepare);width:9px;height:9px"></span> se prépare · <span class="pastille" style="background:var(--bouge);width:9px;height:9px"></span> bouge`;
+  $("legende").innerHTML = `${esc(F.titre)}<div class="barre">${["--r0", "--r1", "--r2", "--r3", "--r4"].map(v => `<span style="background:var(${v})"></span>`).join("")}<span style="background:var(--terre);margin-left:6px"></span></div>${esc(F.leg[0])} → ${esc(F.leg[4])} · gris : pas de donnée<br>${F.cite && A.tension ? `Source : <a href="https://acleddata.com">${esc(A.tension.citation)}</a>, semaines jusqu'au ${esc(A.tension.semaine_fin)} ; données transformées par nous, non approuvées par ACLED<br>` : ""}<span class="pastille" style="background:var(--prepare);width:9px;height:9px"></span> se prépare · <span class="pastille" style="background:var(--bouge);width:9px;height:9px"></span> bouge${couches.liens ? `<br>liens : <span style="color:var(--accent)">━</span> coopération · <span style="color:var(--neutre)">━</span> mixte · <span style="color:var(--non)">━</span> tendu (épaisseur = volume)` : ""}${couches.commerce ? `<br>■ port · ◆ détroit : <span style="color:var(--non)">baisse</span> · <span style="color:var(--port)">normal</span> · <span style="color:var(--oui)">hausse</span> du trafic` : ""}`;
 }
 
 function chiffres() {
@@ -222,8 +282,24 @@ function tests() {
     <h3><a href="${esc(t.lien)}" target="_blank" rel="noopener">${esc(t.titre)}</a></h3><p>${esc(t.verdict)}</p></div>`).join("") || "<p>Aucun verdict pour l'instant.</p>";
 }
 
-$("fonds").insertAdjacentHTML("beforeend", Object.entries(FONDS).map(([k, F]) =>
-  `<button type="button" role="radio" data-f="${k}" aria-checked="${k === fond}">${esc(F.nom)}</button>`).join(""));
+function boutonsFonds() {
+  for (const x of $("fonds").querySelectorAll("button")) x.remove();
+  $("fonds").insertAdjacentHTML("beforeend", Object.entries(FONDS).filter(([k, F]) => F.theme === theme && (k !== "tension" || !A || A.tension)).map(([k, F]) =>
+    `<button type="button" role="radio" data-f="${k}" aria-checked="${k === fond}">${esc(F.nom)}</button>`).join(""));
+}
+$("themes").insertAdjacentHTML("beforeend", Object.entries(THEMES).map(([k, t]) =>
+  `<button type="button" role="radio" data-t="${k}" aria-checked="${k === theme}">${esc(t)}</button>`).join(""));
+$("themes").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  theme = b.dataset.t;
+  for (const x of $("themes").querySelectorAll("button")) x.setAttribute("aria-checked", String(x === b));
+  fond = Object.entries(FONDS).find(([k, F]) => F.theme === theme && (k !== "tension" || A?.tension))[0];
+  const lb = document.querySelector('#couches [data-c="liens"]');
+  couches.liens = theme === "liens";
+  lb.setAttribute("aria-pressed", String(couches.liens));
+  boutonsFonds(); if (A) { dessiner(); legende(); }
+});
+boutonsFonds();
 $("fonds").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
   fond = b.dataset.f;
@@ -232,7 +308,7 @@ $("fonds").addEventListener("click", e => {
 });
 document.getElementById("couches").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
-  couches[b.dataset.c] = !couches[b.dataset.c]; b.setAttribute("aria-pressed", String(couches[b.dataset.c])); dessiner();
+  couches[b.dataset.c] = !couches[b.dataset.c]; b.setAttribute("aria-pressed", String(couches[b.dataset.c])); dessiner(); legende();
 });
 let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => A && dessiner(), 150); });
 </script>
