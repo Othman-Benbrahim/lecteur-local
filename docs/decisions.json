@@ -265,6 +265,38 @@
    "etat": "fait",
    "fait": "ajout au préenregistrement micro-hypotheses.md : F1 même quantité non testée (série transformée, gestes A→B/B→A, trafic d'un même port ou détroit PortWatch, même lieu par deux sources météo, même taux par deux sources), F2 retard 0 → « co-mouvement » (jamais à rebours), F3 mesure proposée gardée si son adresse répond (motif sinon, retirée des pistes) ; page micro-hypothèses : co-mouvement affiché, mesures rejetées retirées ; retenu : GSCPI (Fed de New York, mensuel depuis 1998) en première série de « Chaînes d'approvisionnement » (collecte_gscpi.py, mercredi 23 h 41) ; relecture indépendante appliquée (règle de lieu limitée à PortWatch, préfixes PortWatch unifiés, statuts déjà écrits jamais réécrits, openpyxl) ; GSCPI collecté sur le serveur le 14/12 : 347 mois, de janvier 1998 à novembre 2026 (la Fed sert un ancien .xls sous le nom .xlsx, dates en texte)",
    "reste": "premier lot avec les filtres (prochain passage) ; non retenus : trêve Russie-Ukraine → pétrole reste en ombre, sans promotion"
+  },
+  {
+   "date": "2026-12-15",
+   "sujet": "Suivi valide à tout moment et puissance des bancs (veille du 15/12, n°10 et n°4)",
+   "source": "conversation du 15/12, 10 h 49 (« On fait le 1 et le 2 »)",
+   "etat": "fait",
+   "fait": "suivi_continu.py : pari contre « l'écart moyen vaut au moins m » (Waudby-Smith et Ramdas), rejet et borne haute valables même en regardant après chaque donnée, pour les PROCHAINS préenregistrements ; puissance_bancs.py (simulation, registre/puissance-bancs.json) : avec un écart-type réaliste de 0,15 à 0,19 par question, 100 questions ne montrent un écart de Brier de 0,01 que dans 7 % des cas (0,02 : 27 %) ; il faudrait environ 3 000 questions pour 0,01 et 470 à 1 000 pour 0,02 ; le suivi continu coûte de la puissance sur de petits échantillons ; le verdict 2 du banc des dossiers (taux de base contre 0,25 à 50 questions) est atteint dans 94 à 98 % des cas, donc peu exigeant ; aucun banc lancé n'est modifié. Trouvé en préparant : le banc des dossiers n'avait aucune candidate depuis le 13/12 (chaque dossier réécrit prenait la date du jour, donc jamais « antérieur » à une question) ; corrigé : copie datée de l'état des dossiers chaque jour (privée, 30 jours), le banc lit l'état du dernier jour avant la création de la question",
+   "reste": "premiers candidats du banc des dossiers attendus pour les questions créées à partir du 16/12 ; utiliser ces chiffres pour dimensionner les prochains préenregistrements"
+  },
+  {
+   "date": "2026-12-15",
+   "sujet": "Banc des dossiers : verdict 1 à 250 questions (barre 0,03)",
+   "source": "conversation du 15/12, 11 h 08 (« Oui, bon on fait ça pour tester »)",
+   "etat": "fait",
+   "fait": "amendement de dossiers-possibles.md avant toute prévision : verdict 1 dès 250 questions résolues, B gagne si la borne haute de l'intervalle à 95 % de (Brier B − Brier A) est sous 0 (≈ 84 % de chances de voir un vrai gain de 0,03) ; un « non » se lit « gain probablement inférieur à 0,03, pas assez utile » ; verdict 2 inchangé ; coût nul (modèle local)",
+   "reste": "verdict 1 dans plusieurs mois (rythme : quelques questions Manifold par jour avec dossier, résolutions lointaines)"
+  },
+  {
+   "date": "2026-12-15",
+   "sujet": "Chercheur de mesures des micro-hypothèses branché sur Keenable",
+   "source": "conversation du 15/12, 11 h 23 (« branche la recherche du modèle à Keenable si ce n'est déjà fait »)",
+   "etat": "fait",
+   "fait": "les puits des hypothèses grises utilisaient déjà Keenable ; le chercheur de mesures manquantes des micro-hypothèses répondait de mémoire (adresses inventées) : il cherche désormais par Keenable et choisit dans les résultats (procédure de puits_grises.chercher_puits), et ne retombe sur la mémoire du modèle que si la recherche ne donne rien, en le disant (« par ») ; le trafic de conteneurs de Singapour (data.gov.sg) était déjà branché depuis le 13/12 sur « Ports et terminaux »",
+   "reste": ""
+  },
+  {
+   "date": "2026-12-15",
+   "sujet": "Banc foule de modèles et extrémisation (méthodes des superprévisionnistes, tests 3 et 4)",
+   "source": "préenregistrement foule-extremisation.md, validé le 15/12 à 11 h 42 ; document « Méthodes des superprévisionnistes comparées aux nôtres »",
+   "etat": "en_cours",
+   "fait": "banc_foule.py (chaque jour à 5 h 47 UTC) : jusqu'à 20 nouvelles questions oui/non de Manifold, Qwen (Q) et Gemma (G) locaux, moyenne M, extrémisation E (facteur 1,3 sur logit) scellées ; contrôles d'intégrité fixés d'avance (prévision avant résolution à l'heure près, aucun doublon, échecs < 20 %, issues autres comptées) ; verdicts à 250 résolues (borne haute < 0), figés d'un bloc ; mesures arrondi et penchant vers le oui ; relecture indépendante appliquée (questions déjà résolues écartées avant de sceller, panne de modèle ≠ échec, relevé des issues tournant)",
+   "reste": "verdicts à 250 questions résolues ; si E gagne, préenregistrement à part pour la moyenne AB du bot ; test 5 (mises à jour fréquentes) plus tard"
   }
  ]
 }
