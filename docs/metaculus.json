@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-15T07:21+00:00",
+ "genere_le": "2026-12-15T09:21+00:00",
  "stats": {
-  "questions": 212,
+  "questions": 214,
   "binaires": 83,
-  "ouvertes": 130,
+  "ouvertes": 132,
   "a_relever": 3,
   "resolues": 79,
   "resolues_binaires": 34,
@@ -3068,6 +3068,18 @@
    "statut": "ouverte"
   },
   {
+   "id": "47360",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will the Paraná River level at the Santa Fe port be on 25 December 2026?",
+   "url": "https://www.metaculus.com/questions/47109",
+   "echeance": "2026-12-25",
+   "prevision_texte": "médiane ≈ 5.45",
+   "date_prevision": "2026-12-15",
+   "statut": "ouverte"
+  },
+  {
    "id": "47196",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -3359,6 +3371,18 @@
    "url": "https://www.metaculus.com/questions/47108",
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 5",
+   "date_prevision": "2026-12-15",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47361",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "Which film will post the highest domestic box office gross on Christmas Day 2026 (Friday, December 25), excluding Avengers: Doomsday?",
+   "url": "https://www.metaculus.com/questions/47110",
+   "echeance": "2026-12-26",
+   "prevision_texte": "Dune: Part Three (46%)",
    "date_prevision": "2026-12-15",
    "statut": "ouverte"
   },
@@ -5229,9 +5253,9 @@
   }
  ],
  "cheminement": {
-  "releves": 82,
+  "releves": 84,
   "releves_ecartes": 5,
-  "questions_relevees": 96,
+  "questions_relevees": 98,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -5244,7 +5268,7 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00059,
+    "cout_par_question": 0.00058,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
     "part": 0.0059
@@ -5258,10 +5282,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.01011,
+    "cout_par_question": 0.0099,
     "appels_par_question": 1.1,
     "prix_inconnu": false,
-    "part": 0.1008
+    "part": 0.1002
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -5285,10 +5309,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.003,
+    "cout_par_question": 0.00294,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0299
+    "part": 0.0297
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -5299,10 +5323,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.0046,
+    "cout_par_question": 0.0045,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0459
+    "part": 0.0455
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -5313,10 +5337,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.01897,
+    "cout_par_question": 0.01858,
     "appels_par_question": 3.0,
     "prix_inconnu": false,
-    "part": 0.1892
+    "part": 0.188
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -5329,10 +5353,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00473,
+    "cout_par_question": 0.00463,
     "appels_par_question": 2.4,
     "prix_inconnu": false,
-    "part": 0.0472
+    "part": 0.0468
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -5357,10 +5381,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00178,
+    "cout_par_question": 0.00174,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0177
+    "part": 0.0176
    },
    {
     "cle": "alphabet_bot._critique",
@@ -5372,7 +5396,7 @@
      "qwen3.8:27b"
     ],
     "cout_par_question": 0.0,
-    "appels_par_question": 0.5,
+    "appels_par_question": 0.4,
     "prix_inconnu": true,
     "part": 0.0
    },
@@ -5385,10 +5409,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00081,
-    "appels_par_question": 0.4,
+    "cout_par_question": 0.00079,
+    "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0081
+    "part": 0.008
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -5402,10 +5426,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00232,
+    "cout_par_question": 0.00227,
     "appels_par_question": 1.5,
     "prix_inconnu": false,
-    "part": 0.0231
+    "part": 0.023
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -5416,10 +5440,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00116,
-    "appels_par_question": 0.6,
+    "cout_par_question": 0.00114,
+    "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0116
+    "part": 0.0115
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -5427,14 +5451,15 @@
     "phase": "autre",
     "nature": "modèle",
     "modeles": [
+     "deepseek-v4-pro:cloud",
      "gpt-5-mini",
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00132,
-    "appels_par_question": 0.6,
+    "cout_par_question": 0.00129,
+    "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0132
+    "part": 0.0131
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -5444,10 +5469,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03832,
+    "cout_par_question": 0.03815,
     "appels_par_question": 2.8,
     "prix_inconnu": false,
-    "part": 0.3821
+    "part": 0.386
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -5458,7 +5483,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00227,
+    "cout_par_question": 0.00223,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
     "part": 0.0226
@@ -5472,10 +5497,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00512,
+    "cout_par_question": 0.00501,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0511
+    "part": 0.0507
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -5486,10 +5511,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00121,
+    "cout_par_question": 0.00119,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0121
+    "part": 0.012
    },
    {
     "cle": "main.run_research",
@@ -5501,10 +5526,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00066,
+    "cout_par_question": 0.00064,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.0066
+    "part": 0.0065
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -5516,10 +5541,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00257,
-    "appels_par_question": 1.3,
+    "cout_par_question": 0.00252,
+    "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0256
+    "part": 0.0255
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -5543,7 +5568,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00051,
+    "cout_par_question": 0.0005,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
     "part": 0.0051
@@ -5562,11 +5587,11 @@
     "part": 0.0002
    }
   ],
-  "cout_modele_par_question": 0.1003,
+  "cout_modele_par_question": 0.0988,
   "cout_par_question": {
-   "moyenne": 0.1102,
-   "moyenne_comptee_avant_correction": 0.175,
-   "n": 203,
+   "moyenne": 0.1094,
+   "moyenne_comptee_avant_correction": 0.1735,
+   "n": 205,
    "lignes_corrigees": 111
   },
   "decision": {
@@ -5582,7 +5607,7 @@
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 98,
+    "adresses du texte": 100,
     "keenable": 15
    },
    "recherches_classe_reference": {
