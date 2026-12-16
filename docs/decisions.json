@@ -1,6 +1,6 @@
 {
  "role": "Registre des décisions validées par l'auteur (2026-12-13, après la reprévision sur annonce restée inachevée). Claude le relit au début de chaque séance et le met à jour à chaque construction. État : fait, en_cours, a_faire, attente (données ou rappel daté).",
- "mis_a_jour": "2026-12-13",
+ "mis_a_jour": "2026-12-16",
  "decisions": [
   {
    "date": "2026-12-13",
@@ -297,6 +297,30 @@
    "etat": "en_cours",
    "fait": "banc_foule.py (chaque jour à 5 h 47 UTC) : jusqu'à 20 nouvelles questions oui/non de Manifold, Qwen (Q) et Gemma (G) locaux, moyenne M, extrémisation E (facteur 1,3 sur logit) scellées ; contrôles d'intégrité fixés d'avance (prévision avant résolution à l'heure près, aucun doublon, échecs < 20 %, issues autres comptées) ; verdicts à 250 résolues (borne haute < 0), figés d'un bloc ; mesures arrondi et penchant vers le oui ; relecture indépendante appliquée (questions déjà résolues écartées avant de sceller, panne de modèle ≠ échec, relevé des issues tournant)",
    "reste": "verdicts à 250 questions résolues ; si E gagne, préenregistrement à part pour la moyenne AB du bot ; test 5 (mises à jour fréquentes) plus tard"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Sonde d'accès : WFP HungerMap, Frontex, ILOSTAT (repérés dans l'annuaire osintguide.com)",
+   "source": "accord de l'auteur, 16/12 à 3 h 09 (« Vérifie le 1, 2, 3 »)",
+   "etat": "en_cours",
+   "fait": "serveur/sondes/sonde_faim_frontex_ilo.py et tâche sonde_faim_frontex_ilo : robots.txt brut des six hôtes, puis quelques adresses seulement si robots.txt l'autorise ; rien d'écrit ; 16/12 3 h 23, décision de l'auteur : HungerMap gardé sur le serveur seulement, rien d'affiché (comme ACLED ; conditions du PAM : usage personnel et non commercial, pas de redistribution ni d'œuvre dérivée)",
+   "reste": "lire le résultat de la sonde (robots.txt, adresse de données) ; si robots.txt l'autorise : collecte HungerMap sur le serveur, rien de publié ; Frontex et ILOSTAT selon la sonde"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Volatilité asymétrique (haut et bas séparés) contre la brique des prix",
+   "source": "accord de l'auteur, 16/12 à 3 h 54 (« Allez on le teste »), idée du dépôt NQ-stats-MX/standard-deviation-and-vol-scaled-engine",
+   "etat": "fait",
+   "fait": "préenregistrement VALIDÉ par l'auteur le 16/12 à 4 h 00 (preenregistrements/volatilite-asymetrique.md), précisions techniques écrites avant tout calcul ; passe unique 16/12 (16 s) : 4 contrôles d'intégrité passés ; A1 δ +0,0016 [−0,0018 ; +0,0050], A2 δ +0,0039 [−0,0024 ; +0,0102], p de Holm 1,0 : aucun bras ne bat la brique, dossier fermé (registre/volatilite-asymetrique.json)",
+   "reste": "rien"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Tests en échec depuis le 16/12 (courriels « Run failed ») : test dépendant du calendrier",
+   "source": "demande de l'auteur, 16/12 6 h 56 (« tu peux corriger cela ? »)",
+   "etat": "fait",
+   "fait": "tests/test_lecture_enonce.py::test_bot_chemin_complet_jusqu_au_texte_poste : le bot prend la date du jour, les faux prix s'arrêtent le 2026-12-10 ; au-delà de 5 jours la brique les jugeait trop anciens. Le « jour » du bot est figé au 2026-12-11 dans ce test ; code du bot inchangé",
+   "reste": "rien"
   }
  ]
 }

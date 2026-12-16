@@ -7,87 +7,40 @@
   "dernieres": []
  },
  "liste": {
-  "date": "2026-12-15",
-  "calcule_le": "2026-12-15T04:34:19Z",
+  "date": "2026-12-16",
+  "calcule_le": "2026-12-16T04:35:27Z",
   "preenregistrement": "preenregistrements/questions-possibles.md",
   "comptes": {
-   "calendrier": 3,
-   "attention": 57,
-   "seuil": 30,
+   "calendrier": 1,
+   "attention": 59,
+   "seuil": 26,
    "induction": 1,
-   "nouveaux_episodes": 16,
+   "nouveaux_episodes": 10,
    "series_suivies": 249,
-   "series_recentes": 215,
+   "series_recentes": 198,
    "liens_verifies": 9,
-   "questions_externes_connues": 952
+   "questions_externes_connues": 1321
   },
   "possibles": [
    {
-    "id": "moment:2026-12-18:réunion de politique monétaire de la Banque du Japon",
+    "id": "moment:2027-01-01:2027 Taiwanese legislative by-elections",
     "mecanisme": "calendrier",
-    "nom": "réunion de politique monétaire de la Banque du Japon",
+    "nom": "2027 Taiwanese legislative by-elections",
     "mots": [
-     "Bank of Japan",
-     "BoJ",
-     "Ueda"
+     "Taiwanese"
     ],
-    "pourquoi": "moment le 2026-12-18 ; en hausse ×3.03",
-    "jusquau": "2026-12-18",
-    "compartiment": null,
-    "famille": "Banque centrale",
-    "source_resolution": "communiqué de décision de la banque centrale (https://www.federalreserve.gov/newsevents/pressreleases.htm ; https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html ; https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes ; https://www.boj.or.jp/en/mopo/mpmdeci/index.htm)",
-    "tournures": [
-     "La banque centrale changera-t-elle son taux directeur le 2026-12-18 ?",
-     "Quel sera le taux directeur après la réunion du 2026-12-18 ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 6
-   },
-   {
-    "id": "moment:2026-12-27:2026 Serbian presidential election",
-    "mecanisme": "calendrier",
-    "nom": "2026 Serbian presidential election",
-    "mots": [
-     "Serbian"
-    ],
-    "pourquoi": "moment le 2026-12-27 ; en hausse ×2.65",
-    "jusquau": "2026-12-27",
-    "compartiment": null,
-    "famille": "Élection",
-    "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
-    "tournures": [
-     "Un événement marquant sur « 2026 Serbian presidential election » d'ici le 2026-12-27 ?"
-    ],
-    "formes_apprises": [
-     [
-      "evenement",
-      1
-     ]
-    ],
-    "articles_17j": 46
-   },
-   {
-    "id": "moment:2027-01-01:2027 Serbian presidential election",
-    "mecanisme": "calendrier",
-    "nom": "2027 Serbian presidential election",
-    "mots": [
-     "Serbian"
-    ],
-    "pourquoi": "moment le 2027-01-01 ; en hausse ×2.65",
+    "pourquoi": "moment le 2027-01-01 ; en hausse ×2.56",
     "jusquau": "2027-01-01",
     "compartiment": null,
     "famille": "Élection",
     "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
     "tournures": [
-     "Un événement marquant sur « 2027 Serbian presidential election » d'ici le 2027-01-01 ?"
+     "Qui arrivera en tête le 2027-01-01 ?",
+     "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+     "La participation dépassera-t-elle un seuil ?"
     ],
-    "formes_apprises": [
-     [
-      "evenement",
-      1
-     ]
-    ],
-    "articles_17j": 46
+    "formes_apprises": [],
+    "articles_17j": 6
    },
    {
     "id": "theme:iran-nucleaire:sanctions",
@@ -96,7 +49,7 @@
     "mots": [
      "Sanktionen"
     ],
-    "pourquoi": "en hausse ×21.24",
+    "pourquoi": "en hausse ×20.49",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
@@ -105,7 +58,7 @@
      "Un événement marquant sur « Sanctions » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 8
+    "articles_17j": 9
    },
    {
     "id": "theme:monnaie-pouvoir:sanctions_financieres",
@@ -121,7 +74,7 @@
      "United States Department of the Treasury",
      "United States Treasury Department"
     ],
-    "pourquoi": "en hausse ×21.24",
+    "pourquoi": "en hausse ×20.49",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
@@ -130,78 +83,244 @@
      "Un événement marquant sur « Sanctions financières et gel d'avoirs » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 8
+    "articles_17j": 9
    },
    {
-    "id": "entite:7654",
+    "id": "theme:humain:nous_eux",
     "mecanisme": "attention",
-    "nom": "Jamie Iannone",
+    "nom": "Nous contre eux (frontière de groupe, menace extérieure, déshumanisation)",
     "mots": [
-     "Jamie Iannone",
-     "Iannone",
-     "eBay"
+     "Ethnicity & Race",
+     "Racisme France",
+     "Rassismus",
+     "Remigration",
+     "Remigration-Institut",
+     "Remigrations-Konzept",
+     "colonial borders",
+     "frontières coloniales"
     ],
-    "pourquoi": "en hausse ×18.2",
+    "pourquoi": "en hausse ×16.65",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Jamie Iannone quittera-t-il (elle) son poste d'ici 30 jours ?",
-     "Jamie Iannone rencontrera-t-il (elle) tel dirigeant ?"
+     "Un événement marquant sur « Nous contre eux (frontière de groupe, menace extérieure, déshumanisation) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 16
+   },
+   {
+    "id": "theme:afrique-subsaharienne:puissances_exterieures",
+    "mecanisme": "attention",
+    "nom": "Puissances extérieures (Russie, Chine, France, États-Unis, Turquie, pays du Golfe)",
+    "mots": [
+     "Africa Corps",
+     "Françafrique",
+     "Forum sur la coopération sino-africaine",
+     "FOCAC",
+     "Lobito Corridor",
+     "corridor de Lobito",
+     "actualité kemi Seba",
+     "kemi seba"
+    ],
+    "pourquoi": "en hausse ×12.81",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Puissances extérieures (Russie, Chine, France, États-Unis, Turquie, pays du Golfe) » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
     "articles_17j": 6
    },
    {
-    "id": "moment:2026-12-14:Sommet du G20 (Doral (Miami), États-Unis)",
+    "id": "theme:energie-mondiale:conflits",
     "mecanisme": "attention",
-    "nom": "Sommet du G20 (Doral (Miami), États-Unis)",
+    "nom": "Conflits et sécurité des approvisionnements",
     "mots": [
-     "G20",
-     "Doral",
-     "Miami summit"
+     "Conflits",
+     "sécurité des approvisionnements"
     ],
-    "pourquoi": "en hausse ×12.91",
-    "jusquau": "2026-12-14",
-    "compartiment": null,
-    "famille": "Sommet, rencontre",
-    "source_resolution": "déclaration finale officielle, site du sommet ou du Conseil (https://www.consilium.europa.eu/en/meetings/)",
-    "tournures": [
-     "Un événement marquant sur « Sommet du G20 (Doral (Miami), États-Unis) » d'ici le 2026-12-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "evenement",
-      2
-     ],
-     [
-      "rencontre",
-      1
-     ]
-    ],
-    "articles_17j": 821
-   },
-   {
-    "id": "theme:union-europeenne:defense_ue",
-    "mecanisme": "attention",
-    "nom": "Instruments de défense de l'Union (SAFE, industrie)",
-    "mots": [
-     "défense européenne",
-     "European defence",
-     "europäische Verteidigung",
-     "ReArm Europe"
-    ],
-    "pourquoi": "en hausse ×12.14",
+    "pourquoi": "en hausse ×10.25",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Instruments de défense de l'Union (SAFE, industrie) » d'ici 30 jours ?"
+     "Un événement marquant sur « Conflits et sécurité des approvisionnements » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 10
+   },
+   {
+    "id": "entite:7633",
+    "mecanisme": "attention",
+    "nom": "Pascal Soriot",
+    "mots": [
+     "Pascal Soriot",
+     "Soriot",
+     "AstraZeneca"
+    ],
+    "pourquoi": "en hausse ×10.25",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Pascal Soriot quittera-t-il (elle) son poste d'ici 30 jours ?",
+     "Pascal Soriot rencontrera-t-il (elle) tel dirigeant ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 10
+   },
+   {
+    "id": "theme:cycles-biogeochimiques:soufre",
+    "mecanisme": "attention",
+    "nom": "Soufre (volcans, combustion, pluies acides)",
+    "mots": [
+     "Soufre",
+     "volcans",
+     "combustion",
+     "pluies acides"
+    ],
+    "pourquoi": "en hausse ×10.25",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Soufre (volcans, combustion, pluies acides) » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
     "articles_17j": 5
+   },
+   {
+    "id": "theme:corps-humain:chaleur_froid",
+    "mecanisme": "attention",
+    "nom": "Chaleur, froid et corps (régulation thermique, morts de chaleur)",
+    "mots": [
+     "coup de chaleur",
+     "heatstroke",
+     "Hitzetote",
+     "décès liés à la chaleur",
+     "heat-related deaths",
+     "Extreme Cold",
+     "Extreme Heat",
+     "Heat related Illness & Injury"
+    ],
+    "pourquoi": "en hausse ×7.68",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Chaleur, froid et corps (régulation thermique, morts de chaleur) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 4
+   },
+   {
+    "id": "theme:crises-bancaires:depots",
+    "mecanisme": "attention",
+    "nom": "Dépôts et liquidité des banques",
+    "mots": [
+     "Dépôts",
+     "liquidité des banques"
+    ],
+    "pourquoi": "en hausse ×7.68",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Dépôts et liquidité des banques » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 4
+   },
+   {
+    "id": "theme:biodiversite-sols:envahissantes",
+    "mecanisme": "attention",
+    "nom": "Espèces envahissantes",
+    "mots": [
+     "espèces envahissantes",
+     "invasive species",
+     "invasive Arten",
+     "plate-forme intergouvernementale sur la biodiversité et les services écosystémiques",
+     "Giec de la biodiversité",
+     "Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services",
+     "IPBES"
+    ],
+    "pourquoi": "en hausse ×7.68",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Espèces envahissantes » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 3
+   },
+   {
+    "id": "theme:transport-maritime:fleuves",
+    "mecanisme": "attention",
+    "nom": "Fleuves et lacs navigables",
+    "mots": [
+     "Fleuves",
+     "lacs navigables"
+    ],
+    "pourquoi": "en hausse ×7.68",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Fleuves et lacs navigables » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 3
+   },
+   {
+    "id": "theme:flux-mondiaux:flux_financiers",
+    "mecanisme": "attention",
+    "nom": "Flux financiers et monnaie",
+    "mots": [
+     "Flux financiers",
+     "monnaie"
+    ],
+    "pourquoi": "en hausse ×7.68",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Flux financiers et monnaie » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 4
+   },
+   {
+    "id": "theme:psyche:habitudes",
+    "mecanisme": "attention",
+    "nom": "Habitudes et apprentissage",
+    "mots": [
+     "addiction aux écrans",
+     "screen time",
+     "Bildschirmzeit"
+    ],
+    "pourquoi": "en hausse ×7.68",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Habitudes et apprentissage » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 3
    },
    {
     "id": "theme:organisations-internationales:clubs_puissances",
@@ -217,409 +336,156 @@
      "Cumbres internacionales",
      "Diplomatie"
     ],
-    "pourquoi": "en hausse ×10.82",
+    "pourquoi": "en hausse ×6.78",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Clubs de puissances (G7, G20, OCS, BRICS) » d'ici le 2027-01-14 ?"
+     "Un événement marquant sur « Clubs de puissances (G7, G20, OCS, BRICS) » d'ici le 2027-01-15 ?",
+     "Une rencontre de haut niveau aura-t-elle lieu sur « Clubs de puissances (G7, G20, OCS, BRICS) » d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [
      [
       "evenement",
-      2
+      3
      ],
      [
       "rencontre",
-      1
+      2
      ]
     ],
-    "articles_17j": 865
+    "articles_17j": 1289
    },
    {
-    "id": "theme:plancher-social:acces_energie",
+    "id": "theme:crises-bancaires:bilans",
     "mecanisme": "attention",
-    "nom": "Accès à l'électricité et à une cuisson propre",
+    "nom": "Bilans et pertes",
     "mots": [
-     "précarité énergétique",
-     "energy poverty",
-     "Energiearmut"
+     "Banca"
     ],
-    "pourquoi": "en hausse ×9.1",
+    "pourquoi": "en hausse ×5.12",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Accès à l'électricité et à une cuisson propre » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 3
-   },
-   {
-    "id": "theme:energie-mondiale:conflits",
-    "mecanisme": "attention",
-    "nom": "Conflits et sécurité des approvisionnements",
-    "mots": [
-     "Conflits",
-     "sécurité des approvisionnements"
-    ],
-    "pourquoi": "en hausse ×9.1",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Conflits et sécurité des approvisionnements » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 9
-   },
-   {
-    "id": "theme:biodiversite-sols:envahissantes",
-    "mecanisme": "attention",
-    "nom": "Espèces envahissantes",
-    "mots": [
-     "espèces envahissantes",
-     "invasive species",
-     "invasive Arten",
-     "plate-forme intergouvernementale sur la biodiversité et les services écosystémiques",
-     "Giec de la biodiversité",
-     "Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services",
-     "IPBES"
-    ],
-    "pourquoi": "en hausse ×9.1",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Espèces envahissantes » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 3
-   },
-   {
-    "id": "theme:migrations-demographie:mortalite",
-    "mecanisme": "attention",
-    "nom": "Mortalité",
-    "mots": [
-     "Mortalité"
-    ],
-    "pourquoi": "en hausse ×9.1",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Mortalité » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 3
-   },
-   {
-    "id": "entite:7633",
-    "mecanisme": "attention",
-    "nom": "Pascal Soriot",
-    "mots": [
-     "Pascal Soriot",
-     "Soriot",
-     "AstraZeneca"
-    ],
-    "pourquoi": "en hausse ×9.1",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Pascal Soriot quittera-t-il (elle) son poste d'ici 30 jours ?",
-     "Pascal Soriot rencontrera-t-il (elle) tel dirigeant ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 3
-   },
-   {
-    "id": "theme:economie-chinoise:immobilier",
-    "mecanisme": "attention",
-    "nom": "Immobilier et collectivités locales",
-    "mots": [
-     "Immobilier",
-     "collectivités locales"
-    ],
-    "pourquoi": "en hausse ×6.07",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Immobilier et collectivités locales » d'ici 30 jours ?"
+     "Un événement marquant sur « Bilans et pertes » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
     "articles_17j": 6
    },
    {
-    "id": "theme:economie-chinoise:statistiques",
+    "id": "theme:reseaux-humains:cercles",
     "mecanisme": "attention",
-    "nom": "Statistiques officielles (convention)",
+    "nom": "Cercles de relations (environ 150)",
     "mots": [
-     "Statistiques officielles",
-     "convention"
+     "cercle de proches",
+     "inner circle",
+     "Freundeskreis",
+     "entre-soi"
     ],
-    "pourquoi": "en hausse ×4.72",
+    "pourquoi": "en hausse ×5.12",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Statistiques officielles (convention) » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 23
-   },
-   {
-    "id": "entite:7199",
-    "mecanisme": "attention",
-    "nom": "Bruce Broussard",
-    "mots": [
-     "Bruce Broussard",
-     "Broussard",
-     "Humana"
-    ],
-    "pourquoi": "en hausse ×4.55",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Bruce Broussard quittera-t-il (elle) son poste d'ici 30 jours ?",
-     "Bruce Broussard rencontrera-t-il (elle) tel dirigeant ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 7
-   },
-   {
-    "id": "entite:7820",
-    "mecanisme": "attention",
-    "nom": "Tufan Erginbilgiç",
-    "mots": [
-     "Tufan Erginbilgiç",
-     "Erginbilgiç",
-     "Rolls-Royce"
-    ],
-    "pourquoi": "en hausse ×4.55",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Tufan Erginbilgiç quittera-t-il (elle) son poste d'ici 30 jours ?",
-     "Tufan Erginbilgiç rencontrera-t-il (elle) tel dirigeant ?"
+     "Un événement marquant sur « Cercles de relations (environ 150) » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
     "articles_17j": 6
    },
    {
-    "id": "theme:epidemies:convention",
+    "id": "theme:medias-diffusion:diffuseurs_internationaux",
     "mecanisme": "attention",
-    "nom": "Convention (nommer, définir, compter, déclarer)",
+    "nom": "Diffuseurs internationaux et agences de presse",
     "mots": [
-     "Convention",
-     "nommer",
-     "définir",
-     "compter",
-     "déclarer"
+     "BBC World Service",
+     "Al Jazeera",
+     "CGTN",
+     "Deutsche Welle",
+     "France Médias Monde"
     ],
-    "pourquoi": "en hausse ×4.45",
+    "pourquoi": "en hausse ×5.12",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Convention (nommer, définir, compter, déclarer) » d'ici 30 jours ?"
+     "Un événement marquant sur « Diffuseurs internationaux et agences de presse » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 37
+    "articles_17j": 6
    },
    {
-    "id": "theme:union-europeenne:relations_exterieures",
+    "id": "theme:migrations-demographie:politiques_migratoires",
     "mecanisme": "attention",
-    "nom": "Relations extérieures",
+    "nom": "Politiques migratoires",
     "mots": [
-     "Relations with the UK",
-     "sanctions package",
-     "paquet de sanctions",
-     "Sanktionspaket",
-     "new sanctions",
-     "Brexit",
-     "uk relations"
+     "Abschiebung",
+     "Martin Sellner",
+     "Migrationspolitik",
+     "Rückführungsgesetz",
+     "Sellner",
+     "Remigration",
+     "Remigration-Institut"
     ],
-    "pourquoi": "en hausse ×4.14",
+    "pourquoi": "en hausse ×4.8",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Relations extérieures » d'ici 30 jours ?"
+     "Un événement marquant sur « Politiques migratoires » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 26
+    "articles_17j": 24
    },
    {
-    "id": "theme:medias-diffusion:jeux_video",
+    "id": "theme:famille-genre:femmes_pouvoir",
     "mecanisme": "attention",
-    "nom": "Jeux vidéo",
+    "nom": "Femmes au pouvoir",
     "mots": [
-     "jeux vidéo",
-     "video games",
-     "Videospiele",
-     "Ubisoft",
-     "Nintendo",
-     "PlayStation"
+     "parité",
+     "gender parity",
+     "Frauenquote",
+     "femmes en politique",
+     "women in politics",
+     "Women and Gender",
+     "Women's Rights"
     ],
-    "pourquoi": "en hausse ×3.94",
+    "pourquoi": "en hausse ×4.7",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Jeux vidéo » d'ici 30 jours ?"
+     "Un événement marquant sur « Femmes au pouvoir » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 23
+    "articles_17j": 17
    },
    {
-    "id": "theme:transport-maritime:assurances",
+    "id": "theme:soudan:armee",
     "mecanisme": "attention",
-    "nom": "Assurances et risque de guerre",
+    "nom": "Forces armées soudanaises et leurs alliés",
     "mots": [
-     "Assurances",
-     "risque de guerre"
+     "Forces armées soudanaises",
+     "mil Sudan",
+     "military of Sudan",
+     "Sudanese Armed Forces"
     ],
-    "pourquoi": "en hausse ×3.79",
+    "pourquoi": "en hausse ×4.48",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Assurances et risque de guerre » d'ici 30 jours ?"
+     "Un événement marquant sur « Forces armées soudanaises et leurs alliés » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 9
-   },
-   {
-    "id": "theme:reseaux-transport:maritime",
-    "mecanisme": "attention",
-    "nom": "Réseau maritime",
-    "mots": [
-     "porte-conteneurs",
-     "container ship",
-     "Containerschiff",
-     "Maersk",
-     "CMA CGM"
-    ],
-    "pourquoi": "en hausse ×3.79",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Réseau maritime » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 9
-   },
-   {
-    "id": "theme:afrique-subsaharienne:institutions_regionales",
-    "mecanisme": "attention",
-    "nom": "Institutions régionales (CEDEAO, Union africaine, communautés régionales)",
-    "mots": [
-     "CEDEAO",
-     "ECOWAS",
-     "Union africaine",
-     "African Union",
-     "SADC",
-     "IGAD",
-     "The African Union",
-     "CPS de l'UA"
-    ],
-    "pourquoi": "en hausse ×3.64",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Institutions régionales (CEDEAO, Union africaine, communautés régionales) » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 22
-   },
-   {
-    "id": "theme:soleil-espace:alertes",
-    "mecanisme": "attention",
-    "nom": "Alertes et échelles (convention)",
-    "mots": [
-     "Alertes",
-     "échelles",
-     "convention"
-    ],
-    "pourquoi": "en hausse ×3.27",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Alertes et échelles (convention) » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 27
-   },
-   {
-    "id": "theme:infrastructures-critiques:attaques",
-    "mecanisme": "attention",
-    "nom": "Attaques et sabotages (effets publics)",
-    "mots": [
-     "Sabotage",
-     "Nord Stream",
-     "Sabotaje"
-    ],
-    "pourquoi": "en hausse ×3.16",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Attaques et sabotages (effets publics) » d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "evenement",
-      1
-     ]
-    ],
-    "articles_17j": 50
-   },
-   {
-    "id": "theme:humain:besoins_fondamentaux",
-    "mecanisme": "attention",
-    "nom": "Besoins fondamentaux (la survie d'abord : boire, manger, respirer, s'abriter, être en sécurité)",
-    "mots": [
-     "Besoins fondamentaux",
-     "manger",
-     "respirer",
-     "s'abriter",
-     "être en sécurité"
-    ],
-    "pourquoi": "en hausse ×3.03",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Besoins fondamentaux (la survie d'abord : boire, manger, respirer, s'abriter, être en sécurité) » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 8
+    "articles_17j": 11
    },
    {
     "id": "theme:biocenose:biomes",
@@ -635,7 +501,7 @@
      "mangrove",
      "Regenwald"
     ],
-    "pourquoi": "en hausse ×3.03",
+    "pourquoi": "en hausse ×4.27",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
@@ -644,68 +510,28 @@
      "Un événement marquant sur « Biomes et écosystèmes emboîtés » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 6
+    "articles_17j": 8
    },
    {
-    "id": "theme:information-cyber:censure",
+    "id": "entite:7436",
     "mecanisme": "attention",
-    "nom": "Censure et filtrage",
+    "nom": "William M. Brown",
     "mots": [
-     "Censorship",
-     "Freedom of Speech",
-     "Pressefreiheit"
+     "William M. Brown",
+     "M. Brown",
+     "3M"
     ],
-    "pourquoi": "en hausse ×3.03",
+    "pourquoi": "en hausse ×4.27",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Censure et filtrage » d'ici 30 jours ?"
+     "William M. Brown quittera-t-il (elle) son poste d'ici 30 jours ?",
+     "William M. Brown rencontrera-t-il (elle) tel dirigeant ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 10
-   },
-   {
-    "id": "theme:infrastructures-critiques:cascades",
-    "mecanisme": "attention",
-    "nom": "Défaillances en cascade",
-    "mots": [
-     "Blackout",
-     "Stromausfall"
-    ],
-    "pourquoi": "en hausse ×3.03",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Défaillances en cascade » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 6
-   },
-   {
-    "id": "theme:environnement-dechets:eaux_usees",
-    "mecanisme": "attention",
-    "nom": "Eaux usées et pollution de l'eau",
-    "mots": [
-     "eaux usées",
-     "wastewater",
-     "Abwasser",
-     "station d'épuration",
-     "sewage"
-    ],
-    "pourquoi": "en hausse ×3.03",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Eaux usées et pollution de l'eau » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 10
+    "articles_17j": 16
    },
    {
     "id": "theme:corps-humain:nutrition",
@@ -721,7 +547,7 @@
      "Body Mass Index (BMI)",
      "Food Insecurity"
     ],
-    "pourquoi": "en hausse ×3.03",
+    "pourquoi": "en hausse ×4.1",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
@@ -730,309 +556,7 @@
      "Un événement marquant sur « Nutrition et faim (sous-nutrition, carences, obésité) » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 8
-   },
-   {
-    "id": "theme:insularite:zee_cables",
-    "mecanisme": "attention",
-    "nom": "Zones économiques exclusives et câbles",
-    "mots": [
-     "Zones économiques exclusives",
-     "câbles"
-    ],
-    "pourquoi": "en hausse ×3.03",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Zones économiques exclusives et câbles » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 6
-   },
-   {
-    "id": "theme:russie-ukraine:negociations",
-    "mecanisme": "attention",
-    "nom": "Négociations et diplomatie",
-    "mots": [
-     "Trump et Poutine",
-     "Déclaration en faveur de la paix",
-     "Putin",
-     "Selenskyj",
-     "summit",
-     "Gipfel",
-     "Gipfeltreffen",
-     "Vladimir Putin"
-    ],
-    "pourquoi": "en hausse ×2.93",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Négociations et diplomatie » d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "evenement",
-      1
-     ],
-     [
-      "rencontre",
-      1
-     ]
-    ],
-    "articles_17j": 732
-   },
-   {
-    "id": "theme:observateur-mesure:definitions",
-    "mecanisme": "attention",
-    "nom": "Définitions et statistiques (convention)",
-    "mots": [
-     "Définitions",
-     "statistiques",
-     "convention"
-    ],
-    "pourquoi": "en hausse ×2.83",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Définitions et statistiques (convention) » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 29
-   },
-   {
-    "id": "theme:plancher-social:inegalites",
-    "mecanisme": "attention",
-    "nom": "Inégalités de revenu et de patrimoine",
-    "mots": [
-     "inégalités",
-     "inequality",
-     "Ungleichheit",
-     "coefficient de Gini",
-     "Gini coefficient",
-     "WIL",
-     "World Inequality Lab",
-     "Laboratoire sur les inégalités mondiales"
-    ],
-    "pourquoi": "en hausse ×2.57",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Inégalités de revenu et de patrimoine » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 48
-   },
-   {
-    "id": "theme:relief-et-montagnes:chateaux_d_eau",
-    "mecanisme": "attention",
-    "nom": "Châteaux d'eau (neige et glaciers des montagnes)",
-    "mots": [
-     "Châteaux d'eau",
-     "neige",
-     "glaciers des montagnes"
-    ],
-    "pourquoi": "en hausse ×2.45",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Châteaux d'eau (neige et glaciers des montagnes) » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 57
-   },
-   {
-    "id": "theme:rivalite-sino-americaine:diplomatie",
-    "mecanisme": "attention",
-    "nom": "Diplomatie au sommet",
-    "mots": [
-     "Trump et Poutine",
-     "Xi Jinping"
-    ],
-    "pourquoi": "en hausse ×2.44",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Diplomatie au sommet » d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "rencontre",
-      1
-     ]
-    ],
-    "articles_17j": 65
-   },
-   {
-    "id": "theme:union-europeenne:budget",
-    "mecanisme": "attention",
-    "nom": "Budget de l'Union (cadre financier pluriannuel)",
-    "mots": [
-     "budget européen",
-     "EU budget",
-     "EU-Haushalt",
-     "cadre financier pluriannuel",
-     "Multiannual Financial Framework"
-    ],
-    "pourquoi": "en hausse ×2.43",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Budget de l'Union (cadre financier pluriannuel) » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 9
-   },
-   {
-    "id": "theme:eau-moyen-orient:pluies",
-    "mecanisme": "attention",
-    "nom": "Pluies et neige",
-    "mots": [
-     "Pluies",
-     "neige"
-    ],
-    "pourquoi": "en hausse ×2.43",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Pluies et neige » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 64
-   },
-   {
-    "id": "theme:competitions-culture:regles",
-    "mecanisme": "attention",
-    "nom": "Règles d'attribution (convention)",
-    "mots": [
-     "DFB",
-     "hans-sauer-preis",
-     "Jugendbuchpreis"
-    ],
-    "pourquoi": "en hausse ×2.43",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Règles d'attribution (convention) » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 9
-   },
-   {
-    "id": "theme:partis-politiques:regionalistes",
-    "mecanisme": "attention",
-    "nom": "Régionalistes, autonomistes, indépendantistes",
-    "mots": [
-     "indépendantistes",
-     "separatists",
-     "SNP",
-     "Junts",
-     "nationalistes corses",
-     "Bloc québécois",
-     "Together for Catalonia (Spanish Political Party)"
-    ],
-    "pourquoi": "en hausse ×2.43",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Régionalistes, autonomistes, indépendantistes » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 18
-   },
-   {
-    "id": "theme:climat-extremes:exposes",
-    "mecanisme": "attention",
-    "nom": "Sociétés et infrastructures exposées",
-    "mots": [
-     "Hurricanes",
-     "Natural Disaster",
-     "Wildfires"
-    ],
-    "pourquoi": "en hausse ×2.43",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Sociétés et infrastructures exposées » d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "evenement",
-      3
-     ]
-    ],
-    "articles_17j": 9
-   },
-   {
-    "id": "theme:sciences-techniques:talents",
-    "mecanisme": "attention",
-    "nom": "Talents et équipes",
-    "mots": [
-     "Talents",
-     "équipes"
-    ],
-    "pourquoi": "en hausse ×2.43",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Talents et équipes » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 18
-   },
-   {
-    "id": "theme:reseaux-sociaux:proprietaires_ligne",
-    "mecanisme": "attention",
-    "nom": "Propriétaires et ligne des plateformes",
-    "mots": [
-     "politique de modération",
-     "content moderation",
-     "Community Notes",
-     "notes de la communauté",
-     "Meta"
-    ],
-    "pourquoi": "en hausse ×2.4",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "« Propriétaires et ligne des plateformes » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "seuil",
-      3
-     ],
-     [
-      "evenement",
-      1
-     ]
-    ],
-    "articles_17j": 124
+    "articles_17j": 13
    },
    {
     "id": "theme:afrique-subsaharienne:juntes_sahel",
@@ -1048,7 +572,7 @@
      "military junta",
      "Sahel"
     ],
-    "pourquoi": "en hausse ×2.38",
+    "pourquoi": "en hausse ×3.63",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
@@ -1057,85 +581,226 @@
      "Un événement marquant sur « Juntes du Sahel et Alliance des États du Sahel (Mali, Burkina Faso, Niger) » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 26
+    "articles_17j": 31
    },
    {
-    "id": "theme:guerre-levant:recits",
+    "id": "theme:economie-chinoise:immobilier",
     "mecanisme": "attention",
-    "nom": "Récits et opinion",
+    "nom": "Immobilier et collectivités locales",
     "mots": [
-     "Récits",
-     "opinion"
+     "Immobilier",
+     "collectivités locales"
     ],
-    "pourquoi": "en hausse ×2.38",
+    "pourquoi": "en hausse ×3.42",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Récits et opinion » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 76
-   },
-   {
-    "id": "theme:nucleaire-radiologique:convention",
-    "mecanisme": "attention",
-    "nom": "Convention (seuils, échelles, déclarations)",
-    "mots": [
-     "Convention",
-     "seuils",
-     "échelles",
-     "déclarations"
-    ],
-    "pourquoi": "en hausse ×2.31",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Convention (seuils, échelles, déclarations) » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 44
-   },
-   {
-    "id": "theme:information-cyber:infrastructure",
-    "mecanisme": "attention",
-    "nom": "Infrastructure physique d'internet",
-    "mots": [
-     "5G",
-     "Digital infrastructure"
-    ],
-    "pourquoi": "en hausse ×2.28",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Infrastructure physique d'internet » d'ici 30 jours ?"
-    ],
-    "formes_apprises": [],
-    "articles_17j": 14
-   },
-   {
-    "id": "theme:relief-et-montagnes:pluies_orographiques",
-    "mecanisme": "attention",
-    "nom": "Pluies et ombre pluviométrique",
-    "mots": [
-     "Pluies",
-     "ombre pluviométrique"
-    ],
-    "pourquoi": "en hausse ×2.28",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Pluies et ombre pluviométrique » d'ici 30 jours ?"
+     "Un événement marquant sur « Immobilier et collectivités locales » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
     "articles_17j": 7
+   },
+   {
+    "id": "theme:environnement-dechets:dechets",
+    "mecanisme": "attention",
+    "nom": "Plastiques (production, déchets, recyclage, fuite)",
+    "mots": [
+     "Circular economy",
+     "Entsorgung",
+     "Müll",
+     "Waste diversion"
+    ],
+    "pourquoi": "en hausse ×3.42",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Plastiques (production, déchets, recyclage, fuite) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 7
+   },
+   {
+    "id": "entite:7361",
+    "mecanisme": "attention",
+    "nom": "Roland Busch",
+    "mots": [
+     "Roland Busch",
+     "Siemens"
+    ],
+    "pourquoi": "en hausse ×3.42",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Roland Busch quittera-t-il (elle) son poste d'ici 30 jours ?",
+     "Roland Busch rencontrera-t-il (elle) tel dirigeant ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 21
+   },
+   {
+    "id": "entite:7820",
+    "mecanisme": "attention",
+    "nom": "Tufan Erginbilgiç",
+    "mots": [
+     "Tufan Erginbilgiç",
+     "Erginbilgiç",
+     "Rolls-Royce"
+    ],
+    "pourquoi": "en hausse ×3.42",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Tufan Erginbilgiç quittera-t-il (elle) son poste d'ici 30 jours ?",
+     "Tufan Erginbilgiç rencontrera-t-il (elle) tel dirigeant ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 7
+   },
+   {
+    "id": "theme:securite-publique:politique",
+    "mecanisme": "attention",
+    "nom": "Politique de sécurité",
+    "mots": [
+     "Alexander Dobrindt",
+     "Dobrindt",
+     "Extremismus",
+     "Rechtsextremismus"
+    ],
+    "pourquoi": "en hausse ×3.2",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Politique de sécurité » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 9
+   },
+   {
+    "id": "theme:elections-amerique-latine:executif",
+    "mecanisme": "attention",
+    "nom": "Exécutif",
+    "mots": [
+     "Claudia Sheinbaum",
+     "Ataque Estados Unidos a Venezuela",
+     "Delcy Rodríguez",
+     "Miguel Díaz-Canel",
+     "Nicolás Maduro",
+     "Raúl Castro",
+     "claudia sheinbaum mañaneras",
+     "Sheinbaum spain election"
+    ],
+    "pourquoi": "en hausse ×3.11",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Exécutif » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 32
+   },
+   {
+    "id": "theme:environnement-dechets:pollution_sols",
+    "mecanisme": "attention",
+    "nom": "Pollution des sols",
+    "mots": [
+     "sols pollués",
+     "soil contamination",
+     "Altlasten",
+     "pesticides"
+    ],
+    "pourquoi": "en hausse ×3.07",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Pollution des sols » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 11
+   },
+   {
+    "id": "theme:asie-du-sud-est:birmanie",
+    "mecanisme": "attention",
+    "nom": "Birmanie (guerre civile)",
+    "mots": [
+     "Birmanie",
+     "guerre civile"
+    ],
+    "pourquoi": "en hausse ×2.93",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Birmanie (guerre civile) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 17
+   },
+   {
+    "id": "theme:oceans-et-fleuves:niveau_mer",
+    "mecanisme": "attention",
+    "nom": "Niveau de la mer et côtes",
+    "mots": [
+     "Meeresspiegel",
+     "steigende meeresspiegel",
+     "tsunami"
+    ],
+    "pourquoi": "en hausse ×2.93",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Niveau de la mer et côtes » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 15
+   },
+   {
+    "id": "theme:reseaux-sociaux:proprietaires_ligne",
+    "mecanisme": "attention",
+    "nom": "Propriétaires et ligne des plateformes",
+    "mots": [
+     "politique de modération",
+     "content moderation",
+     "Community Notes",
+     "notes de la communauté",
+     "Meta"
+    ],
+    "pourquoi": "en hausse ×2.9",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "« Propriétaires et ligne des plateformes » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?",
+     "Un événement marquant sur « Propriétaires et ligne des plateformes » d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [
+     [
+      "seuil",
+      3
+     ],
+     [
+      "evenement",
+      2
+     ]
+    ],
+    "articles_17j": 149
    },
    {
     "id": "theme:union-europeenne:sanctions_ue",
@@ -1147,7 +812,7 @@
      "Sanktionspaket",
      "Sanctions"
     ],
-    "pourquoi": "en hausse ×2.28",
+    "pourquoi": "en hausse ×2.72",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
@@ -1156,47 +821,290 @@
      "Un événement marquant sur « Sanctions de l'Union (instrument) » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 148
+    "articles_17j": 171
    },
    {
-    "id": "theme:inflation-mondiale:epidemies",
+    "id": "theme:observateur-mesure:resultats",
     "mecanisme": "attention",
-    "nom": "Épidémies (humaines et animales)",
+    "nom": "Résultats (adopté, non adopté, clos)",
     "mots": [
-     "Épidémies",
-     "humaines",
-     "animales"
+     "Résultats",
+     "adopté",
+     "non adopté"
     ],
-    "pourquoi": "en hausse ×2.28",
+    "pourquoi": "en hausse ×2.62",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Épidémies (humaines et animales) » d'ici 30 jours ?"
+     "Un événement marquant sur « Résultats (adopté, non adopté, clos) » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 7
+    "articles_17j": 89
    },
    {
-    "id": "theme:liban-institutions:opinion_colere",
+    "id": "entite:7199",
     "mecanisme": "attention",
-    "nom": "Opinion, colère et attente de justice",
+    "nom": "Bruce Broussard",
     "mots": [
-     "Opinion",
-     "colère",
-     "attente de justice"
+     "Bruce Broussard",
+     "Broussard",
+     "Humana"
     ],
-    "pourquoi": "en hausse ×2.19",
+    "pourquoi": "en hausse ×2.56",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Opinion, colère et attente de justice » d'ici 30 jours ?"
+     "Bruce Broussard quittera-t-il (elle) son poste d'ici 30 jours ?",
+     "Bruce Broussard rencontrera-t-il (elle) tel dirigeant ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 106
+    "articles_17j": 6
+   },
+   {
+    "id": "theme:inde:chaleur",
+    "mecanisme": "attention",
+    "nom": "Chaleur et vagues de chaleur",
+    "mots": [
+     "Chaleur",
+     "vagues de chaleur"
+    ],
+    "pourquoi": "en hausse ×2.56",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Chaleur et vagues de chaleur » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 12
+   },
+   {
+    "id": "theme:eau-moyen-orient:chaleur",
+    "mecanisme": "attention",
+    "nom": "Chaleur et évaporation",
+    "mots": [
+     "Chaleur",
+     "évaporation"
+    ],
+    "pourquoi": "en hausse ×2.56",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Chaleur et évaporation » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 12
+   },
+   {
+    "id": "theme:economie-chinoise:demographie",
+    "mecanisme": "attention",
+    "nom": "Démographie (vieillissement, baisse des naissances)",
+    "mots": [
+     "Démographie",
+     "vieillissement",
+     "baisse des naissances"
+    ],
+    "pourquoi": "en hausse ×2.56",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Démographie (vieillissement, baisse des naissances) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 6
+   },
+   {
+    "id": "theme:insularite:dependances",
+    "mecanisme": "attention",
+    "nom": "Dépendance aux importations, au tourisme et à l'aide",
+    "mots": [
+     "Dépendance aux importations",
+     "au tourisme",
+     "à l'aide"
+    ],
+    "pourquoi": "en hausse ×2.56",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Dépendance aux importations, au tourisme et à l'aide » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 6
+   },
+   {
+    "id": "theme:transports-villes:gouvernance_urbaine",
+    "mecanisme": "attention",
+    "nom": "Gouvernance urbaine (municipalités, réseaux de villes, plans de mobilité)",
+    "mots": [
+     "Bürgermeister",
+     "conseil municipal",
+     "city council"
+    ],
+    "pourquoi": "en hausse ×2.56",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Gouvernance urbaine (municipalités, réseaux de villes, plans de mobilité) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 8
+   },
+   {
+    "id": "theme:humain:indices",
+    "mecanisme": "attention",
+    "nom": "Indices du milieu des secondes aux minutes (chaleur, bruit, visages, symboles vus, amorçage)",
+    "mots": [
+     "chaleur",
+     "bruit",
+     "visages",
+     "symboles vus",
+     "amorçage"
+    ],
+    "pourquoi": "en hausse ×2.56",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Indices du milieu des secondes aux minutes (chaleur, bruit, visages, symboles vus, amorçage) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 18
+   },
+   {
+    "id": "theme:securite-publique:justice",
+    "mecanisme": "attention",
+    "nom": "Justice",
+    "mots": [
+     "Akten des Missbrauchs",
+     "Gerichtsverfahren",
+     "Justiz",
+     "Landgericht Berlin",
+     "Landgericht Köln",
+     "Sexualisiertes Fehlverhalten",
+     "Sexuelle Belästigung",
+     "Sexueller Missbrauch"
+    ],
+    "pourquoi": "en hausse ×2.56",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Justice » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 6
+   },
+   {
+    "id": "theme:corps-humain:maladies_chroniques",
+    "mecanisme": "attention",
+    "nom": "Maladies non transmissibles (cœur et vaisseaux, cancers, diabète, poumons)",
+    "mots": [
+     "Krebs",
+     "Mammografie",
+     "HIV-Aids and STDs",
+     "Alcohol",
+     "Alcohol Dependence",
+     "Alcohol Screening and Brief Intervention",
+     "Alzheimer's Disease",
+     "Arthritis"
+    ],
+    "pourquoi": "en hausse ×2.56",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Maladies non transmissibles (cœur et vaisseaux, cancers, diabète, poumons) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 30
+   },
+   {
+    "id": "theme:eau-douce-potable:qualite",
+    "mecanisme": "attention",
+    "nom": "Qualité et pollution de l'eau",
+    "mots": [
+     "PFAS",
+     "polluants éternels",
+     "forever chemicals",
+     "Ewigkeitschemikalien",
+     "nitrates"
+    ],
+    "pourquoi": "en hausse ×2.56",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Qualité et pollution de l'eau » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 6
+   },
+   {
+    "id": "theme:afrique-subsaharienne:institutions_regionales",
+    "mecanisme": "attention",
+    "nom": "Institutions régionales (CEDEAO, Union africaine, communautés régionales)",
+    "mots": [
+     "CEDEAO",
+     "ECOWAS",
+     "Union africaine",
+     "African Union",
+     "SADC",
+     "IGAD",
+     "The African Union",
+     "CPS de l'UA"
+    ],
+    "pourquoi": "en hausse ×2.35",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Institutions régionales (CEDEAO, Union africaine, communautés régionales) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 24
+   },
+   {
+    "id": "theme:politique-americaine:eau_fleuves",
+    "mecanisme": "attention",
+    "nom": "Fleuves et eau (Mississippi, Colorado)",
+    "mots": [
+     "Fleuves",
+     "Mississippi",
+     "Colorado"
+    ],
+    "pourquoi": "en hausse ×2.34",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Fleuves et eau (Mississippi, Colorado) » d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [
+     [
+      "evenement",
+      6
+     ]
+    ],
+    "articles_17j": 66
    },
    {
     "id": "theme:inde:agriculture",
@@ -1206,7 +1114,7 @@
      "Agriculture",
      "monde rural"
     ],
-    "pourquoi": "en hausse ×2.17",
+    "pourquoi": "en hausse ×2.31",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
@@ -1215,146 +1123,237 @@
      "Un événement marquant sur « Agriculture et monde rural » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 12
+    "articles_17j": 19
    },
    {
-    "id": "entite:7588",
+    "id": "theme:union-europeenne:etat_de_droit",
     "mecanisme": "attention",
-    "nom": "Satya Nadella",
+    "nom": "État de droit et conditionnalité",
     "mots": [
-     "Satya Nadella",
-     "Nadella",
-     "Microsoft"
+     "État de droit",
+     "rule of law",
+     "Rechtsstaatlichkeit",
+     "article 7",
+     "Article 7",
+     "Orban, Viktor"
     ],
-    "pourquoi": "en hausse ×2.17",
+    "pourquoi": "en hausse ×2.31",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "« Satya Nadella » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "seuil",
-      2
-     ],
-     [
-      "evenement",
-      1
-     ]
-    ],
-    "articles_17j": 133
-   },
-   {
-    "id": "theme:transport-maritime:flottes",
-    "mecanisme": "attention",
-    "nom": "Flottes et armateurs",
-    "mots": [
-     "pétroliers",
-     "Ships and Shipping"
-    ],
-    "pourquoi": "en hausse ×2.1",
-    "jusquau": "",
-    "compartiment": null,
-    "famille": "",
-    "source_resolution": "à trouver",
-    "tournures": [
-     "Un événement marquant sur « Flottes et armateurs » d'ici 30 jours ?"
+     "Un événement marquant sur « État de droit et conditionnalité » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 22
+    "articles_17j": 19
    },
    {
-    "id": "theme:dirigeants-elus:executifs",
+    "id": "theme:russie-ukraine:negociations",
     "mecanisme": "attention",
-    "nom": "Chefs d'État et de gouvernement",
+    "nom": "Négociations et diplomatie",
     "mots": [
-     "Claudia Sheinbaum",
-     "Donald Trump",
+     "Trump et Poutine",
+     "Déclaration en faveur de la paix",
      "Putin",
      "Selenskyj",
-     "Friedrich Merz",
-     "Merz",
-     "Alijew"
+     "summit",
+     "Gipfel",
+     "Gipfeltreffen",
+     "Vladimir Putin"
     ],
-    "pourquoi": "en hausse ×2.09",
+    "pourquoi": "en hausse ×2.26",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Chefs d'État et de gouvernement » d'ici le 2027-01-14 ?"
+     "Une rencontre de haut niveau aura-t-elle lieu sur « Négociations et diplomatie » d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [
      [
-      "evenement",
-      2
+      "rencontre",
+      3
      ],
      [
-      "depart",
+      "evenement",
       1
      ]
     ],
-    "articles_17j": 702
+    "articles_17j": 886
    },
    {
-    "id": "theme:competitions-culture:medias",
+    "id": "theme:societe-droits:genre_minorites",
     "mecanisme": "attention",
-    "nom": "Médias et récits",
+    "nom": "Genre et minorités",
     "mots": [
-     "Médias",
-     "récits"
+     "LGBTIQ",
+     "LGBTQ+",
+     "pride",
+     "Women & Gender",
+     "Minorities"
     ],
-    "pourquoi": "en hausse ×2.08",
+    "pourquoi": "en hausse ×2.23",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Médias et récits » d'ici 30 jours ?"
+     "Un événement marquant sur « Genre et minorités » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 114
+    "articles_17j": 44
    },
    {
-    "id": "theme:asie-du-sud-est:birmanie",
+    "id": "theme:union-europeenne:relations_exterieures",
     "mecanisme": "attention",
-    "nom": "Birmanie (guerre civile)",
+    "nom": "Relations extérieures",
     "mots": [
-     "Birmanie",
-     "guerre civile"
+     "Relations with the UK",
+     "sanctions package",
+     "paquet de sanctions",
+     "Sanktionspaket",
+     "new sanctions",
+     "Brexit",
+     "uk relations"
     ],
-    "pourquoi": "en hausse ×2.02",
+    "pourquoi": "en hausse ×2.22",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Birmanie (guerre civile) » d'ici 30 jours ?"
+     "Un événement marquant sur « Relations extérieures » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 16
+    "articles_17j": 28
    },
    {
-    "id": "theme:transport-maritime:oceans",
+    "id": "theme:biodiversite-sols:accords",
     "mecanisme": "attention",
-    "nom": "Océans (courants, glaces, niveau de la mer)",
+    "nom": "Accords sur le vivant (diversité biologique, Kunming-Montréal, CITES, désertification)",
     "mots": [
-     "Océans",
-     "courants",
-     "glaces"
+     "COP16",
+     "COP17",
+     "Kunming-Montréal",
+     "Kunming-Montreal",
+     "CITES",
+     "convention sur la diversité biologique",
+     "Convention on Biological Diversity"
     ],
-    "pourquoi": "en hausse ×2.02",
+    "pourquoi": "en hausse ×2.2",
     "jusquau": "",
     "compartiment": null,
     "famille": "",
     "source_resolution": "à trouver",
     "tournures": [
-     "Un événement marquant sur « Océans (courants, glaces, niveau de la mer) » d'ici 30 jours ?"
+     "Un événement marquant sur « Accords sur le vivant (diversité biologique, Kunming-Montréal, CITES, désertification) » d'ici 30 jours ?"
     ],
     "formes_apprises": [],
-    "articles_17j": 10
+    "articles_17j": 26
+   },
+   {
+    "id": "theme:rivalite-sino-americaine:diplomatie",
+    "mecanisme": "attention",
+    "nom": "Diplomatie au sommet",
+    "mots": [
+     "Trump et Poutine",
+     "Xi Jinping"
+    ],
+    "pourquoi": "en hausse ×2.2",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Diplomatie au sommet » d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [
+     [
+      "rencontre",
+      1
+     ]
+    ],
+    "articles_17j": 80
+   },
+   {
+    "id": "theme:ormuz:mer_golfe",
+    "mecanisme": "attention",
+    "nom": "Mer du golfe (eau, chaleur, dessalement)",
+    "mots": [
+     "Mer du golfe",
+     "chaleur",
+     "dessalement"
+    ],
+    "pourquoi": "en hausse ×2.2",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Mer du golfe (eau, chaleur, dessalement) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 13
+   },
+   {
+    "id": "theme:epidemies:milieu",
+    "mecanisme": "attention",
+    "nom": "Milieu physique (saisons, chaleur, humidité)",
+    "mots": [
+     "Milieu physique",
+     "saisons",
+     "chaleur",
+     "humidité"
+    ],
+    "pourquoi": "en hausse ×2.2",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Milieu physique (saisons, chaleur, humidité) » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 13
+   },
+   {
+    "id": "theme:transport-maritime:droit",
+    "mecanisme": "attention",
+    "nom": "Droit, sanctions et règles",
+    "mots": [
+     "Droit",
+     "sanctions",
+     "règles"
+    ],
+    "pourquoi": "en hausse ×2.18",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Droit, sanctions et règles » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 277
+   },
+   {
+    "id": "theme:amerique-latine:haiti",
+    "mecanisme": "attention",
+    "nom": "Haïti",
+    "mots": [
+     "Haïti"
+    ],
+    "pourquoi": "en hausse ×2.16",
+    "jusquau": "",
+    "compartiment": null,
+    "famille": "",
+    "source_resolution": "à trouver",
+    "tournures": [
+     "Un événement marquant sur « Haïti » d'ici 30 jours ?"
+    ],
+    "formes_apprises": [],
+    "articles_17j": 38
    },
    {
     "id": "seuil:calendriers-echeances:marches",
@@ -1367,22 +1366,22 @@
      "settlement",
      "contract"
     ],
-    "pourquoi": "fred:DFF : saut z +2.8",
-    "jusquau": "2027-01-14",
+    "pourquoi": "fred:DFF : saut z +3.92",
+    "jusquau": "2027-01-15",
     "compartiment": "calendriers-echeances:marches",
     "serie": {
      "adaptateur": "fred:DFF",
      "pas": "semaine",
-     "dernier": "2026-12-11",
-     "valeur": 3.99,
-     "z": 2.8,
+     "dernier": "2026-12-13",
+     "valeur": 4.0329,
+     "z": 3.92,
      "extreme": null
     },
-    "episode": "calendriers-echeances:marches@2026-12-11",
+    "episode": "calendriers-echeances:marches@2026-12-13",
     "nouveau": true,
     "pas": "semaine",
     "tournures": [
-     "« Marchés et calendrier » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Marchés et calendrier » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [
      [
@@ -1399,7 +1398,7 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 136
+    "articles_17j": 171
    },
    {
     "id": "seuil:crises-bancaires:regulateurs",
@@ -1412,22 +1411,22 @@
      "receivership",
      "stress test"
     ],
-    "pourquoi": "fred:DFF : saut z +2.8",
-    "jusquau": "2027-01-14",
+    "pourquoi": "fred:DFF : saut z +3.92",
+    "jusquau": "2027-01-15",
     "compartiment": "crises-bancaires:regulateurs",
     "serie": {
      "adaptateur": "fred:DFF",
      "pas": "semaine",
-     "dernier": "2026-12-11",
-     "valeur": 3.99,
-     "z": 2.8,
+     "dernier": "2026-12-13",
+     "valeur": 4.0329,
+     "z": 3.92,
      "extreme": null
     },
-    "episode": "crises-bancaires:regulateurs@2026-12-11",
+    "episode": "crises-bancaires:regulateurs@2026-12-13",
     "nouveau": true,
     "pas": "semaine",
     "tournures": [
-     "« Régulateurs et prêteurs en dernier ressort » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Régulateurs et prêteurs en dernier ressort » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [],
     "puits": {
@@ -1439,7 +1438,7 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 60
+    "articles_17j": 63
    },
    {
     "id": "seuil:inflation-mondiale:banques_centrales",
@@ -1452,22 +1451,22 @@
      "rate-cut",
      "quantitative-tightening"
     ],
-    "pourquoi": "fred:DFF : saut z +2.8",
-    "jusquau": "2027-01-14",
+    "pourquoi": "fred:DFF : saut z +3.92",
+    "jusquau": "2027-01-15",
     "compartiment": "inflation-mondiale:banques_centrales",
     "serie": {
      "adaptateur": "fred:DFF",
      "pas": "semaine",
-     "dernier": "2026-12-11",
-     "valeur": 3.99,
-     "z": 2.8,
+     "dernier": "2026-12-13",
+     "valeur": 4.0329,
+     "z": 3.92,
      "extreme": null
     },
-    "episode": "inflation-mondiale:banques_centrales@2026-12-11",
+    "episode": "inflation-mondiale:banques_centrales@2026-12-13",
     "nouveau": true,
     "pas": "semaine",
     "tournures": [
-     "« Banques centrales » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Banques centrales » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [],
     "puits": {
@@ -1489,7 +1488,7 @@
       "cours_officiel"
      ]
     },
-    "articles_17j": 73
+    "articles_17j": 78
    },
    {
     "id": "seuil:monnaie-pouvoir:banques_centrales_puissance",
@@ -1502,22 +1501,22 @@
      "SWIFT",
      "Sanctions"
     ],
-    "pourquoi": "fred:DFF : saut z +2.8",
-    "jusquau": "2027-01-14",
+    "pourquoi": "fred:DFF : saut z +3.92",
+    "jusquau": "2027-01-15",
     "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
     "serie": {
      "adaptateur": "fred:DFF",
      "pas": "semaine",
-     "dernier": "2026-12-11",
-     "valeur": 3.99,
-     "z": 2.8,
+     "dernier": "2026-12-13",
+     "valeur": 4.0329,
+     "z": 3.92,
      "extreme": null
     },
-    "episode": "monnaie-pouvoir:banques_centrales_puissance@2026-12-11",
+    "episode": "monnaie-pouvoir:banques_centrales_puissance@2026-12-13",
     "nouveau": true,
     "pas": "semaine",
     "tournures": [
-     "Un événement marquant sur « Banques centrales comme acteurs de puissance » d'ici le 2027-01-14 ?"
+     "Un événement marquant sur « Banques centrales comme acteurs de puissance » d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [
      [
@@ -1544,7 +1543,7 @@
       "cours_officiel"
      ]
     },
-    "articles_17j": 375
+    "articles_17j": 423
    },
    {
     "id": "seuil:politique-americaine:reserve_federale",
@@ -1558,35 +1557,36 @@
      "policy",
      "USA"
     ],
-    "pourquoi": "fred:DFF : saut z +2.8",
-    "jusquau": "2027-01-14",
+    "pourquoi": "fred:DFF : saut z +3.92",
+    "jusquau": "2027-01-15",
     "compartiment": "politique-americaine:reserve_federale",
     "serie": {
      "adaptateur": "fred:DFF",
      "pas": "semaine",
-     "dernier": "2026-12-11",
-     "valeur": 3.99,
-     "z": 2.8,
+     "dernier": "2026-12-13",
+     "valeur": 4.0329,
+     "z": 3.92,
      "extreme": null
     },
-    "episode": "politique-americaine:reserve_federale@2026-12-11",
+    "episode": "politique-americaine:reserve_federale@2026-12-13",
     "nouveau": true,
     "pas": "semaine",
     "tournures": [
-     "La décision attendue sur « Réserve fédérale (institution) » ira-t-elle dans le sens d'un durcissement d'ici le 2027-01-14 ?"
+     "Un événement marquant sur « Réserve fédérale (institution) » d'ici le 2027-01-15 ?",
+     "Quand, où ou qui, pour « Réserve fédérale (institution) », d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [
      [
-      "decision",
-      2
-     ],
-     [
       "evenement",
-      1
+      3
      ],
      [
       "lieu_date",
-      1
+      3
+     ],
+     [
+      "decision",
+      2
      ]
     ],
     "puits": {
@@ -1602,7 +1602,569 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 678
+    "articles_17j": 786
+   },
+   {
+    "id": "seuil:afrique-subsaharienne:groupes_armes",
+    "mecanisme": "seuil",
+    "nom": "Groupes armés djihadistes (JNIM, État islamique)",
+    "mots": [
+     "JNIM",
+     "Islamic State",
+     "Sahel",
+     "Mali",
+     "Burkina Faso",
+     "jihadist"
+    ],
+    "pourquoi": "acled:Mali+Burkina_Faso+Niger+Nigeria:violence : saut z -2.44 ; extrême de deux ans (bas)",
+    "jusquau": "2027-01-15",
+    "compartiment": "afrique-subsaharienne:groupes_armes",
+    "serie": {
+     "adaptateur": "acled:Mali+Burkina_Faso+Niger+Nigeria:violence",
+     "pas": "semaine",
+     "dernier": "2026-12-05",
+     "valeur": 142.0,
+     "z": -2.44,
+     "extreme": "bas"
+    },
+    "episode": "afrique-subsaharienne:groupes_armes@2026-12-05",
+    "nouveau": true,
+    "pas": "semaine",
+    "tournures": [
+     "« Groupes armés djihadistes (JNIM, État islamique) » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [],
+    "puits": {
+     "series": [
+      {
+       "source": "ACLED (événements de violence politique ; usage selon conditions, clé personnelle)",
+       "adaptateur": "acled:Mali+Burkina_Faso+Niger+Nigeria:violence"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 91
+   },
+   {
+    "id": "seuil:economie-chinoise:eau_fleuves",
+    "mecanisme": "seuil",
+    "nom": "Eau et fleuves (nord sec, sud humide)",
+    "mots": [
+     "Yangtze",
+     "Yellow",
+     "diversion",
+     "hydroelectric",
+     "flooding"
+    ],
+    "pourquoi": "meteo:shanghai : saut z -2.08",
+    "jusquau": "2027-01-15",
+    "compartiment": "economie-chinoise:eau_fleuves",
+    "serie": {
+     "adaptateur": "meteo:shanghai",
+     "pas": "semaine",
+     "dernier": "2026-12-09",
+     "valeur": 2.5967,
+     "z": -2.08,
+     "extreme": null
+    },
+    "episode": "economie-chinoise:eau_fleuves@2026-12-09",
+    "nouveau": true,
+    "pas": "semaine",
+    "tournures": [
+     "« Eau et fleuves (nord sec, sud humide) » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [],
+    "puits": {
+     "series": [
+      {
+       "source": "anomalie de température à Shanghai (GHCN-Daily, station au sol)",
+       "adaptateur": "meteo:shanghai"
+      },
+      {
+       "source": "dérive du climat à Shanghai (anomalie glissante sur un an)",
+       "adaptateur": "climat:shanghai"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 43
+   },
+   {
+    "id": "seuil:oceans-et-fleuves:cycle",
+    "mecanisme": "seuil",
+    "nom": "Cycle de l'eau",
+    "mots": [
+     "Aquifer",
+     "Evaporation",
+     "Salinity",
+     "Rainfall",
+     "Drought"
+    ],
+    "pourquoi": "meteo:shanghai : saut z -2.08",
+    "jusquau": "2027-01-15",
+    "compartiment": "oceans-et-fleuves:cycle",
+    "serie": {
+     "adaptateur": "meteo:shanghai",
+     "pas": "semaine",
+     "dernier": "2026-12-09",
+     "valeur": 2.5967,
+     "z": -2.08,
+     "extreme": null
+    },
+    "episode": "oceans-et-fleuves:cycle@2026-12-09",
+    "nouveau": true,
+    "pas": "semaine",
+    "tournures": [
+     "« Cycle de l'eau » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [],
+    "puits": {
+     "series": [
+      {
+       "source": "anomalie de température à Shanghai (évaporation, pluies de mousson)",
+       "adaptateur": "meteo:shanghai"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 33
+   },
+   {
+    "id": "seuil:infrastructures-critiques:chaleur_tempetes",
+    "mecanisme": "seuil",
+    "nom": "Chaleur, tempêtes et extrêmes",
+    "mots": [
+     "wildfire",
+     "hurricane",
+     "flood",
+     "grid-failure",
+     "heatwave"
+    ],
+    "pourquoi": "meteo:houston : saut z -2.03",
+    "jusquau": "2027-01-15",
+    "compartiment": "infrastructures-critiques:chaleur_tempetes",
+    "serie": {
+     "adaptateur": "meteo:houston",
+     "pas": "semaine",
+     "dernier": "2026-12-09",
+     "valeur": -2.56,
+     "z": -2.03,
+     "extreme": null
+    },
+    "episode": "infrastructures-critiques:chaleur_tempetes@2026-12-09",
+    "nouveau": true,
+    "pas": "semaine",
+    "tournures": [
+     "« Chaleur, tempêtes et extrêmes » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [],
+    "puits": {
+     "series": [
+      {
+       "source": "anomalie de température à Houston (GHCN-Daily, station au sol)",
+       "adaptateur": "meteo:houston"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 71
+   },
+   {
+    "id": "seuil:politique-americaine:climat_risques",
+    "mecanisme": "seuil",
+    "nom": "Climat et catastrophes (ouragans, incendies, chaleur)",
+    "mots": [
+     "climate",
+     "disasters",
+     ", ",
+     "hurricanes",
+     "fires",
+     "heatwaves"
+    ],
+    "pourquoi": "meteo:houston : saut z -2.03",
+    "jusquau": "2027-01-15",
+    "compartiment": "politique-americaine:climat_risques",
+    "serie": {
+     "adaptateur": "meteo:houston",
+     "pas": "semaine",
+     "dernier": "2026-12-09",
+     "valeur": -2.56,
+     "z": -2.03,
+     "extreme": null
+    },
+    "episode": "politique-americaine:climat_risques@2026-12-09",
+    "nouveau": true,
+    "pas": "semaine",
+    "tournures": [
+     "Un événement marquant sur « Climat et catastrophes (ouragans, incendies, chaleur) » d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [
+     [
+      "evenement",
+      4
+     ]
+    ],
+    "puits": {
+     "series": [
+      {
+       "source": "anomalie de température à Houston (GHCN-Daily, station au sol)",
+       "adaptateur": "meteo:houston"
+      },
+      {
+       "source": "dérive du climat à Houston (anomalie glissante sur un an)",
+       "adaptateur": "climat:houston"
+      },
+      {
+       "source": "feux actifs aux États-Unis (FIRMS)",
+       "adaptateur": "feux:US"
+      },
+      {
+       "source": "textes de l'EPA déposés au Federal Register",
+       "adaptateur": "federal_register:tous:Environmental Protection"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 172
+   },
+   {
+    "id": "seuil:alimentation-mondiale:importateurs",
+    "mecanisme": "seuil",
+    "nom": "Pays importateurs et ménages",
+    "mots": [
+     "food security",
+     "grain import",
+     "food deficit",
+     "household vulnerability"
+    ],
+    "pourquoi": "pam:pression : saut z +2.98",
+    "jusquau": "2027-01-15",
+    "compartiment": "alimentation-mondiale:importateurs",
+    "serie": {
+     "adaptateur": "pam:pression",
+     "pas": "mois",
+     "dernier": "2026-10-15",
+     "valeur": 5.5556,
+     "z": 2.98,
+     "extreme": null
+    },
+    "episode": "alimentation-mondiale:importateurs@2026-10-15",
+    "nouveau": false,
+    "pas": "mois",
+    "tournures": [
+     "« Pays importateurs et ménages » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [],
+    "puits": {
+     "series": [
+      {
+       "source": "prix alimentaires locaux de marché, médiane mondiale de l'inflation sur 12 mois (PAM, Humanitarian Data Exchange ; branc",
+       "adaptateur": "pam:pression"
+      },
+      {
+       "source": "incidents recensés au Soudan (ViolationsWatch)",
+       "adaptateur": "violations:Sudan"
+      },
+      {
+       "source": "sévérité de la crise humanitaire au Soudan (ACAPS, INFORM)",
+       "adaptateur": "acaps:SD"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 5
+   },
+   {
+    "id": "seuil:competitions-culture:classements_force",
+    "mecanisme": "seuil",
+    "nom": "Classements de force et têtes de série",
+    "mots": [
+     "ranking",
+     "seed",
+     "Elo",
+     "standings",
+     "poll"
+    ],
+    "pourquoi": "elo:selections:dispersion : saut z -2.26",
+    "jusquau": "2027-01-15",
+    "compartiment": "competitions-culture:classements_force",
+    "serie": {
+     "adaptateur": "elo:selections:dispersion",
+     "pas": "mois",
+     "dernier": "2026-11-01",
+     "valeur": 105.25,
+     "z": -2.26,
+     "extreme": null
+    },
+    "episode": "competitions-culture:classements_force@2026-11-01",
+    "nouveau": false,
+    "pas": "mois",
+    "tournures": [
+     "« Classements de force et têtes de série » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [],
+    "puits": {
+     "series": [
+      {
+       "source": "Elo des sélections nationales, calculé sur les résultats internationaux depuis 1872 (martj42/international_results, CC0)",
+       "adaptateur": "elo:selections:dispersion"
+      },
+      {
+       "source": "Elo des clubs de football (Club Elo, api.clubelo.com) ; dispersion des 20 meilleurs",
+       "adaptateur": "elo:clubs:dispersion"
+      },
+      {
+       "source": "Elo des joueurs du circuit ATP et WTA, calculé sur les matchs (Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0)",
+       "adaptateur": "elo:tennis_atp:dispersion"
+      },
+      {
+       "source": "Elo des équipes de la NFL, calculé sur les résultats (nflverse, CC BY 4.0)",
+       "adaptateur": "elo:nfl:dispersion"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 62
+   },
+   {
+    "id": "seuil:economie-chinoise:activite",
+    "mecanisme": "seuil",
+    "nom": "Activité économique",
+    "mots": [
+     "GDP",
+     "PMI",
+     "property",
+     "stimulus",
+     "retail"
+    ],
+    "pourquoi": "feux:CN : extrême de deux ans (bas)",
+    "jusquau": "2027-01-15",
+    "compartiment": "economie-chinoise:activite",
+    "serie": {
+     "adaptateur": "feux:CN",
+     "pas": "semaine",
+     "dernier": "2026-12-13",
+     "valeur": 233.2857,
+     "z": -1.76,
+     "extreme": "bas"
+    },
+    "episode": "economie-chinoise:activite@2026-12-13",
+    "nouveau": false,
+    "pas": "semaine",
+    "tournures": [
+     "« Activité économique » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [
+     [
+      "evenement",
+      1
+     ]
+    ],
+    "puits": {
+     "series": [
+      {
+       "source": "feux actifs sur les zones industrielles (activité thermique, FIRMS)",
+       "adaptateur": "feux:CN"
+      },
+      {
+       "source": "congés publics chinois (dates officielles)",
+       "adaptateur": "feries_chine"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 197
+   },
+   {
+    "id": "seuil:crises-bancaires:cryptomonnaies",
+    "mecanisme": "seuil",
+    "nom": "Cryptomonnaies et sociétés exposées",
+    "mots": [
+     "stablecoin",
+     "depeg",
+     "exchange",
+     "custody",
+     "liquidation"
+    ],
+    "pourquoi": "fred:CBBTCUSD : extrême de deux ans (bas)",
+    "jusquau": "2027-01-15",
+    "compartiment": "crises-bancaires:cryptomonnaies",
+    "serie": {
+     "adaptateur": "fred:CBBTCUSD",
+     "pas": "semaine",
+     "dernier": "2026-12-13",
+     "valeur": 47488.3729,
+     "z": -1.15,
+     "extreme": "bas"
+    },
+    "episode": "crises-bancaires:cryptomonnaies@2026-12-13",
+    "nouveau": false,
+    "pas": "semaine",
+    "tournures": [
+     "« Cryptomonnaies et sociétés exposées » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [
+     [
+      "evenement",
+      1
+     ]
+    ],
+    "puits": {
+     "series": [
+      {
+       "source": "cours du bitcoin (Coinbase, via FRED)",
+       "adaptateur": "fred:CBBTCUSD"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 120
+   },
+   {
+    "id": "seuil:crises-bancaires:seuils_de_prix",
+    "mecanisme": "seuil",
+    "nom": "Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole)",
+    "mots": [
+     "threshold",
+     "index",
+     "liquidation price",
+     "support level",
+     "circuit breaker"
+    ],
+    "pourquoi": "fred:CBBTCUSD : extrême de deux ans (bas)",
+    "jusquau": "2027-01-15",
+    "compartiment": "crises-bancaires:seuils_de_prix",
+    "serie": {
+     "adaptateur": "fred:CBBTCUSD",
+     "pas": "semaine",
+     "dernier": "2026-12-13",
+     "valeur": 47488.3729,
+     "z": -1.15,
+     "extreme": "bas"
+    },
+    "episode": "crises-bancaires:seuils_de_prix@2026-12-13",
+    "nouveau": false,
+    "pas": "semaine",
+    "tournures": [
+     "« Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole) » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [],
+    "puits": {
+     "series": [
+      {
+       "source": "FRED (bitcoin, éther, Brent, S&P 500, Nasdaq, Dow Jones)",
+       "adaptateur": "fred:CBBTCUSD"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 63
+   },
+   {
+    "id": "seuil:monnaie-pouvoir:monnaies_numeriques",
+    "mecanisme": "seuil",
+    "nom": "Stablecoins et monnaies numériques",
+    "mots": [
+     "Stablecoin",
+     "CBDC",
+     "Tether",
+     "Bitcoin",
+     "FATF"
+    ],
+    "pourquoi": "fred:CBBTCUSD : extrême de deux ans (bas)",
+    "jusquau": "2027-01-15",
+    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
+    "serie": {
+     "adaptateur": "fred:CBBTCUSD",
+     "pas": "semaine",
+     "dernier": "2026-12-13",
+     "valeur": 47488.3729,
+     "z": -1.15,
+     "extreme": "bas"
+    },
+    "episode": "monnaie-pouvoir:monnaies_numeriques@2026-12-13",
+    "nouveau": false,
+    "pas": "semaine",
+    "tournures": [
+     "« Stablecoins et monnaies numériques » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [
+     [
+      "seuil",
+      3
+     ],
+     [
+      "depart",
+      1
+     ],
+     [
+      "evenement",
+      1
+     ]
+    ],
+    "puits": {
+     "series": [
+      {
+       "source": "cours du bitcoin (Coinbase, FRED CBBTCUSD) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
+       "adaptateur": "fred:CBBTCUSD"
+      },
+      {
+       "source": "cours de l’ether (Coinbase, FRED CBETHUSD) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
+       "adaptateur": "fred:CBETHUSD"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 95
+   },
+   {
+    "id": "seuil:inflation-mondiale:salaires",
+    "mecanisme": "seuil",
+    "nom": "Salaires et emploi",
+    "mots": [
+     "unemployment",
+     "wage-growth",
+     "labor-shortage",
+     "nonfarm-payrolls",
+     "union"
+    ],
+    "pourquoi": "fred:CES0500000003:var12 : extrême de deux ans (bas)",
+    "jusquau": "2027-01-15",
+    "compartiment": "inflation-mondiale:salaires",
+    "serie": {
+     "adaptateur": "fred:CES0500000003:var12",
+     "pas": "mois",
+     "dernier": "2026-11-01",
+     "valeur": 2.973,
+     "z": -1.1,
+     "extreme": "bas"
+    },
+    "episode": "inflation-mondiale:salaires@2026-11-01",
+    "nouveau": false,
+    "pas": "mois",
+    "tournures": [
+     "Un événement marquant sur « Salaires et emploi » d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [
+     [
+      "evenement",
+      3
+     ]
+    ],
+    "puits": {
+     "series": [
+      {
+       "source": "salaire horaire moyen américain (FRED)",
+       "adaptateur": "fred:CES0500000003:var12"
+      },
+      {
+       "source": "taux de chômage américain (FRED)",
+       "adaptateur": "fred:UNRATE"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 220
    },
    {
     "id": "seuil:politique-americaine:tribunaux",
@@ -1617,21 +2179,21 @@
      "judicial"
     ],
     "pourquoi": "tribunaux:scotus : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
+    "jusquau": "2027-01-15",
     "compartiment": "politique-americaine:tribunaux",
     "serie": {
      "adaptateur": "tribunaux:scotus",
      "pas": "semaine",
      "dernier": "2026-12-13",
      "valeur": 4.5714,
-     "z": 1.81,
+     "z": 0.95,
      "extreme": "haut"
     },
     "episode": "politique-americaine:tribunaux@2026-12-13",
-    "nouveau": true,
+    "nouveau": false,
     "pas": "semaine",
     "tournures": [
-     "« Tribunaux » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Tribunaux » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [
      [
@@ -1660,189 +2222,92 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 289
+    "articles_17j": 327
    },
    {
-    "id": "seuil:economie-chinoise:activite",
+    "id": "seuil:humain:risque_percu",
     "mecanisme": "seuil",
-    "nom": "Activité économique",
+    "nom": "Risque perçu (poids donné aux probabilités, aux pertes et au cadre)",
     "mots": [
-     "GDP",
-     "PMI",
-     "property",
-     "stimulus",
-     "retail"
+     "risk-perception",
+     "dread",
+     "probability",
+     "framing",
+     "hazard"
     ],
-    "pourquoi": "feux:CN : extrême de deux ans (bas)",
-    "jusquau": "2027-01-14",
-    "compartiment": "economie-chinoise:activite",
+    "pourquoi": "fred:T10YIE : extrême de deux ans (bas)",
+    "jusquau": "2027-01-15",
+    "compartiment": "humain:risque_percu",
     "serie": {
-     "adaptateur": "feux:CN",
+     "adaptateur": "fred:T10YIE",
      "pas": "semaine",
-     "dernier": "2026-12-13",
-     "valeur": 233.2857,
-     "z": -1.76,
+     "dernier": "2026-12-11",
+     "valeur": 2.116,
+     "z": -0.86,
      "extreme": "bas"
     },
-    "episode": "economie-chinoise:activite@2026-12-13",
-    "nouveau": true,
+    "episode": "humain:risque_percu@2026-12-11",
+    "nouveau": false,
     "pas": "semaine",
     "tournures": [
-     "« Activité économique » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Risque perçu (poids donné aux probabilités, aux pertes et au cadre) » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
+    ],
+    "formes_apprises": [],
+    "puits": {
+     "series": [
+      {
+       "source": "anticipations d'inflation des ménages (Michigan) et des marchés (T10YIE) : la part du risque perçu qui se lit",
+       "adaptateur": "fred:T10YIE"
+      }
+     ],
+     "catalogue": []
+    },
+    "articles_17j": 16
+   },
+   {
+    "id": "seuil:inflation-mondiale:anticipations",
+    "mecanisme": "seuil",
+    "nom": "Anticipations d'inflation",
+    "mots": [
+     "inflation-expectation",
+     "CPI",
+     "central-bank",
+     "index",
+     "wage"
+    ],
+    "pourquoi": "fred:T10YIE : extrême de deux ans (bas)",
+    "jusquau": "2027-01-15",
+    "compartiment": "inflation-mondiale:anticipations",
+    "serie": {
+     "adaptateur": "fred:T10YIE",
+     "pas": "semaine",
+     "dernier": "2026-12-11",
+     "valeur": 2.116,
+     "z": -0.86,
+     "extreme": "bas"
+    },
+    "episode": "inflation-mondiale:anticipations@2026-12-11",
+    "nouveau": false,
+    "pas": "semaine",
+    "tournures": [
+     "Un événement marquant sur « Anticipations d'inflation » d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [
      [
       "evenement",
-      1
-     ]
-    ],
-    "puits": {
-     "series": [
-      {
-       "source": "feux actifs sur les zones industrielles (activité thermique, FIRMS)",
-       "adaptateur": "feux:CN"
-      },
-      {
-       "source": "congés publics chinois (dates officielles)",
-       "adaptateur": "feries_chine"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 182
-   },
-   {
-    "id": "seuil:crises-bancaires:cryptomonnaies",
-    "mecanisme": "seuil",
-    "nom": "Cryptomonnaies et sociétés exposées",
-    "mots": [
-     "stablecoin",
-     "depeg",
-     "exchange",
-     "custody",
-     "liquidation"
-    ],
-    "pourquoi": "fred:CBBTCUSD : extrême de deux ans (bas)",
-    "jusquau": "2027-01-14",
-    "compartiment": "crises-bancaires:cryptomonnaies",
-    "serie": {
-     "adaptateur": "fred:CBBTCUSD",
-     "pas": "semaine",
-     "dernier": "2026-12-13",
-     "valeur": 47777.1386,
-     "z": -1.08,
-     "extreme": "bas"
-    },
-    "episode": "crises-bancaires:cryptomonnaies@2026-12-13",
-    "nouveau": true,
-    "pas": "semaine",
-    "tournures": [
-     "« Cryptomonnaies et sociétés exposées » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "cours du bitcoin (Coinbase, via FRED)",
-       "adaptateur": "fred:CBBTCUSD"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 91
-   },
-   {
-    "id": "seuil:crises-bancaires:seuils_de_prix",
-    "mecanisme": "seuil",
-    "nom": "Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole)",
-    "mots": [
-     "threshold",
-     "index",
-     "liquidation price",
-     "support level",
-     "circuit breaker"
-    ],
-    "pourquoi": "fred:CBBTCUSD : extrême de deux ans (bas)",
-    "jusquau": "2027-01-14",
-    "compartiment": "crises-bancaires:seuils_de_prix",
-    "serie": {
-     "adaptateur": "fred:CBBTCUSD",
-     "pas": "semaine",
-     "dernier": "2026-12-13",
-     "valeur": 47777.1386,
-     "z": -1.08,
-     "extreme": "bas"
-    },
-    "episode": "crises-bancaires:seuils_de_prix@2026-12-13",
-    "nouveau": true,
-    "pas": "semaine",
-    "tournures": [
-     "« Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole) » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "FRED (bitcoin, éther, Brent, S&P 500, Nasdaq, Dow Jones)",
-       "adaptateur": "fred:CBBTCUSD"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 52
-   },
-   {
-    "id": "seuil:monnaie-pouvoir:monnaies_numeriques",
-    "mecanisme": "seuil",
-    "nom": "Stablecoins et monnaies numériques",
-    "mots": [
-     "Stablecoin",
-     "CBDC",
-     "Tether",
-     "Bitcoin",
-     "FATF"
-    ],
-    "pourquoi": "fred:CBBTCUSD : extrême de deux ans (bas)",
-    "jusquau": "2027-01-14",
-    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-    "serie": {
-     "adaptateur": "fred:CBBTCUSD",
-     "pas": "semaine",
-     "dernier": "2026-12-13",
-     "valeur": 47777.1386,
-     "z": -1.08,
-     "extreme": "bas"
-    },
-    "episode": "monnaie-pouvoir:monnaies_numeriques@2026-12-13",
-    "nouveau": true,
-    "pas": "semaine",
-    "tournures": [
-     "« Stablecoins et monnaies numériques » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "seuil",
       2
-     ],
-     [
-      "depart",
-      1
      ]
     ],
     "puits": {
      "series": [
       {
-       "source": "cours du bitcoin (Coinbase, FRED CBBTCUSD) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
-       "adaptateur": "fred:CBBTCUSD"
-      },
-      {
-       "source": "cours de l’ether (Coinbase, FRED CBETHUSD) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
-       "adaptateur": "fred:CBETHUSD"
+       "source": "inflation anticipée à 10 ans (FRED)",
+       "adaptateur": "fred:T10YIE"
       }
      ],
      "catalogue": []
     },
-    "articles_17j": 89
+    "articles_17j": 125
    },
    {
     "id": "seuil:afrique:climat_continent",
@@ -1856,7 +2321,7 @@
      "precipitation"
     ],
     "pourquoi": "pub:nino34_anomalie : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
+    "jusquau": "2027-01-15",
     "compartiment": "afrique:climat_continent",
     "serie": {
      "adaptateur": "pub:nino34_anomalie",
@@ -1867,10 +2332,10 @@
      "extreme": "haut"
     },
     "episode": "afrique:climat_continent@2026-12-09",
-    "nouveau": true,
+    "nouveau": false,
     "pas": "semaine",
     "tournures": [
-     "« Climat : Sahel, Corne, sécheresses » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Climat : Sahel, Corne, sécheresses » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [
      [
@@ -1887,7 +2352,7 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 67
+    "articles_17j": 77
    },
    {
     "id": "seuil:australie:climat_aus",
@@ -1901,7 +2366,7 @@
      "heatwave"
     ],
     "pourquoi": "pub:nino34_anomalie : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
+    "jusquau": "2027-01-15",
     "compartiment": "australie:climat_aus",
     "serie": {
      "adaptateur": "pub:nino34_anomalie",
@@ -1912,10 +2377,10 @@
      "extreme": "haut"
     },
     "episode": "australie:climat_aus@2026-12-09",
-    "nouveau": true,
+    "nouveau": false,
     "pas": "semaine",
     "tournures": [
-     "« Climat extrême (feux, sécheresses, Grande Barrière) » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Climat extrême (feux, sécheresses, Grande Barrière) » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [
      [
@@ -1932,7 +2397,7 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 461
+    "articles_17j": 476
    },
    {
     "id": "seuil:climat-extremes:oscillations",
@@ -1946,7 +2411,7 @@
      "AMO"
     ],
     "pourquoi": "pub:nino34_anomalie : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
+    "jusquau": "2027-01-15",
     "compartiment": "climat-extremes:oscillations",
     "serie": {
      "adaptateur": "pub:nino34_anomalie",
@@ -1957,10 +2422,10 @@
      "extreme": "haut"
     },
     "episode": "climat-extremes:oscillations@2026-12-09",
-    "nouveau": true,
+    "nouveau": false,
     "pas": "semaine",
     "tournures": [
-     "« Oscillations climatiques » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Oscillations climatiques » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [],
     "puits": {
@@ -1972,7 +2437,7 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 215
+    "articles_17j": 210
    },
    {
     "id": "seuil:inde:mousson",
@@ -1986,7 +2451,7 @@
      "El-Nino"
     ],
     "pourquoi": "pub:nino34_anomalie : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
+    "jusquau": "2027-01-15",
     "compartiment": "inde:mousson",
     "serie": {
      "adaptateur": "pub:nino34_anomalie",
@@ -1997,10 +2462,10 @@
      "extreme": "haut"
     },
     "episode": "inde:mousson@2026-12-09",
-    "nouveau": true,
+    "nouveau": false,
     "pas": "semaine",
     "tournures": [
-     "« Mousson du sud-ouest (facteur structurel) » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Mousson du sud-ouest (facteur structurel) » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [
      [
@@ -2033,7 +2498,7 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 155
+    "articles_17j": 153
    },
    {
     "id": "seuil:minerais-critiques:energie_hydro",
@@ -2047,7 +2512,7 @@
      "Andes"
     ],
     "pourquoi": "pub:nino34_anomalie : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
+    "jusquau": "2027-01-15",
     "compartiment": "minerais-critiques:energie_hydro",
     "serie": {
      "adaptateur": "pub:nino34_anomalie",
@@ -2058,10 +2523,10 @@
      "extreme": "haut"
     },
     "episode": "minerais-critiques:energie_hydro@2026-12-09",
-    "nouveau": true,
+    "nouveau": false,
     "pas": "semaine",
     "tournures": [
-     "« Dépendance des mines à l'hydroélectricité » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Dépendance des mines à l'hydroélectricité » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [],
     "puits": {
@@ -2073,7 +2538,7 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 33
+    "articles_17j": 36
    },
    {
     "id": "seuil:humain:disponibilite",
@@ -2087,7 +2552,7 @@
      "recent"
     ],
     "pourquoi": "ouvert:attention_crise : extrême de deux ans (bas)",
-    "jusquau": "2027-01-14",
+    "jusquau": "2027-01-15",
     "compartiment": "humain:disponibilite",
     "serie": {
      "adaptateur": "ouvert:attention_crise",
@@ -2098,10 +2563,10 @@
      "extreme": "bas"
     },
     "episode": "humain:disponibilite@2026-12-13",
-    "nouveau": true,
+    "nouveau": false,
     "pas": "semaine",
     "tournures": [
-     "« Disponibilité (ce qui vient à l'esprit : récent, saillant, chargé d'émotion) » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
+     "« Disponibilité (ce qui vient à l'esprit : récent, saillant, chargé d'émotion) » dépassera-t-il un seuil donné d'ici le 2027-01-15 ?"
     ],
     "formes_apprises": [],
     "puits": {
@@ -2113,626 +2578,7 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 226
-   },
-   {
-    "id": "seuil:alimentation-mondiale:importateurs",
-    "mecanisme": "seuil",
-    "nom": "Pays importateurs et ménages",
-    "mots": [
-     "food security",
-     "grain import",
-     "food deficit",
-     "household vulnerability"
-    ],
-    "pourquoi": "pam:pression : saut z +2.98",
-    "jusquau": "2027-01-14",
-    "compartiment": "alimentation-mondiale:importateurs",
-    "serie": {
-     "adaptateur": "pam:pression",
-     "pas": "mois",
-     "dernier": "2026-10-15",
-     "valeur": 5.5556,
-     "z": 2.98,
-     "extreme": null
-    },
-    "episode": "alimentation-mondiale:importateurs@2026-10-15",
-    "nouveau": false,
-    "pas": "mois",
-    "tournures": [
-     "« Pays importateurs et ménages » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "prix alimentaires locaux de marché, médiane mondiale de l'inflation sur 12 mois (PAM, Humanitarian Data Exchange ; branc",
-       "adaptateur": "pam:pression"
-      },
-      {
-       "source": "incidents recensés au Soudan (ViolationsWatch)",
-       "adaptateur": "violations:Sudan"
-      },
-      {
-       "source": "sévérité de la crise humanitaire au Soudan (ACAPS, INFORM)",
-       "adaptateur": "acaps:SD"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 5
-   },
-   {
-    "id": "seuil:guerre-levant:gaza",
-    "mecanisme": "seuil",
-    "nom": "Gaza et territoires palestiniens",
-    "mots": [
-     "Gaza",
-     "Palestine",
-     "conflict",
-     "territories",
-     "hostilities",
-     "palestinian"
-    ],
-    "pourquoi": "acled:Palestine:violence : saut z -2.93",
-    "jusquau": "2027-01-14",
-    "compartiment": "guerre-levant:gaza",
-    "serie": {
-     "adaptateur": "acled:Palestine:violence",
-     "pas": "semaine",
-     "dernier": "2026-11-28",
-     "valeur": 195.0,
-     "z": -2.93,
-     "extreme": null
-    },
-    "episode": "guerre-levant:gaza@2026-11-28",
-    "nouveau": false,
-    "pas": "semaine",
-    "tournures": [
-     "« Gaza et territoires palestiniens » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "ACLED, événements de violence politique par semaine (compte Open, données agrégées gardées sur le serveur ; 2026-12-13)",
-       "adaptateur": "acled:Palestine:violence"
-      },
-      {
-       "source": "incidents recensés en Palestine (ViolationsWatch)",
-       "adaptateur": "violations:Palestine"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 556
-   },
-   {
-    "id": "seuil:afrique-subsaharienne:groupes_armes",
-    "mecanisme": "seuil",
-    "nom": "Groupes armés djihadistes (JNIM, État islamique)",
-    "mots": [
-     "JNIM",
-     "Islamic State",
-     "Sahel",
-     "Mali",
-     "Burkina Faso",
-     "jihadist"
-    ],
-    "pourquoi": "acled:Mali+Burkina_Faso+Niger+Nigeria:violence : saut z -2.53",
-    "jusquau": "2027-01-14",
-    "compartiment": "afrique-subsaharienne:groupes_armes",
-    "serie": {
-     "adaptateur": "acled:Mali+Burkina_Faso+Niger+Nigeria:violence",
-     "pas": "semaine",
-     "dernier": "2026-11-28",
-     "valeur": 146.0,
-     "z": -2.53,
-     "extreme": null
-    },
-    "episode": "afrique-subsaharienne:groupes_armes@2026-11-28",
-    "nouveau": false,
-    "pas": "semaine",
-    "tournures": [
-     "« Groupes armés djihadistes (JNIM, État islamique) » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "ACLED (événements de violence politique ; usage selon conditions, clé personnelle)",
-       "adaptateur": "acled:Mali+Burkina_Faso+Niger+Nigeria:violence"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 82
-   },
-   {
-    "id": "seuil:afrique:conflits_continent",
-    "mecanisme": "seuil",
-    "nom": "Conflits à l'échelle du continent",
-    "mots": [
-     "Sudan",
-     "Ethiopia",
-     "Nigeria",
-     "Democratic Republic of Congo",
-     "civil war"
-    ],
-    "pourquoi": "ucdp_mois:NGA : saut z +2.41",
-    "jusquau": "2027-01-14",
-    "compartiment": "afrique:conflits_continent",
-    "serie": {
-     "adaptateur": "ucdp_mois:NGA",
-     "pas": "mois",
-     "dernier": "2026-10-01",
-     "valeur": 970.0,
-     "z": 2.41,
-     "extreme": null
-    },
-    "episode": "afrique:conflits_continent@2026-10-01",
-    "nouveau": false,
-    "pas": "mois",
-    "tournures": [
-     "« Conflits à l'échelle du continent » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "UCDP, morts par mois (Nigeria, carte lue chaque mois)",
-       "adaptateur": "ucdp_mois:NGA"
-      },
-      {
-       "source": "UCDP, morts par mois (Éthiopie, carte lue chaque mois)",
-       "adaptateur": "ucdp_mois:ETH"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 342
-   },
-   {
-    "id": "seuil:competitions-culture:classements_force",
-    "mecanisme": "seuil",
-    "nom": "Classements de force et têtes de série",
-    "mots": [
-     "ranking",
-     "seed",
-     "Elo",
-     "standings",
-     "poll"
-    ],
-    "pourquoi": "elo:selections:dispersion : saut z -2.26",
-    "jusquau": "2027-01-14",
-    "compartiment": "competitions-culture:classements_force",
-    "serie": {
-     "adaptateur": "elo:selections:dispersion",
-     "pas": "mois",
-     "dernier": "2026-11-01",
-     "valeur": 105.25,
-     "z": -2.26,
-     "extreme": null
-    },
-    "episode": "competitions-culture:classements_force@2026-11-01",
-    "nouveau": false,
-    "pas": "mois",
-    "tournures": [
-     "« Classements de force et têtes de série » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "Elo des sélections nationales, calculé sur les résultats internationaux depuis 1872 (martj42/international_results, CC0)",
-       "adaptateur": "elo:selections:dispersion"
-      },
-      {
-       "source": "Elo des clubs de football (Club Elo, api.clubelo.com) ; dispersion des 20 meilleurs",
-       "adaptateur": "elo:clubs:dispersion"
-      },
-      {
-       "source": "Elo des joueurs du circuit ATP et WTA, calculé sur les matchs (Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0)",
-       "adaptateur": "elo:tennis_atp:dispersion"
-      },
-      {
-       "source": "Elo des équipes de la NFL, calculé sur les résultats (nflverse, CC BY 4.0)",
-       "adaptateur": "elo:nfl:dispersion"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 52
-   },
-   {
-    "id": "seuil:inflation-mondiale:salaires",
-    "mecanisme": "seuil",
-    "nom": "Salaires et emploi",
-    "mots": [
-     "unemployment",
-     "wage-growth",
-     "labor-shortage",
-     "nonfarm-payrolls",
-     "union"
-    ],
-    "pourquoi": "fred:CES0500000003:var12 : extrême de deux ans (bas)",
-    "jusquau": "2027-01-14",
-    "compartiment": "inflation-mondiale:salaires",
-    "serie": {
-     "adaptateur": "fred:CES0500000003:var12",
-     "pas": "mois",
-     "dernier": "2026-11-01",
-     "valeur": 2.973,
-     "z": -1.1,
-     "extreme": "bas"
-    },
-    "episode": "inflation-mondiale:salaires@2026-11-01",
-    "nouveau": false,
-    "pas": "mois",
-    "tournures": [
-     "Un événement marquant sur « Salaires et emploi » d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "evenement",
-      3
-     ]
-    ],
-    "puits": {
-     "series": [
-      {
-       "source": "salaire horaire moyen américain (FRED)",
-       "adaptateur": "fred:CES0500000003:var12"
-      },
-      {
-       "source": "taux de chômage américain (FRED)",
-       "adaptateur": "fred:UNRATE"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 189
-   },
-   {
-    "id": "seuil:humain:risque_percu",
-    "mecanisme": "seuil",
-    "nom": "Risque perçu (poids donné aux probabilités, aux pertes et au cadre)",
-    "mots": [
-     "risk-perception",
-     "dread",
-     "probability",
-     "framing",
-     "hazard"
-    ],
-    "pourquoi": "fred:T10YIE : extrême de deux ans (bas)",
-    "jusquau": "2027-01-14",
-    "compartiment": "humain:risque_percu",
-    "serie": {
-     "adaptateur": "fred:T10YIE",
-     "pas": "semaine",
-     "dernier": "2026-12-11",
-     "valeur": 2.116,
-     "z": -0.86,
-     "extreme": "bas"
-    },
-    "episode": "humain:risque_percu@2026-12-11",
-    "nouveau": false,
-    "pas": "semaine",
-    "tournures": [
-     "« Risque perçu (poids donné aux probabilités, aux pertes et au cadre) » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "anticipations d'inflation des ménages (Michigan) et des marchés (T10YIE) : la part du risque perçu qui se lit",
-       "adaptateur": "fred:T10YIE"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 14
-   },
-   {
-    "id": "seuil:inflation-mondiale:anticipations",
-    "mecanisme": "seuil",
-    "nom": "Anticipations d'inflation",
-    "mots": [
-     "inflation-expectation",
-     "CPI",
-     "central-bank",
-     "index",
-     "wage"
-    ],
-    "pourquoi": "fred:T10YIE : extrême de deux ans (bas)",
-    "jusquau": "2027-01-14",
-    "compartiment": "inflation-mondiale:anticipations",
-    "serie": {
-     "adaptateur": "fred:T10YIE",
-     "pas": "semaine",
-     "dernier": "2026-12-11",
-     "valeur": 2.116,
-     "z": -0.86,
-     "extreme": "bas"
-    },
-    "episode": "inflation-mondiale:anticipations@2026-12-11",
-    "nouveau": false,
-    "pas": "semaine",
-    "tournures": [
-     "Un événement marquant sur « Anticipations d'inflation » d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "evenement",
-      2
-     ]
-    ],
-    "puits": {
-     "series": [
-      {
-       "source": "inflation anticipée à 10 ans (FRED)",
-       "adaptateur": "fred:T10YIE"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 104
-   },
-   {
-    "id": "seuil:alimentation-mondiale:commerce",
-    "mecanisme": "seuil",
-    "nom": "Commerce des grains",
-    "mots": [
-     "grain export",
-     "Black Sea",
-     "wheat shipment",
-     "agricultural trade"
-    ],
-    "pourquoi": "portwatch_long:bosphore:navires : extrême de deux ans (bas)",
-    "jusquau": "2027-01-14",
-    "compartiment": "alimentation-mondiale:commerce",
-    "serie": {
-     "adaptateur": "portwatch_long:bosphore:navires",
-     "pas": "semaine",
-     "dernier": "2026-12-06",
-     "valeur": 35.5714,
-     "z": -0.81,
-     "extreme": "bas"
-    },
-    "episode": "alimentation-mondiale:commerce@2026-12-06",
-    "nouveau": false,
-    "pas": "semaine",
-    "tournures": [
-     "« Commerce des grains » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "IMF PortWatch (navires au Bosphore, sortie de la mer Noire)",
-       "adaptateur": "portwatch_long:bosphore:navires"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 10
-   },
-   {
-    "id": "seuil:alimentation-mondiale:prix",
-    "mecanisme": "seuil",
-    "nom": "Prix alimentaires mondiaux",
-    "mots": [
-     "FAO food index",
-     "wheat futures",
-     "corn prices",
-     "rice export ban"
-    ],
-    "pourquoi": "fred:PFOODINDEXM:var12 : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
-    "compartiment": "alimentation-mondiale:prix",
-    "serie": {
-     "adaptateur": "fred:PFOODINDEXM:var12",
-     "pas": "mois",
-     "dernier": "2026-10-01",
-     "valeur": 13.0641,
-     "z": 0.56,
-     "extreme": "haut"
-    },
-    "episode": "alimentation-mondiale:prix@2026-10-01",
-    "nouveau": false,
-    "pas": "mois",
-    "tournures": [
-     "« Prix alimentaires mondiaux » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "indice mondial des prix alimentaires du FMI (FRED)",
-       "adaptateur": "fred:PFOODINDEXM:var12"
-      },
-      {
-       "source": "inflation alimentaire mensuelle au Soudan (PAM)",
-       "adaptateur": "prix_alimentaires:SD"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 0
-   },
-   {
-    "id": "seuil:dette-emergents:inflation_locale",
-    "mecanisme": "seuil",
-    "nom": "Inflation locale",
-    "mots": [
-     "CPI",
-     "hyperinflation",
-     "devaluation",
-     "central bank rate",
-     "import cost"
-    ],
-    "pourquoi": "fred:PFOODINDEXM:var12 : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
-    "compartiment": "dette-emergents:inflation_locale",
-    "serie": {
-     "adaptateur": "fred:PFOODINDEXM:var12",
-     "pas": "mois",
-     "dernier": "2026-10-01",
-     "valeur": 13.0641,
-     "z": 0.56,
-     "extreme": "haut"
-    },
-    "episode": "dette-emergents:inflation_locale@2026-10-01",
-    "nouveau": false,
-    "pas": "mois",
-    "tournures": [
-     "Un événement marquant sur « Inflation locale » d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "evenement",
-      2
-     ]
-    ],
-    "puits": {
-     "series": [
-      {
-       "source": "indice mondial des prix alimentaires (FRED)",
-       "adaptateur": "fred:PFOODINDEXM:var12"
-      },
-      {
-       "source": "inflation alimentaire mensuelle au Nigeria (PAM)",
-       "adaptateur": "prix_alimentaires:NG"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 30
-   },
-   {
-    "id": "seuil:elections-amerique-latine:recoltes_exports",
-    "mecanisme": "seuil",
-    "nom": "Récoltes et exportations",
-    "mots": [
-     "soybean",
-     "beef",
-     "harvest",
-     "tariff",
-     "port"
-    ],
-    "pourquoi": "fred:PFOODINDEXM:var12 : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
-    "compartiment": "elections-amerique-latine:recoltes_exports",
-    "serie": {
-     "adaptateur": "fred:PFOODINDEXM:var12",
-     "pas": "mois",
-     "dernier": "2026-10-01",
-     "valeur": 13.0641,
-     "z": 0.56,
-     "extreme": "haut"
-    },
-    "episode": "elections-amerique-latine:recoltes_exports@2026-10-01",
-    "nouveau": false,
-    "pas": "mois",
-    "tournures": [
-     "« Récoltes et exportations » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [
-     [
-      "decision",
-      1
-     ]
-    ],
-    "puits": {
-     "series": [
-      {
-       "source": "indice mondial des prix alimentaires (FRED, variation sur 12 mois)",
-       "adaptateur": "fred:PFOODINDEXM:var12"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 30
-   },
-   {
-    "id": "seuil:flux-mondiaux:flux_alimentaires",
-    "mecanisme": "seuil",
-    "nom": "Flux alimentaires",
-    "mots": [
-     "grain corridor",
-     "wheat export",
-     "fertilizer ban",
-     "Black Sea initiative",
-     "food security"
-    ],
-    "pourquoi": "fred:PFOODINDEXM:var12 : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
-    "compartiment": "flux-mondiaux:flux_alimentaires",
-    "serie": {
-     "adaptateur": "fred:PFOODINDEXM:var12",
-     "pas": "mois",
-     "dernier": "2026-10-01",
-     "valeur": 13.0641,
-     "z": 0.56,
-     "extreme": "haut"
-    },
-    "episode": "flux-mondiaux:flux_alimentaires@2026-10-01",
-    "nouveau": false,
-    "pas": "mois",
-    "tournures": [
-     "« Flux alimentaires » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "indice mondial des prix alimentaires, variation sur 12 mois (FRED)",
-       "adaptateur": "fred:PFOODINDEXM:var12"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 5
-   },
-   {
-    "id": "seuil:inflation-mondiale:alimentation",
-    "mecanisme": "seuil",
-    "nom": "Prix alimentaires",
-    "mots": [
-     "food-security",
-     "agriculture",
-     "fertilizer",
-     "crop",
-     "FAO"
-    ],
-    "pourquoi": "fred:PFOODINDEXM:var12 : extrême de deux ans (haut)",
-    "jusquau": "2027-01-14",
-    "compartiment": "inflation-mondiale:alimentation",
-    "serie": {
-     "adaptateur": "fred:PFOODINDEXM:var12",
-     "pas": "mois",
-     "dernier": "2026-10-01",
-     "valeur": 13.0641,
-     "z": 0.56,
-     "extreme": "haut"
-    },
-    "episode": "inflation-mondiale:alimentation@2026-10-01",
-    "nouveau": false,
-    "pas": "mois",
-    "tournures": [
-     "« Prix alimentaires » dépassera-t-il un seuil donné d'ici le 2027-01-14 ?"
-    ],
-    "formes_apprises": [],
-    "puits": {
-     "series": [
-      {
-       "source": "indice mondial des prix alimentaires du FMI (FRED)",
-       "adaptateur": "fred:PFOODINDEXM:var12"
-      }
-     ],
-     "catalogue": []
-    },
-    "articles_17j": 23
+    "articles_17j": 252
    },
    {
     "id": "induction:inflation-mondiale:anticipations>inflation-mondiale:prix_conso",
@@ -2746,14 +2592,14 @@
      "basket-of-goods"
     ],
     "pourquoi": "lien vérifié depuis « Anticipations d'inflation » (retard 0 semaine(s)), qui vient de bouger (fred:T10YIE, z -0.86)",
-    "jusquau": "2026-12-22",
+    "jusquau": "2026-12-23",
     "compartiment": "inflation-mondiale:prix_conso",
     "declencheur": "inflation-mondiale:anticipations",
     "episode": "inflation-mondiale:prix_conso<inflation-mondiale:anticipations@2026-12-11",
     "nouveau": false,
     "pas": "semaine",
     "tournures": [
-     "Un événement marquant sur « Prix à la consommation » d'ici le 2026-12-22 ?"
+     "Un événement marquant sur « Prix à la consommation » d'ici le 2026-12-23 ?"
     ],
     "formes_apprises": [
      [
@@ -2778,10 +2624,66 @@
      ],
      "catalogue": []
     },
-    "articles_17j": 38
+    "articles_17j": 47
    }
   ],
   "temoins": [
+   {
+    "compartiment": "eau-moyen-orient:chaleur",
+    "mots": [
+     "temperature",
+     "evaporation",
+     "heatwave",
+     "reservoir",
+     "desalination"
+    ],
+    "pas": "semaine"
+   },
+   {
+    "compartiment": "turquie:pouvoir_opposition",
+    "mots": [
+     "AKP",
+     "CHP",
+     "Erdogan",
+     "Imamoglu",
+     "election"
+    ],
+    "pas": "semaine"
+   },
+   {
+    "compartiment": "humain:treve",
+    "mots": [
+     "ceasefire",
+     "reconciliation",
+     "cooperation",
+     "contact",
+     "detente"
+    ],
+    "pas": "semaine"
+   },
+   {
+    "compartiment": "flux-mondiaux:reaction_identitaire",
+    "mots": [
+     "nationalism",
+     "xenophobia",
+     "border wall",
+     "sovereignty",
+     "cultural backlash"
+    ],
+    "pas": "semaine"
+   },
+   {
+    "compartiment": "liban-institutions:exterieur",
+    "mots": [
+     "FRA",
+     "IRN",
+     "SAU",
+     "USA",
+     "Hezbollah",
+     "IMF"
+    ],
+    "pas": "semaine"
+   },
    {
     "compartiment": "energie-mondiale:demande",
     "mots": [
@@ -2794,175 +2696,54 @@
     "pas": "semaine"
    },
    {
-    "compartiment": "ormuz:riverains",
+    "compartiment": "economie-chinoise:matieres_premieres",
     "mots": [
-     "Iran",
-     "Oman",
-     "UAE",
-     "border",
-     "coastal",
-     "states"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "observateur-mesure:biais",
-    "mots": [
-     "Censor",
-     "Propaganda",
-     "Reuter",
-     "TASS",
-     "AP"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "climat-extremes:exposes",
-    "mots": [
-     "infrastructure",
-     "vulnerability",
-     "grid",
-     "evacuation",
-     "floodwall"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "energie-mondiale:transport",
-    "mots": [
-     "Strait of Hormuz",
-     "pipeline sabotage",
-     "LNG tanker",
-     "Nord Stream",
-     "Druzhba pipeline"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "eau-moyen-orient:climat_regime",
-    "mots": [
-     "monsoon",
-     "precipitation",
-     "drought",
-     "aquifer",
-     "meteorology"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "oceans-et-fleuves:navigation_fluviale",
-    "mots": [
-     "Panama",
-     "Suez",
-     "Rhine",
-     "Bosphorus",
-     "Locks"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "guerre-levant:syrie_irak",
-    "mots": [
-     "Damascus",
-     "Baghdad",
-     "PMF militias",
-     "ISIS remnants",
-     "Aleppo"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "transport-maritime:securite",
-    "mots": [
-     "piracy",
-     "Houthi",
-     "hijacking",
-     "insurance",
-     "convoy"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "crises-bancaires:confiance",
-    "mots": [
-     "bank run",
-     "contagion",
-     "panic",
-     "CDS",
-     "spread"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "crises-bancaires:marches",
-    "mots": [
-     "equity",
-     "interbank",
-     "repo",
-     "yield curve",
-     "liquidity crunch"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "humain:hierarchie",
-    "mots": [
-     "hierarchy",
-     "obedience",
-     "compliance",
-     "rank",
-     "deference"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "humain:controle_percu",
-    "mots": [
-     "efficacy",
-     "agency",
-     "empowerment",
-     "barrier",
-     "capacity"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "guerre-levant:liban",
-    "mots": [
-     "Hezbollah",
-     "Beirut",
-     "Litani river",
-     "UNIFIL",
-     "southern Lebanon"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "asie-du-sud-est:philippines",
-    "mots": [
-     "Philippines",
-     "South China Sea",
-     "Marcos",
-     "Manila",
-     "Ayungin Shoal"
-    ],
-    "pas": "semaine"
-   },
-   {
-    "compartiment": "oceans-et-fleuves:refroidissement",
-    "mots": [
-     "Nuclear",
+     "iron",
+     "copper",
      "LNG",
-     "DataCenter",
-     "Turbine",
-     "Thermal"
+     "coal",
+     "imports"
+    ],
+    "pas": "semaine"
+   },
+   {
+    "compartiment": "inflation-mondiale:budget",
+    "mots": [
+     "fiscal-deficit",
+     "debt-to-GDP",
+     "spending",
+     "austerity",
+     "stimulus"
+    ],
+    "pas": "semaine"
+   },
+   {
+    "compartiment": "ormuz:navigation",
+    "mots": [
+     "shipping",
+     "commercial",
+     "naval",
+     "trade",
+     "routes",
+     "ports"
+    ],
+    "pas": "semaine"
+   },
+   {
+    "compartiment": "eau-moyen-orient:etats_riverains",
+    "mots": [
+     "Euphrates",
+     "Tigris",
+     "Nile",
+     "dam",
+     "treaty"
     ],
     "pas": "semaine"
    }
   ]
  },
  "comparaison": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "listes_completes": 0,
   "par_mecanisme": {},
   "temoins": {
@@ -3066,7 +2847,7 @@
     "mecanisme": "attention",
     "nom": "Fleuves et eau (Mississippi, Colorado)",
     "compartiment": null,
-    "questions": 3,
+    "questions": 7,
     "exemples": [
      {
       "plateforme": "manifold",
@@ -3102,11 +2883,26 @@
    },
    {
     "jour": "2026-12-13",
+    "id": "seuil:economie-chinoise:pouvoir",
+    "mecanisme": "seuil",
+    "nom": "Pouvoir et orientations politiques",
+    "compartiment": "economie-chinoise:pouvoir",
+    "questions": 1,
+    "exemples": [
+     {
+      "plateforme": "polymarket",
+      "titre": "Who will be the next Politburo member purged?",
+      "cree": "2026-12-15"
+     }
+    ]
+   },
+   {
+    "jour": "2026-12-13",
     "id": "seuil:eau-moyen-orient:chaleur",
     "mecanisme": "seuil",
     "nom": "Chaleur et évaporation",
     "compartiment": "eau-moyen-orient:chaleur",
-    "questions": 57,
+    "questions": 113,
     "exemples": [
      {
       "plateforme": "kalshi",
@@ -3146,7 +2942,7 @@
     "mecanisme": "seuil",
     "nom": "Stablecoins et monnaies numériques",
     "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-    "questions": 2,
+    "questions": 3,
     "exemples": [
      {
       "plateforme": "manifold",
@@ -3156,6 +2952,11 @@
      {
       "plateforme": "kalshi",
       "titre": "Will Hong Kong grant a third stablecoin issuer license?",
+      "cree": "2026-12-15"
+     },
+     {
+      "plateforme": "manifold",
+      "titre": "Bitcoin back to 47k before midnight",
       "cree": "2026-12-15"
      }
     ]
@@ -3236,7 +3037,7 @@
     "mecanisme": "calendrier",
     "nom": "economie_nationale",
     "compartiment": null,
-    "questions": 3,
+    "questions": 4,
     "exemples": [
      {
       "plateforme": "kalshi",
@@ -3261,7 +3062,7 @@
     "mecanisme": "calendrier",
     "nom": "immobilier",
     "compartiment": null,
-    "questions": 3,
+    "questions": 4,
     "exemples": [
      {
       "plateforme": "kalshi",
@@ -3276,6 +3077,21 @@
      {
       "plateforme": "kalshi",
       "titre": "Will the U.S. and China agree to pause frontier AI training?",
+      "cree": "2026-12-15"
+     }
+    ]
+   },
+   {
+    "jour": "2026-12-14",
+    "id": "seuil:economie-chinoise:pouvoir",
+    "mecanisme": "seuil",
+    "nom": "Pouvoir et orientations politiques",
+    "compartiment": "economie-chinoise:pouvoir",
+    "questions": 1,
+    "exemples": [
+     {
+      "plateforme": "polymarket",
+      "titre": "Who will be the next Politburo member purged?",
       "cree": "2026-12-15"
      }
     ]
@@ -3301,12 +3117,47 @@
     "mecanisme": "seuil",
     "nom": "Stablecoins et monnaies numériques",
     "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-    "questions": 1,
+    "questions": 2,
     "exemples": [
      {
       "plateforme": "kalshi",
       "titre": "Will Hong Kong grant a third stablecoin issuer license?",
       "cree": "2026-12-15"
+     },
+     {
+      "plateforme": "manifold",
+      "titre": "Bitcoin back to 47k before midnight",
+      "cree": "2026-12-15"
+     }
+    ]
+   },
+   {
+    "jour": "2026-12-15",
+    "id": "entite:7588",
+    "mecanisme": "attention",
+    "nom": "Satya Nadella",
+    "compartiment": null,
+    "questions": 1,
+    "exemples": [
+     {
+      "plateforme": "kalshi",
+      "titre": "Microsoft revenue in Q2 2027",
+      "cree": "2026-12-16"
+     }
+    ]
+   },
+   {
+    "jour": "2026-12-15",
+    "id": "seuil:monnaie-pouvoir:banques_centrales_puissance",
+    "mecanisme": "seuil",
+    "nom": "Banques centrales comme acteurs de puissance",
+    "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
+    "questions": 1,
+    "exemples": [
+     {
+      "plateforme": "kalshi",
+      "titre": "Next Fed rate hike?",
+      "cree": "2026-12-16"
      }
     ]
    }
@@ -3348,6 +3199,18 @@
    "series_recentes": 215,
    "liens_verifies": 9,
    "questions_externes_connues": 952
+  },
+  {
+   "date": "2026-12-16",
+   "calendrier": 1,
+   "attention": 59,
+   "seuil": 26,
+   "induction": 1,
+   "nouveaux_episodes": 10,
+   "series_suivies": 249,
+   "series_recentes": 198,
+   "liens_verifies": 9,
+   "questions_externes_connues": 1321
   }
  ],
  "questions_externes": [
@@ -3367,6 +3230,12 @@
    "manifold": 62,
    "polymarket": 35,
    "kalshi": 255
+  },
+  {
+   "date": "2026-12-16",
+   "manifold": 87,
+   "polymarket": 51,
+   "kalshi": 231
   }
  ],
  "preenregistrement": "https://github.com/Othman-Benbrahim/metac-bot-template/blob/main/preenregistrements/questions-possibles.md"
