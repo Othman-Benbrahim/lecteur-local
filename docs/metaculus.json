@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-16T09:21+00:00",
+ "genere_le": "2026-12-16T13:49+00:00",
  "stats": {
-  "questions": 232,
-  "binaires": 93,
-  "ouvertes": 147,
+  "questions": 233,
+  "binaires": 94,
+  "ouvertes": 148,
   "a_relever": 3,
   "resolues": 82,
   "resolues_binaires": 35,
@@ -45,35 +45,35 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-15T11:10Z",
-   "autopsies": 31,
+   "calcule_le": "2026-12-16T10:29Z",
+   "autopsies": 35,
    "causes": {
     "pas_de_mise_a_jour": {
      "n": 4,
      "gain_moyen": -33.3
     },
     "mauvaise_lecture": {
-     "n": 6,
-     "gain_moyen": -8.6
+     "n": 7,
+     "gain_moyen": 3.8
     },
     "bonne_prevision": {
-     "n": 18,
-     "gain_moyen": 17.0
+     "n": 20,
+     "gain_moyen": 15.1
     },
     "decision_programmee_negligee": {
      "n": 1,
      "gain_moyen": 83.1
     },
     "information_manquante": {
-     "n": 2,
-     "gain_moyen": -66.2
+     "n": 3,
+     "gain_moyen": -39.4
     }
    },
    "types_de_pistes": {
-    "recherche": 31,
-    "calibration": 31,
+    "recherche": 35,
+    "calibration": 35,
     "autre": 12,
-    "lecture": 15,
+    "lecture": 19,
     "question": 3
    },
    "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
@@ -2065,7 +2065,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0484,
-   "score_reference": 64.2
+   "score_reference": 64.2,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "Le bot a correctement anticipé que la Cour constitutionnelle ne désignerait pas de juge principal avant le 12 décembre, en s’appuyant sur les contraintes de calendrier et l’absence de motion déposée. La justification était cohérente avec les informations disponibles à la date de la prévision.",
+    "fait_decisif": "Le Parlement n’a pas voté et la Cour n’a pas reçu de dossier d’impeachment avant le 12 décembre.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Affiner la pondération des cartes en fonction de leur influence historique sur ce type d’événement.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Vérifier plus tôt les sources officielles (agenda de l’Assemblée) pour confirmer la date exacte du vote attendu.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Clarifier la distinction entre délai de désignation public et désignation interne afin d’éviter toute ambiguïté dans l’interprétation de la question.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.135,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -10.3,
+    "autopsie_le": "2026-12-16T10:29Z"
+   }
   },
   {
    "id": "47160",
@@ -2086,7 +2111,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.3249,
-   "score_reference": -21.8
+   "score_reference": -21.8,
+   "autopsie": {
+    "cause": "mauvaise_lecture",
+    "explication": "Le bot a identifié la présence d’un vote crucial le 11 décembre mais a sous‑évalué la probabilité d’un échec, conduisant à une probabilité trop basse pour un shutdown. Les informations disponibles à la date de prévision étaient toutefois suffisantes pour anticiper davantage le risque.",
+    "fait_decisif": "Le Sénat a rejeté le projet de résolution continue le 11 décembre, entraînant un shutdown à midi le 12 décembre 2026.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Ajuster les pondérations des cartes pour refléter plus fortement les conséquences d’un vote décisif en fin de période.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Intégrer des sources d’enquête sur les positions internes des leaders du S&R afin d’estimer plus précisément le résultat du vote du 11 décembre.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Revoir la lecture des signaux de blocage législatif pour éviter de sous‑estimer les obstacles politiques imminents.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.197,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 78.1,
+    "autopsie_le": "2026-12-16T10:29Z"
+   }
   },
   {
    "id": "46884",
@@ -2107,7 +2157,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0064,
-   "score_reference": 88.0
+   "score_reference": 88.0,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "Le bot a estimé une probabilité très faible (8 %) d'un accord avant le 14 decembre 2026 ; le résultat réel était un NON, ce qui correspond à la prévision. Aucun défaut majeur de raisonnement n'a été identifié.",
+    "fait_decisif": "Effondrement du gouvernement belge entraînant le report des négociations",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Affiner les poids attribués aux obstacles afin que la probabilité de succès reflète de façon plus précise les incertitudes extrêmes.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Surveiller de façon continue les évolutions politiques susceptibles d'impacter fortement le calendrier des négociations.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Intégrer explicitement les risques de changements de gouvernement dans l'évaluation des obstacles.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.138,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 6.5,
+    "autopsie_le": "2026-12-16T10:29Z"
+   }
   },
   {
    "id": "47073",
@@ -2154,7 +2229,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.3721,
-   "score_reference": -35.8
+   "score_reference": -35.8,
+   "autopsie": {
+    "cause": "information_manquante",
+    "explication": "Le bot n’a pas pris en compte le changement de politique qui a fortement réduit les rencontres à la frontière en novembre 2026. Cette information était disponible avant l’échéance mais absente de la justification.",
+    "fait_decisif": "Les rapports publiés le 14‑12‑2026 indiquent un record bas des rencontres, inférieur à 11 000.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Intégrer une veille des annonces politiques et des changements de procédure affectant les seuils de rencontres.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Ajuster les scores des cartes en fonction de la magnitude des variations observées plutôt que de simples tendances graduelles.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Lire et incorporer les données mensuelles les plus récentes (octobre 2026) ainsi que les analyses de tendance à court terme.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.338,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 14.3,
+    "autopsie_le": "2026-12-16T10:29Z"
+   }
   },
   {
    "id": "46982",
@@ -5785,6 +5885,23 @@
    "statut": "ouverte"
   },
   {
+   "id": "47206",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-16",
+     0.35
+    ]
+   ],
+   "titre": "Will the highest score in the Fall 2026 FutureEval Bot Tournament be higher than in the previous tournament?",
+   "url": "https://www.metaculus.com/questions/46952",
+   "echeance": "2027-01-08",
+   "prevision": 0.35,
+   "date_prevision": "2026-12-16",
+   "statut": "ouverte"
+  },
+  {
    "id": "43332",
    "type": "binaire",
    "mises_a_jour": 3,
@@ -6061,9 +6178,9 @@
   }
  ],
  "cheminement": {
-  "releves": 98,
+  "releves": 99,
   "releves_ecartes": 5,
-  "questions_relevees": 116,
+  "questions_relevees": 117,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -6076,10 +6193,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00049,
+    "cout_par_question": 0.00048,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0056
+    "part": 0.0055
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -6090,10 +6207,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00837,
+    "cout_par_question": 0.00829,
     "appels_par_question": 1.1,
     "prix_inconnu": false,
-    "part": 0.0949
+    "part": 0.0946
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -6106,7 +6223,7 @@
     "cout_par_question": 0.00011,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0012
+    "part": 0.0013
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -6117,10 +6234,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00249,
+    "cout_par_question": 0.00246,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0282
+    "part": 0.0281
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -6131,10 +6248,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.0038,
+    "cout_par_question": 0.00377,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0431
+    "part": 0.043
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -6145,10 +6262,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.0157,
-    "appels_par_question": 3.0,
+    "cout_par_question": 0.01556,
+    "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1781
+    "part": 0.1775
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -6161,7 +6278,7 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00391,
+    "cout_par_question": 0.00388,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
     "part": 0.0443
@@ -6189,7 +6306,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00147,
+    "cout_par_question": 0.00146,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
     "part": 0.0167
@@ -6234,10 +6351,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00192,
+    "cout_par_question": 0.0019,
     "appels_par_question": 1.4,
     "prix_inconnu": false,
-    "part": 0.0218
+    "part": 0.0217
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -6248,10 +6365,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00096,
+    "cout_par_question": 0.00095,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0109
+    "part": 0.0108
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -6264,10 +6381,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00109,
+    "cout_par_question": 0.00108,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0124
+    "part": 0.0123
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -6277,10 +6394,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03689,
+    "cout_par_question": 0.03683,
     "appels_par_question": 2.7,
     "prix_inconnu": false,
-    "part": 0.4184
+    "part": 0.4201
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -6291,7 +6408,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00188,
+    "cout_par_question": 0.00187,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
     "part": 0.0213
@@ -6305,10 +6422,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00424,
+    "cout_par_question": 0.0042,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0481
+    "part": 0.0479
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -6319,7 +6436,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.001,
+    "cout_par_question": 0.00099,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
     "part": 0.0113
@@ -6337,7 +6454,7 @@
     "cout_par_question": 0.00054,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.0061
+    "part": 0.0062
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -6349,10 +6466,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00213,
+    "cout_par_question": 0.00211,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0242
+    "part": 0.0241
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -6395,34 +6512,34 @@
     "part": 0.0001
    }
   ],
-  "cout_modele_par_question": 0.0882,
+  "cout_modele_par_question": 0.0877,
   "cout_par_question": {
-   "moyenne": 0.103,
-   "moyenne_comptee_avant_correction": 0.162,
-   "n": 223,
+   "moyenne": 0.1027,
+   "moyenne_comptee_avant_correction": 0.1614,
+   "n": 224,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 101,
+   "questions": 102,
    "bras_poste": {
     "modèle seul (bras A)": 29,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 70
+    "modèle guidé par l'alphabet (bras M)": 71
    },
-   "avec_brique": 75
+   "avec_brique": 76
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 118,
+    "adresses du texte": 119,
     "keenable": 15
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 131
+    "keenable": 134
    },
    "puits_sources": {
     "wayback": 54,
