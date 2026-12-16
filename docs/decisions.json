@@ -303,8 +303,8 @@
    "sujet": "Sonde d'accès : WFP HungerMap, Frontex, ILOSTAT (repérés dans l'annuaire osintguide.com)",
    "source": "accord de l'auteur, 16/12 à 3 h 09 (« Vérifie le 1, 2, 3 »)",
    "etat": "en_cours",
-   "fait": "serveur/sondes/sonde_faim_frontex_ilo.py et tâche sonde_faim_frontex_ilo : robots.txt brut des six hôtes, puis quelques adresses seulement si robots.txt l'autorise ; rien d'écrit ; 16/12 3 h 23, décision de l'auteur : HungerMap gardé sur le serveur seulement, rien d'affiché (comme ACLED ; conditions du PAM : usage personnel et non commercial, pas de redistribution ni d'œuvre dérivée)",
-   "reste": "lire le résultat de la sonde (robots.txt, adresse de données) ; si robots.txt l'autorise : collecte HungerMap sur le serveur, rien de publié ; Frontex et ILOSTAT selon la sonde"
+   "fait": "serveur/sondes/sonde_faim_frontex_ilo.py et tâche sonde_faim_frontex_ilo : robots.txt brut des six hôtes, puis quelques adresses seulement si robots.txt l'autorise ; rien d'écrit ; 16/12 3 h 23, décision de l'auteur : HungerMap gardé sur le serveur seulement, rien d'affiché (comme ACLED ; conditions du PAM : usage personnel et non commercial, pas de redistribution ni d'œuvre dérivée) ; résultat de la sonde (16/12) : HungerMap robots.txt autorise, mais les données de sécurité alimentaire de l'API demandent une autorisation (401), seule la liste des pays est libre ; Frontex : robots.txt autorise, aucune adresse de données trouvée (404) ; ILOSTAT : l'API rplumber (CSV) et SDMX répondent, robots.txt absent (autorisé)",
+   "reste": "HungerMap : accès à demander au PAM si l'auteur le veut ; Frontex : chercher le fichier mensuel ; ILOSTAT : collecte possible (CC BY 4.0) si l'auteur le décide"
   },
   {
    "date": "2026-12-16",
@@ -321,6 +321,46 @@
    "etat": "fait",
    "fait": "tests/test_lecture_enonce.py::test_bot_chemin_complet_jusqu_au_texte_poste : le bot prend la date du jour, les faux prix s'arrêtent le 2026-12-10 ; au-delà de 5 jours la brique les jugeait trop anciens. Le « jour » du bot est figé au 2026-12-11 dans ce test ; code du bot inchangé",
    "reste": "rien"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Fond structurel des pays dans l'atlas : gouvernance (WGI) et corruption perçue (CPI)",
+   "source": "accord de l'auteur, 16/12 à 11 h 18 (« Allez on le fait »), après lecture de la cartographie des risques d'ExMergere",
+   "etat": "en_cours",
+   "fait": "collecte_fond_structurel.py (WGI révision 2025, six scores 0-100, API Banque mondiale ; CPI de Transparency International via Our World in Data ; CC BY 4.0 ; robots.txt respecté ; aucune pondération maison, gouvernance = moyenne simple des six scores si les six sont publiés) → registre/fond-structurel.json ; tâche mensuelle (le 3, 22 h 17) ; rythme 31 j dans sante_collectes ; tests. Atlas (lecteur-local) : thème « Fond structurel », couches Gouvernance et Corruption perçue, lignes dans la fiche pays, sources citées ; premier lancement 16/12 réussi au deuxième essai : 208 pays (WGI 205 et plus, CPI 181)",
+   "reste": "vérifier l'affichage dans l'atlas après la reconstruction ; contexte seulement, jamais d'entrée du bot sans banc préenregistré ; CPI : Our World in Data n'a encore que 2024 (le CPI 2025 est publié par Transparency International) : chercher le fichier direct de TI"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Chômage par pays de l'OIT (ILOSTAT)",
+   "source": "accord de l'auteur, 16/12 à 11 h 43 (« Branche ça »)",
+   "etat": "fait",
+   "fait": "collecte_ilostat.py (API rplumber de l'OIT, CC BY 4.0 ; taux de chômage total 15+ et jeunes 15-24, deux sexes ; annuel modélisé UNE_DEAP, trimestriel et mensuel nationaux UNE_DEA1) → registre/ilostat.csv ; adaptateur « ilostat:<A|Q|M>:<total|jeunes>:<ISO3> » ; tâche hebdomadaire (jeudi 22 h 53) ; rythme 7 j ; tests ; premier lancement 16/12 réussi : annuel 218 pays et 88 agrégats régionaux (codes X01…), trimestriel 71 pays, mensuel 40 pays (France jusqu'à octobre 2026), 61 604 lignes",
+   "reste": "rien (série disponible pour les micro-hypothèses et les bancs ; aucune entrée du bot sans banc préenregistré)"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Piste : parcours de la carte façon Prospector (outils find / expand / connect et porte de vérification) pour le bot",
+   "source": "lecture de lamm-mit/Prospector ; remarque de l'auteur, 16/12 13 h 34 (« les deux projets sont liés »)",
+   "etat": "fait",
+   "fait": "note de lecture dans le projet (claude/veille-2026-12-16-prospector-arbre.md) ; préenregistrement proposé (preenregistrements/parcours-carte.md), accord de l'auteur pour le rédiger 16/12 13 h 36 ; préenregistrement VALIDÉ par l'auteur 16/12 à 13 h 40, précisions techniques écrites avant tout appel ; passe unique 16/12 (GitHub Actions, 8 min, 0,07 $ réels) : 4 contrôles passés ; 239 questions ; Brier A0 0,2731, A1 0,2645, δ −0,0086, IC 95 % [−0,0257 ; +0,0086] : A1 ne gagne pas, dossier fermé. Hors verdict : 0,08 appel d'outil par question en moyenne, porte passée 0,4 % (registre/parcours-carte.json)",
+   "reste": "rien"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Parcours OBLIGATOIRE de la carte sur toutes les questions résolues de ForecastBench (second essai)",
+   "source": "remarque de l'auteur 14 h 00 ; accord pour le préenregistrement 14 h 01",
+   "etat": "fait",
+   "fait": "préenregistrement proposé : preenregistrements/parcours-carte-2.md (2 487 questions, parcours obligatoire, un seul critère sur l'ensemble, contrôle « traitement appliqué » ≥ 80 %) ; VALIDÉ par l'auteur 16/12 14 h 03 ; programme mise_au_point/parcours_carte_2.py et tests ; 670 questions sous le plafond ; passe unique 16/12 (30 min, 0,56 $ réels) : contrôle 5 ÉCHOUÉ (parcours effectué sur 61,2 % des questions, seuil 80 %) → passe non valide, rien n'est conclu, aucun score calculé. Cause (données de déroulement seulement) : sur 260 questions sans parcours, 170 où le modèle a appelé trouver 1 à 5 fois sans jamais obtenir de nœud à développer (recherche en anglais sur une carte en français), 90 sans aucun appel malgré 2 rappels",
+   "reste": "l'auteur a arrêté (14 h 37) puis repris (14 h 42) : troisième essai, voir l'entrée suivante"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Parcours de la carte, troisième essai (outil réparé : noms anglais, jamais de liste vide, amorce)",
+   "source": "l'auteur reprend la piste, 16/12 14 h 42 (« On reprend »)",
+   "etat": "fait",
+   "fait": "préenregistrement proposé : preenregistrements/parcours-carte-3.md ; VALIDÉ 16/12 14 h 43 ; programme mise_au_point/parcours_carte_3.py et tests ; 445 questions sous le plafond ; passe unique 16/12 (19 min, 0,45 $ réels) : contrôle 5 ÉCHOUÉ (parcours sur 20 % des questions, seuil 80 %) → passe non valide, rien n'est conclu, aucun score calculé. Déroulement : traduction réussie pour 86 compartiments sur 886 seulement ; sur 356 questions sans parcours, 200 sans aucun appel malgré 2 rappels, 156 avec seulement « trouver ». Règle fixée d'avance : piste fermée, pas de quatrième essai",
+   "reste": "rien (piste fermée par la règle préenregistrée)"
   }
  ]
 }
