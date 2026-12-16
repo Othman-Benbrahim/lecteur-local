@@ -326,6 +326,20 @@ def inflation_alimentaire(bot: Path, a2: dict) -> dict[str, dict]:
     return {x: {"inflation": d["inflation"], "mois": d["mois"]} for x, d in der.items()}
 
 
+def fond_structurel(bot: Path) -> tuple[dict[str, dict], dict]:
+    """Par pays : gouvernance (moyenne des six scores WGI, 0 à 100) et corruption perçue (CPI, 0 à 100), telles que
+    publiées ; 2026-12-16, accord de l'auteur (11 h 18). Du contexte, pas de la prévision."""
+    F = lire(bot / "registre" / "fond-structurel.json", {}) or {}
+    out = {}
+    for a3, x in (F.get("pays") or {}).items():
+        an = sorted({d["annee"] for d in (x.get("wgi") or {}).values()})
+        if x.get("gouvernance") is None and not x.get("cpi"):
+            continue
+        out[a3] = {"gouvernance": x.get("gouvernance"), "annee_wgi": an[-1] if an else None,
+                   "cpi": (x.get("cpi") or {}).get("score"), "annee_cpi": (x.get("cpi") or {}).get("annee")}
+    return out, {"citations": F.get("citations"), "acces": F.get("acces")} if F else {}
+
+
 def sujets(bot: Path, a2: dict, auj: date, jours: int = 30) -> dict[str, list]:
     """Par pays : écosystèmes des briefs des 30 derniers jours (nombre de briefs), du plus au moins fréquent."""
     debut = (auj - timedelta(days=jours)).isoformat()
@@ -440,7 +454,7 @@ def principal(bot: Path) -> dict:
         return P.setdefault(a3, {"nom": a3_nom.get(a3, a3), "conflit": None, "prepare": [], "bouge": [], "a_venir": [],
                                  "coupures": None, "censure": None, "feux": None, "tension": None,
                                  "couverture": 0, "relations": None, "militaire": None, "manifs": None,
-                                 "alimentaire": None, "sujets": [], "risque": None})
+                                 "alimentaire": None, "sujets": [], "risque": None, "fond": None})
     c = lire(bot / "registre" / "brique-conflit" / "carte.json", {}) or {}
     for x in c.get("pays", []):
         fiche(x["iso3"])["conflit"] = {"p": x["p"], "morts": x.get("morts_mois_info")}
@@ -477,6 +491,9 @@ def principal(bot: Path) -> dict:
         fiche(a3)["manifs"] = x["cran"]
     for a3, x in inflation_alimentaire(bot, a2).items():
         fiche(a3)["alimentaire"] = x
+    fonds_pays, fonds_info = fond_structurel(bot)
+    for a3, x in fonds_pays.items():
+        fiche(a3)["fond"] = x
     for a3, x in sujets(bot, a2, auj).items():
         fiche(a3)["sujets"] = x[:6]
     for a3, x in P.items():
@@ -496,6 +513,7 @@ def principal(bot: Path) -> dict:
                       | {"inconnus": t_inconnus} if T else None,
            "risque": {k: c2.get(k) for k in ("titre", "mois_info", "mois_cible", "modele", "verdict_partie_a")}
                      if c2 and c2.get("verdict_partie_a") != "ne tient pas" else None,
+           "fond": fonds_info or None,
            "liens": traits,
            "ecosystemes": ecos,
            "manifs_semaine_fin": next(iter(M.values()))["semaine_fin"] if M else None,
