@@ -86,8 +86,9 @@ def _finales(bot: Path) -> dict:
         m = _vp(bot)
         if m is None:
             return {"_m": None, "t": {}, "cles": set(), "source": "journal-bot (valeur_postee.py absent)"}
-        lignes = [x for x in _jsonl(bot / "registre" / "journal-bot.jsonl") if not _essai(x)]
-        return {"_m": m, "t": m.finales(bot / "registre"), "cles": m.cles_journal(lignes),
+        cles = (m.cles_registre(bot / "registre") if hasattr(m, "cles_registre")
+                else m.cles_journal(_jsonl(bot / "registre" / "journal-bot.jsonl")))
+        return {"_m": m, "t": m.finales(bot / "registre"), "cles": cles,
                 "source": "valeur réellement postée (valeur_postee.py)"}
     except Exception as e:                      # le tableau se construit quand même
         return {"_m": None, "t": {}, "cles": set(), "source": f"journal-bot (erreur de valeur_postee : {type(e).__name__})"}

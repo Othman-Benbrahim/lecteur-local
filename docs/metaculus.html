@@ -132,7 +132,9 @@ function tuiles(s) {
     [s.brier_moyen == null ? "—" : s.brier_moyen.toFixed(3), "Brier moyen"],
     [s.prochaine_echeance || "—", "prochaine échéance", "date"]];
   if (s.a_relever) t.splice(3, 0, [s.a_relever, "issues à relever"]);
-  document.getElementById("tuiles").innerHTML = t.map(([v, l, c]) => `<div class="tuile"><div class="v ${c || ""}">${esc(v)}</div><div class="l">${l}</div></div>`).join("");
+  document.getElementById("tuiles").innerHTML = t.map(([v, l, c]) => `<div class="tuile"><div class="v ${c || ""}">${esc(v)}</div><div class="l">${l}</div></div>`).join("")
+    // 2026-12-17 : d'où vient la probabilité comptée (valeur réellement postée, ou repli sur le journal)
+    + (s.source_prevision ? `<div class="tuile"><div class="v" style="font-size:.8em;white-space:normal">${esc(s.source_prevision)}</div><div class="l">probabilité comptée</div></div>` : "");
 }
 // 2026-12-05 : suivi valide à tout moment (anywatch) : se relit après chaque résolution sans fausse alerte en plus
 function suivi(v) {
