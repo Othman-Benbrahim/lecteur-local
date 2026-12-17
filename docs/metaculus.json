@@ -1,23 +1,24 @@
 {
- "genere_le": "2026-12-17T09:20+00:00",
+ "genere_le": "2026-12-17T19:20+00:00",
  "stats": {
-  "questions": 233,
+  "questions": 235,
   "binaires": 94,
-  "ouvertes": 146,
+  "ouvertes": 148,
   "a_relever": 4,
   "resolues": 83,
   "resolues_binaires": 36,
-  "taux_reussite": 0.694,
-  "brier_moyen": 0.199,
-  "score_reference_moyen": 14.619,
+  "taux_reussite": 0.667,
+  "brier_moyen": 0.224,
+  "score_reference_moyen": 2.989,
   "avec_brique": 7,
+  "source_prevision": "valeur réellement postée (valeur_postee.py)",
   "prochaine_echeance": "2026-12-17",
   "calibration": [
    {
     "tranche": "0-20 %",
-    "n": 7,
-    "prevision_moyenne": 0.137,
-    "part_oui": 0.286
+    "n": 8,
+    "prevision_moyenne": 0.126,
+    "part_oui": 0.375
    },
    {
     "tranche": "20-40 %",
@@ -36,21 +37,15 @@
     "n": 3,
     "prevision_moyenne": 0.717,
     "part_oui": 0.667
-   },
-   {
-    "tranche": "80-100 %",
-    "n": 1,
-    "prevision_moyenne": 0.9,
-    "part_oui": 1.0
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-16T10:29Z",
-   "autopsies": 35,
+   "calcule_le": "2026-12-17T10:29Z",
+   "autopsies": 36,
    "causes": {
     "pas_de_mise_a_jour": {
-     "n": 4,
-     "gain_moyen": -33.3
+     "n": 5,
+     "gain_moyen": -4.3
     },
     "mauvaise_lecture": {
      "n": 7,
@@ -70,10 +65,10 @@
     }
    },
    "types_de_pistes": {
-    "recherche": 35,
-    "calibration": 35,
+    "recherche": 36,
+    "calibration": 36,
     "autre": 12,
-    "lecture": 19,
+    "lecture": 20,
     "question": 3
    },
    "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
@@ -86,8 +81,8 @@
    },
    "accords (guerres, rencontres, justice…)": {
     "n": 2,
-    "taux_reussite": 1.0,
-    "score_reference_moyen": 75.4
+    "taux_reussite": 0.5,
+    "score_reference_moyen": -133.95
    },
    "escalade": {
     "n": 1,
@@ -2756,6 +2751,30 @@
    "statut": "ouverte"
   },
   {
+   "id": "47292",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What federal sentence will Luigi Mangione receive before January 7, 2027?",
+   "url": "https://www.metaculus.com/questions/47041",
+   "echeance": "2026-12-21",
+   "prevision_texte": "Life imprisonment (50%)",
+   "date_prevision": "2026-12-17",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47293",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will Turkey's Consumer Confidence Index be for December 2026?",
+   "url": "https://www.metaculus.com/questions/47042",
+   "echeance": "2026-12-21",
+   "prevision_texte": "médiane ≈ 87",
+   "date_prevision": "2026-12-17",
+   "statut": "ouverte"
+  },
+  {
    "id": "46886",
    "type": "choix multiple",
    "mises_a_jour": 1,
@@ -3494,13 +3513,13 @@
    "historique": [
     [
      "2026-12-15",
-     0.72
+     0.2663
     ]
    ],
    "titre": "Will the last JINSA Iran War Update published on or before 25 December 2026 report at least 800 Iranian missiles and drones launched since 7 July 2026?",
    "url": "https://www.metaculus.com/questions/47118",
    "echeance": "2026-12-25",
-   "prevision": 0.72,
+   "prevision": 0.2663,
    "date_prevision": "2026-12-15",
    "statut": "ouverte",
    "brique": {
@@ -3567,6 +3586,31 @@
     "p_bot": 0.36,
     "p_poste": 0.3351788136076792,
     "le": "2026-12-11"
+   },
+   "autopsie": {
+    "cause": "pas_de_mise_a_jour",
+    "explication": "Le bot a jugé que la survenue d'au moins quatre attaques était peu probable (36 %). L'événement s'est tout de même produit, ce qui relève davantage du hasard que d'une erreur d'interprétation ou d'un manque d'information. Le raisonnement était raisonnable mais sous‑estimé.",
+    "fait_decisif": "La dynamique d'attaques en début décembre a conduit à une continuation inattendue durant la semaine ciblée.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Ajuster la calibration des probabilités en fonction de séries récentes d'incidents similaires.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Intégrer davantage de sources de renseignement en temps réel (ex. rapports satellites, communications diplomatiques) pour mieux évaluer l'escalade imminente.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Accorder plus de poids aux tendances à court terme lorsqu'une hausse soudaine du nombre d'attaques est observée.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.118,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 111.5,
+    "autopsie_le": "2026-12-17T10:29Z"
    }
   },
   {
@@ -4875,13 +4919,13 @@
    "historique": [
     [
      "2026-11-25",
-     0.28
+     0.1479
     ]
    ],
    "titre": "Will the European Council reach a political agreement on the overall 2028-2034 Multiannual Financial Framework before January 1, 2027?",
    "url": "https://www.metaculus.com/questions/46636",
    "echeance": "2027-01-01",
-   "prevision": 0.28,
+   "prevision": 0.1479,
    "date_prevision": "2026-11-25",
    "statut": "ouverte",
    "brique": {
@@ -4908,19 +4952,19 @@
    "historique": [
     [
      "2026-11-25",
-     0.9
+     0.0494
     ]
    ],
    "titre": "Will Donald Trump and Vladimir Putin meet in person or talk on the phone before January 1, 2027?",
    "url": "https://www.metaculus.com/questions/46751",
    "echeance": "2027-01-01",
-   "prevision": 0.9,
+   "prevision": 0.0494,
    "date_prevision": "2026-11-25",
    "statut": "résolue",
    "issue": "oui",
-   "reussite": true,
-   "brier": 0.01,
-   "score_reference": 84.8,
+   "reussite": false,
+   "brier": 0.9036,
+   "score_reference": -333.9,
    "brique": {
     "brique": "accords (guerres, rencontres, justice…)",
     "p_bot": 0.9,
@@ -5438,13 +5482,13 @@
    "historique": [
     [
      "2026-12-09",
-     0.15
+     0.1863
     ]
    ],
    "titre": "Will OFAC authorize direct Venezuelan debt-restructuring negotiations before January 1, 2027?",
    "url": "https://www.metaculus.com/questions/46830",
    "echeance": "2027-01-01",
-   "prevision": 0.15,
+   "prevision": 0.1863,
    "date_prevision": "2026-12-09",
    "statut": "ouverte",
    "brique": {
@@ -5628,13 +5672,13 @@
    "historique": [
     [
      "2026-12-15",
-     0.42
+     0.47
     ]
    ],
    "titre": "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
    "url": "https://www.metaculus.com/questions/46949",
    "echeance": "2027-01-01",
-   "prevision": 0.42,
+   "prevision": 0.47,
    "date_prevision": "2026-12-15",
    "statut": "ouverte",
    "briefs": [
@@ -6196,9 +6240,9 @@
   }
  ],
  "cheminement": {
-  "releves": 106,
+  "releves": 108,
   "releves_ecartes": 5,
-  "questions_relevees": 117,
+  "questions_relevees": 119,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -6223,12 +6267,13 @@
     "nature": "modèle",
     "modeles": [
      "deepseek-v4-pro:cloud",
-     "gpt-5-mini"
+     "gpt-5-mini",
+     "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00829,
+    "cout_par_question": 0.00815,
     "appels_par_question": 1.1,
     "prix_inconnu": false,
-    "part": 0.0929
+    "part": 0.0924
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -6250,12 +6295,13 @@
     "nature": "modèle",
     "modeles": [
      "deepseek-v4-pro:cloud",
-     "gpt-5-mini"
+     "gpt-5-mini",
+     "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00246,
+    "cout_par_question": 0.00242,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0276
+    "part": 0.0274
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -6264,12 +6310,13 @@
     "nature": "modèle",
     "modeles": [
      "deepseek-v4-pro:cloud",
-     "gpt-5-mini"
+     "gpt-5-mini",
+     "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00377,
+    "cout_par_question": 0.00371,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0423
+    "part": 0.042
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -6278,12 +6325,13 @@
     "nature": "modèle",
     "modeles": [
      "deepseek-v4-pro:cloud",
-     "gpt-5-mini"
+     "gpt-5-mini",
+     "gpt-oss-120b"
     ],
-    "cout_par_question": 0.01556,
+    "cout_par_question": 0.0153,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1744
+    "part": 0.1734
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -6296,10 +6344,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00388,
-    "appels_par_question": 2.6,
+    "cout_par_question": 0.00382,
+    "appels_par_question": 2.5,
     "prix_inconnu": false,
-    "part": 0.0435
+    "part": 0.0433
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -6324,10 +6372,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00146,
+    "cout_par_question": 0.00144,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0164
+    "part": 0.0163
    },
    {
     "cle": "alphabet_bot._critique",
@@ -6352,10 +6400,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00067,
+    "cout_par_question": 0.00065,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.0075
+    "part": 0.0074
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -6365,14 +6413,15 @@
     "modeles": [
      "deepseek-v4-pro:cloud",
      "gpt-5-mini",
+     "gpt-oss-120b",
      "grok-4.7",
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.0019,
+    "cout_par_question": 0.00187,
     "appels_par_question": 1.4,
     "prix_inconnu": false,
-    "part": 0.0213
+    "part": 0.0212
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -6381,9 +6430,10 @@
     "nature": "modèle",
     "modeles": [
      "deepseek-v4-pro:cloud",
-     "gpt-5-mini"
+     "gpt-5-mini",
+     "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00095,
+    "cout_par_question": 0.00094,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
     "part": 0.0107
@@ -6396,10 +6446,11 @@
     "modeles": [
      "deepseek-v4-pro:cloud",
      "gpt-5-mini",
+     "gpt-oss-120b",
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00108,
+    "cout_par_question": 0.00107,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
     "part": 0.0121
@@ -6412,10 +6463,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03837,
-    "appels_par_question": 2.8,
+    "cout_par_question": 0.03823,
+    "appels_par_question": 2.7,
     "prix_inconnu": false,
-    "part": 0.4302
+    "part": 0.4333
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -6426,10 +6477,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00187,
+    "cout_par_question": 0.00183,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.021
+    "part": 0.0207
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -6438,12 +6489,13 @@
     "nature": "modèle",
     "modeles": [
      "deepseek-v4-pro:cloud",
-     "gpt-5-mini"
+     "gpt-5-mini",
+     "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0042,
+    "cout_par_question": 0.00413,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0471
+    "part": 0.0468
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -6454,7 +6506,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00099,
+    "cout_par_question": 0.00098,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
     "part": 0.0111
@@ -6469,10 +6521,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00054,
+    "cout_par_question": 0.00053,
     "appels_par_question": 2.0,
     "prix_inconnu": false,
-    "part": 0.0061
+    "part": 0.006
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -6484,10 +6536,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00211,
+    "cout_par_question": 0.00207,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0237
+    "part": 0.0235
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -6511,10 +6563,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00042,
+    "cout_par_question": 0.00041,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0047
+    "part": 0.0046
    },
    {
     "cle": "alphabet_bot._lecture_prix",
@@ -6543,11 +6595,11 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0892,
+  "cout_modele_par_question": 0.0882,
   "cout_par_question": {
-   "moyenne": 0.1027,
-   "moyenne_comptee_avant_correction": 0.1614,
-   "n": 224,
+   "moyenne": 0.1021,
+   "moyenne_comptee_avant_correction": 0.1602,
+   "n": 226,
    "lignes_corrigees": 111
   },
   "decision": {
@@ -6564,7 +6616,7 @@
     "aucun": 60,
     "tavily": 87,
     "adresses du texte": 119,
-    "keenable": 22
+    "keenable": 24
    },
    "recherches_classe_reference": {
     "non précisé": 19,
@@ -6587,14 +6639,14 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-17T07:10Z",
+  "date": "2026-12-17T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
    "retard": 0,
-   "partiel": 4,
+   "partiel": 6,
    "attente": 0,
-   "ok": 87
+   "ok": 85
   },
   "alertes_bot": [],
   "serveur": {
@@ -6629,24 +6681,24 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
   "total": 91,
   "bot": [
    {
+    "nom": "collecte_elo",
+    "etat": "partiel",
+    "alimente": [
+     "Elo des sélections (football_elo_regle)",
+     "Elo du tennis (tennis_elo_regle)"
+    ]
+   },
+   {
     "nom": "collecte_elections",
     "etat": "ok",
     "alimente": [
      "élections (maintien_regle)"
-    ]
-   },
-   {
-    "nom": "collecte_elo",
-    "etat": "ok",
-    "alimente": [
-     "Elo des sélections (football_elo_regle)",
-     "Elo du tennis (tennis_elo_regle)"
     ]
    },
    {
@@ -6688,6 +6740,20 @@
   ],
   "problemes": [
    {
+    "nom": "collecte_elo",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 1.0,
+    "bot": true,
+    "fichiers": [
+     {
+      "fichier": "registre/tennis-wiki",
+      "etat": "retard",
+      "age_jours": 21.3
+     }
+    ]
+   },
+   {
     "nom": "apprentissage_marches",
     "lieu": "serveur",
     "etat": "partiel",
@@ -6697,12 +6763,12 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 5.8
+      "age_jours": 6.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 5.8
+      "age_jours": 6.2
      }
     ]
    },
@@ -6716,7 +6782,7 @@
      {
       "fichier": "registre/secheresse-usdm.csv",
       "etat": "retard",
-      "age_jours": 6.0
+      "age_jours": 6.5
      }
     ]
    },
@@ -6730,12 +6796,26 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 15.3
+      "age_jours": 15.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 15.3
+      "age_jours": 15.8
+     }
+    ]
+   },
+   {
+    "nom": "mecanique",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 7.0,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "registre/mecanique-poids.json",
+      "etat": "retard",
+      "age_jours": 17.7
      }
     ]
    },
@@ -6754,7 +6834,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 4.1
+      "age_jours": 4.5
      }
     ]
    }
@@ -6762,7 +6842,7 @@
   "attente": []
  },
  "suivi": {
-  "date": "2026-12-17T07:10Z",
+  "date": "2026-12-17T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 36,
