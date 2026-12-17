@@ -1,6 +1,6 @@
 {
  "role": "Registre des décisions validées par l'auteur (2026-12-13, après la reprévision sur annonce restée inachevée). Claude le relit au début de chaque séance et le met à jour à chaque construction. État : fait, en_cours, a_faire, attente (données ou rappel daté).",
- "mis_a_jour": "2026-12-16",
+ "mis_a_jour": "2026-12-17",
  "decisions": [
   {
    "date": "2026-12-13",
@@ -361,6 +361,14 @@
    "etat": "fait",
    "fait": "préenregistrement proposé : preenregistrements/parcours-carte-3.md ; VALIDÉ 16/12 14 h 43 ; programme mise_au_point/parcours_carte_3.py et tests ; 445 questions sous le plafond ; passe unique 16/12 (19 min, 0,45 $ réels) : contrôle 5 ÉCHOUÉ (parcours sur 20 % des questions, seuil 80 %) → passe non valide, rien n'est conclu, aucun score calculé. Déroulement : traduction réussie pour 86 compartiments sur 886 seulement ; sur 356 questions sans parcours, 200 sans aucun appel malgré 2 rappels, 156 avec seulement « trouver ». Règle fixée d'avance : piste fermée, pas de quatrième essai",
    "reste": "rien (piste fermée par la règle préenregistrée)"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Kronos (modèle de fondation des bougies financières) contre la brique en séance",
+   "source": "lien de l'auteur (shiyu-coder/Kronos) ; accord pour le préenregistrement 16/12 21 h 08",
+   "etat": "fait",
+   "fait": "préenregistrement proposé : preenregistrements/kronos-seance.md (Kronos-small et Kronos-base, crypto en séance, départs depuis le 1er septembre 2025) ; VALIDÉ 21 h 11, AMENDÉ 21 h 22 avant tout score (chronométrage : 16 s par jour prévu pour small, 59 s pour base) : Kronos-small seul, 100 trajectoires, un départ tous les 15 jours (123 départs) ; programme mise_au_point/kronos_seance.py ; travail GitHub Actions banc_kronos (16 tranches + contrôles + mesure) ; PASSE FAITE 17/12 (run 49896555467), 4 contrôles passés : perte R 0,5118, K1 0,9084, δ +0,397 [+0,238 ; +0,558], p 1,0 → Kronos-small ne bat pas la brique ; dossier fermé (registre/kronos-seance.json, claude/resultat-kronos-seance-2026-12-17.md)",
+   "reste": ""
   }
  ]
 }
