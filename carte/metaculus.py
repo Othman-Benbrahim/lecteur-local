@@ -67,6 +67,37 @@ def _resume_autre(x: dict) -> str:
     return "—"
 
 
+def _vp(bot: Path):
+    """valeur_postee.py du dépôt du bot (None si absent : on retombe sur p_poste de journal-bot)."""
+    import importlib.util
+    f = bot / "valeur_postee.py"
+    if not f.is_file():
+        return None
+    spec = importlib.util.spec_from_file_location("valeur_postee", f)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def _finales(bot: Path) -> dict:
+    """Table des valeurs réellement postées ; en cas d'absence ou d'erreur du module, repli sur journal-bot, SIGNALÉ
+    dans stats.source_prevision (relecture indépendante du 2026-12-17)."""
+    try:
+        m = _vp(bot)
+        if m is None:
+            return {"_m": None, "t": {}, "cles": set(), "source": "journal-bot (valeur_postee.py absent)"}
+        lignes = [x for x in _jsonl(bot / "registre" / "journal-bot.jsonl") if not _essai(x)]
+        return {"_m": m, "t": m.finales(bot / "registre"), "cles": m.cles_journal(lignes),
+                "source": "valeur réellement postée (valeur_postee.py)"}
+    except Exception as e:                      # le tableau se construit quand même
+        return {"_m": None, "t": {}, "cles": set(), "source": f"journal-bot (erreur de valeur_postee : {type(e).__name__})"}
+
+
+def _p_finale(bot: Path, x: dict, finales: dict) -> float:
+    m = finales["_m"]
+    return float(m.p_finale(x, finales["t"], finales["cles"])) if m else float(x["p_poste"])
+
+
 def construire(bot: Path) -> dict:
     reg = bot / "registre"
     auj = date.today().isoformat()
@@ -84,15 +115,19 @@ def construire(bot: Path) -> dict:
                                                                  "pistes", "reference", "reference_origine",
                                                                  "gain_sur_reference", "autopsie_le")}
                  for x in _jsonl(reg / "autopsies.jsonl")}
+    finales = _finales(bot)
     for x in _jsonl(reg / "journal-bot.jsonl"):
         if _essai(x):
             continue
         q = str(x["question_id"])
+        # 2026-12-17 (bot : corrections-score-2026-12-17.md, A2) : probabilité RÉELLEMENT postée (après juge et briques),
+        # pas celle de journal-bot, écrite avant ; valeur_postee.py du bot fait foi.
+        p = _p_finale(bot, x, finales)
         e = Q.setdefault(q, {"id": q, "type": "binaire", "mises_a_jour": 0, "historique": []})
         e["mises_a_jour"] += 1
-        e["historique"].append([x.get("date_information"), round(float(x["p_poste"]), 4)])
+        e["historique"].append([x.get("date_information"), round(p, 4)])
         e.update({"titre": x.get("titre"), "url": x.get("url"), "echeance": x.get("resolution_prevue"),
-                  "prevision": round(float(x["p_poste"]), 4), "date_prevision": x.get("date_information")})
+                  "prevision": round(p, 4), "date_prevision": x.get("date_information")})
     for x in _jsonl(reg / "journal-autres.jsonl"):
         if _essai(x):
             continue
@@ -128,7 +163,7 @@ def construire(bot: Path) -> dict:
              "taux_reussite": moy([1.0 if e["reussite"] else 0.0 for e in R]),
              "brier_moyen": moy([e["brier"] for e in R]),
              "score_reference_moyen": moy([e["score_reference"] for e in R]),
-             "avec_brique": sum("brique" in e for e in L),
+             "avec_brique": sum("brique" in e for e in L), "source_prevision": finales["source"],
              "prochaine_echeance": next((e["echeance"] for e in L if e["statut"] == "ouverte" and e.get("echeance")), None)}
     cal = []                                          # calibration des binaires résolues, par tranche de 20 points
     for lo in range(0, 100, 20):
