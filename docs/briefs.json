@@ -1,18 +1,58 @@
 {
- "genere_le": "2026-12-17T07:21:10+00:00",
+ "genere_le": "2026-12-17T08:55:16+00:00",
  "resume": {
-  "briefs": 477,
+  "briefs": 482,
   "jours": 22,
   "dernier": "2026-12-17",
   "faits": {
+   "relayé": 702,
+   "vérifié dans la source": 322,
    "affirmé par le média": 150,
-   "relayé": 698,
-   "vérifié dans la source": 317,
-   "affirmé par un média d'État": 92,
+   "affirmé par un média d'État": 98,
    "chiffre non retrouvé dans la source": 27
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-17",
+   "publie": "2026-12-16",
+   "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strike-kills-15-mostly-children/article71824193.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Yemen’s Houthis say Saudi strike kills 15, mostly children",
+   "faits": [
+    {
+     "fait": "Les Houthis affirment que 15 personnes, dont neuf enfants, ont été tuées dans un bombardement saoudien.",
+     "chiffre": "15",
+     "origine": "Houthis",
+     "statut": "relayé (attribué à Houthis)"
+    },
+    {
+     "fait": "Le conflit a repris après la fin d’un cessez-le-feu de quatre ans en juillet.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les Houthis contrôlent une partie du sud-ouest du Yémen, notamment la gouvernorat de Dhaleh.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne la reprise des hostilités entre les Houthis et le gouvernement saoudien, avec des impacts sur la population civile.",
+   "compartiments": [
+    "guerre-levant:yemen",
+    "guerre-levant:mediateurs"
+   ],
+   "limites": [
+    "Le document ne précise pas le nombre exact de civils blessés.",
+    "Il ne mentionne pas les réactions officielles du gouvernement saoudien."
+   ],
+   "recoupement": null
+  },
   {
    "jour": "2026-12-17",
    "publie": "2026-12-17",
@@ -227,6 +267,46 @@
    ],
    "limites": [
     "Le document ne précise pas les conséquences diplomatiques de l’arrestation ni les détails des négociations pour son retour en Russie."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-17",
+   "publie": "2026-12-16",
+   "url": "https://www.thehindu.com/news/international/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap/article71824250.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Russia hits Ukraine with deadly strikes despite start of prisoner swap",
+   "faits": [
+    {
+     "fait": "Des frappes de missiles balistiques ont causé au moins sept morts à Kiev.",
+     "chiffre": "7",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Chaque partie a libéré 500 prisonniers de guerre lors de l'échange.",
+     "chiffre": "500",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les frappes ont blessé 12 personnes et perturbé l'approvisionnement en chauffage.",
+     "chiffre": "12",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que la Russie a mené des frappes militaires alors qu'un échange de prisonniers avait lieu, ce qui pourrait affecter les négociations de paix.",
+   "compartiments": [
+    "militaire:forces",
+    "militaire:technologies"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences à long terme de l'échange de prisonniers.",
+    "Il ne mentionne pas les réactions des pays occidentaux à la suite des frappes russes."
    ],
    "recoupement": null
   },
@@ -931,6 +1011,46 @@
   {
    "jour": "2026-12-17",
    "publie": "2026-12-16",
+   "url": "https://www.dawn.com/news/2051661/fauji-fertiliser-not-entirely-govt-owned-cannot-be-taxed-as-public-company-sc-rules",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Fauji Fertiliser not entirely govt-owned, cannot be taxed as public company, SC rules",
+   "faits": [
+    {
+     "fait": "Le Suprême Court du Pakistan a déclaré que Fauji Fertiliser n'était pas entièrement détenue par l'État.",
+     "chiffre": "",
+     "origine": "Suprême Court",
+     "statut": "relayé (attribué à Suprême Court)"
+    },
+    {
+     "fait": "La compagnie ne peut donc être taxée comme une entreprise publique, qui bénéficie d'un taux plus bas.",
+     "chiffre": "",
+     "origine": "Suprême Court",
+     "statut": "relayé (attribué à Suprême Court)"
+    },
+    {
+     "fait": "Le gouvernement n'avait pas de participation directe ou indirecte de 50 % ou plus dans la compagnie.",
+     "chiffre": "",
+     "origine": "Suprême Court",
+     "statut": "relayé (attribué à Suprême Court)"
+    }
+   ],
+   "ce_que_ca_change": "Ce jugement clarifie les critères pour déterminer si une entreprise est considérée comme publique, affectant ainsi la fiscalité des entreprises similaires.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "asie-du-sud:pakistan_interieur"
+   ],
+   "limites": [
+    "Le document ne mentionne pas les conséquences financières directes pour la compagnie.",
+    "Il ne traite pas des réactions des autres entreprises ou des autorités fiscales."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-17",
+   "publie": "2026-12-16",
    "url": "https://www.dawn.com/news/2051680/fcc-moved-for-release-of-114-jui-f-workers-supporters-detained-under-mpo",
    "media": "dawn.com",
    "classe": "primaire",
@@ -1005,6 +1125,84 @@
    "limites": [
     "Le document ne précise pas les conséquences exactes du gel des listes électorales sur les électeurs.",
     "Il ne mentionne pas les mesures prises pour compenser les retards accumulés."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-17",
+   "publie": "2026-12-17",
+   "url": "https://tass.com/world/2236567",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "EU names Black Sea deal, energy ceasefire as conditions for negotiations with Russia",
+   "faits": [
+    {
+     "fait": "L'Union européenne propose à la Russie un accord sur la mer Noire et une trêve énergétique comme conditions pour des négociations.",
+     "chiffre": "",
+     "origine": "tass.com",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Les leaders de l'UE ont annulé leur sommet prévu pour décembre 17 et 18.",
+     "chiffre": "",
+     "origine": "tass.com",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le ministre russe des Affaires étrangères a déclaré que les Européens avaient gaspillé des opportunités pour résoudre le conflit ukrainien.",
+     "chiffre": "",
+     "origine": "tass.com",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que l'UE cherche à conditionner les négociations avec la Russie à des mesures spécifiques, tout en soulignant les tensions persistantes entre les deux parties.",
+   "compartiments": [
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Le document ne précise pas les réactions de la Russie à ces propositions ni les modalités de leur mise en œuvre."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-17",
+   "publie": "2026-12-17",
+   "url": "https://tass.com/world/2236561",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "EU confirms postponing approval of additional funding program for Kiev to January",
+   "faits": [
+    {
+     "fait": "L'approbation du programme de financement supplémentaire pour Kiev a été reportée au mois de janvier 2024.",
+     "chiffre": "",
+     "origine": "Antonio Costa",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le 22e paquet de sanctions de l'UE contre la Russie sera adopté avant la fin de l'année.",
+     "chiffre": "",
+     "origine": "Antonio Costa",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le programme de financement supplémentaire pour Kiev en 2027 représente 70 milliards d'euros.",
+     "chiffre": "70 milliards",
+     "origine": "Antonio Costa",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le report de l'approbation du financement pour Kiev et la poursuite des sanctions contre la Russie montrent que les décisions politiques de l'UE sont prises en fonction des négociations internes et des priorités budgétaires.",
+   "compartiments": [
+    "union-europeenne:sanctions_ue",
+    "union-europeenne:institutions"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences exactes du report du financement pour Kiev.",
+    "Le document ne mentionne pas les réactions de Kiev face au report."
    ],
    "recoupement": null
   },
