@@ -1,19 +1,1053 @@
 {
- "genere_le": "2026-12-17T19:20:49+00:00",
+ "genere_le": "2026-12-18T07:21:12+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 392,
-  "jours": 16,
-  "dernier": "2026-12-17",
+  "briefs": 412,
+  "jours": 17,
+  "dernier": "2026-12-18",
   "faits": {
-   "relayé": 582,
-   "vérifié dans la source": 269,
-   "affirmé par le média": 112,
-   "affirmé par un média d'État": 84,
-   "chiffre non retrouvé dans la source": 15
+   "affirmé par le média": 119,
+   "vérifié dans la source": 284,
+   "relayé": 597,
+   "chiffre non retrouvé dans la source": 18,
+   "affirmé par un média d'État": 93
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-17",
+   "url": "https://therecord.media/canada-alberta-cyberattack-data",
+   "media": "therecord.media",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Vol de données personnelles de cinq millions d'habitants de l'Alberta lors d'une cyberattaque",
+   "faits": [
+    {
+     "fait": "Plus de cinq millions de résidents de l'Alberta ont été informés d'une cyberattaque ayant exposé des données personnelles",
+     "chiffre": "cinq millions",
+     "origine": "therecord.media",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "L'attaque a ciblé le gouvernement local de la province canadienne d'Alberta",
+     "chiffre": "",
+     "origine": "therecord.media",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle qu'une cyberattaque a compromis des données personnelles de millions de citoyens. Les autorités locales alertent la population sur les risques liés à cette fuite.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "information-cyber:cyber"
+   ],
+   "limites": [
+    "Le type exact de données volées n'est pas précisé",
+    "Les responsables de l'attaque ne sont pas identifiés"
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://therecord.media/canada-alberta-cyberattack-data",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [
+       {
+        "adaptateur": "webamon:scans",
+        "source": "analyses d'URL suspectes soumises par jour (Webamon, offre gratuite ; comptes seulement)",
+        "date": "2026-12-17",
+        "valeur": 1117690.0,
+        "age_jours": 1,
+        "variation": -76275.0,
+        "z": -0.12,
+        "anormal": false
+       },
+       {
+        "adaptateur": "webamon:new_domains",
+        "source": "nouveaux domaines enregistrés par jour (Webamon ; matière première de l'hameçonnage)",
+        "date": "2026-12-17",
+        "valeur": 453241.0,
+        "age_jours": 1,
+        "variation": -312873.0,
+        "z": -2.77,
+        "anormal": true
+       },
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2026-12-18",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-17",
+   "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "media": "restofworld.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+   "faits": [
+    {
+     "fait": "Aucun État ni organisme indépendant ne peut aujourd'hui contrôler la véracité des déclarations des entreprises sur la sécurité de leurs modèles d'intelligence artificielle.",
+     "chiffre": "",
+     "origine": "Rest of World",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "D'après certaines estimations, seule une cinquantaine d'experts travaille sur les technologies requises pour contrôler le respect d'un accord international sur l'IA.",
+     "chiffre": "50",
+     "origine": "estimations citées par l'autrice",
+     "statut": "relayé (attribué à estimations citées par l'autrice)"
+    },
+    {
+     "fait": "Plus de vingt États ont appuyé un appel réclamant une institution mondiale capable de valider techniquement le fonctionnement des systèmes d'IA.",
+     "chiffre": "20",
+     "origine": "Rest of World",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le texte soutient qu'un organisme international neutre permettrait aux nations émergentes d'auditer les technologies d'IA déployées sur leur sol sans dépendre des seules déclarations de Washington ou Pékin.",
+   "compartiments": [
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Le document ne démontre pas que les États-Unis et la Chine accepteraient de soumettre leurs centres de calcul à des inspections neutres.",
+    "Le calendrier de développement et le coût de mise en œuvre de ces outils de vérification ne sont pas précisés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "compartiments": [
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 47,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "50",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "20",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-17",
+   "url": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Uruguay favorable aux négociations commerciales Brésil-Canada hors Mercosur",
+   "faits": [
+    {
+     "fait": "Le gouvernement uruguayen soutient les discussions entre le Brésil et le Canada pour un accord de libre-échange en dehors du Mercosur.",
+     "chiffre": "",
+     "origine": "Mario Lubetkin, ministre des Affaires étrangères de l'Uruguay",
+     "statut": "relayé (attribué à Mario Lubetkin, ministre des Affaires étrangères de l'Uruguay)"
+    },
+    {
+     "fait": "Le président brésilien Lula a évoqué des négociations avec le Canada hors du bloc lors du sommet Mercosur de décembre 2026.",
+     "chiffre": "",
+     "origine": "Luiz Inácio Lula da Silva, président du Brésil",
+     "statut": "relayé (attribué à Luiz Inácio Lula da Silva, président du Brésil)"
+    },
+    {
+     "fait": "L'Uruguay défend une Mercosur plus flexible, permettant aux membres d'agir individuellement si nécessaire.",
+     "chiffre": "",
+     "origine": "Mario Lubetkin",
+     "statut": "relayé (attribué à Mario Lubetkin)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre une volonté uruguayenne de moderniser le Mercosur en autorisant des accords commerciaux parallèles. Il souligne aussi une approche pragmatique de l'Uruguay, cherchant à diversifier ses partenariats tout en restant dans le bloc.",
+   "compartiments": [
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "Aucun détail sur les termes des négociations Brésil-Canada.",
+    "Pas d'analyse des réactions des autres membres du Mercosur."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-17",
+   "url": "https://legrandcontinent.eu/fr/2026/12/17/en-escortant-sa-flotte-fantome-la-russie-fait-monter-la-tension-en-mer-baltique/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Tensions en mer Baltique liées à l'escorte militaire de pétroliers russes",
+   "faits": [
+    {
+     "fait": "L'accompagnement armé de pétroliers russes dits fantômes intensifie les frictions dans la zone de la Baltique.",
+     "chiffre": "",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "D'après Tallinn, cette surveillance militaire assurée auprès des navires pétroliers engendre des risques supplémentaires en mer.",
+     "chiffre": "",
+     "origine": "Tallinn",
+     "statut": "relayé (attribué à Tallinn)"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte que la protection armée déployée autour de ces pétroliers suscite des inquiétudes sécuritaires de la part des autorités estoniennes.",
+   "compartiments": [
+    "transport-maritime:flottes"
+   ],
+   "limites": [
+    "Le texte ne détaille pas la nature précise des risques maritimes ni l'ampleur de la flotte concernée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://legrandcontinent.eu/fr/2026/12/17/en-escortant-sa-flotte-fantome-la-russie-fait-monter-la-tension-en-mer-baltique/",
+    "compartiments": [
+     {
+      "compartiment": "transport-maritime:flottes",
+      "series": [
+       {
+        "adaptateur": "portwatch_long:malacca:petroliers",
+        "source": "IMF PortWatch, pétroliers à Malacca",
+        "date": "2026-12-13",
+        "valeur": 82.0,
+        "age_jours": 5,
+        "variation": -3.0,
+        "z": -0.22,
+        "anormal": false
+       },
+       {
+        "adaptateur": "flotte_fantome",
+        "source": "actions d'États occidentaux contre la flotte fantôme russe par mois (relevé juridique européen et jeu Bischoff réunis)",
+        "date": "2026-12-01",
+        "valeur": 1.0,
+        "age_jours": 17,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-17",
+   "url": "https://meduza.io/en/news/2026/12/17/french-actress-sophie-marceau-backs-zhenya-berkovich-the-russian-theater-director-jailed-for-justifying-terrorism-over-a-play-about-women-who-joined-islamists-in-syria",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Sophie Marceau soutient une metteuse en scène russe condamnée pour « justification du terrorisme »",
+   "faits": [
+    {
+     "fait": "Sophie Marceau a publiquement soutenu Zhenya Berkovich, condamnée à six ans de colonie pénitentiaire pour « justification du terrorisme » via une pièce sur des femmes parties en Syrie rejoindre des islamistes.",
+     "chiffre": "6 ans",
+     "origine": "meduza.io",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Berkovich et sa coautrice Svetlana Petriychuk ont vu leur peine réduite respectivement de cinq et deux mois après leur condamnation en juillet 2024.",
+     "chiffre": "5 mois et 2 mois",
+     "origine": "meduza.io",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Leur pièce « Finist, le Faucon lumineux » a été qualifiée de justification du terrorisme par la justice russe, entraînant leur inscription sur une liste d’ « extrémistes » par Rosfinmonitoring.",
+     "chiffre": "",
+     "origine": "meduza.io",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document met en lumière une affaire judiciaire russe où une création artistique est jugée comme une infraction pénale. Il souligne aussi l’engagement international en faveur de la liberté d’expression, illustré par le soutien d’une personnalité française.",
+   "compartiments": [
+    "dirigeants-elus:justice_immunites"
+   ],
+   "limites": [
+    "Le document ne précise pas les arguments juridiques ayant conduit à la condamnation.",
+    "Il n’explique pas le contenu exact de la pièce ou les preuves retenues par le tribunal."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://meduza.io/en/news/2026/12/17/french-actress-sophie-marceau-backs-zhenya-berkovich-the-russian-theater-director-jailed-for-justifying-terrorism-over-a-play-about-women-who-joined-islamists-in-syria",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:justice_immunites",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "6 ans",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "5 mois et 2 mois",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-16",
+   "url": "https://defence24.com/geopolitics/the-eus-22nd-sanctions-package-unity-against-russia-disagreement-over-visas",
+   "media": "defence24.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Sanctions européennes contre la Russie et désaccords sur les visas",
+   "faits": [
+    {
+     "fait": "L'Union européenne introduit son vingt-deuxième ensemble de sanctions contre Moscou lors du Conseil des affaires étrangères de décembre.",
+     "chiffre": "22nd",
+     "origine": "defence24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Les États membres affichent une cohésion envers la Russie mais se divisent quant à la question des visas et l'ampleur des mesures.",
+     "chiffre": "",
+     "origine": "defence24.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, de nouvelles restrictions sont adoptées contre Moscou, mais les discussions mettent en évidence les limites du consensus européen concernant la fermeté à adopter.",
+   "compartiments": [
+    "union-europeenne:sanctions_ue",
+    "russie-ukraine:sanctions"
+   ],
+   "limites": [
+    "Le document ne précise pas le contenu exact des nouvelles sanctions adoptées.",
+    "La nature précise des désaccords relatifs aux visas n'est pas détaillée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://defence24.com/geopolitics/the-eus-22nd-sanctions-package-unity-against-russia-disagreement-over-visas",
+    "compartiments": [
+     {
+      "compartiment": "union-europeenne:sanctions_ue",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "russie-ukraine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions_uk:Russia",
+        "source": "désignations britanniques par mois, régime Russie (FCDO, OGL v3, repéré dans osint-catalog, 2026-12-12)",
+        "date": "2026-11-15",
+        "valeur": 20.0,
+        "age_jours": 33,
+        "variation": -49.0,
+        "z": -1.18,
+        "anormal": false
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "désignations de sanctions visant la Russie",
+        "date": "2026-12-08",
+        "valeur": 1.0,
+        "age_jours": 10,
+        "variation": -16.0,
+        "z": -0.6,
+        "anormal": false
+       },
+       {
+        "adaptateur": "sanctions_chine:UA",
+        "source": "mesures de sanction chinoises visant l'Ukraine (GDELT)",
+        "date": "2026-12-16",
+        "valeur": 0.0,
+        "age_jours": 2,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "22nd",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-17",
+   "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Rétrospective 2026 des enjeux climatiques et politiques dans les Caraïbes",
+   "faits": [
+    {
+     "fait": "Les négociations de la COP31 ont échoué à trouver un accord, écartant les combustibles fossiles et ignorant l'objectif de 1,5 degré Celsius.",
+     "chiffre": "1.5",
+     "origine": "Global Voices",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Une décision judiciaire américaine mettant fin au statut de protection temporaire menace d'expulsion environ 350 000 Haïtiens.",
+     "chiffre": "350,000",
+     "origine": "Global Voices",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le Conseil privé a invalidé pour inconstitutionnalité les lois pénalisant les relations entre personnes de même sexe à Trinité-et-Tobago.",
+     "chiffre": "none",
+     "origine": "Global Voices",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Ce bilan expose la vulnérabilité des pays caribéens face aux blocages des négociations climatiques mondiales et aux répercussions des politiques extérieures américaines.",
+   "compartiments": [
+    "climat-extremes:tendance"
+   ],
+   "limites": [
+    "Le document ne précise pas le montant des financements d'adaptation réclamés lors de la COP31 ni les modalités d'application des expulsions d'Haïtiens."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/",
+    "compartiments": [
+     {
+      "compartiment": "climat-extremes:tendance",
+      "series": [
+       {
+        "adaptateur": "owid:annual-co2-emissions-per-country:World",
+        "source": "émissions mondiales de CO2 fossile, tonnes par an (Global Carbon Budget, via Our World in Data)",
+        "date": "2025-07-01",
+        "valeur": 38995104000.0,
+        "age_jours": 535,
+        "variation": 347689000.0,
+        "z": 7.62,
+        "anormal": true
+       },
+       {
+        "adaptateur": "owid:annual-co2-emissions-per-country:CHN",
+        "source": "émissions de CO2 fossile de la Chine (Global Carbon Budget, via Our World in Data)",
+        "date": "2025-07-01",
+        "valeur": 12417493000.0,
+        "age_jours": 535,
+        "variation": 16386000.0,
+        "z": -0.2,
+        "anormal": false
+       },
+       {
+        "adaptateur": "climat:delhi",
+        "source": "dérive annuelle de la température à Delhi (ERA5-Land, anomalie glissante sur 365 jours)",
+        "date": "2026-12-11",
+        "valeur": -0.097,
+        "age_jours": 7,
+        "variation": 0.0040000000000000036,
+        "z": 0.45,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "1.5",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "350,000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-18",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Républicains contournent le veto de Trump pour publier des documents sur Epstein",
+   "faits": [
+    {
+     "fait": "Les républicains ont rejeté le veto de Donald Trump sur une loi imposant la publication de documents liés à Jeffrey Epstein.",
+     "chiffre": "415-5",
+     "origine": "Média (Al Jazeera)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le Sénat a approuvé la mesure par 98 voix contre 1, confirmant une division au sein du parti de Trump.",
+     "chiffre": "98-1",
+     "origine": "Média (Al Jazeera)",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Ce vote révèle une fracture au sein du parti républicain et impose la transparence sur des documents judiciaires liés à une affaire criminelle majeure. Il s'agit d'une décision procédurale qui pourrait influencer les dynamiques internes du parti avant les prochaines élections.",
+   "compartiments": [
+    "politique-americaine:congres"
+   ],
+   "limites": [
+    "Aucun détail sur le contenu des documents publiés n'est mentionné.",
+    "Les motivations individuelles des élus ayant voté contre Trump ne sont pas expliquées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:congres",
+      "series": [
+       {
+        "adaptateur": "congres",
+        "source": "réunions de commission du Congrès par date prévue",
+        "date": "2026-12-18",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -4.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "415-5",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "98-1",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-18",
+   "url": "https://www.scmp.com/week-asia/health-environment/article/3378524/forest-fires-raise-flooding-risks-indonesia-officials-urge-mitigation-steps",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Risques accrus d'inondations en Indonésie après les feux de forêt",
+   "faits": [
+    {
+     "fait": "Les feux de forêt et de terres en Indonésie cette année pourraient aggraver les risques d'inondations lors des pluies de mousson.",
+     "chiffre": "",
+     "origine": "un expert en gestion des catastrophes",
+     "statut": "relayé (attribué à un expert en gestion des catastrophes)"
+    },
+    {
+     "fait": "Le cyclone Senyar de novembre dernier a causé plus de 1 200 morts et 142 disparus dans trois provinces de Sumatra.",
+     "chiffre": "1 200",
+     "origine": "le média",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne un lien entre les feux de forêt et l'augmentation des risques d'inondations, ainsi que la vulnérabilité persistante des populations affectées par des catastrophes antérieures. Il met en avant la nécessité de mesures d'atténuation.",
+   "compartiments": [
+    "climat-extremes:tempetes"
+   ],
+   "limites": [
+    "Le document ne précise pas les zones géographiques exactes concernées par les risques d'inondations.",
+    "Il n'indique pas les actions concrètes proposées par les autorités pour atténuer ces risques."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://www.scmp.com/week-asia/health-environment/article/3378524/forest-fires-raise-flooding-risks-indonesia-officials-urge-mitigation-steps",
+    "compartiments": [
+     {
+      "compartiment": "climat-extremes:tempetes",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "1 200",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-17",
+   "url": "https://www.atlanticcouncil.org/dispatches/the-west-must-again-reject-putins-demands-for-a-new-european-security-order/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Rejet des exigences russes sur l'ordre de sécurité européen",
+   "faits": [
+    {
+     "fait": "En décembre 2021, la Russie a proposé des traités exigeant le gel de l'élargissement de l'OTAN et le retrait des forces déployées depuis 1997.",
+     "chiffre": "30",
+     "origine": "Gouvernement russe",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Depuis juillet 2026, au moins 1,4 million de soldats russes ont été tués, blessés ou portés disparus dans la guerre en Ukraine.",
+     "chiffre": "1,4 million",
+     "origine": "Données rapportées",
+     "statut": "relayé (attribué à Données rapportées)"
+    },
+    {
+     "fait": "La Russie mène des attaques directes contre des alliés de l'OTAN, comme des drones frappant des navires en mer Noire, causant plus de 30 morts.",
+     "chiffre": "30",
+     "origine": "Média",
+     "statut": "chiffre non retrouvé dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document rappelle que les exigences russes actuelles visent à affaiblir l'architecture de sécurité européenne et l'OTAN. Il souligne l'importance de rejeter ces demandes pour préserver les principes de souveraineté et de défense collective.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Ne précise pas les conséquences concrètes d'un rejet des demandes russes.",
+    "Ne détaille pas les réactions des autres acteurs internationaux face à ces exigences."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://www.atlanticcouncil.org/dispatches/the-west-must-again-reject-putins-demands-for-a-new-european-security-order/",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-12-07",
+        "valeur": 62.0,
+        "age_jours": 11,
+        "variation": 31.0,
+        "z": 1.61,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 4511.0,
+        "age_jours": 17,
+        "variation": -4929.0,
+        "z": -1.2,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "30",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "gestes:RUS:UKR",
+      "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+      "date": "2026-11-30",
+      "valeur": 31.0
+     },
+     {
+      "chiffre": "1,4 million",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "30",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "gestes:RUS:UKR",
+      "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+      "date": "2026-11-30",
+      "valeur": 31.0
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-17",
+   "url": "https://fr.allafrica.com/stories/202612170201.html",
+   "media": "allafrica.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Procès Bolloré : quatre ans de prison avec sursis requis pour corruption au Togo",
+   "faits": [
+    {
+     "fait": "Bolloré est accusé d'avoir financé des prestations de campagne pour Faure Gnassingbé en 2010 en échange d'avantages fiscaux pour sa concession portuaire à Lomé.",
+     "chiffre": "",
+     "origine": "Parquet national financier (PNF)",
+     "statut": "relayé (attribué à Parquet national financier (PNF))"
+    },
+    {
+     "fait": "La procureure réclame une amende maximale de 375 000 euros et une exécution provisoire de l'interdiction de gérer pour garantir l'effectivité des peines.",
+     "chiffre": "375 000 euros",
+     "origine": "Parquet national financier (PNF)",
+     "statut": "relayé (attribué à Parquet national financier (PNF))"
+    }
+   ],
+   "ce_que_ca_change": "Le document expose les réquisitions du PNF dans une affaire de corruption impliquant un milliardaire français et un chef d'État africain. Il souligne la gravité des faits reprochés et les mesures demandées pour sanctionner les manquements à la probité.",
+   "compartiments": [
+    "corruption:grande_corruption",
+    "politique-interieure:procedures"
+   ],
+   "limites": [
+    "Le document ne mentionne pas les arguments de la défense ni les preuves présentées.",
+    "Il ne précise pas si le tribunal suivra les réquisitions du PNF."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://fr.allafrica.com/stories/202612170201.html",
+    "compartiments": [
+     {
+      "compartiment": "corruption:grande_corruption",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:procedures",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "375 000 euros",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-17",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Manifestations en Tunisie contre Kais Saied lors de l'anniversaire de la révolution",
+   "faits": [
+    {
+     "fait": "Des rassemblements ont éclaté à Tunis et Sidi Bouzid pour dénoncer la dégradation du niveau de vie et la régression des libertés.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Ces défilés marquaient le seizième anniversaire du début du soulèvement populaire ayant initié le Printemps arabe et chassé Ben Ali.",
+     "chiffre": "16",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Selon Al Jazeera, ces mobilisations illustrent la persistance de contestations populaires contre la gouvernance du président Kais Saied à l'occasion d'une date symbolique.",
+   "compartiments": [
+    "politique-interieure:contestation",
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne fournit aucune estimation sur le nombre de participants aux défilés.",
+    "Aucune réaction des autorités tunisiennes ou du président n'est mentionnée."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "16",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-18",
+   "url": "https://www.thehindu.com/news/international/judge-releases-the-15-year-old-girl-arrested-after-the-nyc-subway-beating-that-killed-liang-jiecai/article71828799.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Libération d'une adolescente liée à une agression mortelle dans le métro new-yorkais",
+   "faits": [
+    {
+     "fait": "Un magistrat a ordonné la libération d'une adolescente de 15 ans interpellée après l'agression mortelle d'un cuisinier dans le métro.",
+     "chiffre": "15",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "La jeune fille arrêtée à la suite du décès de Liang Jiecai n'est plus maintenue en détention par les autorités judiciaires.",
+   "compartiments": [
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le document n'indique pas les motifs ayant justifié la décision du juge.",
+    "Le degré d'implication de l'adolescente et le déroulement exact des faits ne sont pas précisés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://www.thehindu.com/news/international/judge-releases-the-15-year-old-girl-arrested-after-the-nyc-subway-beating-that-killed-liang-jiecai/article71828799.ece",
+    "compartiments": [
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "15",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-17",
+   "url": "https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Le Pentagone attribue un contrat pétrolier à un homme d'affaires lié à un schéma présumé de corruption au Kurdistan",
+   "faits": [
+    {
+     "fait": "Le Pentagone a attribué des contrats majeurs en Irak du Kurdistan à une entreprise cofondée et dirigée par un homme d'affaires proche de la famille Barzani.",
+     "chiffre": "",
+     "origine": "ocrcp.org",
+     "statut": "relayé (attribué à ocrcp.org)"
+    },
+    {
+     "fait": "Un homme d'affaires, identifié comme intermédiaire dans des millions de dollars de pots-de-vin présumés, aurait versé ces fonds à un membre de la famille Barzani selon une procédure civile du département de la Justice américain.",
+     "chiffre": "",
+     "origine": "ocrcp.org",
+     "statut": "relayé (attribué à ocrcp.org)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document révèle un lien entre des contrats publics américains et une affaire de corruption présumée impliquant des personnalités politiques kurdes. Il interroge sur les mécanismes de contrôle des marchés énergétiques par les institutions américaines.",
+   "compartiments": [
+    "corruption:corruption_quotidienne",
+    "energie-mondiale:prix"
+   ],
+   "limites": [
+    "Aucune preuve formelle de corruption n'est établie, l'homme d'affaires n'ayant pas été inculpé.",
+    "Les détails précis des contrats ou des montants des pots-de-vin ne sont pas précisés."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan",
+    "compartiments": [
+     {
+      "compartiment": "corruption:corruption_quotidienne",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "energie-mondiale:prix",
+      "series": [
+       {
+        "adaptateur": "fred:DCOILBRENTEU",
+        "source": "prix quotidien du Brent (FRED)",
+        "date": "2026-12-15",
+        "valeur": 83.33,
+        "age_jours": 3,
+        "variation": -0.9500000000000028,
+        "z": -0.78,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-18",
+   "url": "https://www.dawn.com/news/2052050/dpm-dar-ed-miliband-discuss-next-un-chief-selection",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Discussion entre le Pakistan et le Royaume-Uni sur la sélection du prochain secrétaire général de l'ONU",
+   "faits": [
+    {
+     "fait": "Les ministres des Affaires étrangères du Pakistan et du Royaume-Uni ont évoqué la sélection du prochain secrétaire général de l'ONU en raison d'un blocage persistant au Conseil de sécurité.",
+     "chiffre": "",
+     "origine": "Ministry of Foreign Affairs - Pakistan et Ed Miliband (Royaume-Uni)",
+     "statut": "relayé (attribué à Ministry of Foreign Affairs - Pakistan et Ed Miliband (Royaume-Uni))"
+    },
+    {
+     "fait": "Le Conseil de sécurité a échoué pour la onzième fois à s'accorder sur un candidat, avec Rebeca Grynspan en tête des votes informels mais confrontée à l'opposition de deux membres permanents.",
+     "chiffre": "11",
+     "origine": "Document de dawn.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l'absence de consensus sur la succession d'António Guterres et l'urgence de consultations accrues entre les États membres pour éviter une situation inédite au sein de l'ONU à partir du 1er janvier 2027.",
+   "compartiments": [
+    "organisations-internationales:conseil_securite",
+    "organisations-internationales:onu"
+   ],
+   "limites": [
+    "Le document ne précise pas les raisons exactes du blocage au Conseil de sécurité.",
+    "Aucun détail n'est donné sur les positions des autres membres permanents du Conseil de sécurité."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://www.dawn.com/news/2052050/dpm-dar-ed-miliband-discuss-next-un-chief-selection",
+    "compartiments": [
+     {
+      "compartiment": "organisations-internationales:conseil_securite",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "organisations-internationales:onu",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "11",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "publie": "2026-12-18",
+   "url": "https://tass.com/economy/2237449",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "API Bank de Serbie conteste son inclusion dans le 22e paquet de sanctions de l'UE contre la Russie",
+   "faits": [
+    {
+     "fait": "API Bank annonce son intention de demander au Conseil de l'UE de réexaminer sa sanction dans le 22e paquet anti-russe.",
+     "chiffre": "",
+     "origine": "API Bank (via son service de presse)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "L'UE a sanctionné 19 banques et institutions financières de 10 pays dans son 22e paquet de mesures contre la Russie.",
+     "chiffre": "19",
+     "origine": "Document (source non précisée dans le texte)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "API Bank affirme respecter intégralement la législation serbe et les normes internationales.",
+     "chiffre": "",
+     "origine": "API Bank (via son service de presse)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document révèle qu'une banque serbe conteste son inclusion dans un paquet de sanctions de l'UE, ce qui pourrait entraîner un réexamen de sa situation. Il confirme aussi que l'UE a étendu ces sanctions à 19 entités financières dans son 22e paquet.",
+   "compartiments": [
+    "union-europeenne:sanctions_ue",
+    "monnaie-pouvoir:sanctions_financieres"
+   ],
+   "limites": [
+    "Le document ne précise pas les motifs exacts de la sanction imposée par l'UE.",
+    "Il n'indique pas si d'autres entités ou pays pourraient contester leur inclusion dans ce paquet."
+   ],
+   "recoupement": {
+    "jour": "2026-12-18",
+    "url": "https://tass.com/economy/2237449",
+    "compartiments": [
+     {
+      "compartiment": "union-europeenne:sanctions_ue",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "monnaie-pouvoir:sanctions_financieres",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "19",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
   {
    "jour": "2026-12-17",
    "publie": "2026-12-16",
@@ -52,7 +1086,63 @@
     "Le document ne précise pas le nombre exact de civils blessés.",
     "Il ne mentionne pas les réactions officielles du gouvernement saoudien."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strike-kills-15-mostly-children/article71824193.ece",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:yemen",
+      "series": [
+       {
+        "adaptateur": "portwatch_long:bab_el_mandeb:petroliers",
+        "source": "pétroliers à Bab-el-Mandeb (IMF PortWatch)",
+        "date": "2026-12-13",
+        "valeur": 6.0,
+        "age_jours": 4,
+        "variation": -2.0,
+        "z": -0.34,
+        "anormal": false
+       },
+       {
+        "adaptateur": "portwatch_long:suez:porte_conteneurs",
+        "source": "porte-conteneurs à Suez (IMF PortWatch)",
+        "date": "2026-12-13",
+        "valeur": 15.0,
+        "age_jours": 4,
+        "variation": 5.0,
+        "z": 0.84,
+        "anormal": false
+       },
+       {
+        "adaptateur": "violations:Yemen",
+        "source": "incidents recensés au Yémen (ViolationsWatch)",
+        "date": "2026-12-17",
+        "valeur": 3.0,
+        "age_jours": 0,
+        "variation": -6.0,
+        "z": -4.05,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "guerre-levant:mediateurs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "15",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "portwatch_long:suez:porte_conteneurs",
+      "source": "porte-conteneurs à Suez (IMF PortWatch)",
+      "date": "2026-12-13",
+      "valeur": 15.0
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-17",
@@ -140,6 +1230,131 @@
    "limites": [
     "Le document ne précise pas les conséquences économiques ou diplomatiques exactes de cette mesure.",
     "Il ne mentionne pas la position du Congrès américain sur la mise en œuvre de cette loi."
+   ],
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:congres",
+      "series": [
+       {
+        "adaptateur": "congres",
+        "source": "réunions de commission du Congrès par date prévue",
+        "date": "2026-12-17",
+        "valeur": 4.0,
+        "age_jours": 0,
+        "variation": -17.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "rivalite-sino-americaine:diplomatie",
+      "series": [
+       {
+        "adaptateur": "gestes:USA:CHN",
+        "source": "GDELT, nombre de gestes des États-Unis envers la Chine",
+        "date": "2026-12-07",
+        "valeur": 18.0,
+        "age_jours": 10,
+        "variation": -14.0,
+        "z": -0.86,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:CN:US:conflit",
+        "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 3346.0,
+        "age_jours": 16,
+        "variation": -747.0,
+        "z": -0.82,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-17",
+   "publie": "2026-12-17",
+   "url": "https://tass.com/world/2236547",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "UN confirms death of four peacekeepers after Israel’s shelling of UN post in Syria",
+   "faits": [
+    {
+     "fait": "Quatre casques bleus ont été tués après un bombardement israélien sur une base des Nations unies en Syrie.",
+     "chiffre": "4",
+     "origine": "ONU",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le chef des opérations de paix de l'ONU a exprimé ses condoléances aux familles des victimes.",
+     "chiffre": "",
+     "origine": "Jean-Pierre Lacroix",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "L'armée israélienne a déclaré que le projectile avait frappé accidentellement une installation des Nations unies.",
+     "chiffre": "",
+     "origine": "IDF",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne un incident mortel impliquant des casques bleus et des forces israéliennes, ce qui pourrait alimenter les tensions régionales et les débats sur la sécurité des installations onusiennes.",
+   "compartiments": [
+    "guerre-levant:israel",
+    "militaire:forces"
+   ],
+   "limites": [
+    "Le document ne précise pas les circonstances exactes de l'incident ni les conséquences politiques immédiates."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-17",
+   "publie": "2026-12-16",
+   "url": "https://tass.com/world/2236531",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "UN chief advises successor to remain independent",
+   "faits": [
+    {
+     "fait": "Antonio Guterres a conseillé à son successeur de rester indépendant et authentique.",
+     "chiffre": "",
+     "origine": "TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le Conseil de sécurité a organisé 10 tours de vote préliminaire pour choisir le successeur de Guterres.",
+     "chiffre": "10",
+     "origine": "TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le processus de nomination du prochain secrétaire général pourrait laisser l'ONU sans chef en janvier 2027.",
+     "chiffre": "",
+     "origine": "TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne les difficultés pour l'ONU de nommer un nouveau secrétaire général, ce qui pourrait affecter la continuité de ses actions.",
+   "compartiments": [
+    "organisations-internationales:conseil_securite",
+    "organisations-internationales:onu"
+   ],
+   "limites": [
+    "Le document ne précise pas les raisons exactes des retards dans le processus de nomination.",
+    "Il ne mentionne pas les conséquences possibles de l'absence de chef à l'ONU en janvier 2027."
    ],
    "recoupement": null
   },
@@ -230,7 +1445,18 @@
     "Le document ne précise pas le nombre exact de personnes impliquées dans la pétition",
     "Il ne mentionne pas les conséquences précises de cette annulation sur le secteur culturel israélien"
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://meduza.io/en/feature/2026/12/16/russian-actor-marat-basharov-s-israel-tour-is-canceled-for-technical-reasons-apparently-because-of-a-petition-noting-that-he-beat-his-wives-and-supports-russia-s-invasion-of-ukraine",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-17",
@@ -269,7 +1495,23 @@
    "limites": [
     "Le document ne précise pas les conséquences diplomatiques de l’arrestation ni les détails des négociations pour son retour en Russie."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.themoscowtimes.com/2026/12/16/russian-state-tv-reporter-arrested-in-us-flies-home-on-lavrovs-plane-a812545",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:poursuites_personnalites",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:justice_immunites",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-17",
@@ -309,7 +1551,36 @@
     "Le document ne précise pas les conséquences à long terme de l'échange de prisonniers.",
     "Il ne mentionne pas les réactions des pays occidentaux à la suite des frappes russes."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.thehindu.com/news/international/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap/article71824250.ece",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:technologies",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "7",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "500",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "12",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-17",
@@ -349,7 +1620,49 @@
     "Le document ne prouve pas les affirmations de Gerasimov sur les territoires capturés.",
     "Il ne précise pas les réactions des autres pays concernant les conditions de paix proposées par Putin."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-12-07",
+        "valeur": 62.0,
+        "age_jours": 10,
+        "variation": 31.0,
+        "z": 1.61,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 4511.0,
+        "age_jours": 16,
+        "variation": -4929.0,
+        "z": -1.2,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "calendriers-echeances:dates_limites",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2027",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-17",
@@ -389,7 +1702,49 @@
     "Le document ne précise pas l'impact réel de cette mesure sur la mobilisation militaire.",
     "Il ne mentionne pas les réactions des citoyens russes à cette loi."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.themoscowtimes.com/2026/12/16/putin-offers-up-to-119k-in-debt-relief-to-army-recruits-facing-bankruptcy-a812546",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-12-07",
+        "valeur": 62.0,
+        "age_jours": 10,
+        "variation": 31.0,
+        "z": 1.61,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 4511.0,
+        "age_jours": 16,
+        "variation": -4929.0,
+        "z": -1.2,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "economie-entreprises:defaillances",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "10 millions de roubles",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-17",
@@ -426,7 +1781,17 @@
     "Le document ne précise pas les raisons exactes de la baisse de la demande pour les Labubu.",
     "Il ne mentionne pas les résultats financiers attendus de cette expansion."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.scmp.com/business/china-business/article/3378307/pop-mart-open-fifth-avenue-flagship-betting-big-us-expansion-amid-cooling-demand",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "113",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-17",
@@ -555,21 +1920,21 @@
        {
         "adaptateur": "feux:UA",
         "source": "feux actifs en Ukraine (FIRMS, combats et frappes)",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "valeur": 0.0,
-        "age_jours": 2,
-        "variation": -2.0,
-        "z": -0.04,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        },
        {
         "adaptateur": "feux:RU",
         "source": "feux actifs en Russie (frappes sur l'arrière)",
-        "date": "2026-12-15",
-        "valeur": 158.0,
-        "age_jours": 2,
-        "variation": -64.0,
-        "z": -0.21,
+        "date": "2026-12-16",
+        "valeur": 173.0,
+        "age_jours": 1,
+        "variation": 15.0,
+        "z": 0.03,
         "anormal": false
        }
       ],
@@ -577,11 +1942,11 @@
        {
         "adaptateur": "telegram:kpszsu",
         "source": "messages quotidiens de la chaîne publique de l'armée de l'air ukrainienne",
-        "date": "2026-12-16",
-        "valeur": 210.0,
-        "age_jours": 1,
-        "variation": -107.0,
-        "z": -1.26,
+        "date": "2026-12-17",
+        "valeur": 177.0,
+        "age_jours": 0,
+        "variation": -50.0,
+        "z": -0.36,
         "anormal": false
        }
       ]
@@ -930,6 +2295,46 @@
   },
   {
    "jour": "2026-12-17",
+   "publie": "2026-12-14",
+   "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+   "media": "eff.org",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Just the Links: Giving You Control Over AI Overviews",
+   "faits": [
+    {
+     "fait": "EFF a lancé un outil gratuit pour bloquer les résumés d'IA sur Google et Bing.",
+     "chiffre": "",
+     "origine": "eff.org",
+     "statut": "relayé (attribué à eff.org)"
+    },
+    {
+     "fait": "L'extension Just the Links est compatible avec les navigateurs Chrome, Firefox et Safari.",
+     "chiffre": "",
+     "origine": "eff.org",
+     "statut": "relayé (attribué à eff.org)"
+    },
+    {
+     "fait": "L'outil permet de désactiver les résumés d'IA sans modifier l'expérience de recherche.",
+     "chiffre": "",
+     "origine": "eff.org",
+     "statut": "relayé (attribué à eff.org)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que l'extension Just the Links permet aux utilisateurs de contrôler leur recherche en bloquant les résumés d'IA, sans altérer le reste de l'expérience de recherche.",
+   "compartiments": [
+    "sciences-techniques:ia",
+    "information-cyber:recits"
+   ],
+   "limites": [
+    "Le document ne mentionne pas les effets à long terme de l'outil sur l'adoption des moteurs de recherche alternatifs.",
+    "Il ne précise pas les mesures prises par Google et Bing pour répondre à cette initiative."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-17",
    "publie": "2026-12-16",
    "url": "https://fr.hespress.com/500643-israel-gadi-eisenkot-promet-de-sevir-contre-les-violences-racistes-visant-les-citoyens-arabes.html",
    "media": "hespress.com",
@@ -995,11 +2400,11 @@
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations par jour en Israël (GDELT)",
-        "date": "2026-12-15",
-        "valeur": 47.0,
-        "age_jours": 2,
-        "variation": -51.0,
-        "z": -1.91,
+        "date": "2026-12-16",
+        "valeur": 72.0,
+        "age_jours": 1,
+        "variation": 25.0,
+        "z": 0.94,
         "anormal": false
        }
       ],
@@ -1047,7 +2452,23 @@
     "Le document ne mentionne pas les conséquences financières directes pour la compagnie.",
     "Il ne traite pas des réactions des autres entreprises ou des autorités fiscales."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.dawn.com/news/2051661/fauji-fertiliser-not-entirely-govt-owned-cannot-be-taxed-as-public-company-sc-rules",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-17",
@@ -1086,6 +2507,67 @@
    "limites": [
     "Le document ne précise pas le résultat de la requête ou la décision du FCC.",
     "Il ne mentionne pas les réactions du gouvernement ou des autorités locales."
+   ],
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.dawn.com/news/2051680/fcc-moved-for-release-of-114-jui-f-workers-supporters-detained-under-mpo",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:prisons",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "114",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-17",
+   "publie": "2026-12-14",
+   "url": "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Experts react: Why officials aren’t ruling out ‘sabotage’ after Serbia’s explosion",
+   "faits": [
+    {
+     "fait": "Un dépôt d’explosifs à Barič en Serbie a explosé, causant 14 morts et plus de 1 700 blessés.",
+     "chiffre": "14",
+     "origine": "Atlantic Council",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "La Russie a mené 425 attaques confirmées ou suspectées en Europe depuis le début de l'année.",
+     "chiffre": "425",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "La Serbie refuse de participer aux sanctions européennes contre la Russie.",
+     "chiffre": "",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne que la Serbie est confrontée à une crise de sécurité et que la Russie pourrait être impliquée dans l’attaque. Il met en lumière les tensions géopolitiques et les risques pour la sécurité européenne.",
+   "compartiments": [
+    "infrastructures-critiques:attaques",
+    "politique-americaine:tribunaux"
+   ],
+   "limites": [
+    "Le document ne prouve pas que la Russie est responsable de l’explosion.",
+    "Il ne détaille pas les mesures concrètes prises par la Serbie pour renforcer sa sécurité."
    ],
    "recoupement": null
   },
@@ -1127,7 +2609,41 @@
     "Le document ne précise pas les conséquences exactes du gel des listes électorales sur les électeurs.",
     "Il ne mentionne pas les mesures prises pour compenser les retards accumulés."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.dawn.com/news/2051658/electoral-rolls-frozen-in-21-punjab-districts-until-local-govt-polls-on-feb-7",
+    "compartiments": [
+     {
+      "compartiment": "calendriers-echeances:elections",
+      "series": [
+       {
+        "adaptateur": "elections:US",
+        "source": "jours avant la prochaine élection connue aux États-Unis (Wikidata)",
+        "date": "2026-12-17",
+        "valeur": 15.0,
+        "age_jours": 0,
+        "variation": -1.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:elections",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "21",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "7 février 2027",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-17",
@@ -1165,7 +2681,39 @@
    "limites": [
     "Le document ne précise pas les réactions de la Russie à ces propositions ni les modalités de leur mise en œuvre."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://tass.com/world/2236567",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-12-07",
+        "valeur": 62.0,
+        "age_jours": 10,
+        "variation": 31.0,
+        "z": 1.61,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 4511.0,
+        "age_jours": 16,
+        "variation": -4929.0,
+        "z": -1.2,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-17",
@@ -1205,7 +2753,28 @@
     "Le document ne précise pas les conséquences exactes du report du financement pour Kiev.",
     "Le document ne mentionne pas les réactions de Kiev face au report."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://tass.com/world/2236561",
+    "compartiments": [
+     {
+      "compartiment": "union-europeenne:sanctions_ue",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "union-europeenne:institutions",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "70 milliards",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-17",
@@ -1255,19 +2824,21 @@
        {
         "adaptateur": "webamon:scans",
         "source": "analyses d'URL suspectes soumises par jour (Webamon, offre gratuite ; comptes seulement)",
-        "date": "2026-12-16",
-        "valeur": 1193965.0,
-        "age_jours": 1,
-        "variation": -145150.0
+        "date": "2026-12-17",
+        "valeur": 1117690.0,
+        "age_jours": 0,
+        "variation": -76275.0,
+        "z": -0.12,
+        "anormal": false
        },
        {
         "adaptateur": "webamon:new_domains",
         "source": "nouveaux domaines enregistrés par jour (Webamon ; matière première de l'hameçonnage)",
-        "date": "2026-12-16",
-        "valeur": 766114.0,
-        "age_jours": 1,
-        "variation": 247287.0,
-        "z": 4.24,
+        "date": "2026-12-17",
+        "valeur": 453241.0,
+        "age_jours": 0,
+        "variation": -312873.0,
+        "z": -2.77,
         "anormal": true
        },
        {
@@ -1276,7 +2847,7 @@
         "date": "2026-12-17",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -22.0
        }
       ],
       "attention": []
@@ -1354,7 +2925,23 @@
     "Le document ne précise pas les détails des discussions entre Bilawal et le Premier ministre.",
     "Il ne mentionne pas la position officielle du gouvernement sur la création de nouvelles provinces."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-17",
@@ -1407,19 +2994,19 @@
        {
         "adaptateur": "ooni:IR",
         "source": "coupures et censure d'internet en Iran (OONI)",
-        "date": "2026-12-15",
-        "valeur": 0.19569471624266144,
-        "age_jours": 2,
-        "variation": 0.03400754576814474,
-        "z": 1.29,
+        "date": "2026-12-16",
+        "valeur": 0.19666048237476808,
+        "age_jours": 1,
+        "variation": 0.000965766132106638,
+        "z": 0.05,
         "anormal": false
        },
        {
         "adaptateur": "paire:IL:IR:force",
         "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "valeur": 0.0,
-        "age_jours": 2,
+        "age_jours": 1,
         "variation": 0.0
        }
       ],
@@ -1586,7 +3173,28 @@
    "limites": [
     "Le document ne précise pas les motivations exactes de Zheng ni les détails de l’explosif trouvé."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-17",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378385/alen-zheng-accused-planting-bomb-us-base-arrested-after-china-kicks-him-out",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:poursuites_personnalites",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "20",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-17",
@@ -1635,18 +3243,18 @@
        {
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-        "date": "2026-12-15",
-        "valeur": 9.0,
-        "age_jours": 2,
-        "variation": 5.0
+        "date": "2026-12-17",
+        "valeur": 5.0,
+        "age_jours": 0,
+        "variation": 3.0
        },
        {
         "adaptateur": "tribunaux:cadc",
         "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-        "date": "2026-12-15",
+        "date": "2026-12-17",
         "valeur": 1.0,
-        "age_jours": 2,
-        "variation": 0.0
+        "age_jours": 0,
+        "variation": 1.0
        },
        {
         "adaptateur": "proces",
@@ -1910,10 +3518,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 15,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -1986,21 +3594,21 @@
        {
         "adaptateur": "feux:UA",
         "source": "feux actifs en Ukraine (FIRMS, combats et frappes)",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "valeur": 0.0,
-        "age_jours": 1,
-        "variation": -2.0,
-        "z": -0.04,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        },
        {
         "adaptateur": "feux:RU",
         "source": "feux actifs en Russie (frappes sur l'arrière)",
-        "date": "2026-12-15",
-        "valeur": 158.0,
-        "age_jours": 1,
-        "variation": -64.0,
-        "z": -0.21,
+        "date": "2026-12-16",
+        "valeur": 173.0,
+        "age_jours": 0,
+        "variation": 15.0,
+        "z": 0.03,
         "anormal": false
        }
       ],
@@ -2009,10 +3617,10 @@
         "adaptateur": "telegram:kpszsu",
         "source": "messages quotidiens de la chaîne publique de l'armée de l'air ukrainienne",
         "date": "2026-12-16",
-        "valeur": 210.0,
+        "valeur": 227.0,
         "age_jours": 0,
-        "variation": -107.0,
-        "z": -1.26,
+        "variation": -90.0,
+        "z": -1.03,
         "anormal": false
        }
       ]
@@ -2282,21 +3890,21 @@
        {
         "adaptateur": "feux:UA",
         "source": "feux actifs en Ukraine (FIRMS, combats et frappes)",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "valeur": 0.0,
-        "age_jours": 1,
-        "variation": -2.0,
-        "z": -0.04,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        },
        {
         "adaptateur": "feux:RU",
         "source": "feux actifs en Russie (frappes sur l'arrière)",
-        "date": "2026-12-15",
-        "valeur": 158.0,
-        "age_jours": 1,
-        "variation": -64.0,
-        "z": -0.21,
+        "date": "2026-12-16",
+        "valeur": 173.0,
+        "age_jours": 0,
+        "variation": 15.0,
+        "z": 0.03,
         "anormal": false
        }
       ],
@@ -2305,10 +3913,10 @@
         "adaptateur": "telegram:kpszsu",
         "source": "messages quotidiens de la chaîne publique de l'armée de l'air ukrainienne",
         "date": "2026-12-16",
-        "valeur": 210.0,
+        "valeur": 227.0,
         "age_jours": 0,
-        "variation": -107.0,
-        "z": -1.26,
+        "variation": -90.0,
+        "z": -1.03,
         "anormal": false
        }
       ]
@@ -2529,10 +4137,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 15,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -2862,31 +4470,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-12-15",
-        "valeur": 229.0,
-        "age_jours": 1,
-        "variation": 51.0,
-        "z": 0.73,
+        "date": "2026-12-16",
+        "valeur": 210.0,
+        "age_jours": 0,
+        "variation": -19.0,
+        "z": -0.29,
         "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-12-15",
-        "valeur": 47.0,
-        "age_jours": 1,
-        "variation": -51.0,
-        "z": -1.91,
+        "date": "2026-12-16",
+        "valeur": 72.0,
+        "age_jours": 0,
+        "variation": 25.0,
+        "z": 0.94,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-12-15",
-        "valeur": 41.0,
-        "age_jours": 1,
-        "variation": 5.0,
-        "z": 0.27,
+        "date": "2026-12-16",
+        "valeur": 44.0,
+        "age_jours": 0,
+        "variation": 3.0,
+        "z": 0.17,
         "anormal": false
        }
       ],
@@ -3003,19 +4611,19 @@
        {
         "adaptateur": "ooni:IR",
         "source": "coupures et censure d'internet en Iran (OONI)",
-        "date": "2026-12-15",
-        "valeur": 0.19569471624266144,
-        "age_jours": 1,
-        "variation": 0.03400754576814474,
-        "z": 1.29,
+        "date": "2026-12-16",
+        "valeur": 0.19666048237476808,
+        "age_jours": 0,
+        "variation": 0.000965766132106638,
+        "z": 0.05,
         "anormal": false
        },
        {
         "adaptateur": "paire:IL:IR:force",
         "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0
        }
       ],
@@ -3084,10 +4692,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 15,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -3161,10 +4769,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 15,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -3238,10 +4846,10 @@
         "adaptateur": "violations:Palestine",
         "source": "incidents recensés en Palestine (ViolationsWatch)",
         "date": "2026-12-16",
-        "valeur": 4.0,
+        "valeur": 5.0,
         "age_jours": 0,
-        "variation": -5.0,
-        "z": -3.37,
+        "variation": -4.0,
+        "z": -2.7,
         "anormal": true
        }
       ],
@@ -3409,31 +5017,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-12-15",
-        "valeur": 229.0,
-        "age_jours": 1,
-        "variation": 51.0,
-        "z": 0.73,
+        "date": "2026-12-16",
+        "valeur": 210.0,
+        "age_jours": 0,
+        "variation": -19.0,
+        "z": -0.29,
         "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-12-15",
-        "valeur": 47.0,
-        "age_jours": 1,
-        "variation": -51.0,
-        "z": -1.91,
+        "date": "2026-12-16",
+        "valeur": 72.0,
+        "age_jours": 0,
+        "variation": 25.0,
+        "z": 0.94,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-12-15",
-        "valeur": 41.0,
-        "age_jours": 1,
-        "variation": 5.0,
-        "z": 0.27,
+        "date": "2026-12-16",
+        "valeur": 44.0,
+        "age_jours": 0,
+        "variation": 3.0,
+        "z": 0.17,
         "anormal": false
        }
       ],
@@ -4073,10 +5681,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 15,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -4098,21 +5706,21 @@
        {
         "adaptateur": "feux:UA",
         "source": "feux actifs en Ukraine (FIRMS, combats et frappes)",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "valeur": 0.0,
-        "age_jours": 1,
-        "variation": -2.0,
-        "z": -0.04,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        },
        {
         "adaptateur": "feux:RU",
         "source": "feux actifs en Russie (frappes sur l'arrière)",
-        "date": "2026-12-15",
-        "valeur": 158.0,
-        "age_jours": 1,
-        "variation": -64.0,
-        "z": -0.21,
+        "date": "2026-12-16",
+        "valeur": 173.0,
+        "age_jours": 0,
+        "variation": 15.0,
+        "z": 0.03,
         "anormal": false
        }
       ],
@@ -4121,10 +5729,10 @@
         "adaptateur": "telegram:kpszsu",
         "source": "messages quotidiens de la chaîne publique de l'armée de l'air ukrainienne",
         "date": "2026-12-16",
-        "valeur": 210.0,
+        "valeur": 227.0,
         "age_jours": 0,
-        "variation": -107.0,
-        "z": -1.26,
+        "variation": -90.0,
+        "z": -1.03,
         "anormal": false
        }
       ]
@@ -4265,9 +5873,9 @@
         "adaptateur": "cyber_kev",
         "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
         "date": "2026-12-16",
-        "valeur": 0.0,
+        "valeur": 22.0,
         "age_jours": 0,
-        "variation": -2.0
+        "variation": 20.0
        }
       ],
       "attention": []
@@ -4465,10 +6073,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 14,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -4597,9 +6205,9 @@
         "adaptateur": "congres",
         "source": "réunions de commission du Congrès par date prévue",
         "date": "2026-12-15",
-        "valeur": 19.0,
+        "valeur": 21.0,
         "age_jours": 0,
-        "variation": 16.0
+        "variation": 17.0
        }
       ],
       "attention": []
@@ -4677,10 +6285,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 14,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -4803,10 +6411,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3124.0,
+        "valeur": 3346.0,
         "age_jours": 14,
-        "variation": -969.0,
-        "z": -1.04,
+        "variation": -747.0,
+        "z": -0.82,
         "anormal": false
        }
       ],
@@ -5000,10 +6608,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 14,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -5151,10 +6759,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 14,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -5938,9 +7546,9 @@
         "adaptateur": "certificats",
         "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
         "date": "2026-12-15",
-        "valeur": 4.0,
+        "valeur": 5.0,
         "age_jours": 0,
-        "variation": 3.0
+        "variation": 4.0
        }
       ],
       "attention": []
@@ -7767,10 +9375,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3124.0,
+        "valeur": 3346.0,
         "age_jours": 12,
-        "variation": -969.0,
-        "z": -1.04,
+        "variation": -747.0,
+        "z": -0.82,
         "anormal": false
        }
       ],
@@ -7848,10 +9456,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3124.0,
+        "valeur": 3346.0,
         "age_jours": 12,
-        "variation": -969.0,
-        "z": -1.04,
+        "variation": -747.0,
+        "z": -0.82,
         "anormal": false
        }
       ],
@@ -7925,10 +9533,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 12,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -9274,10 +10882,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 12,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -9970,10 +11578,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 12,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -10519,10 +12127,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 11,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -10596,10 +12204,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 11,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -11663,10 +13271,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 11,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -11746,7 +13354,7 @@
         "date": "2026-12-12",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": -11.0
+        "variation": -12.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -12110,10 +13718,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 11,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -12223,10 +13831,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 11,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -12336,10 +13944,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3124.0,
+        "valeur": 3346.0,
         "age_jours": 10,
-        "variation": -969.0,
-        "z": -1.04,
+        "variation": -747.0,
+        "z": -0.82,
         "anormal": false
        }
       ],
@@ -12792,10 +14400,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 3124.0,
+        "valeur": 3346.0,
         "age_jours": 10,
-        "variation": -969.0,
-        "z": -1.04,
+        "variation": -747.0,
+        "z": -0.82,
         "anormal": false
        }
       ],
@@ -13113,10 +14721,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 10,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -13190,10 +14798,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 10,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -13890,9 +15498,9 @@
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
         "date": "2026-12-11",
-        "valeur": 11.0,
+        "valeur": 12.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": 1.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -13900,7 +15508,7 @@
         "date": "2026-12-11",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": 0.0
+        "variation": -1.0
        },
        {
         "adaptateur": "proces",
@@ -14968,10 +16576,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 9,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -15039,10 +16647,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 9,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -15103,7 +16711,7 @@
         "date": "2026-12-10",
         "valeur": 29.0,
         "age_jours": 0,
-        "variation": -16.0
+        "variation": -17.0
        }
       ],
       "attention": []
@@ -15665,10 +17273,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 9,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -16242,7 +17850,7 @@
         "date": "2026-12-10",
         "valeur": 29.0,
         "age_jours": 0,
-        "variation": -16.0
+        "variation": -17.0
        }
       ],
       "attention": []
@@ -17030,17 +18638,17 @@
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
         "date": "2026-12-09",
-        "valeur": 9.0,
+        "valeur": 11.0,
         "age_jours": 0,
-        "variation": 8.0
+        "variation": 10.0
        },
        {
         "adaptateur": "tribunaux:cadc",
         "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
         "date": "2026-12-09",
-        "valeur": 3.0,
+        "valeur": 5.0,
         "age_jours": 0,
-        "variation": 3.0
+        "variation": 5.0
        },
        {
         "adaptateur": "proces",
@@ -17605,9 +19213,9 @@
         "adaptateur": "congres",
         "source": "réunions de commission du Congrès par date prévue",
         "date": "2026-12-09",
-        "valeur": 45.0,
+        "valeur": 46.0,
         "age_jours": 0,
-        "variation": 41.0
+        "variation": 42.0
        }
       ],
       "attention": []
@@ -17718,17 +19326,17 @@
         "adaptateur": "tribunaux:scotus",
         "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
         "date": "2026-12-09",
-        "valeur": 9.0,
+        "valeur": 11.0,
         "age_jours": 0,
-        "variation": 8.0
+        "variation": 10.0
        },
        {
         "adaptateur": "tribunaux:cadc",
         "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
         "date": "2026-12-09",
-        "valeur": 3.0,
+        "valeur": 5.0,
         "age_jours": 0,
-        "variation": 3.0
+        "variation": 5.0
        },
        {
         "adaptateur": "proces",
@@ -18388,7 +19996,7 @@
         "date": "2026-12-08",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": -3.0
+        "variation": -4.0
        },
        {
         "adaptateur": "proces",
@@ -18955,10 +20563,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 6,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
@@ -23707,7 +25315,7 @@
         "date": "2026-12-02",
         "valeur": 6.0,
         "age_jours": 0,
-        "variation": 4.0
+        "variation": 3.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -24488,7 +26096,7 @@
         "date": "2026-12-02",
         "valeur": 6.0,
         "age_jours": 0,
-        "variation": 4.0
+        "variation": 3.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -25229,10 +26837,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4224.0,
+        "valeur": 4511.0,
         "age_jours": 0,
-        "variation": -5216.0,
-        "z": -1.28,
+        "variation": -4929.0,
+        "z": -1.2,
         "anormal": false
        }
       ],
