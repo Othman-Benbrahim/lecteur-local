@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-18T09:21+00:00",
+ "genere_le": "2026-12-18T19:21+00:00",
  "stats": {
-  "questions": 236,
+  "questions": 243,
   "binaires": 94,
-  "ouvertes": 146,
+  "ouvertes": 153,
   "a_relever": 5,
   "resolues": 85,
   "resolues_binaires": 38,
@@ -40,24 +40,24 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-17T10:29Z",
-   "autopsies": 36,
+   "calcule_le": "2026-12-18T10:30Z",
+   "autopsies": 38,
    "causes": {
     "pas_de_mise_a_jour": {
      "n": 5,
      "gain_moyen": -4.3
     },
     "mauvaise_lecture": {
-     "n": 7,
-     "gain_moyen": 3.8
+     "n": 8,
+     "gain_moyen": -15.6
     },
     "bonne_prevision": {
      "n": 20,
-     "gain_moyen": 15.1
+     "gain_moyen": 8.6
     },
     "decision_programmee_negligee": {
-     "n": 1,
-     "gain_moyen": 83.1
+     "n": 2,
+     "gain_moyen": 88.9
     },
     "information_manquante": {
      "n": 3,
@@ -65,10 +65,10 @@
     }
    },
    "types_de_pistes": {
-    "recherche": 36,
-    "calibration": 36,
+    "recherche": 38,
+    "calibration": 38,
     "autre": 12,
-    "lecture": 20,
+    "lecture": 22,
     "question": 3
    },
    "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
@@ -2656,7 +2656,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0169,
-   "score_reference": 79.9
+   "score_reference": 79.9,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "Le raisonnement a correctement identifié les obstacles majeurs et le délai très court, conduisant à une faible probabilité d’accord, ce qui s’est avéré exact. Les faits décisifs (divisions géopolitiques, manque de consensus lors des réunions précédentes) étaient déjà connus et inclus dans la justification.",
+    "fait_decisif": "Les divisions persistantes sur l’Ukraine, l’Iran et le commerce ont empêché l’accord de consensus.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Affiner la calibration des probabilités en comparant les scores de cartes à des données historiques de succès du G20.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Revoir plus attentivement les signaux positifs de dernière minute, comme les discussions de sherpa, pour ne pas sous‑estimer la possibilité d’un texte étroit consensuel.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Intégrer des sources d’information en temps réel sur les positions publiques des chefs d’État lors des jours précédant le sommet.",
+      "type": "recherche"
+     }
+    ],
+    "reference": 0.209,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 9.5,
+    "autopsie_le": "2026-12-18T10:29Z"
+   }
   },
   {
    "id": "47012",
@@ -5044,29 +5069,29 @@
     "le": "2026-11-25"
    },
    "autopsie": {
-    "cause": "bonne_prevision",
-    "explication": "La prévision penchait pour le Oui et une conversation téléphonique confirmée a bien eu lieu; le raisonnement s'appuyait sur un signal d'actualité précis et sur la dynamique des contacts. La probabilité élevée était justifiée par l'information disponible à la date.",
-    "fait_decisif": "rapport d'un appel téléphonique entre Trump et Poutine daté du 25 novembre 2026",
+    "cause": "mauvaise_lecture",
+    "explication": "Le bot disposait d'indices très forts (appel signalé le 25‑nov‑2026, scores 4/4 sur toutes les cartes) mais a attribué une probabilité de seulement 5 %. Il a sous‑évalué l'impact de ces preuves.",
+    "fait_decisif": "Appel téléphonique entre Trump et Poutine signalé le 25 novembre 2026",
     "fait_dans_la_justification": "oui",
-    "qualite_raisonnement": "bonne",
+    "qualite_raisonnement": "faible",
     "pistes": [
      {
-      "piste": "Vérifier dès publication l'existence d'autres confirmations indépendantes (agences internationales, déclarations officielles) pour réduire le risque lié à une seule source liée au Kremlin.",
-      "type": "recherche"
-     },
-     {
-      "piste": "Modérer l'intervalle de confiance quand la haute probabilité repose principalement sur un unique rapport non occidental, et expliciter l'impact de scénarios d'erreur de source sur la probabilité finale.",
+      "piste": "Aligner les scores des cartes avec la probabilité finale en suivant une fonction de calibration robuste.",
       "type": "calibration"
      },
      {
-      "piste": "Clarifier systématiquement dans la justification que la fenêtre de résolution commence après une date précise et que les rapports antérieurs doivent être datés et qualifiés pour satisfaire le critère.",
+      "piste": "Revoir la pondération des cartes : des scores maximaux devraient conduire à une probabilité élevée, pas à 5 %.",
       "type": "lecture"
+     },
+     {
+      "piste": "Intégrer des vérifications en temps réel des sources (Kremlin‑linked, médias occidentaux) avant de publier la probabilité.",
+      "type": "recherche"
      }
     ],
     "reference": 0.225,
     "reference_origine": "taux de base annoncé",
-    "gain_sur_reference": 138.6,
-    "autopsie_le": "2026-12-13T04:04Z"
+    "gain_sur_reference": -151.6,
+    "autopsie_le": "2026-12-18T10:29Z"
    }
   },
   {
@@ -5637,7 +5662,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.5625,
-   "score_reference": -100.0
+   "score_reference": -100.0,
+   "autopsie": {
+    "cause": "decision_programmee_negligee",
+    "explication": "Le bot n’a pas intégré l’agenda connu du Conseil des affaires étrangères prévu avant le 1er janvier, où l’adoption du paquet était déjà planifiée. Cette échéance programmé aurait fortement augmenté la probabilité d’un oui.",
+    "fait_decisif": "Le Conseil des affaires étrangères était programmé pour se réunir le 14 décembre 2026 et adopter le paquet.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Intégrer systématiquement les agendas du Conseil européen et du Coreper dans l’évaluation des probabilités.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Réviser la pondération des cartes lorsqu’une décision est déjà prévue à une date précise.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Vérifier que les informations sur les réunions programmées sont bien prises en compte dans l’analyse de l’obstacle à l’unanimité.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.097,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 94.7,
+    "autopsie_le": "2026-12-18T10:30Z"
+   }
   },
   {
    "id": "47193",
@@ -5865,6 +5915,90 @@
     "crises-bancaires:marches",
     "economie-entreprises:finance_entreprise"
    ]
+  },
+  {
+   "id": "47419",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 21 - Jan 1 (wider range))",
+   "url": "https://www.metaculus.com/questions/47172",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ 3.7",
+   "date_prevision": "2026-12-18",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47420",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+   "url": "https://www.metaculus.com/questions/47173",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ 0.9",
+   "date_prevision": "2026-12-18",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47421",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+   "url": "https://www.metaculus.com/questions/47174",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ 6.5",
+   "date_prevision": "2026-12-18",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47422",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026? (Dec 21 - Jan 1)",
+   "url": "https://www.metaculus.com/questions/47175",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ 27.8",
+   "date_prevision": "2026-12-18",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47423",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+   "url": "https://www.metaculus.com/questions/47176",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ -3",
+   "date_prevision": "2026-12-18",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47424",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+   "url": "https://www.metaculus.com/questions/47177",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ -3",
+   "date_prevision": "2026-12-18",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47425",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+   "url": "https://www.metaculus.com/questions/47178",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ 4.95",
+   "date_prevision": "2026-12-18",
+   "statut": "ouverte"
   },
   {
    "id": "47029",
@@ -6283,9 +6417,9 @@
   }
  ],
  "cheminement": {
-  "releves": 109,
+  "releves": 113,
   "releves_ecartes": 5,
-  "questions_relevees": 120,
+  "questions_relevees": 127,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -6298,7 +6432,7 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00047,
+    "cout_par_question": 0.00045,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
     "part": 0.0054
@@ -6313,10 +6447,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00809,
+    "cout_par_question": 0.00764,
     "appels_par_question": 1.1,
     "prix_inconnu": false,
-    "part": 0.0922
+    "part": 0.0908
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -6326,10 +6460,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00011,
+    "cout_par_question": 0.0001,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0013
+    "part": 0.0012
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -6341,10 +6475,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0024,
+    "cout_par_question": 0.00227,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0274
+    "part": 0.027
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -6356,10 +6490,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00368,
+    "cout_par_question": 0.00347,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0419
+    "part": 0.0413
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -6371,10 +6505,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.01517,
+    "cout_par_question": 0.01434,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1729
+    "part": 0.1705
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -6387,10 +6521,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00378,
-    "appels_par_question": 2.5,
+    "cout_par_question": 0.00358,
+    "appels_par_question": 2.4,
     "prix_inconnu": false,
-    "part": 0.0431
+    "part": 0.0426
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -6415,10 +6549,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00142,
+    "cout_par_question": 0.00135,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0162
+    "part": 0.0161
    },
    {
     "cle": "alphabet_bot._critique",
@@ -6443,10 +6577,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00065,
+    "cout_par_question": 0.00061,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.0074
+    "part": 0.0073
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -6461,10 +6595,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00186,
+    "cout_par_question": 0.00175,
     "appels_par_question": 1.4,
     "prix_inconnu": false,
-    "part": 0.0212
+    "part": 0.0208
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -6476,10 +6610,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00093,
+    "cout_par_question": 0.00088,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0106
+    "part": 0.0105
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -6493,10 +6627,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00106,
-    "appels_par_question": 0.6,
+    "cout_par_question": 0.001,
+    "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0121
+    "part": 0.0119
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -6506,10 +6640,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03816,
+    "cout_par_question": 0.03724,
     "appels_par_question": 2.7,
     "prix_inconnu": false,
-    "part": 0.4349
+    "part": 0.4428
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -6520,10 +6654,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00182,
+    "cout_par_question": 0.00172,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0207
+    "part": 0.0205
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -6535,10 +6669,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00409,
-    "appels_par_question": 0.6,
+    "cout_par_question": 0.00387,
+    "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0466
+    "part": 0.046
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -6549,10 +6683,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00097,
+    "cout_par_question": 0.00092,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0111
+    "part": 0.0109
    },
    {
     "cle": "main.run_research",
@@ -6564,10 +6698,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00053,
-    "appels_par_question": 2.0,
+    "cout_par_question": 0.0005,
+    "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.006
+    "part": 0.0059
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -6579,10 +6713,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00206,
+    "cout_par_question": 0.00194,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0235
+    "part": 0.0231
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -6595,7 +6729,7 @@
     "cout_par_question": 3e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0003
+    "part": 0.0004
    },
    {
     "cle": "alphabet_pipeline.nouveau_depart_ombre",
@@ -6606,10 +6740,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00041,
-    "appels_par_question": 0.1,
+    "cout_par_question": 0.00038,
+    "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0047
+    "part": 0.0045
    },
    {
     "cle": "alphabet_bot._lecture_prix",
@@ -6633,16 +6767,16 @@
      "gpt-oss-120b"
     ],
     "cout_par_question": 0.0,
-    "appels_par_question": 0.1,
+    "appels_par_question": 0.2,
     "prix_inconnu": true,
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0877,
+  "cout_modele_par_question": 0.0841,
   "cout_par_question": {
-   "moyenne": 0.1017,
-   "moyenne_comptee_avant_correction": 0.1596,
-   "n": 227,
+   "moyenne": 0.0993,
+   "moyenne_comptee_avant_correction": 0.1555,
+   "n": 234,
    "lignes_corrigees": 111
   },
   "decision": {
@@ -6658,8 +6792,8 @@
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 120,
-    "keenable": 24
+    "adresses du texte": 122,
+    "keenable": 29
    },
    "recherches_classe_reference": {
     "non précisé": 19,
@@ -6682,7 +6816,7 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-18T07:41Z",
+  "date": "2026-12-18T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
@@ -6724,7 +6858,7 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
   "total": 93,
@@ -6792,7 +6926,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 21.8
+      "age_jours": 22.3
      }
     ]
    },
@@ -6806,12 +6940,12 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 6.8
+      "age_jours": 7.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 6.8
+      "age_jours": 7.2
      }
     ]
    },
@@ -6825,12 +6959,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 16.3
+      "age_jours": 16.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 16.3
+      "age_jours": 16.8
      }
     ]
    },
@@ -6844,7 +6978,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 18.2
+      "age_jours": 18.7
      }
     ]
    },
@@ -6863,7 +6997,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 5.1
+      "age_jours": 5.5
      }
     ]
    },
@@ -6877,7 +7011,7 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 33.4
+      "age_jours": 33.9
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -6887,12 +7021,12 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 27.4
+      "age_jours": 27.8
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 23.6
+      "age_jours": 24.0
      }
     ]
    }
@@ -6908,7 +7042,7 @@
   ]
  },
  "suivi": {
-  "date": "2026-12-18T07:42Z",
+  "date": "2026-12-18T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 38,
