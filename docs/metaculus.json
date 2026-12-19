@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-19T10:06+00:00",
+ "genere_le": "2026-12-19T19:21+00:00",
  "stats": {
   "questions": 244,
   "binaires": 95,
@@ -40,7 +40,7 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-18T10:30Z",
+   "calcule_le": "2026-12-19T10:29Z",
    "autopsies": 38,
    "causes": {
     "pas_de_mise_a_jour": {
@@ -6860,14 +6860,14 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-19T07:46Z",
+  "date": "2026-12-19T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
    "retard": 0,
    "partiel": 6,
    "attente": 0,
-   "ok": 88
+   "ok": 89
   },
   "alertes_bot": [],
   "serveur": {
@@ -6902,10 +6902,10 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
-  "total": 94,
+  "total": 95,
   "bot": [
    {
     "nom": "collecte_elo",
@@ -6970,7 +6970,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 22.8
+      "age_jours": 23.3
      }
     ]
    },
@@ -6984,12 +6984,12 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 7.8
+      "age_jours": 8.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 7.8
+      "age_jours": 8.2
      }
     ]
    },
@@ -7003,12 +7003,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 17.4
+      "age_jours": 17.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 17.4
+      "age_jours": 17.8
      }
     ]
    },
@@ -7022,7 +7022,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 19.2
+      "age_jours": 19.7
      }
     ]
    },
@@ -7041,7 +7041,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 6.1
+      "age_jours": 6.5
      }
     ]
    },
@@ -7055,7 +7055,7 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 34.4
+      "age_jours": 34.9
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -7065,12 +7065,12 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 28.4
+      "age_jours": 28.8
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 24.6
+      "age_jours": 25.0
      }
     ]
    }
@@ -7086,7 +7086,7 @@
   ]
  },
  "suivi": {
-  "date": "2026-12-19T07:47Z",
+  "date": "2026-12-19T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 38,
