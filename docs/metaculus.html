@@ -106,6 +106,9 @@ td a:hover{color:var(--accent);text-decoration:underline}
     <div class="bloc"><div style="font-size:12.5px;margin-bottom:6px">Autopsies des prévisions résolues — ce qui a joué (descriptif ; une piste n'est testée que si elle revient)</div><div id="autopsies"></div></div>
   </div>
 
+  <h2>Bancs et angles morts des briques</h2>
+  <div id="bancs"><div class="vide">chargement…</div></div>
+
   <h2>Questions</h2>
   <div class="filtres">
     <input type="search" id="cherche" placeholder="chercher dans les titres…">
@@ -251,6 +254,44 @@ function sante(s) {
   h += `<p class="note">Contrôle du ${esc((s.date || "").replace("T", " à "))} UTC : chaque collecte planifiée (GitHub ou serveur) doit avoir des fichiers présents, non vides et modifiés depuis moins de 2,5 fois son rythme.</p>`;
   z.innerHTML = h;
 }
+// 2026-12-19 : angles morts des briques (rapport de chaque nuit) et état des bancs préenregistrés
+function bancs(B) {
+  const z = document.getElementById("bancs");
+  if (!B || !Object.keys(B).length) { z.innerHTML = `<div class="vide">Pas encore de relevé.</div>`; return; }
+  const T = (v, l) => `<div class="tuile"><div class="v">${esc(v ?? "—")}</div><div class="l">${l}</div></div>`;
+  let h = "";
+  const A = B.angles_morts;
+  if (A) {
+    const e = A.etats || {};
+    h += `<div class="tuiles">${T(A.questions_ouvertes, "questions prévues, pas encore résolues")}${T(e["servie"] || 0, "servies par une brique")}` +
+      `${T(e["reconnue sans servir"] || 0, "brique en panne (reconnue, rien servi)")}${T(e["reconnue depuis la prévision"] || 0, "brique arrivée après la prévision")}` +
+      `${T((e["écartée"] || 0) + (e["ombre"] || 0), "écartées par le contradicteur ou en ombre")}${T(e["aucune"] || 0, "sans brique")}</div>`;
+    h += A.pannes.length
+      ? `<div class="alerte">Panne : une brique reconnaît ces questions et rien n'a servi : ${A.pannes.map(p => `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.titre)}</a> (${esc(p.briques.join(", "))})`).join(" ; ")}.</div>`
+      : `<p class="note">Aucune panne de brique (rapport du ${esc(A.genere_le)}).</p>`;
+    if (A.depuis_la_prevision.length) {
+      const c = {}; A.depuis_la_prevision.forEach(p => p.briques.forEach(b => c[b] = (c[b] || 0) + 1));
+      h += `<p class="note">Brique arrivée après la prévision : ${Object.entries(c).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${esc(k)} ${v}`).join(", ")}. Les questions du tournoi ne restent ouvertes aux prévisions que peu de temps : déjà prévues, elles ne peuvent plus être reprévues ; ces briques serviront sur les questions suivantes de la même forme.</p>`;
+    }
+    const m = Math.max(1, ...A.non_couvertes.map(c => c.questions));
+    h += `<div class="cartes" style="margin-top:8px"><div class="bloc barres"><div style="font-size:12.5px;margin-bottom:4px">Formes sans brique (où une brique manquerait le plus)</div>` +
+      A.non_couvertes.map(c => `<div class="l" title="${esc((c.exemples || []).join("\n"))}"><span>${esc(({binaire: "oui/non", numerique: "numérique", choix_multiple: "choix multiple"}[c.type] || c.type) + " · " + c.forme)}</span><div class="jauge"><i style="width:${100 * c.questions / m}%"></i></div><span class="num">${c.questions}</span></div>`).join("") + `</div>`;
+  } else h += `<div class="cartes">`;
+  const E = B.erreurs_briques;
+  if (E) {
+    const fam = Object.entries(E.etat || {});
+    h += `<div class="bloc"><div style="font-size:12.5px">Erreurs des briques hors Metaculus (Manifold, Kalshi, Polymarket)</div>
+      <p class="note">${esc(E.questions_vues)} questions vues, ${esc(E.questions_declenchees)} ont déclenché une brique ; lecture de chaque brique à 30, 60 et 120 issues.</p>` +
+      (fam.length ? `<div class="barres">${fam.map(([k, v]) => `<div class="l"><span>${esc(k)}</span><div class="jauge"><i style="width:${Math.min(100, 100 * v.issues_admises / 30)}%"></i></div><span class="num">${v.issues_admises}/30</span></div>`).join("")}</div>` : `<p class="note">Aucune issue relevée pour l'instant.</p>`) +
+      (E.lectures.length ? `<p class="note">Lectures : ${E.lectures.map(l => `${esc(l.famille)} (${l.palier}) ${l.alarmes.length ? "alarme : " + esc(l.alarmes.join(", ")) : "sans alarme"}`).join(" ; ")}</p>` : "") + `</div>`;
+  }
+  const F = B.fait_accompli, D_ = B.dossiers;
+  if (F || D_) h += `<div class="bloc"><div style="font-size:12.5px">Bancs en attente de résolutions</div>` +
+    (F ? `<p class="note">Fait accompli et jalons datés : ${esc(F.previsions)} prévisions scellées, ${esc(F.resolutions)} résolues ; lecture unique quand chaque règle a 30 déclencheurs résolus (au plus tard le 30/06/2027).</p>` : "") +
+    (D_ ? `<p class="note">Dossiers prêts : ${esc(D_.previsions)} prévisions scellées, ${esc(D_.resolutions)} résolues ; lecture à ${esc(D_.palier)}.</p>` : "") + `</div>`;
+  h += `</div>`;
+  z.innerHTML = h;
+}
 function rendre() {
   const f = document.getElementById("cherche").value.toLowerCase(), st = document.getElementById("statut").value,
         ty = document.getElementById("type").value;
@@ -269,7 +310,7 @@ function rendre() {
 fetch("metaculus.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   D = d;
   document.getElementById("meta").textContent = `mis à jour le ${d.genere_le.replace("T", " à ").replace("+00:00", " UTC")}`;
-  tuiles(d.stats); suivi(d.suivi); blocs(d.stats); autopsies(d.stats.autopsies); sante(d.sante_collectes); cheminement(d.cheminement);
+  tuiles(d.stats); suivi(d.suivi); blocs(d.stats); autopsies(d.stats.autopsies); sante(d.sante_collectes); cheminement(d.cheminement); bancs(d.bancs);
   const types = [...new Set(d.questions.map(q => q.type))].sort();
   document.getElementById("type").insertAdjacentHTML("beforeend", types.map(t => `<option>${esc(t)}</option>`).join(""));
   ["cherche", "statut", "type"].forEach(i => document.getElementById(i).addEventListener("input", rendre));

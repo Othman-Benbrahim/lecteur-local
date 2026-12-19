@@ -196,7 +196,49 @@ def construire(bot: Path) -> dict:
             q["briefs"] = [{"jour": b.get("jour"), "titre": b.get("titre"), "url": b.get("url")} for b in x.get("briefs", [])]
             q["briefs_compartiments"] = x.get("compartiments", [])
     return {"genere_le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "stats": stats, "questions": L,
-            "cheminement": cheminement(reg), "sante_collectes": sante(reg), "suivi": suivi(reg)}
+            "cheminement": cheminement(reg), "sante_collectes": sante(reg), "suivi": suivi(reg), "bancs": bancs(reg)}
+
+
+def _lire_json(f: Path):
+    try:
+        return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else None
+    except ValueError:
+        return None
+
+
+def bancs(reg: Path) -> dict:
+    """2026-12-19 (accord de l'auteur, 11 h 03) : angles morts des briques sur les questions ouvertes et état des bancs
+    préenregistrés (scellées, résolues, paliers). Titres des questions Metaculus et nos chiffres seulement."""
+    out = {}
+    a = _lire_json(reg / "angles-morts-briques.json")
+    if a:
+        out["angles_morts"] = {
+            "genere_le": a.get("genere_le"), "questions_ouvertes": a.get("questions_ouvertes"), "etats": a.get("etats"),
+            "pannes": [{"titre": p.get("titre"), "url": p.get("url"), "briques": p.get("briques")}
+                       for p in a.get("reconnues_sans_servir") or []],
+            "depuis_la_prevision": [{"titre": p.get("titre"), "url": p.get("url"), "briques": p.get("briques"),
+                                     "prevue_le": p.get("prevue_le")} for p in a.get("reconnues_depuis_la_prevision") or []],
+            "non_couvertes": [{k: c.get(k) for k in ("type", "forme", "questions", "exemples")}
+                              for c in (a.get("non_couvertes") or [])[:10]]}
+    e = _lire_json(reg / "banc-erreurs-briques" / "lectures.json")
+    if e:
+        out["erreurs_briques"] = {k: e.get(k) for k in ("mis_a_jour", "questions_vues", "questions_declenchees",
+                                                        "issues_non_admissibles", "etat", "echecs")}
+        out["erreurs_briques"]["lectures"] = [{k: l.get(k) for k in ("famille", "palier", "n", "alarmes", "couverture_80",
+                                                                     "couverture_60", "brier", "domaine_wilson")}
+                                              for l in e.get("lectures") or []]
+    f = reg / "banc-fait-accompli"
+    if f.is_dir():
+        m = _lire_json(f / "mesure.json") or {}
+        out["fait_accompli"] = {"previsions": len(_jsonl(f / "previsions.jsonl")),
+                                "resolutions": len(_jsonl(f / "resolutions.jsonl")),
+                                "declenchements_resolus": m.get("declenchements_resolus"), "pret": m.get("pret"),
+                                "palier": 30, "lecture_au_plus_tard": "2027-06-30"}
+    d = reg / "banc-dossiers"
+    if d.is_dir():
+        out["dossiers"] = {"previsions": len(_jsonl(d / "previsions.jsonl")),
+                           "resolutions": len(_jsonl(d / "resolutions.jsonl")), "palier": "100 à 250 résolutions"}
+    return out
 
 
 def suivi(reg: Path) -> dict | None:
