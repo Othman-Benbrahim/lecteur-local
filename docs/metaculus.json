@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-20T09:21+00:00",
+ "genere_le": "2026-12-20T19:21+00:00",
  "stats": {
-  "questions": 247,
-  "binaires": 97,
-  "ouvertes": 145,
+  "questions": 249,
+  "binaires": 99,
+  "ouvertes": 147,
   "a_relever": 14,
   "resolues": 88,
   "resolues_binaires": 38,
@@ -40,7 +40,7 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-19T10:29Z",
+   "calcule_le": "2026-12-20T10:29Z",
    "autopsies": 38,
    "causes": {
     "pas_de_mise_a_jour": {
@@ -52,12 +52,16 @@
      "gain_moyen": -15.6
     },
     "bonne_prevision": {
-     "n": 20,
-     "gain_moyen": 8.6
+     "n": 12,
+     "gain_moyen": 25.2
     },
     "decision_programmee_negligee": {
      "n": 2,
      "gain_moyen": 88.9
+    },
+    "sous_la_reference": {
+     "n": 8,
+     "gain_moyen": -16.2
     },
     "information_manquante": {
      "n": 3,
@@ -851,7 +855,7 @@
    "brier": 0.16,
    "score_reference": 26.3,
    "autopsie": {
-    "cause": "bonne_prevision",
+    "cause": "sous_la_reference",
     "explication": "La probabilité postée (40% pour YES, donc 60% pour NO implicite) reflétait correctement que la situation était proche du seuil et pouvait basculer; le marché a finalement évolué vers un NO. Le raisonnement reconnaissait les événements clés (FOMC, CPI, réouverture 30Y) et les scénarios possibles des deux côtés.",
     "fait_decisif": "CPI de novembre plus faible que prévu, allégeant les pressions sur les taux longs",
     "fait_dans_la_justification": "oui",
@@ -910,7 +914,7 @@
    "brier": 0.09,
    "score_reference": 48.5,
    "autopsie": {
-    "cause": "bonne_prevision",
+    "cause": "sous_la_reference",
     "explication": "La prévision (30% pour une clôture >₹540) était du côté correct puisque l'action n'a pas dépassé ce seuil. Le raisonnement a intégré les signaux clés (GMP, fourchette d'offre, risques de demande) et a donné une probabilité prudente et défendable.",
     "fait_decisif": "",
     "fait_dans_la_justification": "oui",
@@ -1139,7 +1143,7 @@
    "brier": 0.04,
    "score_reference": 67.8,
    "autopsie": {
-    "cause": "bonne_prevision",
+    "cause": "sous_la_reference",
     "explication": "La prévision donnait une faible probabilité (20%) à un close >₹111 et l'issue a été NON, donc le jugement probabiliste était cohérent et raisonnable au moment de la prévision. Le raisonnement avait pris en compte le GMP modeste et les risques structurels des IPO 2026, des facteurs qui expliquent l'issue.",
     "fait_decisif": "Listing plat le 2026-12-09 puis glissement du cours après la mise en marché.",
     "fait_dans_la_justification": "non",
@@ -1228,7 +1232,7 @@
    "brier": 0.1764,
    "score_reference": 21.4,
    "autopsie": {
-    "cause": "bonne_prevision",
+    "cause": "sous_la_reference",
     "explication": "La prévision penchait pour NO (58% NO) et la justification listait clairement les scénarios conduisant à un refus ou à un report, ce qui correspond au résultat. Le raisonnement a pris en compte le calendrier et les objections plausibles.",
     "fait_decisif": "",
     "fait_dans_la_justification": "oui",
@@ -1379,7 +1383,7 @@
    "brier": 0.0324,
    "score_reference": 71.4,
    "autopsie": {
-    "cause": "bonne_prevision",
+    "cause": "sous_la_reference",
     "explication": "La prévision donnait une faible probabilité (18%) à l'adoption d'ici le 11/12 en s'appuyant sur le calendrier serré et la forte concurrence pour le temps de parole ; le résultat NON confirme que l'estimation du risque de report était justifiée. Le raisonnement a pris en compte les éléments programmés et les obstacles procéduraux pertinents.",
     "fait_decisif": "Aucune mise au vote final de l'Assemblée nationale n'a eu lieu pendant la séance achevée le 11 décembre 2026.",
     "fait_dans_la_justification": "oui",
@@ -1628,7 +1632,7 @@
     "le": "2026-12-01"
    },
    "autopsie": {
-    "cause": "bonne_prevision",
+    "cause": "sous_la_reference",
     "explication": "La probabilité faible reflétait correctement les obstacles politiques et l'absence d'annonce officielle à la date de la prévision, et l'invitation n'a effectivement pas été faite avant le 12 décembre 2026.",
     "fait_decisif": "Déclaration de Trump le 8 décembre 2026 indiquant que Zelensky ne sera invité que s'il met fin à la guerre",
     "fait_dans_la_justification": "non",
@@ -1674,7 +1678,7 @@
    "brier": 0.0529,
    "score_reference": 62.3,
    "autopsie": {
-    "cause": "bonne_prevision",
+    "cause": "sous_la_reference",
     "explication": "Le bot a correctement anticipé l'absence d'introduction du projet de loi avant le 11 décembre 2026. Les obstacles juridiques et politiques identifiés ont effectivement empêché le dépôt dans la fenêtre prévue.",
     "fait_decisif": "",
     "fait_dans_la_justification": "oui",
@@ -2067,7 +2071,7 @@
    "brier": 0.0484,
    "score_reference": 64.2,
    "autopsie": {
-    "cause": "bonne_prevision",
+    "cause": "sous_la_reference",
     "explication": "Le bot a correctement anticipé que la Cour constitutionnelle ne désignerait pas de juge principal avant le 12 décembre, en s’appuyant sur les contraintes de calendrier et l’absence de motion déposée. La justification était cohérente avec les informations disponibles à la date de la prévision.",
     "fait_decisif": "Le Parlement n’a pas voté et la Cour n’a pas reçu de dossier d’impeachment avant le 12 décembre.",
     "fait_dans_la_justification": "oui",
@@ -5800,6 +5804,40 @@
    "statut": "ouverte"
   },
   {
+   "id": "47298",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-20",
+     0.14
+    ]
+   ],
+   "titre": "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?",
+   "url": "https://www.metaculus.com/questions/47047",
+   "echeance": "2027-01-01",
+   "prevision": 0.14,
+   "date_prevision": "2026-12-20",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47299",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-20",
+     0.22
+    ]
+   ],
+   "titre": "Will OpenAI announce the final close of its ~$20B funding round (at a valuation of at least $1.25T) before January 1, 2027?",
+   "url": "https://www.metaculus.com/questions/47048",
+   "echeance": "2027-01-01",
+   "prevision": 0.22,
+   "date_prevision": "2026-12-20",
+   "statut": "ouverte"
+  },
+  {
    "id": "47418",
    "type": "numérique",
    "mises_a_jour": 1,
@@ -6526,9 +6564,9 @@
   }
  ],
  "cheminement": {
-  "releves": 117,
+  "releves": 119,
   "releves_ecartes": 5,
-  "questions_relevees": 131,
+  "questions_relevees": 133,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -6544,7 +6582,7 @@
     "cout_par_question": 0.00043,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0052
+    "part": 0.0053
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -6556,10 +6594,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00741,
+    "cout_par_question": 0.0073,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0901
+    "part": 0.0897
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -6584,10 +6622,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0022,
+    "cout_par_question": 0.00217,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0268
+    "part": 0.0267
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -6599,10 +6637,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00337,
+    "cout_par_question": 0.00332,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.041
+    "part": 0.0408
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -6614,10 +6652,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0139,
+    "cout_par_question": 0.01369,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1691
+    "part": 0.1682
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -6631,10 +6669,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00347,
-    "appels_par_question": 2.5,
+    "cout_par_question": 0.00341,
+    "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.0422
+    "part": 0.0419
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -6660,10 +6698,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0013,
+    "cout_par_question": 0.00128,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0158
+    "part": 0.0157
    },
    {
     "cle": "alphabet_bot._critique",
@@ -6707,10 +6745,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.0017,
+    "cout_par_question": 0.00167,
     "appels_par_question": 1.4,
     "prix_inconnu": false,
-    "part": 0.0207
+    "part": 0.0205
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -6722,7 +6760,7 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00085,
+    "cout_par_question": 0.00084,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
     "part": 0.0103
@@ -6739,10 +6777,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00097,
+    "cout_par_question": 0.00095,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0118
+    "part": 0.0117
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -6752,10 +6790,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03679,
+    "cout_par_question": 0.03668,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.4476
+    "part": 0.4506
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -6766,10 +6804,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00167,
+    "cout_par_question": 0.00164,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0203
+    "part": 0.0201
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -6781,10 +6819,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00375,
+    "cout_par_question": 0.00369,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0456
+    "part": 0.0453
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -6795,10 +6833,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00089,
+    "cout_par_question": 0.00087,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0108
+    "part": 0.0107
    },
    {
     "cle": "main.run_research",
@@ -6810,7 +6848,7 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00048,
+    "cout_par_question": 0.00047,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
     "part": 0.0058
@@ -6825,10 +6863,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00188,
+    "cout_par_question": 0.00186,
     "appels_par_question": 0.9,
     "prix_inconnu": false,
-    "part": 0.0229
+    "part": 0.0228
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -6863,6 +6901,7 @@
     "phase": "autre",
     "nature": "modèle",
     "modeles": [
+     "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
     "cout_par_question": 1e-05,
@@ -6897,38 +6936,38 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0822,
+  "cout_modele_par_question": 0.0814,
   "cout_par_question": {
-   "moyenne": 0.098,
-   "moyenne_comptee_avant_correction": 0.1533,
-   "n": 238,
+   "moyenne": 0.0975,
+   "moyenne_comptee_avant_correction": 0.1522,
+   "n": 240,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 105,
+   "questions": 107,
    "bras_poste": {
     "modèle seul (bras A)": 29,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 74
+    "modèle guidé par l'alphabet (bras M)": 76
    },
-   "avec_brique": 79
+   "avec_brique": 81
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 125,
+    "adresses du texte": 127,
     "keenable": 30
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 143
+    "keenable": 149
    },
    "puits_sources": {
-    "wayback": 55,
-    "wikipedia": 14,
+    "wayback": 58,
+    "wikipedia": 15,
     "fred": 5,
     "wikidata_poste": 3,
     "federal_register": 5,
@@ -6938,11 +6977,11 @@
     "gdacs": 1,
     "dbnomics": 1
    },
-   "questions_avec_puits": 50
+   "questions_avec_puits": 52
   }
  },
  "sante_collectes": {
-  "date": "2026-12-20T07:58Z",
+  "date": "2026-12-20T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
@@ -6984,7 +7023,7 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
   "total": 95,
@@ -7052,7 +7091,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 23.9
+      "age_jours": 24.3
      }
     ]
    },
@@ -7066,12 +7105,12 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 8.8
+      "age_jours": 9.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 8.8
+      "age_jours": 9.2
      }
     ]
    },
@@ -7085,7 +7124,7 @@
      {
       "fichier": "registre/calendrier-eurostat.csv",
       "etat": "retard",
-      "age_jours": 10.9
+      "age_jours": 11.3
      }
     ]
    },
@@ -7099,12 +7138,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 18.4
+      "age_jours": 18.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 18.4
+      "age_jours": 18.8
      }
     ]
    },
@@ -7118,7 +7157,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 20.2
+      "age_jours": 20.7
      }
     ]
    },
@@ -7137,7 +7176,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 7.1
+      "age_jours": 7.5
      }
     ]
    },
@@ -7151,7 +7190,7 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 35.4
+      "age_jours": 35.9
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -7161,12 +7200,12 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 29.4
+      "age_jours": 29.8
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 25.6
+      "age_jours": 26.0
      }
     ]
    }
@@ -7174,7 +7213,7 @@
   "attente": []
  },
  "suivi": {
-  "date": "2026-12-20T07:58Z",
+  "date": "2026-12-20T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 38,
