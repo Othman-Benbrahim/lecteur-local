@@ -2,7 +2,7 @@
 
 Extrait automatiquement des fiches du bot, sans classement ajouté. Détail ligne par ligne : `inventaire-fiches.csv`.
 
-- 83 fiches, 886 compartiments (516 sans aucune trace collectée)
+- 83 fiches, 886 compartiments (515 sans aucune trace collectée)
 - 2655 éléments (2542 textes distincts)
 - 536 acteurs (512 distincts) : 370 types génériques (« un média d'État »…), à peupler de noms ; 166 désignés autrement (déjà nommés, ou à relire)
 
@@ -131,7 +131,7 @@ Extrait automatiquement des fiches du bot, sans classement ajouté. Détail lign
 | reseaux-transport | 6 | 8 | 0 | 4 |
 | rivalite-sino-americaine | 12 | 47 | 20 | 2 |
 | russie-ukraine | 13 | 53 | 25 | 3 |
-| sciences-techniques | 14 | 49 | 11 | 5 |
+| sciences-techniques | 14 | 49 | 11 | 4 |
 | securite-europeenne | 9 | 29 | 3 | 4 |
 | securite-publique | 10 | 31 | 4 | 5 |
 | societe-droits | 5 | 15 | 0 | 5 |
