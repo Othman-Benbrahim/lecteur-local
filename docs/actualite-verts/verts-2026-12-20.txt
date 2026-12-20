@@ -1,0 +1,16 @@
+Hypothèses d'actualité — première étape franchie — semaine du 2026-12-20
+Procédure : preenregistrements/hypotheses-actualite.md (validée le 2026-12-11).
+Test : découverte jusqu'à fin 2022, confirmation depuis 2023, Benjamini-Hochberg à 5 %.
+Seconde étape : vérification par Claude, puis test de deuxième niveau avant tout usage dans le bot.
+
+1. Marchés et calendrier → Réunions des banques centrales et des producteurs
+   sujet en pic : Marchés et calendrier (×None) ; gabarit : calendriers-echeances
+   séries : fred:DFF → bis_taux:XM
+   sens trouvé : même sens (attendu : +) ; délai : 42 jours
+   r découverte +0.478, r confirmation +0.236 ; couples 411 et 200
+
+2. Activité économique → Eau et fleuves (nord sec, sud humide)
+   sujet en pic : Activité économique (×None) ; gabarit : economie-chinoise
+   séries : feux:CN → meteo:shanghai
+   sens trouvé : même sens (attendu : +) ; délai : immédiat
+   r découverte +0.212, r confirmation +0.154 ; couples 574 et 185

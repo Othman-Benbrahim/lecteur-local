@@ -1,40 +1,48 @@
 {
- "genere": "2026-12-19 19:22 UTC",
+ "genere": "2026-12-20 07:24 UTC",
  "dernier": {
   "preenregistrement": "preenregistrements/micro-hypotheses.md",
-  "date": "2026-12-13",
-  "calcule": "2026-12-13T04:01Z",
-  "compartiments_avec_serie": 245,
+  "date": "2026-12-20",
+  "calcule": "2026-12-20T03:40Z",
+  "compartiments_avec_serie": 250,
   "compartiments": 886,
   "lot1": {
    "relation": {
-    "testees": 217,
-    "decouverte": 18,
-    "tiennent": 9
-   },
-   "pont": {
-    "testees": 165,
-    "decouverte": 7,
+    "testees": 214,
+    "decouverte": 15,
     "tiennent": 4
    },
+   "pont": {
+    "testees": 170,
+    "decouverte": 6,
+    "tiennent": 3
+   },
    "angle_mort": {
-    "testees": 20652,
-    "decouverte": 150,
-    "tiennent": 9
+    "testees": 23758,
+    "decouverte": 183,
+    "tiennent": 12
    }
   },
   "lot2_chaines": {
-   "testees": 1,
-   "decouverte": 1,
-   "tiennent": 1
+   "testees": 0,
+   "decouverte": 0,
+   "tiennent": 0
   },
-  "verifiees": 5,
-  "contestees": 3,
-  "angles_morts_nouveaux": 5,
+  "verifiees": 0,
+  "contestees": 0,
+  "co_mouvements": 1,
+  "angles_morts_nouveaux": 6,
   "mesures_manquantes_cherchees": 20,
-  "appels_agents": 25
+  "mesures_rejetees": 15,
+  "appels_agents": 40
  },
  "statuts": [
+  {
+   "relation": "ormuz:milieu>flux_energie",
+   "statut": "co_mouvement",
+   "date": "2026-12-20",
+   "note": "micro-hypothèses 2026-12-20 : meteo:bandar_abbas → portwatch_long:ormuz:petroliers, retard 0 semaine(s), r découverte +0.37 (n 157), r confirmation +0.23 (n 133), sens écrit -"
+  },
   {
    "relation": "calendriers-echeances:banques_centrales>marches",
    "statut": "verifie",
@@ -91,6 +99,156 @@
   }
  ],
  "ombre": [
+  {
+   "de": "amerique-latine:violences_criminelles",
+   "vers": "transport-maritime:ports",
+   "sorte": "angle_mort",
+   "effet": "-",
+   "delai": "30 jours",
+   "date": "2026-12-20",
+   "series": [
+    "ucdp_mois:MEX",
+    "reserve:conteneurs_sg:teu_SG"
+   ],
+   "r_decouverte": -0.492,
+   "r_confirmation": -0.542,
+   "n": [
+    334,
+    45
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Les variations de la criminalité et du trafic portuaire peuvent toutes deux être influencées par des facteurs macroéconomiques ou politiques (ex. instabilité régionale, changements législatifs) qui se manifestent avec un délai, sans qu'il y ait de lien causal direct entre les deux."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-20 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Violences criminelles (Mexique, Colombie, Équateur, Brésil) → Ports et terminaux (sens opposé)"
+  },
+  {
+   "de": "asie-du-sud:inde_pakistan",
+   "vers": "humain:stress_chronique",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "360 jours",
+   "date": "2026-12-20",
+   "series": [
+    "acled:India+Pakistan:violence",
+    "fred:UNRATE"
+   ],
+   "r_decouverte": 0.58,
+   "r_confirmation": 0.441,
+   "n": [
+    83,
+    34
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Les tensions en Inde et au Pakistan peuvent affecter la stabilité économique régionale, influençant les indicateurs de précarité et de chômage, mais il est aussi possible qu’un facteur externe (ex. chocs macroéconomiques mondiaux) entraîne les deux séries simultanément."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-20 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Inde et Pakistan (Cachemire, crises militaires) → Stress des jours aux mois (précarité, faim, insécurité, perte de contrôle) (même sens)"
+  },
+  {
+   "de": "guerre-levant:syrie_irak",
+   "vers": "transport-maritime:ports",
+   "sorte": "angle_mort",
+   "effet": "-",
+   "delai": "240 jours",
+   "date": "2026-12-20",
+   "series": [
+    "feux:SY",
+    "reserve:conteneurs_sg:teu_SG"
+   ],
+   "r_decouverte": -0.364,
+   "r_confirmation": -0.506,
+   "n": [
+    123,
+    33
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Les conflits en Syrie et en Irak peuvent perturber les flux logistiques et les décisions d'approvisionnement, entraînant des variations opposées des réserves de conteneurs dans les ports, sans qu'il y ait de lien direct de cause à effet."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-20 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Syrie et Irak → Ports et terminaux (sens opposé)"
+  },
+  {
+   "de": "ormuz:force",
+   "vers": "flux-mondiaux:flux_information",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "77 jours",
+   "date": "2026-12-20",
+   "series": [
+    "acled:Iran+United_Arab_Emirates+Oman:violence",
+    "ooni:RU"
+   ],
+   "r_decouverte": 0.237,
+   "r_confirmation": 0.272,
+   "n": [
+    306,
+    194
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Les deux séries sont susceptibles d'être influencées par des évolutions géopolitiques ou économiques qui affectent à la fois les conflits armés et le volume d'information diffusée, ce qui expliquerait le décalage sans qu'un mécanisme direct A→B soit nécessaire."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-20 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Force armée → Flux d'information (même sens)"
+  },
+  {
+   "de": "transport-maritime:ports",
+   "vers": "amerique-latine:violences_criminelles",
+   "sorte": "angle_mort",
+   "effet": "-",
+   "delai": "330 jours",
+   "date": "2026-12-20",
+   "series": [
+    "reserve:conteneurs_sg:teu_SG",
+    "ucdp_mois:MEX"
+   ],
+   "r_decouverte": -0.521,
+   "r_confirmation": -0.599,
+   "n": [
+    324,
+    35
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Un décélage de 330 jours suggère un facteur économique ou saisonnier (ex. fluctuations du commerce maritime affectant la disponibilité de drogues) qui impacte à la fois les flux portuaires et, après plusieurs mois, les niveaux de violence criminelle, plutôt qu'une relation de cause‑à‑effet directe."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-20 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Ports et terminaux → Violences criminelles (Mexique, Colombie, Équateur, Brésil) (sens opposé)"
+  },
+  {
+   "de": "transport-maritime:ports",
+   "vers": "economie-chinoise:activite",
+   "sorte": "angle_mort",
+   "effet": "-",
+   "delai": "60 jours",
+   "date": "2026-12-20",
+   "series": [
+    "reserve:conteneurs_sg:teu_SG",
+    "feux:CN"
+   ],
+   "r_decouverte": -0.417,
+   "r_confirmation": -0.521,
+   "n": [
+    129,
+    39
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Les deux séries reflètent l'activité du commerce extérieur ; un changement dans le trafic portuaire et un facteur macroéconomique global (ex. demande mondiale) peuvent provoquer des variations simultanées avec un décalage, sans qu'un soit directement la cause de l'autre."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-20 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Ports et terminaux → Activité économique (sens opposé)"
+  },
   {
    "de": "amerique-latine:violences_criminelles",
    "vers": "economie-chinoise:exterieur",
@@ -449,10 +607,83 @@
    "identifiant": "UCDP GED (Georeferenced Event Dataset)",
    "url": "https://ucdp.uu.se/downloads/ged/",
    "certitude": "moyenne"
+  },
+  {
+   "compartiment": "guerre-levant:gaza",
+   "nom": "Gaza et territoires palestiniens",
+   "date": "2026-12-20",
+   "but": "serie_ancienne",
+   "serie": "Gaza Conflict Monitor (ACLED)",
+   "source": "acleddata.com",
+   "identifiant": "http://acleddata.com/monitor/gaza-conflict-monitor",
+   "url": "http://acleddata.com/monitor/gaza-conflict-monitor",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "2000",
+   "pas": "jour",
+   "acces": "libre"
+  },
+  {
+   "compartiment": "guerre-levant:recits",
+   "nom": "Récits et opinion",
+   "date": "2026-12-20",
+   "but": "serie_ancienne",
+   "serie": "KEDS AFP Levant Data",
+   "source": "dataverse.harvard.edu",
+   "identifiant": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JUSSJX",
+   "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JUSSJX",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "1979",
+   "pas": "mois",
+   "acces": "libre"
+  },
+  {
+   "compartiment": "humain:nous_eux",
+   "nom": "Nous contre eux (frontière de groupe, menace extérieure, déshumanisation)",
+   "date": "2026-12-20",
+   "but": "serie_ancienne",
+   "serie": "ACLED Conflict Event Data",
+   "source": "acleddata.com",
+   "identifiant": "https://acleddata.com/global-analysis?page=,100&sf_paged=3",
+   "url": "https://acleddata.com/global-analysis?page=,100&sf_paged=3",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "1997",
+   "pas": "jour",
+   "acces": "libre"
+  },
+  {
+   "compartiment": "alimentation-mondiale:eau_agricole",
+   "nom": "Eau agricole",
+   "date": "2026-12-20",
+   "serie": "Green and blue crop water requirement (WATNEEDS) – monthly gridded dataset",
+   "source": "nature.com",
+   "identifiant": "https://nature.com/articles/s41597-020-00612-0",
+   "url": "https://nature.com/articles/s41597-020-00612-0",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "1979",
+   "pas": "mois",
+   "acces": "libre"
+  },
+  {
+   "compartiment": "alimentation-mondiale:elevage",
+   "nom": "Élevage (fait écologique et économique)",
+   "date": "2026-12-20",
+   "serie": "FAOSTAT Livestock Production (Live Animals and Animal Products)",
+   "source": "fao.org",
+   "identifiant": "https://fao.org/statistics/data-releases/en?indexCatalogue=search-index-statistics&searchQuery=*:*",
+   "url": "https://fao.org/statistics/data-releases/en?indexCatalogue=search-index-statistics&searchQuery=*:*",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "1961",
+   "pas": "mois",
+   "acces": "libre"
   }
  ],
- "mesures_sans_proposition": 30,
- "mesures_rejetees": 0,
+ "mesures_sans_proposition": 43,
+ "mesures_rejetees": 15,
  "historique": [
   {
    "date": "2026-12-11",
@@ -509,6 +740,34 @@
    "verifiees": 5,
    "contestees": 3,
    "angles_morts": 5
+  },
+  {
+   "date": "2026-12-20",
+   "lot1": {
+    "relation": {
+     "testees": 214,
+     "decouverte": 15,
+     "tiennent": 4
+    },
+    "pont": {
+     "testees": 170,
+     "decouverte": 6,
+     "tiennent": 3
+    },
+    "angle_mort": {
+     "testees": 23758,
+     "decouverte": 183,
+     "tiennent": 12
+    }
+   },
+   "chaines": {
+    "testees": 0,
+    "decouverte": 0,
+    "tiennent": 0
+   },
+   "verifiees": 0,
+   "contestees": 0,
+   "angles_morts": 6
   }
  ]
 }
