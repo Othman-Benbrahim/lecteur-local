@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-21T09:42+00:00",
+ "genere_le": "2026-12-21T19:20+00:00",
  "stats": {
-  "questions": 249,
-  "binaires": 99,
-  "ouvertes": 145,
+  "questions": 251,
+  "binaires": 100,
+  "ouvertes": 147,
   "a_relever": 15,
   "resolues": 89,
   "resolues_binaires": 38,
@@ -40,7 +40,7 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-20T10:29Z",
+   "calcule_le": "2026-12-21T11:08Z",
    "autopsies": 38,
    "causes": {
     "pas_de_mise_a_jour": {
@@ -5858,6 +5858,35 @@
    ]
   },
   {
+   "id": "47300",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-21",
+     0.06
+    ]
+   ],
+   "titre": "Will there be 50 or more PLA incursions into Taiwan's ADIZ in the final week of December 2026?",
+   "url": "https://www.metaculus.com/questions/47049",
+   "echeance": "2027-01-01",
+   "prevision": 0.06,
+   "date_prevision": "2026-12-21",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47301",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will the total stablecoin market capitalization be on December 31, 2026?",
+   "url": "https://www.metaculus.com/questions/47050",
+   "echeance": "2027-01-01",
+   "prevision_texte": "médiane ≈ 282",
+   "date_prevision": "2026-12-21",
+   "statut": "ouverte"
+  },
+  {
    "id": "47418",
    "type": "numérique",
    "mises_a_jour": 1,
@@ -6565,9 +6594,9 @@
   }
  ],
  "cheminement": {
-  "releves": 119,
+  "releves": 121,
   "releves_ecartes": 5,
-  "questions_relevees": 133,
+  "questions_relevees": 135,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -6580,10 +6609,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00043,
+    "cout_par_question": 0.00042,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0053
+    "part": 0.0052
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -6595,10 +6624,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0073,
+    "cout_par_question": 0.00719,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0897
+    "part": 0.0891
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -6608,10 +6637,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.0001,
+    "cout_par_question": 9e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0012
+    "part": 0.0011
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -6623,10 +6652,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00217,
+    "cout_par_question": 0.00214,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0267
+    "part": 0.0265
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -6638,10 +6667,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00332,
+    "cout_par_question": 0.00327,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0408
+    "part": 0.0405
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -6653,10 +6682,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.01369,
+    "cout_par_question": 0.01349,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1682
+    "part": 0.1672
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -6670,10 +6699,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00341,
+    "cout_par_question": 0.00336,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.0419
+    "part": 0.0416
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -6699,7 +6728,7 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00128,
+    "cout_par_question": 0.00127,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
     "part": 0.0157
@@ -6728,7 +6757,7 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00059,
+    "cout_par_question": 0.00058,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
     "part": 0.0072
@@ -6746,7 +6775,7 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00167,
+    "cout_par_question": 0.00165,
     "appels_par_question": 1.4,
     "prix_inconnu": false,
     "part": 0.0205
@@ -6761,7 +6790,7 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00084,
+    "cout_par_question": 0.00083,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
     "part": 0.0103
@@ -6778,7 +6807,7 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00095,
+    "cout_par_question": 0.00094,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
     "part": 0.0117
@@ -6791,10 +6820,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03668,
+    "cout_par_question": 0.03659,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.4506
+    "part": 0.4535
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -6805,7 +6834,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00164,
+    "cout_par_question": 0.00162,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
     "part": 0.0201
@@ -6820,10 +6849,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00369,
+    "cout_par_question": 0.00364,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0453
+    "part": 0.0451
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -6834,7 +6863,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00087,
+    "cout_par_question": 0.00086,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
     "part": 0.0107
@@ -6864,10 +6893,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00186,
+    "cout_par_question": 0.00183,
     "appels_par_question": 0.9,
     "prix_inconnu": false,
-    "part": 0.0228
+    "part": 0.0227
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -6891,7 +6920,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00037,
+    "cout_par_question": 0.00036,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
     "part": 0.0045
@@ -6937,37 +6966,37 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0814,
+  "cout_modele_par_question": 0.0807,
   "cout_par_question": {
-   "moyenne": 0.0975,
-   "moyenne_comptee_avant_correction": 0.1522,
-   "n": 240,
+   "moyenne": 0.0969,
+   "moyenne_comptee_avant_correction": 0.1512,
+   "n": 242,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 107,
+   "questions": 108,
    "bras_poste": {
     "modèle seul (bras A)": 29,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 76
+    "modèle guidé par l'alphabet (bras M)": 77
    },
-   "avec_brique": 81
+   "avec_brique": 82
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 127,
+    "adresses du texte": 129,
     "keenable": 30
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 149
+    "keenable": 152
    },
    "puits_sources": {
-    "wayback": 58,
+    "wayback": 59,
     "wikipedia": 15,
     "fred": 5,
     "wikidata_poste": 3,
@@ -6978,18 +7007,18 @@
     "gdacs": 1,
     "dbnomics": 1
    },
-   "questions_avec_puits": 52
+   "questions_avec_puits": 53
   }
  },
  "sante_collectes": {
-  "date": "2026-12-21T07:52Z",
+  "date": "2026-12-21T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
    "retard": 0,
-   "partiel": 9,
+   "partiel": 11,
    "attente": 0,
-   "ok": 86
+   "ok": 84
   },
   "alertes_bot": [],
   "serveur": {
@@ -7024,7 +7053,7 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
   "total": 95,
@@ -7092,7 +7121,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 24.8
+      "age_jours": 25.3
      }
     ]
    },
@@ -7106,7 +7135,7 @@
      {
       "fichier": "registre/fred.csv",
       "etat": "retard",
-      "age_jours": 3.4
+      "age_jours": 3.8
      }
     ]
    },
@@ -7120,12 +7149,26 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 9.8
+      "age_jours": 10.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 9.8
+      "age_jours": 10.2
+     }
+    ]
+   },
+   {
+    "nom": "collecte_agro",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 1.0,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "registre/secheresse-usdm.csv",
+      "etat": "retard",
+      "age_jours": 3.5
      }
     ]
    },
@@ -7139,7 +7182,21 @@
      {
       "fichier": "registre/congres-reunions.jsonl",
       "etat": "retard",
-      "age_jours": 3.4
+      "age_jours": 3.8
+     }
+    ]
+   },
+   {
+    "nom": "collecte_marches_bots",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 1.0,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "registre/bots-taux.csv",
+      "etat": "retard",
+      "age_jours": 3.5
      }
     ]
    },
@@ -7153,7 +7210,7 @@
      {
       "fichier": "registre/calendrier-eurostat.csv",
       "etat": "retard",
-      "age_jours": 11.9
+      "age_jours": 12.3
      }
     ]
    },
@@ -7167,12 +7224,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 19.4
+      "age_jours": 19.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 19.4
+      "age_jours": 19.8
      }
     ]
    },
@@ -7186,7 +7243,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 21.2
+      "age_jours": 21.7
      }
     ]
    },
@@ -7205,7 +7262,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 8.1
+      "age_jours": 8.5
      }
     ]
    },
@@ -7219,12 +7276,12 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 36.4
+      "age_jours": 36.9
      },
      {
       "fichier": "registre/issues.jsonl",
       "etat": "retard",
-      "age_jours": 3.2
+      "age_jours": 3.6
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -7234,12 +7291,12 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 30.4
+      "age_jours": 30.8
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 26.6
+      "age_jours": 27.0
      }
     ]
    }
@@ -7247,7 +7304,7 @@
   "attente": []
  },
  "suivi": {
-  "date": "2026-12-21T07:52Z",
+  "date": "2026-12-21T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 38,
