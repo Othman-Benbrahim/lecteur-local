@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-22T09:35+00:00",
+ "genere_le": "2026-12-22T19:21+00:00",
  "stats": {
-  "questions": 253,
-  "binaires": 100,
-  "ouvertes": 143,
+  "questions": 254,
+  "binaires": 101,
+  "ouvertes": 144,
   "a_relever": 15,
   "resolues": 95,
   "resolues_binaires": 40,
@@ -40,16 +40,16 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-21T11:08Z",
-   "autopsies": 38,
+   "calcule_le": "2026-12-22T11:08Z",
+   "autopsies": 40,
    "causes": {
     "pas_de_mise_a_jour": {
-     "n": 5,
-     "gain_moyen": -4.3
+     "n": 6,
+     "gain_moyen": 2.8
     },
     "mauvaise_lecture": {
-     "n": 8,
-     "gain_moyen": -15.6
+     "n": 9,
+     "gain_moyen": -10.2
     },
     "bonne_prevision": {
      "n": 12,
@@ -69,10 +69,10 @@
     }
    },
    "types_de_pistes": {
-    "recherche": 38,
-    "calibration": 38,
+    "recherche": 40,
+    "calibration": 40,
     "autre": 12,
-    "lecture": 22,
+    "lecture": 24,
     "question": 3
    },
    "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
@@ -2560,7 +2560,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.4096,
-   "score_reference": -47.4
+   "score_reference": -47.4,
+   "autopsie": {
+    "cause": "pas_de_mise_a_jour",
+    "explication": "Le bot a correctement identifié que le film pouvait battre le record et a attribué une probabilité supérieure au taux de base, ce qui s’est avéré exact. Son raisonnement a intégré les signaux mixtes disponibles à la date de prévision.",
+    "fait_decisif": "Une accélération forte des préventes et des prévisions de BoxOfficePro au-dessus du seuil record dans les deux dernières semaines avant la sortie.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Surveiller quotidiennement les évolutions des préventes et les ajuster dans l’estimation finale.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Accorder plus de poids aux prévisions des sources historiques les plus fiables (ex. BoxOfficePro) lorsqu’elles convergent au-dessus du seuil.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Ajuster la probabilité de base en fonction de la dispersion des prévisions afin de mieux refléter une forte tendance haussière.",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.245,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 38.5,
+    "autopsie_le": "2026-12-22T11:07Z"
+   }
   },
   {
    "id": "47191",
@@ -4407,7 +4432,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.3025,
-   "score_reference": -15.2
+   "score_reference": -15.2,
+   "autopsie": {
+    "cause": "mauvaise_lecture",
+    "explication": "Le bot a reconnu la forte progression d’octobre à novembre mais a sous‑pondéré la probabilité que cette dynamique se maintienne en décembre, alors que les indicateurs sectoriels laissaient prévoir un record. Cette sous‑estimation a conduit à une probabilité trop basse.",
+    "fait_decisif": "Les exportations sud‑coréennes ont atteint 78,9 milliards de dollars du 1er au 20 décembre 2026 grâce à une demande soutenue de puces électroniques.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Ajuster la pondération des tendances récentes (octobre‑novembre) pour refléter une probabilité plus élevée de continuité en l’absence d’obstacle identifié.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Consulter les prévisions sectorielles (semi‑conducteurs, automobile) publiées fin novembre 2026 afin d’évaluer la probabilité d’un maintien ou d’une hausse des exportations en décembre.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Intégrer les données partielles disponibles pour les 1‑12 décembre 2026, qui auraient pu indiquer un cumulé déjà proche du seuil de 75 milliards.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.323,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 33.2,
+    "autopsie_le": "2026-12-22T11:08Z"
+   }
   },
   {
    "id": "47016",
@@ -6459,6 +6509,23 @@
    "statut": "ouverte"
   },
   {
+   "id": "47304",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-22",
+     0.22
+    ]
+   ],
+   "titre": "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
+   "url": "https://www.metaculus.com/questions/47053",
+   "echeance": "2027-01-06",
+   "prevision": 0.22,
+   "date_prevision": "2026-12-22",
+   "statut": "ouverte"
+  },
+  {
    "id": "47205",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -6767,9 +6834,9 @@
   }
  ],
  "cheminement": {
-  "releves": 123,
+  "releves": 124,
   "releves_ecartes": 5,
-  "questions_relevees": 137,
+  "questions_relevees": 138,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -6785,7 +6852,7 @@
     "cout_par_question": 0.00041,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0051
+    "part": 0.0052
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -6797,10 +6864,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00708,
+    "cout_par_question": 0.00703,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0886
+    "part": 0.0884
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -6825,7 +6892,7 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0021,
+    "cout_par_question": 0.00209,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
     "part": 0.0263
@@ -6840,10 +6907,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00322,
+    "cout_par_question": 0.0032,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0403
+    "part": 0.0402
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -6855,10 +6922,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.01329,
+    "cout_par_question": 0.01319,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1663
+    "part": 0.1658
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -6872,8 +6939,8 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00331,
-    "appels_par_question": 2.5,
+    "cout_par_question": 0.00329,
+    "appels_par_question": 2.6,
     "prix_inconnu": false,
     "part": 0.0414
    },
@@ -6901,7 +6968,7 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00125,
+    "cout_par_question": 0.00124,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
     "part": 0.0156
@@ -6930,10 +6997,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00057,
+    "cout_par_question": 0.00056,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.0071
+    "part": 0.007
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -6948,10 +7015,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00163,
+    "cout_par_question": 0.00161,
     "appels_par_question": 1.4,
     "prix_inconnu": false,
-    "part": 0.0204
+    "part": 0.0202
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -6963,10 +7030,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00082,
+    "cout_par_question": 0.00081,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0103
+    "part": 0.0102
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -6980,7 +7047,7 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00093,
+    "cout_par_question": 0.00092,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
     "part": 0.0116
@@ -6993,10 +7060,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03649,
+    "cout_par_question": 0.03644,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.4566
+    "part": 0.4581
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -7007,7 +7074,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00159,
+    "cout_par_question": 0.00158,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
     "part": 0.0199
@@ -7022,10 +7089,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00359,
+    "cout_par_question": 0.00356,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0449
+    "part": 0.0448
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -7036,7 +7103,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00085,
+    "cout_par_question": 0.00084,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
     "part": 0.0106
@@ -7066,7 +7133,7 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.0018,
+    "cout_par_question": 0.00179,
     "appels_par_question": 0.9,
     "prix_inconnu": false,
     "part": 0.0225
@@ -7093,10 +7160,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00036,
+    "cout_par_question": 0.00035,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0045
+    "part": 0.0044
    },
    {
     "cle": "alphabet_bot._lecture_prix",
@@ -7139,38 +7206,38 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0799,
+  "cout_modele_par_question": 0.0795,
   "cout_par_question": {
-   "moyenne": 0.0964,
-   "moyenne_comptee_avant_correction": 0.1502,
-   "n": 244,
+   "moyenne": 0.0961,
+   "moyenne_comptee_avant_correction": 0.1497,
+   "n": 245,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 108,
+   "questions": 109,
    "bras_poste": {
     "modèle seul (bras A)": 29,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 77
+    "modèle guidé par l'alphabet (bras M)": 78
    },
-   "avec_brique": 82
+   "avec_brique": 83
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 131,
+    "adresses du texte": 132,
     "keenable": 30
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 152
+    "keenable": 155
    },
    "puits_sources": {
-    "wayback": 59,
-    "wikipedia": 15,
+    "wayback": 60,
+    "wikipedia": 16,
     "fred": 5,
     "wikidata_poste": 3,
     "federal_register": 5,
@@ -7180,18 +7247,18 @@
     "gdacs": 1,
     "dbnomics": 1
    },
-   "questions_avec_puits": 53
+   "questions_avec_puits": 54
   }
  },
  "sante_collectes": {
-  "date": "2026-12-22T08:08Z",
+  "date": "2026-12-22T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
    "retard": 0,
-   "partiel": 11,
+   "partiel": 12,
    "attente": 0,
-   "ok": 84
+   "ok": 83
   },
   "alertes_bot": [],
   "serveur": {
@@ -7226,7 +7293,7 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.5,
    "alerte": false
   },
   "total": 95,
@@ -7294,7 +7361,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 25.9
+      "age_jours": 26.3
      }
     ]
    },
@@ -7308,12 +7375,12 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 10.8
+      "age_jours": 11.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 10.8
+      "age_jours": 11.2
      }
     ]
    },
@@ -7327,7 +7394,7 @@
      {
       "fichier": "registre/secheresse-usdm.csv",
       "etat": "retard",
-      "age_jours": 4.0
+      "age_jours": 4.5
      }
     ]
    },
@@ -7341,7 +7408,7 @@
      {
       "fichier": "registre/publications-nbs.csv",
       "etat": "retard",
-      "age_jours": 3.4
+      "age_jours": 3.9
      }
     ]
    },
@@ -7355,7 +7422,26 @@
      {
       "fichier": "registre/cyber-kev.csv",
       "etat": "retard",
-      "age_jours": 3.1
+      "age_jours": 3.5
+     }
+    ]
+   },
+   {
+    "nom": "collecte_edgar",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 1.0,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "registre/edgar-trimestres.csv",
+      "etat": "retard",
+      "age_jours": 3.5
+     },
+     {
+      "fichier": "registre/mise-au-point/resultats-entreprises-v2.json",
+      "etat": "retard",
+      "age_jours": 3.5
      }
     ]
    },
@@ -7369,7 +7455,7 @@
      {
       "fichier": "registre/calendrier-eurostat.csv",
       "etat": "retard",
-      "age_jours": 12.9
+      "age_jours": 13.3
      }
     ]
    },
@@ -7383,7 +7469,7 @@
      {
       "fichier": "registre/sanctions.csv",
       "etat": "retard",
-      "age_jours": 3.4
+      "age_jours": 3.9
      }
     ]
    },
@@ -7397,12 +7483,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 20.4
+      "age_jours": 20.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 20.4
+      "age_jours": 20.8
      }
     ]
    },
@@ -7416,7 +7502,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 22.2
+      "age_jours": 22.7
      }
     ]
    },
@@ -7435,7 +7521,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 9.1
+      "age_jours": 9.5
      }
     ]
    },
@@ -7449,7 +7535,7 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 37.4
+      "age_jours": 37.9
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -7459,12 +7545,12 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 31.4
+      "age_jours": 31.8
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 27.6
+      "age_jours": 28.0
      }
     ]
    }
@@ -7472,7 +7558,7 @@
   "attente": []
  },
  "suivi": {
-  "date": "2026-12-22T08:08Z",
+  "date": "2026-12-22T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 40,
