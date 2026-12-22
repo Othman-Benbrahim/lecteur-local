@@ -1,19 +1,59 @@
 {
- "genere_le": "2026-12-22T07:24:00+00:00",
+ "genere_le": "2026-12-22T09:21:11+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 551,
+  "briefs": 557,
   "jours": 21,
   "dernier": "2026-12-22",
   "faits": {
-   "relayé": 824,
+   "relayé": 835,
    "affirmé par le média": 147,
-   "vérifié dans la source": 375,
+   "vérifié dans la source": 382,
    "affirmé par un média d'État": 123,
    "chiffre non retrouvé dans la source": 26
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-22",
+   "publie": "2026-12-22",
+   "url": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
+   "faits": [
+    {
+     "fait": "Le DG ISPR a présenté des preuves d'une implication d'Inde et d'Afghanistan dans l'attaque de Reko Diq.",
+     "chiffre": "",
+     "origine": "DG ISPR",
+     "statut": "relayé (attribué à DG ISPR)"
+    },
+    {
+     "fait": "Des communications interceptées ont montré un lien entre les attaquants et des individus en Afghanistan.",
+     "chiffre": "",
+     "origine": "DG ISPR",
+     "statut": "relayé (attribué à DG ISPR)"
+    },
+    {
+     "fait": "Des preuves financières liant des groupes terroristes à l'Inde ont été présentées.",
+     "chiffre": "",
+     "origine": "DG ISPR",
+     "statut": "relayé (attribué à DG ISPR)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que l'attaque a été planifiée et exécutée par des groupes terroristes liés à l'Inde et à l'Afghanistan, et qu'il existe des preuves financières de cette implication.",
+   "compartiments": [
+    "asie-du-sud:afghanistan_pakistan",
+    "asie-du-sud:inde_pakistan"
+   ],
+   "limites": [
+    "Le document ne prouve pas de manière concluante la responsabilité de l'Inde ou de l'Afghanistan dans l'attaque.",
+    "Les preuves financières sont partiellement redactées et ne constituent pas une preuve irréfutable."
+   ],
+   "recoupement": null
+  },
   {
    "jour": "2026-12-22",
    "publie": "2026-12-21",
@@ -126,6 +166,86 @@
     "compartiments": [],
     "chiffres": []
    }
+  },
+  {
+   "jour": "2026-12-22",
+   "publie": "2026-12-21",
+   "url": "https://www.thehindu.com/news/international/serbias-former-pm-vucevic-arrested-in-corruption-investigation/article71840961.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Serbia's former PM Vucevic arrested in corruption investigation",
+   "faits": [
+    {
+     "fait": "Le Premier ministre serbe sortant, Milos Vucevic, a été arrêté dans le cadre d'une enquête sur la corruption.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Vucevic est soupçonné d'avoir utilisé son poste de maire de Novi Sad pour aider une entreprise privée à obtenir des fonds publics.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Neuf suspects, dont Vucevic, font face à des allégations de concussion, abus de pouvoir, blanchiment d'argent et évasion fiscale.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale l'arrestation de Vucevic et l'ouverture d'une enquête sur des actes de corruption, ce qui pourrait avoir un impact sur la scène politique serbe.",
+   "compartiments": [
+    "corruption:grande_corruption",
+    "dirigeants-elus:justice_immunites"
+   ],
+   "limites": [
+    "Le document ne précise pas les preuves concrètes de la corruption de Vucevic.",
+    "Il ne mentionne pas les conséquences politiques immédiates de cette arrestation."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-22",
+   "publie": "2026-12-21",
+   "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
+   "faits": [
+    {
+     "fait": "Près de 1,87 million de professionnels ont quitté le Pakistan en trois ans, selon une résolution adoptée par le Sénat.",
+     "chiffre": "1.87m",
+     "origine": "Sénat du Pakistan",
+     "statut": "relayé (attribué à Sénat du Pakistan)"
+    },
+    {
+     "fait": "Entre 2024 et 2025, le Pakistan a perdu environ 5 000 médecins, 11 000 ingénieurs et 13 000 comptables.",
+     "chiffre": "5 000; 11 000; 13 000",
+     "origine": "Sénateur Mohsin Aziz",
+     "statut": "relayé (attribué à Sénateur Mohsin Aziz)"
+    },
+    {
+     "fait": "Le coût annuel net de l'émigration des professionnels qualifiés est estimé à 4,2 milliards de dollars par le Pakistan Institute of Development Economics (PIDE).",
+     "chiffre": "4.2bn",
+     "origine": "Pakistan Institute of Development Economics (PIDE)",
+     "statut": "relayé (attribué à Pakistan Institute of Development Economics (PIDE))"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne une crise de fuite des cerveaux au Pakistan, affectant les secteurs de la santé, de l'éducation et de l'économie. Il met en avant la nécessité d'une politique nationale pour retenir les talents et améliorer les conditions de travail.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur",
+    "economie-entreprises:conjoncture"
+   ],
+   "limites": [
+    "Le document ne fournit pas de données sur les causes exactes de la fuite des cerveaux au-delà des facteurs économiques.",
+    "Il ne propose pas de solutions concrètes ou de mesures immédiates prises par le gouvernement pour résoudre le problème."
+   ],
+   "recoupement": null
   },
   {
    "jour": "2026-12-22",
@@ -598,6 +718,46 @@
   },
   {
    "jour": "2026-12-22",
+   "publie": "2026-12-22",
+   "url": "https://www.dawn.com/news/2052969/islamabad-seeks-preferential-access-to-chinese-market",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Islamabad seeks preferential access to Chinese market",
+   "faits": [
+    {
+     "fait": "Le Pakistan souhaite devenir un partenaire de fabrication et d'exportation de la Chine, et non seulement un marché pour ses produits.",
+     "chiffre": "",
+     "origine": "Ahsan Iqbal, ministre du Plan et du Développement",
+     "statut": "relayé (attribué à Ahsan Iqbal, ministre du Plan et du Développement)"
+    },
+    {
+     "fait": "Le Pakistan vise à augmenter ses exportations annuelles vers la Chine de 3 milliards de dollars à 30 milliards de dollars d'ici 2035.",
+     "chiffre": "3 milliards de dollars / 30 milliards de dollars",
+     "origine": "Ahsan Iqbal, ministre du Plan et du Développement",
+     "statut": "relayé (attribué à Ahsan Iqbal, ministre du Plan et du Développement)"
+    },
+    {
+     "fait": "Le Pakistan propose un programme conjoint pour envoyer 10 000 étudiants pakistanais en doctorat et post-doctorat en Chine sur les 10 prochaines années.",
+     "chiffre": "10 000",
+     "origine": "Ahsan Iqbal, ministre du Plan et du Développement",
+     "statut": "relayé (attribué à Ahsan Iqbal, ministre du Plan et du Développement)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document met en avant les ambitions économiques du Pakistan en matière de coopération avec la Chine, notamment en matière d'exportation et de développement technologique.",
+   "compartiments": [
+    "asie-du-sud:puissances",
+    "economie-entreprises:echanges"
+   ],
+   "limites": [
+    "Le document ne précise pas les mesures concrètes que la Chine pourrait prendre pour répondre à ces demandes.",
+    "Il ne mentionne pas les obstacles potentiels à la mise en œuvre de ces objectifs."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-22",
    "publie": "2026-12-21",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members",
    "media": "middleeasteye.net",
@@ -722,6 +882,85 @@
    "limites": [
     "Le document ne précise pas les arguments avancés par les parties lors du procès.",
     "Il ne mentionne pas les réactions des victimes ou de leur famille."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-22",
+   "publie": "2026-12-21",
+   "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Govt extends austerity measures until March 2027",
+   "faits": [
+    {
+     "fait": "Le gouvernement pakistanais a prolongé les mesures d'austérité jusqu'en mars 2027.",
+     "chiffre": "",
+     "origine": "DAWN.COM",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "La réduction de 50 % de la fourniture de carburant pour les véhicules officiels est incluse dans les mesures d'austérité.",
+     "chiffre": "50 %",
+     "origine": "DAWN.COM",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les mesures comprennent un interdit total des voyages à l'étranger, sauf pour des cas spécifiques.",
+     "chiffre": "",
+     "origine": "DAWN.COM",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que les mesures d'austérité prolongées jusqu'en mars 2027 touchent plusieurs domaines, notamment la consommation de carburant et les voyages officiels.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "asie-du-sud:pakistan_interieur"
+   ],
+   "limites": [
+    "Le document ne précise pas les effets économiques ou sociaux de ces mesures.",
+    "Il ne mentionne pas les réactions des citoyens ou des institutions locales."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-22",
+   "publie": "2026-12-21",
+   "url": "https://www.thehindu.com/news/international/earthquake-of-magnitude-39-strikes-afghanistan/article71840366.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Earthquake of magnitude 3.9 strikes Afghanistan",
+   "faits": [
+    {
+     "fait": "Un séisme de magnitude 3.9 a frappé l'Afghanistan le 21 décembre 2026.",
+     "chiffre": "3.9",
+     "origine": "National Center for Seismology (NCS)",
+     "statut": "relayé (attribué à National Center for Seismology (NCS))"
+    },
+    {
+     "fait": "Le séisme a eu lieu à une profondeur de 90 km sous la surface terrestre.",
+     "chiffre": "90",
+     "origine": "National Center for Seismology (NCS)",
+     "statut": "relayé (attribué à National Center for Seismology (NCS))"
+    },
+    {
+     "fait": "Aucun décès ni dommages structurels n'ont été immédiatement signalés.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document informe sur un séisme en Afghanistan sans conséquences immédiates, mais ne précise pas son impact à long terme ou ses causes.",
+   "compartiments": [
+    "relief-et-montagnes:seismes_volcans"
+   ],
+   "limites": [
+    "Le document ne mentionne pas les causes du séisme.",
+    "Il ne donne pas d'informations sur les mesures prises après l'événement."
    ],
    "recoupement": null
   },
