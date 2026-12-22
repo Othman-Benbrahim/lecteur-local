@@ -1,18 +1,18 @@
 {
- "genere_le": "2026-12-21T19:20+00:00",
+ "genere_le": "2026-12-22T07:24+00:00",
  "stats": {
-  "questions": 251,
+  "questions": 253,
   "binaires": 100,
-  "ouvertes": 147,
+  "ouvertes": 143,
   "a_relever": 15,
-  "resolues": 89,
-  "resolues_binaires": 38,
-  "taux_reussite": 0.658,
-  "brier_moyen": 0.228,
-  "score_reference_moyen": 2.303,
+  "resolues": 95,
+  "resolues_binaires": 40,
+  "taux_reussite": 0.625,
+  "brier_moyen": 0.234,
+  "score_reference_moyen": 0.623,
   "avec_brique": 7,
   "source_prevision": "valeur réellement postée (valeur_postee.py)",
-  "prochaine_echeance": "2026-12-21",
+  "prochaine_echeance": "2026-12-23",
   "calibration": [
    {
     "tranche": "0-20 %",
@@ -22,15 +22,15 @@
    },
    {
     "tranche": "20-40 %",
-    "n": 21,
-    "prevision_moyenne": 0.28,
-    "part_oui": 0.333
+    "n": 22,
+    "prevision_moyenne": 0.284,
+    "part_oui": 0.364
    },
    {
     "tranche": "40-60 %",
-    "n": 5,
-    "prevision_moyenne": 0.44,
-    "part_oui": 0.2
+    "n": 6,
+    "prevision_moyenne": 0.442,
+    "part_oui": 0.333
    },
    {
     "tranche": "60-80 %",
@@ -79,9 +79,9 @@
   },
   "par_brique": {
    "sans brique (prévision du bot)": {
-    "n": 35,
-    "taux_reussite": 0.686,
-    "score_reference_moyen": 11.509
+    "n": 37,
+    "taux_reussite": 0.649,
+    "score_reference_moyen": 9.195
    },
    "accords (guerres, rencontres, justice…)": {
     "n": 2,
@@ -2383,7 +2383,8 @@
    "echeance": "2026-12-18",
    "prevision_texte": "médiane ≈ 3.75",
    "date_prevision": "2026-12-04",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "3.65"
   },
   {
    "id": "47169",
@@ -2479,7 +2480,8 @@
    "echeance": "2026-12-20",
    "prevision_texte": "médiane ≈ 470",
    "date_prevision": "2026-12-05",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "370.0"
   },
   {
    "id": "47190",
@@ -2537,17 +2539,7 @@
    "echeance": "2026-12-21",
    "prevision_texte": "médiane ≈ 105 000 000",
    "date_prevision": "2026-11-26",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-17",
-     "titre": "Sebastian Stan incarnera Zelensky dans un film basé sur le livre de Simon Shuster",
-     "url": "https://meduza.io/en/news/2026/12/17/sebastian-stan-who-portrayed-trump-in-the-apprentice-will-play-volodymyr-zelensky-in-a-film-based-on-time-journalist-simon-shuster-s-book-about-ukraine-s-president"
-    }
-   ],
-   "briefs_compartiments": [
-    "medias-diffusion:cinema_series"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47030",
@@ -2564,17 +2556,11 @@
    "echeance": "2026-12-21",
    "prevision": 0.36,
    "date_prevision": "2026-11-30",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-17",
-     "titre": "Sebastian Stan incarnera Zelensky dans un film basé sur le livre de Simon Shuster",
-     "url": "https://meduza.io/en/news/2026/12/17/sebastian-stan-who-portrayed-trump-in-the-apprentice-will-play-volodymyr-zelensky-in-a-film-based-on-time-journalist-simon-shuster-s-book-about-ukraine-s-president"
-    }
-   ],
-   "briefs_compartiments": [
-    "medias-diffusion:cinema_series"
-   ]
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.4096,
+   "score_reference": -47.4
   },
   {
    "id": "47191",
@@ -2586,7 +2572,7 @@
    "echeance": "2026-12-21",
    "prevision_texte": "médiane ≈ 16",
    "date_prevision": "2026-12-10",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47292",
@@ -2611,7 +2597,8 @@
    "echeance": "2026-12-21",
    "prevision_texte": "médiane ≈ 87",
    "date_prevision": "2026-12-17",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "85.6"
   },
   {
    "id": "46886",
@@ -2678,14 +2665,19 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -2727,7 +2719,17 @@
    "echeance": "2026-12-24",
    "prevision_texte": "médiane ≈ 890",
    "date_prevision": "2026-12-14",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-21",
+     "titre": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout",
+     "url": "https://www.themoscowtimes.com/2026/12/18/wildberries-moves-into-tanzania-hiring-after-ethiopia-rollout-a812570"
+    }
+   ],
+   "briefs_compartiments": [
+    "sciences-techniques:sorties_modeles"
+   ]
   },
   {
    "id": "47331",
@@ -2766,7 +2768,17 @@
    "echeance": "2026-12-24",
    "prevision": 0.28,
    "date_prevision": "2026-12-14",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-21",
+     "titre": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout",
+     "url": "https://www.themoscowtimes.com/2026/12/18/wildberries-moves-into-tanzania-hiring-after-ethiopia-rollout-a812570"
+    }
+   ],
+   "briefs_compartiments": [
+    "sciences-techniques:sorties_modeles"
+   ]
   },
   {
    "id": "47338",
@@ -2846,11 +2858,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Mobilisation ordonnée par Xi Jinping après un séisme meurtrier au Gansu",
-     "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china"
-    },
-    {
      "jour": "2026-12-19",
      "titre": "Japon émet une alerte d'une semaine après un séisme au large de Hokkaido",
      "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido"
@@ -2912,11 +2919,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le PPP préconise une commission vérité et réconciliation pour stabiliser la vie politique pakistanaise",
-     "url": "https://www.dawn.com/news/2051109/ppp-seeks-truth-reconciliation-commission-for-political-stability"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "‘Not all Russian tourists are spies’: Italian Foreign Minister Antonio Tajani opposes a total EU ban on tourist visas for Russians",
      "url": "https://meduza.io/en/news/2026/12/14/not-all-russian-tourists-are-spies-italian-foreign-minister-antonio-tajani-opposes-a-total-eu-ban-on-tourist-visas-for-russians"
@@ -2935,6 +2937,11 @@
      "jour": "2026-12-17",
      "titre": "L'Argentine suspend les primaires de 2027, renforçant les chances de réélection de Milei",
      "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Electoral rolls frozen in 21 Punjab districts until local govt polls on Feb 7",
+     "url": "https://www.dawn.com/news/2051658/electoral-rolls-frozen-in-21-punjab-districts-until-local-govt-polls-on-feb-7"
     }
    ],
    "briefs_compartiments": [
@@ -2972,6 +2979,11 @@
      "jour": "2026-12-20",
      "titre": "Fin du programme pakistanais de subventions aux carburants",
      "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Ancap races against clock to save Uruguay's 2027 hydrocarbon exploration",
+     "url": "https://en.mercopress.com/2026/12/19/ancap-races-against-clock-to-save-uruguay-s-2027-hydrocarbon-exploration?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ],
    "briefs_compartiments": [
@@ -3040,11 +3052,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Mobilisation ordonnée par Xi Jinping après un séisme meurtrier au Gansu",
-     "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china"
-    },
-    {
      "jour": "2026-12-19",
      "titre": "Japon émet une alerte d'une semaine après un séisme au large de Hokkaido",
      "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido"
@@ -3103,7 +3110,8 @@
     }
    ],
    "briefs_compartiments": [
-    "sciences-techniques:ia"
+    "sciences-techniques:ia",
+    "sciences-techniques:sorties_modeles"
    ]
   },
   {
@@ -3136,29 +3144,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Blocage britannique sur la candidature émiratie soutenue par Washington à l'ONU",
-     "url": "https://elpais.com/internacional/2026-12-13/lana-nusseibeh-la-candidata-emirati-de-trump-a-la-onu-manchada-por-la-guerra-de-sudan.html"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Le PPP préconise une commission vérité et réconciliation pour stabiliser la vie politique pakistanaise",
-     "url": "https://www.dawn.com/news/2051109/ppp-seeks-truth-reconciliation-commission-for-political-stability"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Trump évoque un possible durcissement des opérations militaires contre l'Iran",
-     "url": "https://tass.com/world/2234363"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Tensions entre l'Iran et les États-Unis",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Prévisions de rencontres accrues entre Xi Jinping et Donald Trump en 2026",
      "url": "https://legrandcontinent.eu/fr/2026/12/14/xi-devrait-voir-trump-plus-souvent-que-poutine-en-2026/"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "US Congress passes bill to lift ban on supersonic air travel",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "‘Not all Russian tourists are spies’: Italian Foreign Minister Antonio Tajani opposes a total EU ban on tourist visas for Russians",
+     "url": "https://meduza.io/en/news/2026/12/14/not-all-russian-tourists-are-spies-italian-foreign-minister-antonio-tajani-opposes-a-total-eu-ban-on-tourist-visas-for-russians"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "PPP meets opposition leaders, extends invitation to join electoral reforms committee",
+     "url": "https://www.dawn.com/news/2051213/ppp-meets-opposition-leaders-extends-invitation-to-join-electoral-reforms-committee"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Négociations commerciales entre l'Inde et les États-Unis",
+     "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"
     }
    ],
    "briefs_compartiments": [
@@ -3216,6 +3224,11 @@
      "jour": "2026-12-20",
      "titre": "WHO boss again visits Ebola-hit DRC as violence hinders response",
      "url": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Détection de trois cas de MERS-CoV en Chine, dont un décès",
+     "url": "https://fr.hespress.com/501334-chine-trois-cas-de-coronavirus-mers-detectes-dont-un-mortel-selon-loms.html"
     }
    ],
    "briefs_compartiments": [
@@ -3268,6 +3281,11 @@
      "jour": "2026-12-15",
      "titre": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
      "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Détection de trois cas de MERS-CoV en Chine, dont un décès",
+     "url": "https://fr.hespress.com/501334-chine-trois-cas-de-coronavirus-mers-detectes-dont-un-mortel-selon-loms.html"
     }
    ],
    "briefs_compartiments": [
@@ -3395,16 +3413,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
-     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Tensions entre l'Iran et les États-Unis",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Une usine de drones liée à l'Ukraine visée par des actes hostiles en Allemagne",
      "url": "https://defence24.com/industry/ukrainian-drones-produced-in-germany-the-factory-has-been-a-target-since-it-began-cooperation"
@@ -3418,6 +3426,16 @@
      "jour": "2026-12-15",
      "titre": "Iran begins steps to break through US naval blockade — senior security official",
      "url": "https://tass.com/world/2235021"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
+     "url": "https://tass.com/defense/2235867"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "L'Iran tente de contourner le blocus américain selon Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -3589,7 +3607,17 @@
    "echeance": "2026-12-26",
    "prevision": 0.6,
    "date_prevision": "2026-12-14",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-21",
+     "titre": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout",
+     "url": "https://www.themoscowtimes.com/2026/12/18/wildberries-moves-into-tanzania-hiring-after-ethiopia-rollout-a812570"
+    }
+   ],
+   "briefs_compartiments": [
+    "sciences-techniques:sorties_modeles"
+   ]
   },
   {
    "id": "47346",
@@ -3653,11 +3681,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
-     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
      "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
@@ -3676,6 +3699,11 @@
      "jour": "2026-12-16",
      "titre": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
      "url": "https://meduza.io/en/news/2026/12/15/death-toll-from-ukraine-s-strike-on-the-russian-port-city-of-taganrog-rises-to-17-rostov-governor-yury-slyusar-says"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Appel à assumer la perspective d'une défaite russe en Ukraine",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine/"
     }
    ],
    "briefs_compartiments": [
@@ -3718,16 +3746,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
-     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "La commémoration de l'incendie meurtrier de Tai Po à Hong Kong devient un enjeu de sécurité nationale",
-     "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
      "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
@@ -3741,6 +3759,16 @@
      "jour": "2026-12-16",
      "titre": "Évacuation obligatoire ordonnée dans plusieurs localités de la région de Zaporijjia",
      "url": "https://meduza.io/en/news/2026/12/16/ukraine-orders-a-mandatory-evacuation-of-komyshuvakha-a-town-in-the-zaporizhzhia-region-where-a-russian-airstrike-killed-more-than-70-people-in-november"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
+     "url": "https://tass.com/defense/2235867"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
+     "url": "https://meduza.io/en/news/2026/12/15/death-toll-from-ukraine-s-strike-on-the-russian-port-city-of-taganrog-rises-to-17-rostov-governor-yury-slyusar-says"
     }
    ],
    "briefs_compartiments": [
@@ -3796,11 +3824,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
-     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Opération roumaine contre un groupe cybercriminel lié à une vaste extorsion",
      "url": "https://www.occrp.org/en/news/romania-targets-cybercrime-group-behind-355-million-euro-in-extortion"
@@ -3819,6 +3842,11 @@
      "jour": "2026-12-16",
      "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
      "url": "https://tass.com/defense/2235867"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Angela Minayo détaille les défis des communautés numériques au Kenya",
+     "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/"
     }
    ],
    "briefs_compartiments": [
@@ -3882,16 +3910,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
-     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "La commémoration de l'incendie meurtrier de Tai Po à Hong Kong devient un enjeu de sécurité nationale",
-     "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
      "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
@@ -3905,6 +3923,16 @@
      "jour": "2026-12-15",
      "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
      "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "U.S. President Trump says Vladimir Putin agreed to Ukraine holiday ceasefires, prisoner swap",
+     "url": "https://www.thehindu.com/news/international/us-president-trump-says-vladimir-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap/article71815252.ece"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Work with Europe, Kiev’s legitimacy confirmation, Miami signal: Putin’s comment",
+     "url": "https://tass.com/politics/2235025"
     }
    ],
    "briefs_compartiments": [
@@ -3931,11 +3959,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
-     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "US Congress passes bill to lift ban on supersonic air travel",
      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
@@ -3954,6 +3977,11 @@
      "jour": "2026-12-15",
      "titre": "Iran begins steps to break through US naval blockade — senior security official",
      "url": "https://tass.com/world/2235021"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
+     "url": "https://tass.com/defense/2235867"
     }
    ],
    "briefs_compartiments": [
@@ -3995,6 +4023,11 @@
      "jour": "2026-12-20",
      "titre": "Sanctions européennes contre l'industrie crypto kirghize",
      "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
+     "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
     }
    ],
    "briefs_compartiments": [
@@ -4033,7 +4066,17 @@
    "echeance": "2026-12-26",
    "prevision": 0.38,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-21",
+     "titre": "Russian Women’s Team Tossed From Water Polo World Cup Event After EU Sanctions",
+     "url": "https://www.themoscowtimes.com/2026/12/18/russian-womens-team-tossed-from-water-polo-world-cup-event-after-eu-sanctions-a812571"
+    }
+   ],
+   "briefs_compartiments": [
+    "competitions-culture:calendrier"
+   ]
   },
   {
    "id": "47375",
@@ -4079,7 +4122,8 @@
     }
    ],
    "briefs_compartiments": [
-    "sciences-techniques:ia"
+    "sciences-techniques:ia",
+    "sciences-techniques:sorties_modeles"
    ]
   },
   {
@@ -4260,14 +4304,19 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -4301,6 +4350,11 @@
      "jour": "2026-12-17",
      "titre": "UN chief advises successor to remain independent",
      "url": "https://tass.com/world/2236531"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Le Conseil de sécurité recommande Catherine Pollard pour diriger l'ONU par intérim",
+     "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -4349,7 +4403,11 @@
    "echeance": "2026-12-30",
    "prevision": 0.45,
    "date_prevision": "2026-12-12",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.3025,
+   "score_reference": -15.2
   },
   {
    "id": "47016",
@@ -4425,6 +4483,11 @@
      "jour": "2026-12-19",
      "titre": "Effondrement du PIB cubain et durcissement des sanctions américaines",
      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Russia to Tighten Rules for Online SIM Purchases – Kommersant",
+     "url": "https://www.themoscowtimes.com/2026/12/18/russia-to-tighten-rules-for-online-sim-purchases-kommersant-a812569"
     }
    ],
    "briefs_compartiments": [
@@ -4456,29 +4519,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin à 88 ans",
-     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
+     "jour": "2026-12-15",
+     "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
+     "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
     },
     {
-     "jour": "2026-12-14",
-     "titre": "Mobilisation ordonnée par Xi Jinping après un séisme meurtrier au Gansu",
-     "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china"
+     "jour": "2026-12-15",
+     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
+     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-14",
-     "titre": "Blocage britannique sur la candidature émiratie soutenue par Washington à l'ONU",
-     "url": "https://elpais.com/internacional/2026-12-13/lana-nusseibeh-la-candidata-emirati-de-trump-a-la-onu-manchada-por-la-guerra-de-sudan.html"
+     "jour": "2026-12-15",
+     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
+     "url": "https://tass.com/world/2235037"
     },
     {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin",
-     "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece"
+     "jour": "2026-12-15",
+     "titre": "Prévisions de rencontres accrues entre Xi Jinping et Donald Trump en 2026",
+     "url": "https://legrandcontinent.eu/fr/2026/12/14/xi-devrait-voir-trump-plus-souvent-que-poutine-en-2026/"
     },
     {
-     "jour": "2026-12-14",
-     "titre": "Trump évoque un possible durcissement des opérations militaires contre l'Iran",
-     "url": "https://tass.com/world/2234363"
+     "jour": "2026-12-15",
+     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
+     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -4516,29 +4579,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin à 88 ans",
-     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Mobilisation ordonnée par Xi Jinping après un séisme meurtrier au Gansu",
-     "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin",
-     "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "L'Association de la presse étrangère réclame l'accès des médias internationaux à Gaza",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-press-association-calls-eisenkot-allow-foreign-journalists-gaza"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
      "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
+     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
+     "url": "https://tass.com/world/2235037"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
+     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Tariffs vs open trade: Trump, Xi set out competing visions before Tuesday meeting",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting"
     }
    ],
    "briefs_compartiments": [
@@ -4573,6 +4636,11 @@
      "jour": "2026-12-15",
      "titre": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
      "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Détection de trois cas de MERS-CoV en Chine, dont un décès",
+     "url": "https://fr.hespress.com/501334-chine-trois-cas-de-coronavirus-mers-detectes-dont-un-mortel-selon-loms.html"
     }
    ],
    "briefs_compartiments": [
@@ -4642,6 +4710,11 @@
      "jour": "2026-12-15",
      "titre": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
      "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Détection de trois cas de MERS-CoV en Chine, dont un décès",
+     "url": "https://fr.hespress.com/501334-chine-trois-cas-de-coronavirus-mers-detectes-dont-un-mortel-selon-loms.html"
     }
    ],
    "briefs_compartiments": [
@@ -4823,6 +4896,11 @@
      "jour": "2026-12-19",
      "titre": "L'Europe pointe un contrôle insuffisant sur la gestation pour autrui en Géorgie",
      "url": "https://www.occrp.org/en/news/council-of-europe-flags-weak-oversight-in-georgias-surrogacy-boom"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Les défis de l'Union européenne pour abandonner le gaz russe d'ici 2027",
+     "url": "https://www.atlanticcouncil.org/dispatches/europes-phase-out-of-russian-gas-enters-its-final-and-toughest-phase/"
     }
    ],
    "briefs_compartiments": [
@@ -4951,7 +5029,17 @@
    "echeance": "2027-01-01",
    "prevision_texte": "Lucas Pinheiro Braathen (49%)",
    "date_prevision": "2026-11-29",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-21",
+     "titre": "Russian Women’s Team Tossed From Water Polo World Cup Event After EU Sanctions",
+     "url": "https://www.themoscowtimes.com/2026/12/18/russian-womens-team-tossed-from-water-polo-world-cup-event-after-eu-sanctions-a812571"
+    }
+   ],
+   "briefs_compartiments": [
+    "competitions-culture:calendrier"
+   ]
   },
   {
    "id": "47020",
@@ -5001,11 +5089,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
-     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Une usine de drones liée à l'Ukraine visée par des actes hostiles en Allemagne",
      "url": "https://defence24.com/industry/ukrainian-drones-produced-in-germany-the-factory-has-been-a-target-since-it-began-cooperation"
@@ -5024,6 +5107,11 @@
      "jour": "2026-12-16",
      "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
      "url": "https://tass.com/defense/2235867"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
+     "url": "https://meduza.io/en/news/2026/12/15/death-toll-from-ukraine-s-strike-on-the-russian-port-city-of-taganrog-rises-to-17-rostov-governor-yury-slyusar-says"
     }
    ],
    "briefs_compartiments": [
@@ -5045,29 +5133,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin à 88 ans",
-     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
+     "jour": "2026-12-15",
+     "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
+     "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
     },
     {
-     "jour": "2026-12-14",
-     "titre": "Mobilisation ordonnée par Xi Jinping après un séisme meurtrier au Gansu",
-     "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china"
+     "jour": "2026-12-15",
+     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
+     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-14",
-     "titre": "Blocage britannique sur la candidature émiratie soutenue par Washington à l'ONU",
-     "url": "https://elpais.com/internacional/2026-12-13/lana-nusseibeh-la-candidata-emirati-de-trump-a-la-onu-manchada-por-la-guerra-de-sudan.html"
+     "jour": "2026-12-15",
+     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
+     "url": "https://tass.com/world/2235037"
     },
     {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin",
-     "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece"
+     "jour": "2026-12-15",
+     "titre": "Prévisions de rencontres accrues entre Xi Jinping et Donald Trump en 2026",
+     "url": "https://legrandcontinent.eu/fr/2026/12/14/xi-devrait-voir-trump-plus-souvent-que-poutine-en-2026/"
     },
     {
-     "jour": "2026-12-14",
-     "titre": "Trump évoque un possible durcissement des opérations militaires contre l'Iran",
-     "url": "https://tass.com/world/2234363"
+     "jour": "2026-12-15",
+     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
+     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -5174,29 +5262,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin à 88 ans",
-     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Mobilisation ordonnée par Xi Jinping après un séisme meurtrier au Gansu",
-     "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin",
-     "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "L'Association de la presse étrangère réclame l'accès des médias internationaux à Gaza",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-press-association-calls-eisenkot-allow-foreign-journalists-gaza"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
      "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
+     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
+     "url": "https://tass.com/world/2235037"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
+     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Israel strikes Lebanon's Bekaa Valley for first time since September",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-lebanons-bekaa-first-time-september"
     }
    ],
    "briefs_compartiments": [
@@ -5331,14 +5419,19 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -5356,7 +5449,8 @@
    "echeance": "2027-01-01",
    "prevision_texte": "FDA Approval (56%)",
    "date_prevision": "2026-12-09",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "New complete response letter"
   },
   {
    "id": "47088",
@@ -5564,33 +5658,34 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin à 88 ans",
-     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Mobilisation ordonnée par Xi Jinping après un séisme meurtrier au Gansu",
-     "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin",
-     "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "L'Association de la presse étrangère réclame l'accès des médias internationaux à Gaza",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-press-association-calls-eisenkot-allow-foreign-journalists-gaza"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
      "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
+     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
+     "url": "https://tass.com/world/2235037"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
+     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Tariffs vs open trade: Trump, Xi set out competing visions before Tuesday meeting",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting"
     }
    ],
    "briefs_compartiments": [
-    "dirigeants-elus:executifs"
+    "dirigeants-elus:executifs",
+    "sciences-techniques:sorties_modeles"
    ]
   },
   {
@@ -5697,11 +5792,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
@@ -5720,6 +5810,11 @@
      "jour": "2026-12-16",
      "titre": "EFF lance une extension pour bloquer les résumés IA dans les moteurs de recherche",
      "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Why an ex-Microsoft AI materials scientist joined the brain drain from US to China",
+     "url": "https://www.scmp.com/news/china/science/article/3378129/why-ex-microsoft-ai-materials-scientist-joined-brain-drain-us-china"
     }
    ],
    "briefs_compartiments": [
@@ -5778,11 +5873,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
@@ -5801,6 +5891,11 @@
      "jour": "2026-12-17",
      "titre": "Arrestation de deux individus transportant des puces Nvidia volées d'une valeur de 200 millions de dollars",
      "url": "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
     }
    ],
    "briefs_compartiments": [
@@ -5854,7 +5949,8 @@
     }
    ],
    "briefs_compartiments": [
-    "sciences-techniques:ia"
+    "sciences-techniques:ia",
+    "sciences-techniques:sorties_modeles"
    ]
   },
   {
@@ -5884,6 +5980,50 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 282",
    "date_prevision": "2026-12-21",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-15",
+     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
+     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
+    },
+    {
+     "jour": "2026-12-20",
+     "titre": "Sanctions européennes contre l'industrie crypto kirghize",
+     "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
+     "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
+    }
+   ],
+   "briefs_compartiments": [
+    "crises-bancaires:cryptomonnaies",
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ]
+  },
+  {
+   "id": "47302",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many additional US states will enter litigation against Kalshi or Polymarket during December 2026?",
+   "url": "https://www.metaculus.com/questions/47051",
+   "echeance": "2027-01-01",
+   "prevision_texte": "1 (56%)",
+   "date_prevision": "2026-12-22",
    "statut": "ouverte"
   },
   {
@@ -5899,14 +6039,19 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -5939,14 +6084,19 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -5967,11 +6117,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
@@ -5990,6 +6135,11 @@
      "jour": "2026-12-17",
      "titre": "Arrestation de deux individus transportant des puces Nvidia volées d'une valeur de 200 millions de dollars",
      "url": "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
     }
    ],
    "briefs_compartiments": [
@@ -6012,14 +6162,19 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -6040,11 +6195,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
@@ -6063,6 +6213,11 @@
      "jour": "2026-12-17",
      "titre": "Arrestation de deux individus transportant des puces Nvidia volées d'une valeur de 200 millions de dollars",
      "url": "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
     }
    ],
    "briefs_compartiments": [
@@ -6085,11 +6240,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
@@ -6108,6 +6258,11 @@
      "jour": "2026-12-20",
      "titre": "Fin du programme pakistanais de subventions aux carburants",
      "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
     }
    ],
    "briefs_compartiments": [
@@ -6142,14 +6297,19 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -6284,6 +6444,18 @@
    "echeance": "2027-01-05",
    "prevision_texte": "48 (37%)",
    "date_prevision": "2026-11-25",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47303",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?",
+   "url": "https://www.metaculus.com/questions/47052",
+   "echeance": "2027-01-05",
+   "prevision_texte": "Google (49%)",
+   "date_prevision": "2026-12-22",
    "statut": "ouverte"
   },
   {
@@ -6440,6 +6612,7 @@
     }
    ],
    "briefs_compartiments": [
+    "inflation-mondiale:banques_centrales",
     "politique-interieure:gouvernement"
    ]
   },
@@ -6498,29 +6671,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Blocage britannique sur la candidature émiratie soutenue par Washington à l'ONU",
-     "url": "https://elpais.com/internacional/2026-12-13/lana-nusseibeh-la-candidata-emirati-de-trump-a-la-onu-manchada-por-la-guerra-de-sudan.html"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Le PPP préconise une commission vérité et réconciliation pour stabiliser la vie politique pakistanaise",
-     "url": "https://www.dawn.com/news/2051109/ppp-seeks-truth-reconciliation-commission-for-political-stability"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Trump évoque un possible durcissement des opérations militaires contre l'Iran",
-     "url": "https://tass.com/world/2234363"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Tensions entre l'Iran et les États-Unis",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Prévisions de rencontres accrues entre Xi Jinping et Donald Trump en 2026",
      "url": "https://legrandcontinent.eu/fr/2026/12/14/xi-devrait-voir-trump-plus-souvent-que-poutine-en-2026/"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "US Congress passes bill to lift ban on supersonic air travel",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "PPP meets opposition leaders, extends invitation to join electoral reforms committee",
+     "url": "https://www.dawn.com/news/2051213/ppp-meets-opposition-leaders-extends-invitation-to-join-electoral-reforms-committee"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Négociations commerciales entre l'Inde et les États-Unis",
+     "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Risque d'opération militaire américaine à Cuba avant fin 2024",
+     "url": "https://legrandcontinent.eu/fr/2026/12/15/trump-va-t-il-lancer-une-operation-a-cuba-dici-la-fin-de-lannee/"
     }
    ],
    "briefs_compartiments": [
@@ -6563,29 +6736,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin à 88 ans",
-     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Mobilisation ordonnée par Xi Jinping après un séisme meurtrier au Gansu",
-     "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Décès de l'ancien Premier ministre canadien Paul Martin",
-     "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "L'Association de la presse étrangère réclame l'accès des médias internationaux à Gaza",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-press-association-calls-eisenkot-allow-foreign-journalists-gaza"
-    },
-    {
      "jour": "2026-12-15",
      "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
      "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
+     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
+     "url": "https://tass.com/world/2235037"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
+     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Tariffs vs open trade: Trump, Xi set out competing visions before Tuesday meeting",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting"
     }
    ],
    "briefs_compartiments": [
@@ -6594,9 +6767,9 @@
   }
  ],
  "cheminement": {
-  "releves": 121,
+  "releves": 123,
   "releves_ecartes": 5,
-  "questions_relevees": 135,
+  "questions_relevees": 137,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -6609,10 +6782,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00042,
+    "cout_par_question": 0.00041,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0052
+    "part": 0.0051
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -6624,10 +6797,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00719,
+    "cout_par_question": 0.00708,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0891
+    "part": 0.0886
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -6652,10 +6825,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00214,
+    "cout_par_question": 0.0021,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0265
+    "part": 0.0263
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -6667,10 +6840,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00327,
+    "cout_par_question": 0.00322,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0405
+    "part": 0.0403
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -6682,10 +6855,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.01349,
+    "cout_par_question": 0.01329,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1672
+    "part": 0.1663
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -6699,10 +6872,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00336,
-    "appels_par_question": 2.6,
+    "cout_par_question": 0.00331,
+    "appels_par_question": 2.5,
     "prix_inconnu": false,
-    "part": 0.0416
+    "part": 0.0414
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -6728,10 +6901,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00127,
+    "cout_par_question": 0.00125,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0157
+    "part": 0.0156
    },
    {
     "cle": "alphabet_bot._critique",
@@ -6757,10 +6930,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00058,
+    "cout_par_question": 0.00057,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.0072
+    "part": 0.0071
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -6775,10 +6948,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00165,
+    "cout_par_question": 0.00163,
     "appels_par_question": 1.4,
     "prix_inconnu": false,
-    "part": 0.0205
+    "part": 0.0204
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -6790,7 +6963,7 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00083,
+    "cout_par_question": 0.00082,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
     "part": 0.0103
@@ -6807,10 +6980,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00094,
+    "cout_par_question": 0.00093,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0117
+    "part": 0.0116
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -6820,10 +6993,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03659,
+    "cout_par_question": 0.03649,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.4535
+    "part": 0.4566
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -6834,10 +7007,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00162,
+    "cout_par_question": 0.00159,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0201
+    "part": 0.0199
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -6849,10 +7022,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00364,
+    "cout_par_question": 0.00359,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0451
+    "part": 0.0449
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -6863,10 +7036,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00086,
+    "cout_par_question": 0.00085,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0107
+    "part": 0.0106
    },
    {
     "cle": "main.run_research",
@@ -6878,7 +7051,7 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00047,
+    "cout_par_question": 0.00046,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
     "part": 0.0058
@@ -6893,10 +7066,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00183,
+    "cout_par_question": 0.0018,
     "appels_par_question": 0.9,
     "prix_inconnu": false,
-    "part": 0.0227
+    "part": 0.0225
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -6909,7 +7082,7 @@
     "cout_par_question": 2e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0002
+    "part": 0.0003
    },
    {
     "cle": "alphabet_pipeline.nouveau_depart_ombre",
@@ -6966,11 +7139,11 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0807,
+  "cout_modele_par_question": 0.0799,
   "cout_par_question": {
-   "moyenne": 0.0969,
-   "moyenne_comptee_avant_correction": 0.1512,
-   "n": 242,
+   "moyenne": 0.0964,
+   "moyenne_comptee_avant_correction": 0.1502,
+   "n": 244,
    "lignes_corrigees": 111
   },
   "decision": {
@@ -6986,7 +7159,7 @@
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 129,
+    "adresses du texte": 131,
     "keenable": 30
    },
    "recherches_classe_reference": {
@@ -7333,14 +7506,23 @@
  },
  "bancs": {
   "angles_morts": {
-   "genere_le": "2026-12-21",
-   "questions_ouvertes": 145,
+   "genere_le": "2026-12-22",
+   "questions_ouvertes": 142,
    "etats": {
-    "aucune": 117,
+    "aucune": 113,
     "servie": 3,
-    "reconnue depuis la prévision": 25
+    "reconnue depuis la prévision": 25,
+    "reconnue sans servir": 1
    },
-   "pannes": [],
+   "pannes": [
+    {
+     "titre": "How many additional US states will enter litigation against Kalshi or Polymarket during December 2026?",
+     "url": "https://www.metaculus.com/questions/47051",
+     "briques": [
+      "comptage"
+     ]
+    }
+   ],
    "depuis_la_prevision": [
     {
      "titre": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
@@ -7547,7 +7729,7 @@
     {
      "type": "binaire",
      "forme": "autre",
-     "questions": 16,
+     "questions": 15,
      "exemples": [
       "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
       "Will Senegal's National Assembly be dissolved before January 1, 2027?",
@@ -7557,7 +7739,7 @@
     {
      "type": "numerique",
      "forme": "autre",
-     "questions": 15,
+     "questions": 14,
      "exemples": [
       "What will net outlays by the US government be in millions of dollars in FY 2028?",
       "What will be Donald Trump's net approval on December 31, 2026?",
@@ -7567,7 +7749,7 @@
     {
      "type": "numerique",
      "forme": "prix ou rendement",
-     "questions": 15,
+     "questions": 14,
      "exemples": [
       "What will Moderna's closing stock price be on December 31, 2026?",
       "What will be the Italian 10Y Bond Yield on December 30, 2026?",
@@ -7670,8 +7852,8 @@
    "lecture_au_plus_tard": "2027-06-30"
   },
   "dossiers": {
-   "previsions": 28,
-   "resolutions": 1,
+   "previsions": 43,
+   "resolutions": 2,
    "palier": "100 à 250 résolutions"
   }
  }
