@@ -1,24 +1,24 @@
 {
- "genere_le": "2026-12-22T19:21+00:00",
+ "genere_le": "2026-12-23T07:20+00:00",
  "stats": {
-  "questions": 254,
-  "binaires": 101,
-  "ouvertes": 144,
-  "a_relever": 15,
-  "resolues": 95,
-  "resolues_binaires": 40,
-  "taux_reussite": 0.625,
-  "brier_moyen": 0.234,
-  "score_reference_moyen": 0.623,
+  "questions": 257,
+  "binaires": 104,
+  "ouvertes": 145,
+  "a_relever": 13,
+  "resolues": 99,
+  "resolues_binaires": 42,
+  "taux_reussite": 0.619,
+  "brier_moyen": 0.231,
+  "score_reference_moyen": 2.162,
   "avec_brique": 7,
   "source_prevision": "valeur réellement postée (valeur_postee.py)",
   "prochaine_echeance": "2026-12-23",
   "calibration": [
    {
     "tranche": "0-20 %",
-    "n": 9,
-    "prevision_moyenne": 0.127,
-    "part_oui": 0.333
+    "n": 10,
+    "prevision_moyenne": 0.12,
+    "part_oui": 0.3
    },
    {
     "tranche": "20-40 %",
@@ -28,9 +28,9 @@
    },
    {
     "tranche": "40-60 %",
-    "n": 6,
-    "prevision_moyenne": 0.442,
-    "part_oui": 0.333
+    "n": 7,
+    "prevision_moyenne": 0.439,
+    "part_oui": 0.429
    },
    {
     "tranche": "60-80 %",
@@ -79,9 +79,9 @@
   },
   "par_brique": {
    "sans brique (prévision du bot)": {
-    "n": 37,
-    "taux_reussite": 0.649,
-    "score_reference_moyen": 9.195
+    "n": 39,
+    "taux_reussite": 0.641,
+    "score_reference_moyen": 10.413
    },
    "accords (guerres, rencontres, justice…)": {
     "n": 2,
@@ -2359,7 +2359,8 @@
    "echeance": "2026-12-18",
    "prevision_texte": ">$37.00 and <$39.00 (56%)",
    "date_prevision": "2026-12-05",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": ">$41.00 and <$43.00"
   },
   {
    "id": "47167",
@@ -2539,7 +2540,8 @@
    "echeance": "2026-12-21",
    "prevision_texte": "médiane ≈ 105 000 000",
    "date_prevision": "2026-11-26",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "78001145.0"
   },
   {
    "id": "47030",
@@ -2666,9 +2668,15 @@
      "jour": "2026-12-18",
      "titre": "Rétrospective 2026 des enjeux climatiques et politiques dans les Caraïbes",
      "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Vagues de froid sibérien en Baloutchistan : températures records et perturbations",
+     "url": "https://www.dawn.com/news/2053157/mercury-drops-as-siberian-winds-lash-balochistan"
     }
    ],
    "briefs_compartiments": [
+    "climat-extremes:atmosphere",
     "climat-extremes:tendance"
    ]
   },
@@ -2689,11 +2697,6 @@
    "date_prevision": "2026-12-14",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
     {
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
@@ -2832,7 +2835,11 @@
    "echeance": "2026-12-25",
    "prevision": 0.42,
    "date_prevision": "2026-12-04",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.3364,
+   "score_reference": -25.2
   },
   {
    "id": "47197",
@@ -2891,6 +2898,11 @@
      "jour": "2026-12-19",
      "titre": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
      "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Earthquake of magnitude 3.9 strikes Afghanistan",
+     "url": "https://www.thehindu.com/news/international/earthquake-of-magnitude-39-strikes-afghanistan/article71840366.ece"
     }
    ],
    "briefs_compartiments": [
@@ -2925,9 +2937,15 @@
      "jour": "2026-12-18",
      "titre": "Rétrospective 2026 des enjeux climatiques et politiques dans les Caraïbes",
      "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Vagues de froid sibérien en Baloutchistan : températures records et perturbations",
+     "url": "https://www.dawn.com/news/2053157/mercury-drops-as-siberian-winds-lash-balochistan"
     }
    ],
    "briefs_compartiments": [
+    "climat-extremes:atmosphere",
     "climat-extremes:tendance"
    ]
   },
@@ -2944,16 +2962,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "‘Not all Russian tourists are spies’: Italian Foreign Minister Antonio Tajani opposes a total EU ban on tourist visas for Russians",
-     "url": "https://meduza.io/en/news/2026/12/14/not-all-russian-tourists-are-spies-italian-foreign-minister-antonio-tajani-opposes-a-total-eu-ban-on-tourist-visas-for-russians"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "PPP meets opposition leaders, extends invitation to join electoral reforms committee",
-     "url": "https://www.dawn.com/news/2051213/ppp-meets-opposition-leaders-extends-invitation-to-join-electoral-reforms-committee"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Plea seeking framework for ‘administrative devolution’ filed in FCC",
      "url": "https://www.dawn.com/news/2051423/plea-seeking-framework-for-administrative-devolution-filed-in-fcc"
@@ -2967,6 +2975,16 @@
      "jour": "2026-12-17",
      "titre": "Electoral rolls frozen in 21 Punjab districts until local govt polls on Feb 7",
      "url": "https://www.dawn.com/news/2051658/electoral-rolls-frozen-in-21-punjab-districts-until-local-govt-polls-on-feb-7"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "EU confirms postponing approval of additional funding program for Kiev to January",
+     "url": "https://tass.com/world/2236561"
+    },
+    {
+     "jour": "2026-12-19",
+     "titre": "L'Europe pointe un contrôle insuffisant sur la gestation pour autrui en Géorgie",
+     "url": "https://www.occrp.org/en/news/council-of-europe-flags-weak-oversight-in-georgias-surrogacy-boom"
     }
    ],
    "briefs_compartiments": [
@@ -3029,11 +3047,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Opération roumaine contre un groupe cybercriminel lié à une vaste extorsion",
-     "url": "https://www.occrp.org/en/news/romania-targets-cybercrime-group-behind-355-million-euro-in-extortion"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Angela Minayo détaille les défis des communautés numériques au Kenya",
      "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/"
@@ -3052,6 +3065,11 @@
      "jour": "2026-12-17",
      "titre": "Experts react: Why officials aren’t ruling out ‘sabotage’ after Serbia’s explosion",
      "url": "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Poland’s largest energy company hit by major cyberattack ‘from the east,’ forcing closure of all its gas stations in Lithuania",
+     "url": "https://meduza.io/en/news/2026/12/17/poland-s-largest-energy-company-hit-by-major-cyberattack-from-the-east-forcing-closure-of-all-its-gas-stations-in-lithuania"
     }
    ],
    "briefs_compartiments": [
@@ -3085,6 +3103,11 @@
      "jour": "2026-12-19",
      "titre": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
      "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Earthquake of magnitude 3.9 strikes Afghanistan",
+     "url": "https://www.thehindu.com/news/international/earthquake-of-magnitude-39-strikes-afghanistan/article71840366.ece"
     }
    ],
    "briefs_compartiments": [
@@ -3109,11 +3132,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
@@ -3132,9 +3150,15 @@
      "jour": "2026-12-17",
      "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
+    "sciences-techniques:attentes",
     "sciences-techniques:ia",
     "sciences-techniques:sorties_modeles"
    ]
@@ -3169,29 +3193,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Prévisions de rencontres accrues entre Xi Jinping et Donald Trump en 2026",
-     "url": "https://legrandcontinent.eu/fr/2026/12/14/xi-devrait-voir-trump-plus-souvent-que-poutine-en-2026/"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "US Congress passes bill to lift ban on supersonic air travel",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "‘Not all Russian tourists are spies’: Italian Foreign Minister Antonio Tajani opposes a total EU ban on tourist visas for Russians",
-     "url": "https://meduza.io/en/news/2026/12/14/not-all-russian-tourists-are-spies-italian-foreign-minister-antonio-tajani-opposes-a-total-eu-ban-on-tourist-visas-for-russians"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "PPP meets opposition leaders, extends invitation to join electoral reforms committee",
-     "url": "https://www.dawn.com/news/2051213/ppp-meets-opposition-leaders-extends-invitation-to-join-electoral-reforms-committee"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Négociations commerciales entre l'Inde et les États-Unis",
      "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Risque d'opération militaire américaine à Cuba avant fin 2024",
+     "url": "https://legrandcontinent.eu/fr/2026/12/15/trump-va-t-il-lancer-une-operation-a-cuba-dici-la-fin-de-lannee/"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Plea seeking framework for ‘administrative devolution’ filed in FCC",
+     "url": "https://www.dawn.com/news/2051423/plea-seeking-framework-for-administrative-devolution-filed-in-fcc"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
+     "url": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Trump criticizes Zelensky’s leadership, says Kiev not seeking peace despite losing ground",
+     "url": "https://tass.com/world/2235861"
     }
    ],
    "briefs_compartiments": [
@@ -3241,11 +3265,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
-     "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "WHO boss again visits Ebola-hit DRC as violence hinders response",
      "url": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response"
@@ -3254,11 +3273,17 @@
      "jour": "2026-12-22",
      "titre": "Détection de trois cas de MERS-CoV en Chine, dont un décès",
      "url": "https://fr.hespress.com/501334-chine-trois-cas-de-coronavirus-mers-detectes-dont-un-mortel-selon-loms.html"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Quarantaine de plus de 70 personnes à Bâle après une épidémie de rougeole",
+     "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
     "epidemies:agent",
-    "epidemies:autorites"
+    "epidemies:autorites",
+    "epidemies:malades"
    ]
   },
   {
@@ -3302,11 +3327,6 @@
    "date_prevision": "2026-12-15",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-15",
-     "titre": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
-     "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece"
-    },
     {
      "jour": "2026-12-22",
      "titre": "Détection de trois cas de MERS-CoV en Chine, dont un décès",
@@ -3408,9 +3428,15 @@
      "jour": "2026-12-18",
      "titre": "Rétrospective 2026 des enjeux climatiques et politiques dans les Caraïbes",
      "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Vagues de froid sibérien en Baloutchistan : températures records et perturbations",
+     "url": "https://www.dawn.com/news/2053157/mercury-drops-as-siberian-winds-lash-balochistan"
     }
    ],
    "briefs_compartiments": [
+    "climat-extremes:atmosphere",
     "climat-extremes:tendance"
    ]
   },
@@ -3438,21 +3464,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Une usine de drones liée à l'Ukraine visée par des actes hostiles en Allemagne",
-     "url": "https://defence24.com/industry/ukrainian-drones-produced-in-germany-the-factory-has-been-a-target-since-it-began-cooperation"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-     "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran begins steps to break through US naval blockade — senior security official",
-     "url": "https://tass.com/world/2235021"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
      "url": "https://tass.com/defense/2235867"
@@ -3461,6 +3472,21 @@
      "jour": "2026-12-16",
      "titre": "L'Iran tente de contourner le blocus américain selon Al Jazeera",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
+     "url": "https://meduza.io/en/news/2026/12/15/death-toll-from-ukraine-s-strike-on-the-russian-port-city-of-taganrog-rises-to-17-rostov-governor-yury-slyusar-says"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Inaugural army drone competition held, marking step toward tactical proficiency in modern warfare: ISPR",
+     "url": "https://www.dawn.com/news/2051440/inaugural-army-drone-competition-held-marking-step-toward-tactical-proficiency-in-modern-warfare-ispr"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Appel à assumer la perspective d'une défaite russe en Ukraine",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine/"
     }
    ],
    "briefs_compartiments": [
@@ -3546,11 +3572,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
@@ -3569,6 +3590,11 @@
      "jour": "2026-12-17",
      "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
@@ -3665,9 +3691,15 @@
      "jour": "2026-12-18",
      "titre": "Rétrospective 2026 des enjeux climatiques et politiques dans les Caraïbes",
      "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Vagues de froid sibérien en Baloutchistan : températures records et perturbations",
+     "url": "https://www.dawn.com/news/2053157/mercury-drops-as-siberian-winds-lash-balochistan"
     }
    ],
    "briefs_compartiments": [
+    "climat-extremes:atmosphere",
     "climat-extremes:tendance"
    ]
   },
@@ -3706,16 +3738,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-     "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran begins steps to break through US naval blockade — senior security official",
-     "url": "https://tass.com/world/2235021"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
      "url": "https://tass.com/defense/2235867"
@@ -3729,6 +3751,16 @@
      "jour": "2026-12-17",
      "titre": "Appel à assumer la perspective d'une défaite russe en Ukraine",
      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine/"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "L'armée malienne libère 18 otages chinois enlevés dans des mines",
+     "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Russian actor Marat Basharov’s Israel tour is canceled for ‘technical reasons,’ apparently because of a petition noting that he beat his wives and supports Russia’s invasion of Ukraine",
+     "url": "https://meduza.io/en/feature/2026/12/16/russian-actor-marat-basharov-s-israel-tour-is-canceled-for-technical-reasons-apparently-because-of-a-petition-noting-that-he-beat-his-wives-and-supports-russia-s-invasion-of-ukraine"
     }
    ],
    "briefs_compartiments": [
@@ -3771,16 +3803,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-     "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran begins steps to break through US naval blockade — senior security official",
-     "url": "https://tass.com/world/2235021"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Évacuation obligatoire ordonnée dans plusieurs localités de la région de Zaporijjia",
      "url": "https://meduza.io/en/news/2026/12/16/ukraine-orders-a-mandatory-evacuation-of-komyshuvakha-a-town-in-the-zaporizhzhia-region-where-a-russian-airstrike-killed-more-than-70-people-in-november"
@@ -3794,6 +3816,16 @@
      "jour": "2026-12-16",
      "titre": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
      "url": "https://meduza.io/en/news/2026/12/15/death-toll-from-ukraine-s-strike-on-the-russian-port-city-of-taganrog-rises-to-17-rostov-governor-yury-slyusar-says"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
+     "url": "https://www.dawn.com/news/2051427/balochistan-assembly-unanimously-adopts-resolution-condemning-reko-diq-attack"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Appel à assumer la perspective d'une défaite russe en Ukraine",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine/"
     }
    ],
    "briefs_compartiments": [
@@ -3849,21 +3881,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Opération roumaine contre un groupe cybercriminel lié à une vaste extorsion",
-     "url": "https://www.occrp.org/en/news/romania-targets-cybercrime-group-behind-355-million-euro-in-extortion"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-     "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran begins steps to break through US naval blockade — senior security official",
-     "url": "https://tass.com/world/2235021"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
      "url": "https://tass.com/defense/2235867"
@@ -3872,6 +3889,21 @@
      "jour": "2026-12-16",
      "titre": "Angela Minayo détaille les défis des communautés numériques au Kenya",
      "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
+     "url": "https://meduza.io/en/news/2026/12/15/death-toll-from-ukraine-s-strike-on-the-russian-port-city-of-taganrog-rises-to-17-rostov-governor-yury-slyusar-says"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Cyberattaque majeure au port de Santos en novembre 2026 : impacts financiers et opérationnels",
+     "url": "https://en.mercopress.com/2026/12/16/cyberattack-leaves-brazil-s-main-port-limping-during-several-days-in-november?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Appel à assumer la perspective d'une défaite russe en Ukraine",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine/"
     }
    ],
    "briefs_compartiments": [
@@ -3935,29 +3967,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
-     "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+     "jour": "2026-12-16",
+     "titre": "Évacuation obligatoire ordonnée dans plusieurs localités de la région de Zaporijjia",
+     "url": "https://meduza.io/en/news/2026/12/16/ukraine-orders-a-mandatory-evacuation-of-komyshuvakha-a-town-in-the-zaporizhzhia-region-where-a-russian-airstrike-killed-more-than-70-people-in-november"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Putin tells G20 the war in Ukraine is 'not an illegal invasion'",
-     "url": "https://en.mercopress.com/2026/12/14/putin-tells-g20-the-war-in-ukraine-is-not-an-illegal-invasion?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-16",
+     "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
+     "url": "https://tass.com/defense/2235867"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-     "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
+     "jour": "2026-12-16",
+     "titre": "Putin réaffirme son rejet de toute négociation de paix lors du G20",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "U.S. President Trump says Vladimir Putin agreed to Ukraine holiday ceasefires, prisoner swap",
-     "url": "https://www.thehindu.com/news/international/us-president-trump-says-vladimir-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap/article71815252.ece"
+     "jour": "2026-12-16",
+     "titre": "Un accord de paix en Ukraine pourrait accroître la menace russe aux frontières baltes",
+     "url": "https://ukdefencejournal.org.uk/ukraine-peace-deal-would-bring-peak-russian-threat/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Work with Europe, Kiev’s legitimacy confirmation, Miami signal: Putin’s comment",
-     "url": "https://tass.com/politics/2235025"
+     "jour": "2026-12-16",
+     "titre": "Bloomberg: Putin confident Russia will capture Ukraine’s Donbas by June 2027, will be ready for peace talks after that",
+     "url": "https://meduza.io/en/news/2026/12/16/bloomberg-putin-confident-russia-will-capture-ukraine-s-donbas-by-june-2027-will-be-ready-for-peace-talks-after-that"
     }
    ],
    "briefs_compartiments": [
@@ -3984,29 +4016,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "US Congress passes bill to lift ban on supersonic air travel",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "‘Great improvement’ being reported in KP’s security situation, PM tells apex committee meeting in Peshawar",
-     "url": "https://www.dawn.com/news/2051170/great-improvement-being-reported-in-kps-security-situation-pm-tells-apex-committee-meeting-in-peshawar"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-     "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran begins steps to break through US naval blockade — senior security official",
-     "url": "https://tass.com/world/2235021"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
      "url": "https://tass.com/defense/2235867"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
+     "url": "https://meduza.io/en/news/2026/12/15/death-toll-from-ukraine-s-strike-on-the-russian-port-city-of-taganrog-rises-to-17-rostov-governor-yury-slyusar-says"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
+     "url": "https://www.dawn.com/news/2051427/balochistan-assembly-unanimously-adopts-resolution-condemning-reko-diq-attack"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Plea seeking framework for ‘administrative devolution’ filed in FCC",
+     "url": "https://www.dawn.com/news/2051423/plea-seeking-framework-for-administrative-devolution-filed-in-fcc"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Israel’s new government launches inquiry into October 7 security lapses",
+     "url": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece"
     }
    ],
    "briefs_compartiments": [
@@ -4121,11 +4153,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
@@ -4144,9 +4171,15 @@
      "jour": "2026-12-17",
      "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
+    "sciences-techniques:attentes",
     "sciences-techniques:ia",
     "sciences-techniques:sorties_modeles"
    ]
@@ -4172,6 +4205,11 @@
      "jour": "2026-12-18",
      "titre": "Risques accrus d'inondations en Indonésie après les feux de forêt",
      "url": "https://www.scmp.com/week-asia/health-environment/article/3378524/forest-fires-raise-flooding-risks-indonesia-officials-urge-mitigation-steps"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "35 mineurs piégés en Bolivie après des inondations liées à El Niño",
+     "url": "https://www.thehindu.com/news/international/bolivia-says-miners-trapped-after-deadly-el-nino-floods/article71846852.ece"
     }
    ],
    "briefs_compartiments": [
@@ -4203,11 +4241,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
@@ -4226,9 +4259,15 @@
      "jour": "2026-12-17",
      "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
+    "sciences-techniques:attentes",
     "sciences-techniques:ia",
     "sciences-techniques:recherche"
    ]
@@ -4258,11 +4297,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
@@ -4281,9 +4315,15 @@
      "jour": "2026-12-17",
      "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
+    "sciences-techniques:attentes",
     "sciences-techniques:ia"
    ]
   },
@@ -4328,11 +4368,6 @@
    "date_prevision": "2026-11-27",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
     {
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
@@ -4380,6 +4415,11 @@
      "jour": "2026-12-22",
      "titre": "Le Conseil de sécurité recommande Catherine Pollard pour diriger l'ONU par intérim",
      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Nations Unies : nomination de Catherine Pollard comme Secrétaire générale par intérim",
+     "url": "https://burkina24.com/2026/12/22/nations-unies-catherine-pollard-nomme-au-poste-de-secretaire-generale-par-interim/"
     }
    ],
    "briefs_compartiments": [
@@ -4520,16 +4560,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
-     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Govt comes under fire in Senate over rising poverty, inflation",
-     "url": "https://www.dawn.com/news/2051203/govt-comes-under-fire-in-senate-over-rising-poverty-inflation"
-    },
-    {
      "jour": "2026-12-19",
      "titre": "Effondrement du PIB cubain et durcissement des sanctions américaines",
      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
@@ -4538,6 +4568,11 @@
      "jour": "2026-12-21",
      "titre": "Russia to Tighten Rules for Online SIM Purchases – Kommersant",
      "url": "https://www.themoscowtimes.com/2026/12/18/russia-to-tighten-rules-for-online-sim-purchases-kommersant-a812569"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
+     "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years"
     }
    ],
    "briefs_compartiments": [
@@ -4569,29 +4604,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
-     "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+     "jour": "2026-12-16",
+     "titre": "Négociations commerciales entre l'Inde et les États-Unis",
+     "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
-     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-16",
+     "titre": "Putin réaffirme son rejet de toute négociation de paix lors du G20",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
-     "url": "https://tass.com/world/2235037"
+     "jour": "2026-12-16",
+     "titre": "Risque d'opération militaire américaine à Cuba avant fin 2024",
+     "url": "https://legrandcontinent.eu/fr/2026/12/15/trump-va-t-il-lancer-une-operation-a-cuba-dici-la-fin-de-lannee/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Prévisions de rencontres accrues entre Xi Jinping et Donald Trump en 2026",
-     "url": "https://legrandcontinent.eu/fr/2026/12/14/xi-devrait-voir-trump-plus-souvent-que-poutine-en-2026/"
+     "jour": "2026-12-16",
+     "titre": "Kremlin Says Europe’s Criticism of Putin at G20 Shows Its Refusal to Compromise",
+     "url": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
-     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+     "jour": "2026-12-16",
+     "titre": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
+     "url": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece"
     }
    ],
    "briefs_compartiments": [
@@ -4629,29 +4664,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
-     "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+     "jour": "2026-12-16",
+     "titre": "Putin réaffirme son rejet de toute négociation de paix lors du G20",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
-     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-16",
+     "titre": "Kremlin Says Europe’s Criticism of Putin at G20 Shows Its Refusal to Compromise",
+     "url": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
-     "url": "https://tass.com/world/2235037"
+     "jour": "2026-12-17",
+     "titre": "Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces",
+     "url": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
-     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+     "jour": "2026-12-18",
+     "titre": "Rejet des exigences russes sur l'ordre de sécurité européen",
+     "url": "https://www.atlanticcouncil.org/dispatches/the-west-must-again-reject-putins-demands-for-a-new-european-security-order/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Tariffs vs open trade: Trump, Xi set out competing visions before Tuesday meeting",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting"
+     "jour": "2026-12-18",
+     "titre": "Manifestations en Tunisie contre Kais Saied lors de l'anniversaire de la révolution",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -4683,11 +4718,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
-     "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece"
-    },
-    {
      "jour": "2026-12-22",
      "titre": "Détection de trois cas de MERS-CoV en Chine, dont un décès",
      "url": "https://fr.hespress.com/501334-chine-trois-cas-de-coronavirus-mers-detectes-dont-un-mortel-selon-loms.html"
@@ -4715,11 +4745,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
@@ -4738,9 +4763,15 @@
      "jour": "2026-12-17",
      "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
+    "sciences-techniques:attentes",
     "sciences-techniques:ia"
    ]
   },
@@ -4756,11 +4787,6 @@
    "date_prevision": "2026-11-23",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-15",
-     "titre": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
-     "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece"
-    },
     {
      "jour": "2026-12-22",
      "titre": "Détection de trois cas de MERS-CoV en Chine, dont un décès",
@@ -4789,11 +4815,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "‘Not all Russian tourists are spies’: Italian Foreign Minister Antonio Tajani opposes a total EU ban on tourist visas for Russians",
-     "url": "https://meduza.io/en/news/2026/12/14/not-all-russian-tourists-are-spies-italian-foreign-minister-antonio-tajani-opposes-a-total-eu-ban-on-tourist-visas-for-russians"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Brésil : refus de signer la Déclaration de Doral du G20 pour des raisons climatiques",
      "url": "https://en.mercopress.com/2026/12/15/brazil-refuses-to-sign-g20-doral-declaration-as-lula-says-summit-ignored-climate?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
@@ -4812,6 +4833,11 @@
      "jour": "2026-12-16",
      "titre": "EU avoids disclosing data on cost of sanctions against Russia to Europe — Lavrov",
      "url": "https://tass.com/politics/2235655"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Lavrov urges to protect power infrastructure from sanctions, terror attacks",
+     "url": "https://tass.com/politics/2235629"
     }
    ],
    "briefs_compartiments": [
@@ -4837,16 +4863,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "US Congress passes bill to lift ban on supersonic air travel",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "PPP meets opposition leaders, extends invitation to join electoral reforms committee",
-     "url": "https://www.dawn.com/news/2051213/ppp-meets-opposition-leaders-extends-invitation-to-join-electoral-reforms-committee"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Plea seeking framework for ‘administrative devolution’ filed in FCC",
      "url": "https://www.dawn.com/news/2051423/plea-seeking-framework-for-administrative-devolution-filed-in-fcc"
@@ -4860,6 +4876,16 @@
      "jour": "2026-12-17",
      "titre": "US Senate passes Chinese car ban until at least 2042",
      "url": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Electoral rolls frozen in 21 Punjab districts until local govt polls on Feb 7",
+     "url": "https://www.dawn.com/news/2051658/electoral-rolls-frozen-in-21-punjab-districts-until-local-govt-polls-on-feb-7"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Républicains contournent le veto de Trump pour publier des documents sur Epstein",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -4932,11 +4958,6 @@
     "le": "2026-11-25"
    },
    "briefs": [
-    {
-     "jour": "2026-12-15",
-     "titre": "‘Not all Russian tourists are spies’: Italian Foreign Minister Antonio Tajani opposes a total EU ban on tourist visas for Russians",
-     "url": "https://meduza.io/en/news/2026/12/14/not-all-russian-tourists-are-spies-italian-foreign-minister-antonio-tajani-opposes-a-total-eu-ban-on-tourist-visas-for-russians"
-    },
     {
      "jour": "2026-12-17",
      "titre": "EU confirms postponing approval of additional funding program for Kiev to January",
@@ -5065,6 +5086,7 @@
     }
    ],
    "briefs_compartiments": [
+    "climat-extremes:atmosphere",
     "climat-extremes:tendance",
     "dirigeants-elus:diplomatie_personnelle"
    ]
@@ -5139,21 +5161,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Une usine de drones liée à l'Ukraine visée par des actes hostiles en Allemagne",
-     "url": "https://defence24.com/industry/ukrainian-drones-produced-in-germany-the-factory-has-been-a-target-since-it-began-cooperation"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-     "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran begins steps to break through US naval blockade — senior security official",
-     "url": "https://tass.com/world/2235021"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Préavis mutuel de 24 heures pour les tirs de missiles entre Moscou et Washington",
      "url": "https://tass.com/defense/2235867"
@@ -5162,6 +5169,21 @@
      "jour": "2026-12-16",
      "titre": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
      "url": "https://meduza.io/en/news/2026/12/15/death-toll-from-ukraine-s-strike-on-the-russian-port-city-of-taganrog-rises-to-17-rostov-governor-yury-slyusar-says"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Inaugural army drone competition held, marking step toward tactical proficiency in modern warfare: ISPR",
+     "url": "https://www.dawn.com/news/2051440/inaugural-army-drone-competition-held-marking-step-toward-tactical-proficiency-in-modern-warfare-ispr"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Appel à assumer la perspective d'une défaite russe en Ukraine",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine/"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "L'Europe cherche une alternative au Patriot et élargit sa coalition anti-missiles balistiques",
+     "url": "https://defence24.com/defence-policy/europe-wants-an-alternative-to-patriot-the-anti-ballistic-missile-coalition-is-expanding"
     }
    ],
    "briefs_compartiments": [
@@ -5183,29 +5205,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
-     "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+     "jour": "2026-12-16",
+     "titre": "Négociations commerciales entre l'Inde et les États-Unis",
+     "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
-     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-16",
+     "titre": "Putin réaffirme son rejet de toute négociation de paix lors du G20",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
-     "url": "https://tass.com/world/2235037"
+     "jour": "2026-12-16",
+     "titre": "Risque d'opération militaire américaine à Cuba avant fin 2024",
+     "url": "https://legrandcontinent.eu/fr/2026/12/15/trump-va-t-il-lancer-une-operation-a-cuba-dici-la-fin-de-lannee/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Prévisions de rencontres accrues entre Xi Jinping et Donald Trump en 2026",
-     "url": "https://legrandcontinent.eu/fr/2026/12/14/xi-devrait-voir-trump-plus-souvent-que-poutine-en-2026/"
+     "jour": "2026-12-16",
+     "titre": "Kremlin Says Europe’s Criticism of Putin at G20 Shows Its Refusal to Compromise",
+     "url": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
-     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+     "jour": "2026-12-16",
+     "titre": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
+     "url": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece"
     }
    ],
    "briefs_compartiments": [
@@ -5265,16 +5287,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "US Congress passes bill to lift ban on supersonic air travel",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "‘Great improvement’ being reported in KP’s security situation, PM tells apex committee meeting in Peshawar",
-     "url": "https://www.dawn.com/news/2051170/great-improvement-being-reported-in-kps-security-situation-pm-tells-apex-committee-meeting-in-peshawar"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
      "url": "https://www.dawn.com/news/2051427/balochistan-assembly-unanimously-adopts-resolution-condemning-reko-diq-attack"
@@ -5288,6 +5300,16 @@
      "jour": "2026-12-16",
      "titre": "Israel’s new government launches inquiry into October 7 security lapses",
      "url": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Fauji Fertiliser not entirely govt-owned, cannot be taxed as public company, SC rules",
+     "url": "https://www.dawn.com/news/2051661/fauji-fertiliser-not-entirely-govt-owned-cannot-be-taxed-as-public-company-sc-rules"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Uruguay favorable aux négociations commerciales Brésil-Canada hors Mercosur",
+     "url": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ],
    "briefs_compartiments": [
@@ -5312,29 +5334,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
-     "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+     "jour": "2026-12-16",
+     "titre": "Putin réaffirme son rejet de toute négociation de paix lors du G20",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
-     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-16",
+     "titre": "Kremlin Says Europe’s Criticism of Putin at G20 Shows Its Refusal to Compromise",
+     "url": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
-     "url": "https://tass.com/world/2235037"
+     "jour": "2026-12-17",
+     "titre": "Israël annonce des mesures contre les agressions visant les citoyens arabes",
+     "url": "https://fr.hespress.com/500643-israel-gadi-eisenkot-promet-de-sevir-contre-les-violences-racistes-visant-les-citoyens-arabes.html"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
-     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+     "jour": "2026-12-17",
+     "titre": "Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces",
+     "url": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Israel strikes Lebanon's Bekaa Valley for first time since September",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-lebanons-bekaa-first-time-september"
+     "jour": "2026-12-18",
+     "titre": "Rejet des exigences russes sur l'ordre de sécurité européen",
+     "url": "https://www.atlanticcouncil.org/dispatches/the-west-must-again-reject-putins-demands-for-a-new-european-security-order/"
     }
    ],
    "briefs_compartiments": [
@@ -5363,10 +5385,16 @@
      "jour": "2026-12-21",
      "titre": "Échec du compte à rebours de lancement de Starship à cause d'une fuite de carburant",
      "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "SpaceX postpones Starship launch for one day due to weather, malfunction — Elon Musk",
+     "url": "https://tass.com/science/2238559"
     }
    ],
    "briefs_compartiments": [
-    "sciences-techniques:recherche"
+    "sciences-techniques:recherche",
+    "soleil-espace:satellites"
    ]
   },
   {
@@ -5421,11 +5449,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
@@ -5444,9 +5467,15 @@
      "jour": "2026-12-17",
      "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
+    "sciences-techniques:attentes",
     "sciences-techniques:ia",
     "sciences-techniques:recherche"
    ]
@@ -5468,11 +5497,6 @@
    "date_prevision": "2026-12-09",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
     {
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
@@ -5540,37 +5564,11 @@
    "echeance": "2027-01-01",
    "prevision": 0.06,
    "date_prevision": "2026-12-09",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-16",
-     "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
-     "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
-    },
-    {
-     "jour": "2026-12-16",
-     "titre": "EFF lance une extension pour bloquer les résumés IA dans les moteurs de recherche",
-     "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai"
-    },
-    {
-     "jour": "2026-12-16",
-     "titre": "Why an ex-Microsoft AI materials scientist joined the brain drain from US to China",
-     "url": "https://www.scmp.com/news/china/science/article/3378129/why-ex-microsoft-ai-materials-scientist-joined-brain-drain-us-china"
-    },
-    {
-     "jour": "2026-12-17",
-     "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
-     "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:ia"
-   ]
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0036,
+   "score_reference": 91.1
   },
   {
    "id": "47192",
@@ -5636,11 +5634,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "PPP meets opposition leaders, extends invitation to join electoral reforms committee",
-     "url": "https://www.dawn.com/news/2051213/ppp-meets-opposition-leaders-extends-invitation-to-join-electoral-reforms-committee"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Plea seeking framework for ‘administrative devolution’ filed in FCC",
      "url": "https://www.dawn.com/news/2051423/plea-seeking-framework-for-administrative-devolution-filed-in-fcc"
@@ -5659,6 +5652,11 @@
      "jour": "2026-12-20",
      "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
      "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Lebanese PM proposes referendum on disarming Hezbollah",
+     "url": "https://tass.com/world/2238563"
     }
    ],
    "briefs_compartiments": [
@@ -5708,29 +5706,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
-     "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+     "jour": "2026-12-16",
+     "titre": "Putin réaffirme son rejet de toute négociation de paix lors du G20",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
-     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-16",
+     "titre": "Kremlin Says Europe’s Criticism of Putin at G20 Shows Its Refusal to Compromise",
+     "url": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
-     "url": "https://tass.com/world/2235037"
+     "jour": "2026-12-17",
+     "titre": "Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces",
+     "url": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
-     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+     "jour": "2026-12-18",
+     "titre": "Rejet des exigences russes sur l'ordre de sécurité européen",
+     "url": "https://www.atlanticcouncil.org/dispatches/the-west-must-again-reject-putins-demands-for-a-new-european-security-order/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Tariffs vs open trade: Trump, Xi set out competing visions before Tuesday meeting",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting"
+     "jour": "2026-12-18",
+     "titre": "Manifestations en Tunisie contre Kais Saied lors de l'anniversaire de la révolution",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -5751,11 +5749,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
@@ -5774,9 +5767,15 @@
      "jour": "2026-12-17",
      "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
+    "sciences-techniques:attentes",
     "sciences-techniques:ia"
    ]
   },
@@ -5797,11 +5796,6 @@
    "date_prevision": "2026-12-13",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-15",
-     "titre": "Conflit entre Tata et Foxconn pour recruter des talents dans la fabrication d'iPhone en Inde",
-     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
     {
      "jour": "2026-12-16",
      "titre": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
@@ -5842,16 +5836,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
@@ -5865,11 +5849,22 @@
      "jour": "2026-12-16",
      "titre": "Why an ex-Microsoft AI materials scientist joined the brain drain from US to China",
      "url": "https://www.scmp.com/news/china/science/article/3378129/why-ex-microsoft-ai-materials-scientist-joined-brain-drain-us-china"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
+     "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
     "crises-bancaires:marches",
     "economie-entreprises:finance_entreprise",
+    "sciences-techniques:attentes",
     "sciences-techniques:ia"
    ]
   },
@@ -5923,16 +5918,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Conflit entre Tata et Foxconn pour recruter des talents dans la fabrication d'iPhone en Inde",
-     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
      "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece"
@@ -5946,6 +5931,11 @@
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
      "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -5973,11 +5963,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
@@ -5996,9 +5981,15 @@
      "jour": "2026-12-17",
      "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
+    "sciences-techniques:attentes",
     "sciences-techniques:ia",
     "sciences-techniques:sorties_modeles"
    ]
@@ -6032,11 +6023,6 @@
    "date_prevision": "2026-12-21",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
     {
      "jour": "2026-12-20",
      "titre": "Sanctions européennes contre l'industrie crypto kirghize",
@@ -6089,11 +6075,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
      "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
@@ -6134,11 +6115,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
      "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
@@ -6167,16 +6143,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Conflit entre Tata et Foxconn pour recruter des talents dans la fabrication d'iPhone en Inde",
-     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
      "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece"
@@ -6190,6 +6156,11 @@
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
      "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -6211,11 +6182,6 @@
    "date_prevision": "2026-12-18",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
     {
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
@@ -6245,16 +6211,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Conflit entre Tata et Foxconn pour recruter des talents dans la fabrication d'iPhone en Inde",
-     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
      "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece"
@@ -6268,6 +6224,11 @@
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
      "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -6290,11 +6251,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
-    {
      "jour": "2026-12-18",
      "titre": "Le Pentagone attribue un contrat pétrolier à un homme d'affaires lié à un schéma présumé de corruption au Kurdistan",
      "url": "https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan"
@@ -6313,6 +6269,11 @@
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
      "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources"
     }
    ],
    "briefs_compartiments": [
@@ -6347,11 +6308,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
      "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
@@ -6380,11 +6336,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "PPP meets opposition leaders, extends invitation to join electoral reforms committee",
-     "url": "https://www.dawn.com/news/2051213/ppp-meets-opposition-leaders-extends-invitation-to-join-electoral-reforms-committee"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Plea seeking framework for ‘administrative devolution’ filed in FCC",
      "url": "https://www.dawn.com/news/2051423/plea-seeking-framework-for-administrative-devolution-filed-in-fcc"
@@ -6403,6 +6354,11 @@
      "jour": "2026-12-19",
      "titre": "German politician says Zelensky not inclined to engage in peace talks",
      "url": "https://tass.com/world/2238205"
+    },
+    {
+     "jour": "2026-12-20",
+     "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
+     "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
     }
    ],
    "briefs_compartiments": [
@@ -6429,21 +6385,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "China law firm claims lawyer died of exhaustion after months of AI-fuelled client harassment",
-     "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378049/china-law-firm-claims-lawyer-died-exhaustion-after-months-ai-fuelled-client-harassment"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "US Congress passes bill to lift ban on supersonic air travel",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Moscow man fined for ‘discrediting’ the army with a poop emoji 💩",
-     "url": "https://meduza.io/en/news/2026/12/14/moscow-man-fined-for-discrediting-the-army-with-a-poop-emoji"
-    },
-    {
      "jour": "2026-12-17",
      "titre": "Vote d'impeachment contre Sara Duterte aux Philippines : incertitudes avant le scrutin",
      "url": "https://www.scmp.com/week-asia/politics/article/3378370/will-philippines-impeachment-voting-sara-duterte-see-last-minute-drama"
@@ -6452,6 +6393,21 @@
      "jour": "2026-12-17",
      "titre": "US Senate passes Chinese car ban until at least 2042",
      "url": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Républicains contournent le veto de Trump pour publier des documents sur Epstein",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Procès Bolloré : quatre ans de prison avec sursis requis pour corruption au Togo",
+     "url": "https://fr.allafrica.com/stories/202612170201.html"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "US lawmakers vote to ban Chinese car imports, pending Trump’s signature",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump"
     }
    ],
    "briefs_compartiments": [
@@ -6506,7 +6462,38 @@
    "echeance": "2027-01-05",
    "prevision_texte": "Google (49%)",
    "date_prevision": "2026-12-22",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-16",
+     "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
+     "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "EFF lance une extension pour bloquer les résumés IA dans les moteurs de recherche",
+     "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Why an ex-Microsoft AI materials scientist joined the brain drain from US to China",
+     "url": "https://www.scmp.com/news/china/science/article/3378129/why-ex-microsoft-ai-materials-scientist-joined-brain-drain-us-china"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
+     "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    }
+   ],
+   "briefs_compartiments": [
+    "sciences-techniques:ia",
+    "sciences-techniques:recherche"
+   ]
   },
   {
    "id": "47304",
@@ -6543,6 +6530,88 @@
    "statut": "ouverte"
   },
   {
+   "id": "47305",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-23",
+     0.07
+    ]
+   ],
+   "titre": "Will Anthropic make a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available before January 7, 2027?",
+   "url": "https://www.metaculus.com/questions/47054",
+   "echeance": "2027-01-07",
+   "prevision": 0.07,
+   "date_prevision": "2026-12-23",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-16",
+     "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
+     "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "EFF lance une extension pour bloquer les résumés IA dans les moteurs de recherche",
+     "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Why an ex-Microsoft AI materials scientist joined the brain drain from US to China",
+     "url": "https://www.scmp.com/news/china/science/article/3378129/why-ex-microsoft-ai-materials-scientist-joined-brain-drain-us-china"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "L'EFF s'oppose aux restrictions d'OpenAI et Anthropic sur la recherche cryptographique",
+     "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Vers une vérification internationale de l'intelligence artificielle pour les nations secondaires",
+     "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    }
+   ],
+   "briefs_compartiments": [
+    "sciences-techniques:attentes",
+    "sciences-techniques:ia",
+    "sciences-techniques:sorties_modeles"
+   ]
+  },
+  {
+   "id": "47306",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-23",
+     0.42
+    ]
+   ],
+   "titre": "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?",
+   "url": "https://www.metaculus.com/questions/47055",
+   "echeance": "2027-01-07",
+   "prevision": 0.42,
+   "date_prevision": "2026-12-23",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-16",
+     "titre": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
+     "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Arrestation de deux individus transportant des puces Nvidia volées d'une valeur de 200 millions de dollars",
+     "url": "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
+    }
+   ],
+   "briefs_compartiments": [
+    "economie-entreprises:entreprises",
+    "sciences-techniques:calcul"
+   ]
+  },
+  {
    "id": "47206",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -6557,6 +6626,23 @@
    "echeance": "2027-01-08",
    "prevision": 0.35,
    "date_prevision": "2026-12-16",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47307",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-23",
+     0.03
+    ]
+   ],
+   "titre": "Will the Ninth Circuit issue its decision in xAI's appeal challenging California's AB 2013 (generative-AI training-data transparency law) before January 8, 2027?",
+   "url": "https://www.metaculus.com/questions/47056",
+   "echeance": "2027-01-08",
+   "prevision": 0.03,
+   "date_prevision": "2026-12-23",
    "statut": "ouverte"
   },
   {
@@ -6597,16 +6683,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "China law firm claims lawyer died of exhaustion after months of AI-fuelled client harassment",
-     "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378049/china-law-firm-claims-lawyer-died-exhaustion-after-months-ai-fuelled-client-harassment"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Moscow man fined for ‘discrediting’ the army with a poop emoji 💩",
-     "url": "https://meduza.io/en/news/2026/12/14/moscow-man-fined-for-discrediting-the-army-with-a-poop-emoji"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Ghana : adoption d’un projet de loi anti-LGBT+ renforçant les peines et ciblant les associations",
      "url": "https://lefaso.net/Ghana-Le-Parlement-durcit-la-legislation-contre-l-homosexualite-et-vise-les"
@@ -6620,6 +6696,16 @@
      "jour": "2026-12-17",
      "titre": "Israël annonce des mesures contre les agressions visant les citoyens arabes",
      "url": "https://fr.hespress.com/500643-israel-gadi-eisenkot-promet-de-sevir-contre-les-violences-racistes-visant-les-citoyens-arabes.html"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "FCC moved for release of 114 JUI-F workers, supporters detained under MPO",
+     "url": "https://www.dawn.com/news/2051680/fcc-moved-for-release-of-114-jui-f-workers-supporters-detained-under-mpo"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Procès Bolloré : quatre ans de prison avec sursis requis pour corruption au Togo",
+     "url": "https://fr.allafrica.com/stories/202612170201.html"
     }
    ],
    "briefs_compartiments": [
@@ -6653,16 +6739,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "US Congress passes bill to lift ban on supersonic air travel",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "‘Great improvement’ being reported in KP’s security situation, PM tells apex committee meeting in Peshawar",
-     "url": "https://www.dawn.com/news/2051170/great-improvement-being-reported-in-kps-security-situation-pm-tells-apex-committee-meeting-in-peshawar"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
      "url": "https://www.dawn.com/news/2051427/balochistan-assembly-unanimously-adopts-resolution-condemning-reko-diq-attack"
@@ -6676,6 +6752,16 @@
      "jour": "2026-12-16",
      "titre": "Israel’s new government launches inquiry into October 7 security lapses",
      "url": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Fauji Fertiliser not entirely govt-owned, cannot be taxed as public company, SC rules",
+     "url": "https://www.dawn.com/news/2051661/fauji-fertiliser-not-entirely-govt-owned-cannot-be-taxed-as-public-company-sc-rules"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Uruguay favorable aux négociations commerciales Brésil-Canada hors Mercosur",
+     "url": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ],
    "briefs_compartiments": [
@@ -6696,16 +6782,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "US Congress passes bill to lift ban on supersonic air travel",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "‘Great improvement’ being reported in KP’s security situation, PM tells apex committee meeting in Peshawar",
-     "url": "https://www.dawn.com/news/2051170/great-improvement-being-reported-in-kps-security-situation-pm-tells-apex-committee-meeting-in-peshawar"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
      "url": "https://www.dawn.com/news/2051427/balochistan-assembly-unanimously-adopts-resolution-condemning-reko-diq-attack"
@@ -6719,6 +6795,16 @@
      "jour": "2026-12-16",
      "titre": "Israel’s new government launches inquiry into October 7 security lapses",
      "url": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Fauji Fertiliser not entirely govt-owned, cannot be taxed as public company, SC rules",
+     "url": "https://www.dawn.com/news/2051661/fauji-fertiliser-not-entirely-govt-owned-cannot-be-taxed-as-public-company-sc-rules"
+    },
+    {
+     "jour": "2026-12-18",
+     "titre": "Uruguay favorable aux négociations commerciales Brésil-Canada hors Mercosur",
+     "url": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ],
    "briefs_compartiments": [
@@ -6738,21 +6824,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Prévisions de rencontres accrues entre Xi Jinping et Donald Trump en 2026",
-     "url": "https://legrandcontinent.eu/fr/2026/12/14/xi-devrait-voir-trump-plus-souvent-que-poutine-en-2026/"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "US Congress passes bill to lift ban on supersonic air travel",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "PPP meets opposition leaders, extends invitation to join electoral reforms committee",
-     "url": "https://www.dawn.com/news/2051213/ppp-meets-opposition-leaders-extends-invitation-to-join-electoral-reforms-committee"
-    },
-    {
      "jour": "2026-12-16",
      "titre": "Négociations commerciales entre l'Inde et les États-Unis",
      "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"
@@ -6761,6 +6832,21 @@
      "jour": "2026-12-16",
      "titre": "Risque d'opération militaire américaine à Cuba avant fin 2024",
      "url": "https://legrandcontinent.eu/fr/2026/12/15/trump-va-t-il-lancer-une-operation-a-cuba-dici-la-fin-de-lannee/"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Plea seeking framework for ‘administrative devolution’ filed in FCC",
+     "url": "https://www.dawn.com/news/2051423/plea-seeking-framework-for-administrative-devolution-filed-in-fcc"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
+     "url": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Trump criticizes Zelensky’s leadership, says Kiev not seeking peace despite losing ground",
+     "url": "https://tass.com/world/2235861"
     }
    ],
    "briefs_compartiments": [
@@ -6803,29 +6889,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-15",
-     "titre": "Poutine affirme à la G20 que la Russie n'a jamais envahi l'Ukraine",
-     "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
+     "jour": "2026-12-16",
+     "titre": "Putin réaffirme son rejet de toute négociation de paix lors du G20",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "José Antonio Kast marque un an au pouvoir avec 22 % d’approbation et le Chili en récession technique",
-     "url": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-16",
+     "titre": "Kremlin Says Europe’s Criticism of Putin at G20 Shows Its Refusal to Compromise",
+     "url": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "L'Allemagne et l'Occident prêts à des négociations de paix en terrain neutre avec la Russie sur l'Ukraine",
-     "url": "https://tass.com/world/2235037"
+     "jour": "2026-12-17",
+     "titre": "Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces",
+     "url": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Sénégal : le président Faye promulgue le budget 2027 par décret pour obtenir l'aide du FMI",
-     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+     "jour": "2026-12-18",
+     "titre": "Rejet des exigences russes sur l'ordre de sécurité européen",
+     "url": "https://www.atlanticcouncil.org/dispatches/the-west-must-again-reject-putins-demands-for-a-new-european-security-order/"
     },
     {
-     "jour": "2026-12-15",
-     "titre": "Tariffs vs open trade: Trump, Xi set out competing visions before Tuesday meeting",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting"
+     "jour": "2026-12-18",
+     "titre": "Manifestations en Tunisie contre Kais Saied lors de l'anniversaire de la révolution",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -6834,9 +6920,9 @@
   }
  ],
  "cheminement": {
-  "releves": 124,
+  "releves": 127,
   "releves_ecartes": 5,
-  "questions_relevees": 138,
+  "questions_relevees": 141,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -6849,10 +6935,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00041,
+    "cout_par_question": 0.0004,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0052
+    "part": 0.0051
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -6864,10 +6950,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00703,
+    "cout_par_question": 0.00688,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0884
+    "part": 0.0877
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -6892,10 +6978,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00209,
+    "cout_par_question": 0.00204,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0263
+    "part": 0.026
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -6907,10 +6993,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0032,
+    "cout_par_question": 0.00313,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0402
+    "part": 0.0399
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -6922,10 +7008,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.01319,
+    "cout_par_question": 0.01291,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1658
+    "part": 0.1645
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -6939,10 +7025,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00329,
+    "cout_par_question": 0.00322,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.0414
+    "part": 0.041
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -6953,10 +7039,10 @@
      "gpt-5-mini",
      "mistral-small:latest"
     ],
-    "cout_par_question": 5e-05,
+    "cout_par_question": 4e-05,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0006
+    "part": 0.0005
    },
    {
     "cle": "bras_m._prevoir_m",
@@ -6968,10 +7054,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00124,
+    "cout_par_question": 0.00121,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0156
+    "part": 0.0154
    },
    {
     "cle": "alphabet_bot._critique",
@@ -6997,7 +7083,7 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00056,
+    "cout_par_question": 0.00055,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
     "part": 0.007
@@ -7015,10 +7101,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00161,
-    "appels_par_question": 1.4,
+    "cout_par_question": 0.00158,
+    "appels_par_question": 1.3,
     "prix_inconnu": false,
-    "part": 0.0202
+    "part": 0.0201
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -7030,10 +7116,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00081,
+    "cout_par_question": 0.00079,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0102
+    "part": 0.0101
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -7047,10 +7133,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00092,
+    "cout_par_question": 0.0009,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0116
+    "part": 0.0115
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -7060,10 +7146,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03644,
+    "cout_par_question": 0.0363,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.4581
+    "part": 0.4625
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -7074,10 +7160,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00158,
+    "cout_par_question": 0.00155,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0199
+    "part": 0.0198
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -7089,10 +7175,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00356,
+    "cout_par_question": 0.00348,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0448
+    "part": 0.0443
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -7103,7 +7189,7 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00084,
+    "cout_par_question": 0.00083,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
     "part": 0.0106
@@ -7118,10 +7204,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00046,
+    "cout_par_question": 0.00045,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.0058
+    "part": 0.0057
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -7133,10 +7219,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00179,
+    "cout_par_question": 0.00175,
     "appels_par_question": 0.9,
     "prix_inconnu": false,
-    "part": 0.0225
+    "part": 0.0223
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -7163,7 +7249,7 @@
     "cout_par_question": 0.00035,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0044
+    "part": 0.0045
    },
    {
     "cle": "alphabet_bot._lecture_prix",
@@ -7206,38 +7292,38 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0795,
+  "cout_modele_par_question": 0.0785,
   "cout_par_question": {
-   "moyenne": 0.0961,
-   "moyenne_comptee_avant_correction": 0.1497,
-   "n": 245,
+   "moyenne": 0.0953,
+   "moyenne_comptee_avant_correction": 0.1483,
+   "n": 248,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 109,
+   "questions": 112,
    "bras_poste": {
     "modèle seul (bras A)": 29,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 78
+    "modèle guidé par l'alphabet (bras M)": 81
    },
-   "avec_brique": 83
+   "avec_brique": 86
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 132,
+    "adresses du texte": 135,
     "keenable": 30
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 155
+    "keenable": 164
    },
    "puits_sources": {
-    "wayback": 60,
-    "wikipedia": 16,
+    "wayback": 62,
+    "wikipedia": 18,
     "fred": 5,
     "wikidata_poste": 3,
     "federal_register": 5,
@@ -7245,9 +7331,10 @@
     "sanctions_ue": 1,
     "usgs_seismes": 1,
     "gdacs": 1,
-    "dbnomics": 1
+    "dbnomics": 1,
+    "epoch_modeles": 1
    },
-   "questions_avec_puits": 54
+   "questions_avec_puits": 56
   }
  },
  "sante_collectes": {
@@ -7587,10 +7674,10 @@
  },
  "bancs": {
   "angles_morts": {
-   "genere_le": "2026-12-22",
-   "questions_ouvertes": 142,
+   "genere_le": "2026-12-23",
+   "questions_ouvertes": 143,
    "etats": {
-    "aucune": 113,
+    "aucune": 114,
     "servie": 3,
     "reconnue depuis la prévision": 25,
     "reconnue sans servir": 1
@@ -7849,18 +7936,8 @@
     },
     {
      "type": "binaire",
-     "forme": "prix ou rendement",
-     "questions": 7,
-     "exemples": [
-      "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
-      "Will the NASDAQ close below 22,000 during December 2026?",
-      "Will Anthropic's share price fall below $65 before December 22, 2026?"
-     ]
-    },
-    {
-     "type": "binaire",
      "forme": "publication ou annonce",
-     "questions": 7,
+     "questions": 8,
      "exemples": [
       "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
       "Will currency in circulation exceed $2,535 billion in the H.4.1 released December 24, 2026?",
@@ -7885,6 +7962,16 @@
       "What will be the lowest temperature at Summit, Greenland during December 2026?",
       "What percentage of the contiguous United States will have snow cover on Christmas Day 2026?",
       "What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI observations from 05:00 to 23:59 UTC on 24 December 2026?"
+     ]
+    },
+    {
+     "type": "binaire",
+     "forme": "prix ou rendement",
+     "questions": 5,
+     "exemples": [
+      "Will the NASDAQ close below 22,000 during December 2026?",
+      "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
+      "Will the US High Yield Option-Adjusted Spread rise during December 2026?"
      ]
     },
     {
@@ -7943,8 +8030,8 @@
    "lectures": []
   },
   "fait_accompli": {
-   "previsions": 70,
-   "resolutions": 4,
+   "previsions": 84,
+   "resolutions": 5,
    "declenchements_resolus": {
     "fait_accompli": 0,
     "jalons": 0
@@ -7954,8 +8041,8 @@
    "lecture_au_plus_tard": "2027-06-30"
   },
   "dossiers": {
-   "previsions": 43,
-   "resolutions": 2,
+   "previsions": 58,
+   "resolutions": 7,
    "palier": "100 à 250 résolutions"
   }
  }
