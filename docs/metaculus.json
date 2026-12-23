@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-23T09:21+00:00",
+ "genere_le": "2026-12-23T19:21+00:00",
  "stats": {
-  "questions": 257,
-  "binaires": 104,
-  "ouvertes": 145,
+  "questions": 261,
+  "binaires": 107,
+  "ouvertes": 149,
   "a_relever": 13,
   "resolues": 99,
   "resolues_binaires": 42,
@@ -40,8 +40,8 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-22T11:08Z",
-   "autopsies": 40,
+   "calcule_le": "2026-12-23T10:29Z",
+   "autopsies": 42,
    "causes": {
     "pas_de_mise_a_jour": {
      "n": 6,
@@ -52,8 +52,8 @@
      "gain_moyen": -10.2
     },
     "bonne_prevision": {
-     "n": 12,
-     "gain_moyen": 25.2
+     "n": 13,
+     "gain_moyen": 24.1
     },
     "decision_programmee_negligee": {
      "n": 2,
@@ -64,15 +64,15 @@
      "gain_moyen": -16.2
     },
     "information_manquante": {
-     "n": 3,
-     "gain_moyen": -39.4
+     "n": 4,
+     "gain_moyen": -12.4
     }
    },
    "types_de_pistes": {
-    "recherche": 40,
-    "calibration": 40,
+    "recherche": 42,
+    "calibration": 42,
     "autre": 12,
-    "lecture": 24,
+    "lecture": 26,
     "question": 3
    },
    "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
@@ -2839,7 +2839,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.3364,
-   "score_reference": -25.2
+   "score_reference": -25.2,
+   "autopsie": {
+    "cause": "information_manquante",
+    "explication": "Le bot n’a pas intégré les prévisions de baisse du brut qui étaient déjà publiées fin novembre début décembre et qui expliquaient la chute prévue des prix à la pompe. Cette donnée aurait renforcé la probabilité d’un dépassement du seuil.",
+    "fait_decisif": "Prévision de baisse du prix du pétrole brut de 5‑10 $ / baril d’ici mi‑décembre 2026.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Consulter les rapports de prévisions des marchés pétroliers (IEA, EIA) disponibles avant le 4 dec 2026 pour intégrer les attentes de baisse du brut.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Ajuster la pondération des indicateurs de tendance du prix du brut dans le modèle d’évaluation des probabilités.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Prendre en compte les analyses des analystes de l’industrie qui anticipaient une pression à la baisse sur les prix de l’essence dès la mi‑décembre.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.211,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 68.8,
+    "autopsie_le": "2026-12-23T10:29Z"
+   }
   },
   {
    "id": "47197",
@@ -5568,7 +5593,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0036,
-   "score_reference": 91.1
+   "score_reference": 91.1,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "La prévision a correctement estimé la très faible probabilité d’une chute sous 65 $ dans les 13 jours restants et l’événement ne s’est pas produit. Elle a également surpassé le taux de référence de 16 %.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Affiner la pondération des obstacles de marché pour éviter de sous‑estimer légèrement les chances d’un choc majeur.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Surveiller plus tôt les indicateurs de volatilité élevée ou les rumeurs de régulation susceptibles d’impacter fortement le cours.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Intégrer explicitement les niveaux de support historiques proches de 65 $ comme repères supplémentaires.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.155,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 10.7,
+    "autopsie_le": "2026-12-23T10:29Z"
+   }
   },
   {
    "id": "47192",
@@ -6646,6 +6696,69 @@
    "statut": "ouverte"
   },
   {
+   "id": "47308",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many Democratic members-elect will vote for someone other than Hakeem Jeffries or answer “Present” on the first Speaker ballot of the 120th Congress?",
+   "url": "https://www.metaculus.com/questions/47057",
+   "echeance": "2027-01-08",
+   "prevision_texte": "1–2 (37%)",
+   "date_prevision": "2026-12-23",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47489",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-23",
+     0.3
+    ]
+   ],
+   "titre": "Will any Democrat file with the Kentucky Secretary of State to run for Attorney General before the January 8, 2027 filing deadline?",
+   "url": "https://www.metaculus.com/questions/47243",
+   "echeance": "2027-01-08",
+   "prevision": 0.3,
+   "date_prevision": "2026-12-23",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47490",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-23",
+     0.62
+    ]
+   ],
+   "titre": "Will North Korea's Supreme People's Assembly elect a Chairman of its Standing Committee between December 24, 2026 and January 7, 2027?",
+   "url": "https://www.metaculus.com/questions/47244",
+   "echeance": "2027-01-08",
+   "prevision": 0.62,
+   "date_prevision": "2026-12-23",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47491",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-23",
+     0.14
+    ]
+   ],
+   "titre": "Will Levent Alpöge's \"anonymous-for-now\" collaborator on the December 2026 abc conjecture proofs be publicly named between December 24, 2026 and January 7, 2027?",
+   "url": "https://www.metaculus.com/questions/47245",
+   "echeance": "2027-01-08",
+   "prevision": 0.14,
+   "date_prevision": "2026-12-23",
+   "statut": "ouverte"
+  },
+  {
    "id": "43332",
    "type": "binaire",
    "mises_a_jour": 3,
@@ -6920,9 +7033,9 @@
   }
  ],
  "cheminement": {
-  "releves": 127,
+  "releves": 131,
   "releves_ecartes": 5,
-  "questions_relevees": 141,
+  "questions_relevees": 145,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -6935,7 +7048,7 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.0004,
+    "cout_par_question": 0.00039,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
     "part": 0.0051
@@ -6950,10 +7063,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00688,
+    "cout_par_question": 0.00669,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0877
+    "part": 0.0867
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -6966,7 +7079,7 @@
     "cout_par_question": 9e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0011
+    "part": 0.0012
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -6978,10 +7091,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00204,
+    "cout_par_question": 0.00199,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.026
+    "part": 0.0258
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -6993,10 +7106,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00313,
+    "cout_par_question": 0.00304,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0399
+    "part": 0.0394
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -7008,10 +7121,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.01291,
+    "cout_par_question": 0.01256,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1645
+    "part": 0.1628
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -7025,10 +7138,10 @@
      "grok-4.7",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00322,
-    "appels_par_question": 2.6,
+    "cout_par_question": 0.00313,
+    "appels_par_question": 2.7,
     "prix_inconnu": false,
-    "part": 0.041
+    "part": 0.0406
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -7054,10 +7167,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00121,
+    "cout_par_question": 0.00118,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0154
+    "part": 0.0153
    },
    {
     "cle": "alphabet_bot._critique",
@@ -7083,7 +7196,7 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00055,
+    "cout_par_question": 0.00054,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
     "part": 0.007
@@ -7101,10 +7214,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00158,
+    "cout_par_question": 0.00154,
     "appels_par_question": 1.3,
     "prix_inconnu": false,
-    "part": 0.0201
+    "part": 0.02
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -7116,10 +7229,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00079,
+    "cout_par_question": 0.00077,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0101
+    "part": 0.01
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -7133,10 +7246,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.0009,
+    "cout_par_question": 0.00087,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0115
+    "part": 0.0113
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -7146,10 +7259,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.0363,
+    "cout_par_question": 0.03613,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.4625
+    "part": 0.4682
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -7160,10 +7273,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00155,
+    "cout_par_question": 0.00151,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0198
+    "part": 0.0196
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -7175,10 +7288,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00348,
-    "appels_par_question": 0.6,
+    "cout_par_question": 0.00339,
+    "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0443
+    "part": 0.0439
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -7189,10 +7302,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00083,
+    "cout_par_question": 0.0008,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0106
+    "part": 0.0104
    },
    {
     "cle": "main.run_research",
@@ -7204,10 +7317,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00045,
+    "cout_par_question": 0.00043,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.0057
+    "part": 0.0056
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -7219,10 +7332,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00175,
-    "appels_par_question": 0.9,
+    "cout_par_question": 0.0017,
+    "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.0223
+    "part": 0.022
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -7246,10 +7359,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00035,
+    "cout_par_question": 0.00034,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0045
+    "part": 0.0044
    },
    {
     "cle": "alphabet_bot._lecture_prix",
@@ -7290,42 +7403,55 @@
     "appels_par_question": 0.0,
     "prix_inconnu": true,
     "part": 0.0
+   },
+   {
+    "cle": "alphabet_pipeline.relancer_angles_morts",
+    "etape": "alphabet_pipeline.relancer_angles_morts",
+    "phase": "autre",
+    "nature": "modèle",
+    "modeles": [
+     "deepseek-v4-pro:cloud"
+    ],
+    "cout_par_question": 0.0,
+    "appels_par_question": 0.0,
+    "prix_inconnu": true,
+    "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0785,
+  "cout_modele_par_question": 0.0772,
   "cout_par_question": {
-   "moyenne": 0.0953,
-   "moyenne_comptee_avant_correction": 0.1483,
-   "n": 248,
+   "moyenne": 0.0943,
+   "moyenne_comptee_avant_correction": 0.1464,
+   "n": 252,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 112,
+   "questions": 115,
    "bras_poste": {
     "modèle seul (bras A)": 29,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 81
+    "modèle guidé par l'alphabet (bras M)": 84
    },
-   "avec_brique": 86
+   "avec_brique": 89
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 135,
+    "adresses du texte": 139,
     "keenable": 30
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 164
+    "keenable": 173
    },
    "puits_sources": {
-    "wayback": 62,
-    "wikipedia": 18,
+    "wayback": 63,
+    "wikipedia": 19,
     "fred": 5,
-    "wikidata_poste": 3,
+    "wikidata_poste": 4,
     "federal_register": 5,
     "sanctions_us": 1,
     "sanctions_ue": 1,
@@ -7334,11 +7460,11 @@
     "dbnomics": 1,
     "epoch_modeles": 1
    },
-   "questions_avec_puits": 56
+   "questions_avec_puits": 58
   }
  },
  "sante_collectes": {
-  "date": "2026-12-23T07:50Z",
+  "date": "2026-12-23T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
@@ -7380,7 +7506,7 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
   "total": 95,
@@ -7448,7 +7574,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 26.8
+      "age_jours": 27.3
      }
     ]
    },
@@ -7462,7 +7588,7 @@
      {
       "fichier": "registre/missiles-ukraine.csv",
       "etat": "retard",
-      "age_jours": 3.6
+      "age_jours": 4.0
      }
     ]
    },
@@ -7476,12 +7602,12 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 11.8
+      "age_jours": 12.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 11.8
+      "age_jours": 12.2
      }
     ]
    },
@@ -7495,7 +7621,7 @@
      {
       "fichier": "registre/secheresse-usdm.csv",
       "etat": "retard",
-      "age_jours": 5.0
+      "age_jours": 5.5
      }
     ]
    },
@@ -7509,12 +7635,12 @@
      {
       "fichier": "registre/edgar-trimestres.csv",
       "etat": "retard",
-      "age_jours": 4.0
+      "age_jours": 4.5
      },
      {
       "fichier": "registre/mise-au-point/resultats-entreprises-v2.json",
       "etat": "retard",
-      "age_jours": 4.0
+      "age_jours": 4.5
      }
     ]
    },
@@ -7528,7 +7654,7 @@
      {
       "fichier": "registre/calendrier-eurostat.csv",
       "etat": "retard",
-      "age_jours": 13.9
+      "age_jours": 14.3
      }
     ]
    },
@@ -7542,7 +7668,7 @@
      {
       "fichier": "registre/sanctions.csv",
       "etat": "retard",
-      "age_jours": 4.4
+      "age_jours": 4.9
      }
     ]
    },
@@ -7556,12 +7682,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 21.4
+      "age_jours": 21.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 21.4
+      "age_jours": 21.8
      }
     ]
    },
@@ -7575,7 +7701,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 23.2
+      "age_jours": 23.7
      }
     ]
    },
@@ -7594,7 +7720,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 10.1
+      "age_jours": 10.5
      }
     ]
    },
@@ -7608,7 +7734,7 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 38.4
+      "age_jours": 38.9
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -7618,17 +7744,17 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 32.4
+      "age_jours": 32.8
      },
      {
       "fichier": "registre/suivi-liens.json",
       "etat": "retard",
-      "age_jours": 3.2
+      "age_jours": 3.7
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 28.6
+      "age_jours": 29.0
      }
     ]
    }
@@ -7636,7 +7762,7 @@
   "attente": []
  },
  "suivi": {
-  "date": "2026-12-23T07:50Z",
+  "date": "2026-12-23T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 42,
