@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-24T09:21+00:00",
+ "genere_le": "2026-12-24T19:21+00:00",
  "stats": {
-  "questions": 265,
-  "binaires": 111,
-  "ouvertes": 152,
+  "questions": 269,
+  "binaires": 114,
+  "ouvertes": 156,
   "a_relever": 14,
   "resolues": 99,
   "resolues_binaires": 42,
@@ -40,7 +40,7 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-23T10:29Z",
+   "calcule_le": "2026-12-24T10:29Z",
    "autopsies": 42,
    "causes": {
     "pas_de_mise_a_jour": {
@@ -4543,6 +4543,18 @@
    "statut": "ouverte"
   },
   {
+   "id": "47498",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the closing price of Praxis Precision Medicines (NASDAQ: PRAX) stock on December 29, 2026?",
+   "url": "https://www.metaculus.com/questions/47252",
+   "echeance": "2026-12-29",
+   "prevision_texte": "médiane ≈ 350",
+   "date_prevision": "2026-12-24",
+   "statut": "ouverte"
+  },
+  {
    "id": "47080",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -6418,6 +6430,23 @@
    "statut": "ouverte"
   },
   {
+   "id": "47497",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-24",
+     0.42
+    ]
+   ],
+   "titre": "Will a Met Office snow or ice warning be in force anywhere in the UK on New Year’s Day 2027?",
+   "url": "https://www.metaculus.com/questions/47251",
+   "echeance": "2027-01-01",
+   "prevision": 0.42,
+   "date_prevision": "2026-12-24",
+   "statut": "ouverte"
+  },
+  {
    "id": "47029",
    "type": "numérique",
    "mises_a_jour": 1,
@@ -6733,6 +6762,23 @@
    ]
   },
   {
+   "id": "47499",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-24",
+     0.42
+    ]
+   ],
+   "titre": "Will Maariv publish a Lazar Research Knesset seat projection from December 26, 2026 through January 6, 2027?",
+   "url": "https://www.metaculus.com/questions/47253",
+   "echeance": "2027-01-07",
+   "prevision": 0.42,
+   "date_prevision": "2026-12-24",
+   "statut": "ouverte"
+  },
+  {
    "id": "47206",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -6990,6 +7036,23 @@
     "sciences-techniques:recherche",
     "sciences-techniques:sorties_modeles"
    ]
+  },
+  {
+   "id": "47496",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-24",
+     0.3
+    ]
+   ],
+   "titre": "Will Arbor Realty Trust declare dividends on all of its Series D, E and F preferred stock between December 20, 2026 and January 7, 2027?",
+   "url": "https://www.metaculus.com/questions/47250",
+   "echeance": "2027-01-08",
+   "prevision": 0.3,
+   "date_prevision": "2026-12-24",
+   "statut": "ouverte"
   },
   {
    "id": "43332",
@@ -7266,9 +7329,9 @@
   }
  ],
  "cheminement": {
-  "releves": 135,
+  "releves": 139,
   "releves_ecartes": 5,
-  "questions_relevees": 149,
+  "questions_relevees": 153,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -7281,7 +7344,7 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00038,
+    "cout_par_question": 0.00037,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
     "part": 0.005
@@ -7296,10 +7359,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00651,
+    "cout_par_question": 0.00634,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0862
+    "part": 0.0853
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -7309,10 +7372,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 9e-05,
+    "cout_par_question": 8e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0012
+    "part": 0.0011
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -7324,10 +7387,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00193,
+    "cout_par_question": 0.00188,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0256
+    "part": 0.0253
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -7339,10 +7402,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00296,
+    "cout_par_question": 0.00288,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0392
+    "part": 0.0388
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -7354,10 +7417,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.01222,
+    "cout_par_question": 0.0119,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1619
+    "part": 0.1602
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -7369,12 +7432,13 @@
      "gpt-5-mini",
      "gpt-oss-120b",
      "grok-4.7",
+     "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00305,
-    "appels_par_question": 2.8,
+    "cout_par_question": 0.00297,
+    "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.0404
+    "part": 0.04
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -7383,6 +7447,7 @@
     "nature": "modèle",
     "modeles": [
      "gpt-5-mini",
+     "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
     "cout_par_question": 4e-05,
@@ -7400,10 +7465,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00115,
+    "cout_par_question": 0.00112,
     "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.0152
+    "part": 0.0151
    },
    {
     "cle": "alphabet_bot._critique",
@@ -7429,7 +7494,7 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00052,
+    "cout_par_question": 0.00051,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
     "part": 0.0069
@@ -7447,8 +7512,8 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00149,
-    "appels_par_question": 1.3,
+    "cout_par_question": 0.00146,
+    "appels_par_question": 1.2,
     "prix_inconnu": false,
     "part": 0.0197
    },
@@ -7462,10 +7527,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00075,
+    "cout_par_question": 0.00073,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0099
+    "part": 0.0098
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -7479,10 +7544,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00085,
+    "cout_par_question": 0.00083,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0113
+    "part": 0.0112
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -7492,10 +7557,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03556,
+    "cout_par_question": 0.03542,
     "appels_par_question": 2.5,
     "prix_inconnu": false,
-    "part": 0.4711
+    "part": 0.4767
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -7506,10 +7571,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00147,
+    "cout_par_question": 0.00143,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0195
+    "part": 0.0192
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -7521,10 +7586,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0033,
+    "cout_par_question": 0.00321,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0437
+    "part": 0.0432
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -7535,10 +7600,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00078,
+    "cout_par_question": 0.00076,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0103
+    "part": 0.0102
    },
    {
     "cle": "main.run_research",
@@ -7550,10 +7615,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00042,
+    "cout_par_question": 0.00041,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.0056
+    "part": 0.0055
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -7565,10 +7630,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00166,
+    "cout_par_question": 0.00161,
     "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.022
+    "part": 0.0217
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -7592,10 +7657,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00033,
+    "cout_par_question": 0.00032,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0044
+    "part": 0.0043
    },
    {
     "cle": "alphabet_bot._lecture_prix",
@@ -7651,38 +7716,38 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0755,
+  "cout_modele_par_question": 0.0743,
   "cout_par_question": {
-   "moyenne": 0.093,
-   "moyenne_comptee_avant_correction": 0.1444,
-   "n": 256,
+   "moyenne": 0.0921,
+   "moyenne_comptee_avant_correction": 0.1426,
+   "n": 260,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 119,
+   "questions": 122,
    "bras_poste": {
     "modèle seul (bras A)": 29,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 88
+    "modèle guidé par l'alphabet (bras M)": 91
    },
-   "avec_brique": 93
+   "avec_brique": 96
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 141,
+    "adresses du texte": 145,
     "keenable": 32
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 185
+    "keenable": 193
    },
    "puits_sources": {
-    "wayback": 67,
-    "wikipedia": 19,
+    "wayback": 69,
+    "wikipedia": 20,
     "fred": 5,
     "wikidata_poste": 4,
     "federal_register": 5,
@@ -7693,18 +7758,18 @@
     "dbnomics": 1,
     "epoch_modeles": 1
    },
-   "questions_avec_puits": 60
+   "questions_avec_puits": 62
   }
  },
  "sante_collectes": {
-  "date": "2026-12-24T07:41Z",
+  "date": "2026-12-24T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
-   "retard": 1,
+   "retard": 0,
    "partiel": 11,
    "attente": 0,
-   "ok": 83
+   "ok": 85
   },
   "alertes_bot": [],
   "serveur": {
@@ -7739,10 +7804,10 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
-  "total": 95,
+  "total": 96,
   "bot": [
    {
     "nom": "collecte_elo",
@@ -7807,21 +7872,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 27.8
-     }
-    ]
-   },
-   {
-    "nom": "collecte_missiles",
-    "lieu": "github",
-    "etat": "retard",
-    "rythme_jours": 1.0,
-    "bot": false,
-    "fichiers": [
-     {
-      "fichier": "registre/missiles-ukraine.csv",
-      "etat": "retard",
-      "age_jours": 4.5
+      "age_jours": 28.3
      }
     ]
    },
@@ -7835,12 +7886,12 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 12.8
+      "age_jours": 13.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 12.8
+      "age_jours": 13.2
      }
     ]
    },
@@ -7854,7 +7905,7 @@
      {
       "fichier": "registre/secheresse-usdm.csv",
       "etat": "retard",
-      "age_jours": 6.0
+      "age_jours": 6.5
      }
     ]
    },
@@ -7868,7 +7919,7 @@
      {
       "fichier": "registre/congres-nominations.jsonl",
       "etat": "retard",
-      "age_jours": 3.4
+      "age_jours": 3.8
      }
     ]
    },
@@ -7882,12 +7933,12 @@
      {
       "fichier": "registre/edgar-trimestres.csv",
       "etat": "retard",
-      "age_jours": 5.0
+      "age_jours": 5.5
      },
      {
       "fichier": "registre/mise-au-point/resultats-entreprises-v2.json",
       "etat": "retard",
-      "age_jours": 5.0
+      "age_jours": 5.5
      }
     ]
    },
@@ -7901,7 +7952,7 @@
      {
       "fichier": "registre/calendrier-eurostat.csv",
       "etat": "retard",
-      "age_jours": 14.9
+      "age_jours": 15.3
      }
     ]
    },
@@ -7915,7 +7966,7 @@
      {
       "fichier": "registre/sanctions.csv",
       "etat": "retard",
-      "age_jours": 5.4
+      "age_jours": 5.9
      }
     ]
    },
@@ -7929,12 +7980,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 22.3
+      "age_jours": 22.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 22.3
+      "age_jours": 22.8
      }
     ]
    },
@@ -7948,7 +7999,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 24.2
+      "age_jours": 24.7
      }
     ]
    },
@@ -7967,7 +8018,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 11.1
+      "age_jours": 11.5
      }
     ]
    },
@@ -7981,7 +8032,7 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 39.4
+      "age_jours": 39.9
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -7991,17 +8042,17 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 33.4
+      "age_jours": 33.8
      },
      {
       "fichier": "registre/suivi-liens.json",
       "etat": "retard",
-      "age_jours": 4.2
+      "age_jours": 4.7
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 29.6
+      "age_jours": 30.0
      }
     ]
    }
@@ -8009,7 +8060,7 @@
   "attente": []
  },
  "suivi": {
-  "date": "2026-12-24T07:42Z",
+  "date": "2026-12-24T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 42,
