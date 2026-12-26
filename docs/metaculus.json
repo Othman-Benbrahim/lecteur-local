@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T07:21+00:00",
+ "genere_le": "2026-12-26T09:06+00:00",
  "stats": {
   "questions": 275,
   "binaires": 116,
@@ -7610,40 +7610,40 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-25T18:47Z",
+  "date": "2026-12-26T07:34Z",
   "compte": {
    "absent": 0,
    "vide": 0,
    "retard": 0,
-   "partiel": 11,
+   "partiel": 12,
    "attente": 0,
-   "ok": 85
+   "ok": 84
   },
   "alertes_bot": [],
   "serveur": {
    "disque": {
-    "date": "2026-12-25T04:48Z",
+    "date": "2026-12-26T04:55Z",
     "total_octets": 102888095744,
-    "utilise_octets": 15097544704,
-    "libre_octets": 87773773824,
-    "part_utilisee": 0.147,
+    "utilise_octets": 15301517312,
+    "libre_octets": 87569801216,
+    "part_utilisee": 0.149,
     "alerte": false,
     "dossiers": {
-     "~/alphabet/metac-bot-template": 2208546663,
-     "~/alphabet/bot-relais": 1178358918,
-     "~/alphabet/bot-relais-marqueur": 582349643,
+     "~/alphabet/metac-bot-template": 2336318124,
+     "~/alphabet/bot-relais": 1180219163,
+     "~/alphabet/bot-relais-marqueur": 584173216,
      "~/alphabet/emo": 451984529,
-     "~/alphabet/lecteur-local": 651366578,
-     "~/alphabet/journaux": 5331764,
-     "~/.cache": 3791300170,
-     "~/.local/share/uv": 91254967
+     "~/alphabet/lecteur-local": 694875339,
+     "~/alphabet/journaux": 5506161,
+     "~/.cache": 3791337273,
+     "~/.local/share/uv": 91258415
     }
    },
    "sauvegarde": {
-    "date": "2026-12-25T04:48Z",
+    "date": "2026-12-26T04:55Z",
     "etat": "ok",
-    "fichiers": 2338,
-    "octets": 562192628,
+    "fichiers": 2391,
+    "octets": 563833265,
     "dossiers": [
      "registre",
      "briefs",
@@ -7652,7 +7652,7 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.6,
+   "sauvegarde_age_jours": 0.1,
    "alerte": false
   },
   "total": 96,
@@ -7720,7 +7720,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 29.3
+      "age_jours": 29.8
      }
     ]
    },
@@ -7734,12 +7734,26 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 14.2
+      "age_jours": 14.8
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 14.2
+      "age_jours": 14.8
+     }
+    ]
+   },
+   {
+    "nom": "collecte_calendrier_nbs",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 1.0,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "registre/publications-nbs.csv",
+      "etat": "retard",
+      "age_jours": 3.4
      }
     ]
    },
@@ -7753,7 +7767,7 @@
      {
       "fichier": "registre/congres-nominations.jsonl",
       "etat": "retard",
-      "age_jours": 4.8
+      "age_jours": 5.4
      }
     ]
    },
@@ -7767,12 +7781,12 @@
      {
       "fichier": "registre/edgar-trimestres.csv",
       "etat": "retard",
-      "age_jours": 6.5
+      "age_jours": 7.0
      },
      {
       "fichier": "registre/mise-au-point/resultats-entreprises-v2.json",
       "etat": "retard",
-      "age_jours": 6.5
+      "age_jours": 7.0
      }
     ]
    },
@@ -7786,7 +7800,7 @@
      {
       "fichier": "registre/justsecurity",
       "etat": "retard",
-      "age_jours": 17.6
+      "age_jours": 18.2
      }
     ]
    },
@@ -7800,7 +7814,7 @@
      {
       "fichier": "registre/calendrier-eurostat.csv",
       "etat": "retard",
-      "age_jours": 16.3
+      "age_jours": 16.9
      }
     ]
    },
@@ -7814,7 +7828,7 @@
      {
       "fichier": "registre/sanctions.csv",
       "etat": "retard",
-      "age_jours": 6.9
+      "age_jours": 7.4
      }
     ]
    },
@@ -7828,12 +7842,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 23.8
+      "age_jours": 24.3
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 23.8
+      "age_jours": 24.3
      }
     ]
    },
@@ -7847,7 +7861,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 25.7
+      "age_jours": 26.2
      }
     ]
    },
@@ -7866,7 +7880,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 12.5
+      "age_jours": 13.1
      }
     ]
    },
@@ -7880,7 +7894,7 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 40.9
+      "age_jours": 41.4
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -7890,12 +7904,12 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 34.8
+      "age_jours": 35.4
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 31.0
+      "age_jours": 31.6
      }
     ]
    }
@@ -7903,7 +7917,7 @@
   "attente": []
  },
  "suivi": {
-  "date": "2026-12-25T18:47Z",
+  "date": "2026-12-26T07:34Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 44,
@@ -8198,19 +8212,19 @@
    ]
   },
   "erreurs_briques": {
-   "mis_a_jour": "2026-12-25",
-   "questions_vues": 2367,
-   "questions_declenchees": 36,
+   "mis_a_jour": "2026-12-26",
+   "questions_vues": 2650,
+   "questions_declenchees": 44,
    "issues_non_admissibles": 0,
    "etat": {
     "prix": {
-     "type": "numerique",
-     "issues_admises": 0,
-     "jugees": 3,
+     "type": "binaire",
+     "issues_admises": 1,
+     "jugees": 4,
      "hors_domaine": 2,
      "verdicts": {
-      "hors_domaine": 2,
-      "conforme": 1
+      "conforme": 2,
+      "hors_domaine": 2
      },
      "integrite": {}
     },
