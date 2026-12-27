@@ -1,39 +1,39 @@
 {
- "genere": "2026-12-26 19:22 UTC",
+ "genere": "2026-12-27 07:22 UTC",
  "dernier": {
   "preenregistrement": "preenregistrements/micro-hypotheses.md",
-  "date": "2026-12-20",
-  "calcule": "2026-12-20T03:40Z",
-  "compartiments_avec_serie": 250,
+  "date": "2026-12-27",
+  "calcule": "2026-12-27T04:33Z",
+  "compartiments_avec_serie": 252,
   "compartiments": 886,
   "lot1": {
    "relation": {
-    "testees": 214,
+    "testees": 217,
     "decouverte": 15,
-    "tiennent": 4
+    "tiennent": 7
    },
    "pont": {
-    "testees": 170,
+    "testees": 172,
     "decouverte": 6,
     "tiennent": 3
    },
    "angle_mort": {
-    "testees": 23758,
+    "testees": 24430,
     "decouverte": 183,
-    "tiennent": 12
+    "tiennent": 14
    }
   },
   "lot2_chaines": {
-   "testees": 0,
-   "decouverte": 0,
-   "tiennent": 0
+   "testees": 1,
+   "decouverte": 1,
+   "tiennent": 1
   },
   "verifiees": 0,
   "contestees": 0,
-  "co_mouvements": 1,
-  "angles_morts_nouveaux": 6,
+  "co_mouvements": 0,
+  "angles_morts_nouveaux": 1,
   "mesures_manquantes_cherchees": 20,
-  "mesures_rejetees": 15,
+  "mesures_rejetees": 14,
   "appels_agents": 40
  },
  "statuts": [
@@ -99,6 +99,31 @@
   }
  ],
  "ombre": [
+  {
+   "de": "politique-americaine:tribunaux",
+   "vers": "information-cyber:cyber",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "70 jours",
+   "date": "2026-12-27",
+   "series": [
+    "tribunaux:scotus",
+    "cyber_kev"
+   ],
+   "r_decouverte": 0.55,
+   "r_confirmation": 0.182,
+   "n": [
+    50,
+    198
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Les deux séries réagissent probablement à des facteurs externes partagés (ex. tensions géopolitiques ou cycles législatifs) plutôt qu'à une influence directe du nombre de décisions judiciaires sur les cyberattaques."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-27 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Tribunaux → Cyberattaques (effets publics) (même sens)"
+  },
   {
    "de": "amerique-latine:violences_criminelles",
    "vers": "transport-maritime:ports",
@@ -680,10 +705,95 @@
    "debut": "1961",
    "pas": "mois",
    "acces": "libre"
+  },
+  {
+   "compartiment": "russie-ukraine:opinions",
+   "nom": "Opinions et cohésion",
+   "date": "2026-12-27",
+   "but": "serie_ancienne",
+   "serie": "Relations with Russia: Monitoring of Public Opinion in Ukraine",
+   "source": "archivdv.soc.cas.cz",
+   "identifiant": "https://archivdv.soc.cas.cz/dataset.xhtml?persistentId=doi:10.14473/CSDA/ECECUH",
+   "url": "https://archivdv.soc.cas.cz/dataset.xhtml?persistentId=doi:10.14473/CSDA/ECECUH",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "1993",
+   "pas": "mois",
+   "acces": "libre"
+  },
+  {
+   "compartiment": "arctique:groenland",
+   "nom": "Groenland",
+   "date": "2026-12-27",
+   "serie": "Arctic Regional Reanalysis (daily and monthly)",
+   "source": "ecmwf.int",
+   "identifiant": "https://ecmwf.int/en/forecasts/datasets/arctic-regional-reanalysis-daily-and-monthly-data-1991-present",
+   "url": "https://ecmwf.int/en/forecasts/datasets/arctic-regional-reanalysis-daily-and-monthly-data-1991-present",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "1991",
+   "pas": "jour",
+   "acces": "inscription"
+  },
+  {
+   "compartiment": "arctique:route_nord",
+   "nom": "Route maritime du Nord",
+   "date": "2026-12-27",
+   "serie": "Satellite Record of Pan‑Arctic Maritime Ship Traffic",
+   "source": "arctic.noaa.gov",
+   "identifiant": "https://arctic.noaa.gov/report-card/report-card-2022/satellite-record-of-pan-arctic-maritime-ship-traffic",
+   "url": "https://arctic.noaa.gov/report-card/report-card-2022/satellite-record-of-pan-arctic-maritime-ship-traffic",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "2005",
+   "pas": "mois",
+   "acces": "libre"
+  },
+  {
+   "compartiment": "asie-centrale:minerais_energie",
+   "nom": "Uranium, gaz et minerais",
+   "date": "2026-12-27",
+   "serie": "Global price of Uranium (PURANUSDM)",
+   "source": "fred.stlouisfed.org",
+   "identifiant": "https://fred.stlouisfed.org/series/puranusdm",
+   "url": "https://fred.stlouisfed.org/series/puranusdm",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "1970",
+   "pas": "mois",
+   "acces": "libre"
+  },
+  {
+   "compartiment": "asie-centrale:partenaires",
+   "nom": "Partenaires concurrents (Russie, Chine, États-Unis)",
+   "date": "2026-12-27",
+   "serie": "WTO Monthly Trade Dashboard – bilateral trade flows (imports & exports) between Central Asian countries and Russia, China, United States",
+   "source": "ttd.wto.org",
+   "identifiant": "https://ttd.wto.org/en/reports/monthly-trade-dashoard",
+   "url": "https://ttd.wto.org/en/reports/monthly-trade-dashoard",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "1995",
+   "pas": "mois",
+   "acces": "libre"
+  },
+  {
+   "compartiment": "asie-du-nord-est:coree_du_sud",
+   "nom": "Corée du Sud (président Lee Jae-myung)",
+   "date": "2026-12-27",
+   "serie": "Opinion polling on the Lee Jae Myung presidency",
+   "source": "en.wikipedia.org",
+   "identifiant": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Lee_Jae_Myung_presidency",
+   "url": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Lee_Jae_Myung_presidency",
+   "certitude": "moyenne",
+   "par": "keenable",
+   "debut": "2022",
+   "pas": "mois",
+   "acces": "libre"
   }
  ],
- "mesures_sans_proposition": 43,
- "mesures_rejetees": 15,
+ "mesures_sans_proposition": 57,
+ "mesures_rejetees": 29,
  "historique": [
   {
    "date": "2026-12-11",
@@ -768,6 +878,34 @@
    "verifiees": 0,
    "contestees": 0,
    "angles_morts": 6
+  },
+  {
+   "date": "2026-12-27",
+   "lot1": {
+    "relation": {
+     "testees": 217,
+     "decouverte": 15,
+     "tiennent": 7
+    },
+    "pont": {
+     "testees": 172,
+     "decouverte": 6,
+     "tiennent": 3
+    },
+    "angle_mort": {
+     "testees": 24430,
+     "decouverte": 183,
+     "tiennent": 14
+    }
+   },
+   "chaines": {
+    "testees": 1,
+    "decouverte": 1,
+    "tiennent": 1
+   },
+   "verifiees": 0,
+   "contestees": 0,
+   "angles_morts": 1
   }
  ]
 }

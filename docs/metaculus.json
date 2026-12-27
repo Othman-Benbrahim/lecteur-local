@@ -1,42 +1,42 @@
 {
- "genere_le": "2026-12-26T19:21+00:00",
+ "genere_le": "2026-12-27T07:21+00:00",
  "stats": {
   "questions": 276,
   "binaires": 116,
-  "ouvertes": 126,
-  "a_relever": 45,
-  "resolues": 105,
-  "resolues_binaires": 44,
-  "taux_reussite": 0.591,
-  "brier_moyen": 0.245,
-  "score_reference_moyen": -2.111,
+  "ouvertes": 101,
+  "a_relever": 30,
+  "resolues": 145,
+  "resolues_binaires": 58,
+  "taux_reussite": 0.621,
+  "brier_moyen": 0.239,
+  "score_reference_moyen": 0.538,
   "avec_brique": 7,
   "source_prevision": "valeur réellement postée (valeur_postee.py)",
-  "prochaine_echeance": "2026-12-26",
+  "prochaine_echeance": "2026-12-27",
   "calibration": [
    {
     "tranche": "0-20 %",
-    "n": 10,
-    "prevision_moyenne": 0.12,
-    "part_oui": 0.3
+    "n": 13,
+    "prevision_moyenne": 0.127,
+    "part_oui": 0.308
    },
    {
     "tranche": "20-40 %",
-    "n": 24,
-    "prevision_moyenne": 0.282,
-    "part_oui": 0.417
+    "n": 31,
+    "prevision_moyenne": 0.285,
+    "part_oui": 0.419
    },
    {
     "tranche": "40-60 %",
-    "n": 7,
-    "prevision_moyenne": 0.439,
-    "part_oui": 0.429
+    "n": 8,
+    "prevision_moyenne": 0.44,
+    "part_oui": 0.375
    },
    {
     "tranche": "60-80 %",
-    "n": 3,
-    "prevision_moyenne": 0.717,
-    "part_oui": 0.667
+    "n": 6,
+    "prevision_moyenne": 0.662,
+    "part_oui": 0.833
    }
   ],
   "autopsies": {
@@ -79,9 +79,9 @@
   },
   "par_brique": {
    "sans brique (prévision du bot)": {
-    "n": 41,
-    "taux_reussite": 0.61,
-    "score_reference_moyen": 5.424
+    "n": 54,
+    "taux_reussite": 0.63,
+    "score_reference_moyen": 5.393
    },
    "accords (guerres, rencontres, justice…)": {
     "n": 2,
@@ -89,9 +89,9 @@
     "score_reference_moyen": -133.95
    },
    "escalade": {
-    "n": 1,
-    "taux_reussite": 0.0,
-    "score_reference_moyen": -47.4
+    "n": 2,
+    "taux_reussite": 0.5,
+    "score_reference_moyen": 3.95
    }
   }
  },
@@ -2664,7 +2664,8 @@
    "echeance": "2026-12-24",
    "prevision_texte": "médiane ≈ 33",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "34.0"
   },
   {
    "id": "47322",
@@ -2681,7 +2682,11 @@
    "echeance": "2026-12-24",
    "prevision": 0.6,
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": true,
+   "brier": 0.16,
+   "score_reference": 26.3
   },
   {
    "id": "47324",
@@ -2693,7 +2698,8 @@
    "echeance": "2026-12-24",
    "prevision_texte": "médiane ≈ 31",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "25.0"
   },
   {
    "id": "47329",
@@ -2705,7 +2711,8 @@
    "echeance": "2026-12-24",
    "prevision_texte": "médiane ≈ 8.1",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "8.94"
   },
   {
    "id": "47330",
@@ -2729,7 +2736,8 @@
    "echeance": "2026-12-24",
    "prevision_texte": "médiane ≈ 3.2",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "3.1"
   },
   {
    "id": "47337",
@@ -2758,7 +2766,8 @@
    "echeance": "2026-12-24",
    "prevision_texte": "€84.00 to less than €86.00 (40%)",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "€88.00 to less than €90.00"
   },
   {
    "id": "47075",
@@ -2841,7 +2850,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 1 531",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "1572.0"
   },
   {
    "id": "47325",
@@ -2853,7 +2863,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "WATCH (70%)",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "ADVISORY"
   },
   {
    "id": "47327",
@@ -2865,7 +2876,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 0.0325",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "0.03164"
   },
   {
    "id": "47328",
@@ -2877,7 +2889,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 40",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "above_upper_bound"
   },
   {
    "id": "47332",
@@ -2889,7 +2902,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "The KMT holds both the speakership and the deputy speakership (53%)",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "The KMT holds both the speakership and the deputy speakership"
   },
   {
    "id": "47333",
@@ -2901,7 +2915,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 90",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "90.8"
   },
   {
    "id": "47334",
@@ -2913,7 +2928,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 3.5",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "3.5"
   },
   {
    "id": "47335",
@@ -2930,7 +2946,11 @@
    "echeance": "2026-12-25",
    "prevision": 0.34,
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.4356,
+   "score_reference": -55.6
   },
   {
    "id": "47336",
@@ -2947,7 +2967,11 @@
    "echeance": "2026-12-25",
    "prevision": 0.08,
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0064,
+   "score_reference": 88.0
   },
   {
    "id": "47341",
@@ -2959,7 +2983,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 33",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "24.7"
   },
   {
    "id": "47344",
@@ -2976,7 +3001,11 @@
    "echeance": "2026-12-25",
    "prevision": 0.18,
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.6724,
+   "score_reference": -147.4
   },
   {
    "id": "47345",
@@ -2988,7 +3017,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 48",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "52.97"
   },
   {
    "id": "47347",
@@ -3000,7 +3030,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 12",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "7.0"
   },
   {
    "id": "47348",
@@ -3024,7 +3055,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 2.1",
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "1.87"
   },
   {
    "id": "47351",
@@ -3041,7 +3073,11 @@
    "echeance": "2026-12-25",
    "prevision": 0.45,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.2025,
+   "score_reference": 13.8
   },
   {
    "id": "47353",
@@ -3053,7 +3089,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 14 080",
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "13875.0"
   },
   {
    "id": "47355",
@@ -3070,7 +3107,11 @@
    "echeance": "2026-12-25",
    "prevision": 0.3,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.09,
+   "score_reference": 48.5
   },
   {
    "id": "47357",
@@ -3082,7 +3123,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 48 000",
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "49700.0"
   },
   {
    "id": "47358",
@@ -3099,7 +3141,11 @@
    "echeance": "2026-12-25",
    "prevision": 0.3,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.49,
+   "score_reference": -73.7
   },
   {
    "id": "47360",
@@ -3123,7 +3169,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 44",
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "42.46"
   },
   {
    "id": "47365",
@@ -3140,7 +3187,11 @@
    "echeance": "2026-12-25",
    "prevision": 0.19,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0361,
+   "score_reference": 69.6
   },
   {
    "id": "47369",
@@ -3157,7 +3208,11 @@
    "echeance": "2026-12-25",
    "prevision": 0.2663,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever",
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0709,
+   "score_reference": 55.3,
    "brique": {
     "brique": "escalade",
     "p_bot": 0.72,
@@ -3227,7 +3282,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 102",
    "date_prevision": "2026-12-14",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "85.0"
   },
   {
    "id": "47326",
@@ -3239,38 +3295,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "Gemini 4 Carbon (Google, any reasoning level) (44%)",
    "date_prevision": "2026-12-14",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
-     "jour": "2026-12-21",
-     "titre": "Échec du compte à rebours de lancement de Starship à cause d'une fuite de carburant",
-     "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
-    },
-    {
-     "jour": "2026-12-21",
-     "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
-     "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:ia",
-    "sciences-techniques:recherche"
-   ]
+   "statut": "résolue",
+   "issue": "Any OpenAI (GPT) model"
   },
   {
    "id": "47339",
@@ -3287,7 +3313,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.32,
    "date_prevision": "2026-12-14",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.4624,
+   "score_reference": -64.4
   },
   {
    "id": "47340",
@@ -3299,7 +3329,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "Liu Chien-kuo (劉建國) (79%)",
    "date_prevision": "2026-12-14",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "Liu Chien-kuo (劉建國)"
   },
   {
    "id": "47342",
@@ -3311,7 +3342,7 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 15",
    "date_prevision": "2026-12-14",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47343",
@@ -3328,17 +3359,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.6,
    "date_prevision": "2026-12-14",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-21",
-     "titre": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout",
-     "url": "https://www.themoscowtimes.com/2026/12/18/wildberries-moves-into-tanzania-hiring-after-ethiopia-rollout-a812570"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:sorties_modeles"
-   ]
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": true,
+   "brier": 0.16,
+   "score_reference": 26.3
   },
   {
    "id": "47346",
@@ -3355,22 +3380,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.33,
    "date_prevision": "2026-12-14",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-23",
-     "titre": "Vagues de froid sibérien en Baloutchistan : températures records et perturbations",
-     "url": "https://www.dawn.com/news/2053157/mercury-drops-as-siberian-winds-lash-balochistan"
-    },
-    {
-     "jour": "2026-12-23",
-     "titre": "Arctic Town in Krasnoyarsk Region Declares Emergency Over Heat and Water Outage",
-     "url": "https://www.themoscowtimes.com/2026/12/22/arctic-town-in-krasnoyarsk-region-declares-emergency-over-heat-and-water-outage-a812594"
-    }
-   ],
-   "briefs_compartiments": [
-    "climat-extremes:atmosphere"
-   ]
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.1089,
+   "score_reference": 42.2
   },
   {
    "id": "47349",
@@ -3387,7 +3401,7 @@
    "echeance": "2026-12-26",
    "prevision": 0.15,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47352",
@@ -3404,38 +3418,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.62,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-19",
-     "titre": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
-     "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "‘World cannot silently accept’ U.S. blockade against Cuba: Cuban envoy",
-     "url": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Ukraine hits Crimea bridge to Russia with fresh strike",
-     "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Des soldats américains et britanniques mènent un exercice de frappe aérienne en Écosse",
-     "url": "https://ukdefencejournal.org.uk/american-troops-call-in-air-strike-on-scottish-island/"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Israel vows to protect media after attacks in right-wing protests",
-     "url": "https://www.thehindu.com/news/international/israel-vows-to-protect-media-after-attacks-in-right-wing-protests/article71830682.ece"
-    }
-   ],
-   "briefs_compartiments": [
-    "militaire:doctrines",
-    "militaire:forces"
-   ]
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": true,
+   "brier": 0.1444,
+   "score_reference": 31.0
   },
   {
    "id": "47354",
@@ -3452,7 +3439,7 @@
    "echeance": "2026-12-26",
    "prevision": 0.3,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47356",
@@ -3469,39 +3456,7 @@
    "echeance": "2026-12-26",
    "prevision": 0.62,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-19",
-     "titre": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
-     "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "‘World cannot silently accept’ U.S. blockade against Cuba: Cuban envoy",
-     "url": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Ukraine hits Crimea bridge to Russia with fresh strike",
-     "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Des soldats américains et britanniques mènent un exercice de frappe aérienne en Écosse",
-     "url": "https://ukdefencejournal.org.uk/american-troops-call-in-air-strike-on-scottish-island/"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Israel vows to protect media after attacks in right-wing protests",
-     "url": "https://www.thehindu.com/news/international/israel-vows-to-protect-media-after-attacks-in-right-wing-protests/article71830682.ece"
-    }
-   ],
-   "briefs_compartiments": [
-    "militaire:doctrines",
-    "militaire:forces",
-    "securite-publique:alertes"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47359",
@@ -3513,7 +3468,7 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 5",
    "date_prevision": "2026-12-15",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47361",
@@ -3525,17 +3480,7 @@
    "echeance": "2026-12-26",
    "prevision_texte": "Dune: Part Three (46%)",
    "date_prevision": "2026-12-15",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-23",
-     "titre": "Hollywood titan Clint Eastwood dead at 96, leaving a towering film legacy",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96"
-    }
-   ],
-   "briefs_compartiments": [
-    "medias-diffusion:cinema_series"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47363",
@@ -3547,40 +3492,7 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 3",
    "date_prevision": "2026-12-15",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-19",
-     "titre": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
-     "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "SC suggests setting up 'forward-thinking' cybercrime courts to ensure timely redress in harassment cases",
-     "url": "https://www.dawn.com/news/2052148/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to-ensure-timely-redress-in-harassment-cases"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "‘World cannot silently accept’ U.S. blockade against Cuba: Cuban envoy",
-     "url": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Ukraine hits Crimea bridge to Russia with fresh strike",
-     "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "12 vulnérabilités critiques identifiées sur le NetGuardian832-G5 de DPS Telecom",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-    }
-   ],
-   "briefs_compartiments": [
-    "information-cyber:cyber",
-    "infrastructures-critiques:attaques",
-    "militaire:doctrines",
-    "militaire:forces"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47364",
@@ -3592,7 +3504,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 19",
    "date_prevision": "2026-12-15",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "24.0"
   },
   {
    "id": "47366",
@@ -3604,7 +3517,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 7",
    "date_prevision": "2026-12-15",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "7.0"
   },
   {
    "id": "47367",
@@ -3621,7 +3535,7 @@
    "echeance": "2026-12-26",
    "prevision": 0.45,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47368",
@@ -3633,39 +3547,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 105",
    "date_prevision": "2026-12-15",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-19",
-     "titre": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
-     "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Zelensky calls for uninterrupted ceasefire from December 24 to January 8, rather than three shorter holiday truces",
-     "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "‘World cannot silently accept’ U.S. blockade against Cuba: Cuban envoy",
-     "url": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Ukraine hits Crimea bridge to Russia with fresh strike",
-     "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Israel vows to protect media after attacks in right-wing protests",
-     "url": "https://www.thehindu.com/news/international/israel-vows-to-protect-media-after-attacks-in-right-wing-protests/article71830682.ece"
-    }
-   ],
-   "briefs_compartiments": [
-    "militaire:forces",
-    "russie-ukraine:negociations",
-    "securite-publique:alertes"
-   ]
+   "statut": "résolue",
+   "issue": "74.0"
   },
   {
    "id": "47370",
@@ -3682,39 +3565,7 @@
    "echeance": "2026-12-26",
    "prevision": 0.62,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-19",
-     "titre": "Le Royaume-Uni accélérerait l’envoi d’un successeur à Zelensky en Ukraine après la démission de l’ambassadeur ukrainien à Londres",
-     "url": "https://tass.com/politics/2238213"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
-     "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Minister says Islamabad will become an 'independent' administrative unit 'very soon'",
-     "url": "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "‘World cannot silently accept’ U.S. blockade against Cuba: Cuban envoy",
-     "url": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Ukraine hits Crimea bridge to Russia with fresh strike",
-     "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece"
-    }
-   ],
-   "briefs_compartiments": [
-    "militaire:doctrines",
-    "militaire:forces",
-    "politique-interieure:gouvernement"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47371",
@@ -3731,7 +3582,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.22,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0484,
+   "score_reference": 64.2
   },
   {
    "id": "47372",
@@ -3743,22 +3598,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 3",
    "date_prevision": "2026-12-15",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-20",
-     "titre": "Sanctions européennes contre l'industrie crypto kirghize",
-     "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion"
-    },
-    {
-     "jour": "2026-12-21",
-     "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
-     "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
-    }
-   ],
-   "briefs_compartiments": [
-    "crises-bancaires:cryptomonnaies"
-   ]
+   "statut": "résolue",
+   "issue": "3.0"
   },
   {
    "id": "47373",
@@ -3775,7 +3616,7 @@
    "echeance": "2026-12-26",
    "prevision": 0.09,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47374",
@@ -3792,17 +3633,7 @@
    "echeance": "2026-12-26",
    "prevision": 0.38,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-21",
-     "titre": "Russian Women’s Team Tossed From Water Polo World Cup Event After EU Sanctions",
-     "url": "https://www.themoscowtimes.com/2026/12/18/russian-womens-team-tossed-from-water-polo-world-cup-event-after-eu-sanctions-a812571"
-    }
-   ],
-   "briefs_compartiments": [
-    "competitions-culture:calendrier"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47375",
@@ -3819,39 +3650,7 @@
    "echeance": "2026-12-26",
    "prevision": 0.09,
    "date_prevision": "2026-12-16",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
-     "jour": "2026-12-21",
-     "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
-     "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
-    },
-    {
-     "jour": "2026-12-21",
-     "titre": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout",
-     "url": "https://www.themoscowtimes.com/2026/12/18/wildberries-moves-into-tanzania-hiring-after-ethiopia-rollout-a812570"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:attentes",
-    "sciences-techniques:ia",
-    "sciences-techniques:sorties_modeles"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47376",
@@ -3868,32 +3667,7 @@
    "echeance": "2026-12-26",
    "prevision": 0.17,
    "date_prevision": "2026-12-16",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-23",
-     "titre": "35 mineurs piégés en Bolivie après des inondations liées à El Niño",
-     "url": "https://www.thehindu.com/news/international/bolivia-says-miners-trapped-after-deadly-el-nino-floods/article71846852.ece"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Intempéries meurtrières attribuées à El Niño en Amérique latine",
-     "url": "https://fr.hespress.com/501722-el-nino-des-intemperies-meurtrieres-frappent-lamerique-latine-plus-de-100-morts-recenses.html"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Wretched weather in US prompts holiday travel chaos",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Rs857.8m agreement signed to bolster disaster resilience in GB, KP",
-     "url": "https://www.dawn.com/news/2053506/rs8578m-agreement-signed-to-bolster-disaster-resilience-in-gb-kp"
-    }
-   ],
-   "briefs_compartiments": [
-    "climat-extremes:tempetes"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47013",
@@ -3920,11 +3694,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Échec du compte à rebours de lancement de Starship à cause d'une fuite de carburant",
      "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
@@ -3943,6 +3712,11 @@
      "jour": "2026-12-22",
      "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
      "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "SpaceX postpones Starship launch for one day due to weather, malfunction — Elon Musk",
+     "url": "https://tass.com/science/2238559"
     }
    ],
    "briefs_compartiments": [
@@ -3977,11 +3751,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
      "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
@@ -4000,6 +3769,11 @@
      "jour": "2026-12-22",
      "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
+     "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
     }
    ],
    "briefs_compartiments": [
@@ -4347,11 +4121,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Effondrement du PIB cubain et durcissement des sanctions américaines",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Russia to Tighten Rules for Online SIM Purchases – Kommersant",
      "url": "https://www.themoscowtimes.com/2026/12/18/russia-to-tighten-rules-for-online-sim-purchases-kommersant-a812569"
@@ -4413,11 +4182,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Le Congrès américain passe outre le veto présidentiel sur le dossier Epstein",
-     "url": "https://fr.hespress.com/500896-affaire-epstein-le-congres-contourne-le-veto-de-trump.html"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Révolte républicaine contre Trump sur les affaires Epstein et Nvidia",
      "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
@@ -4436,6 +4200,11 @@
      "jour": "2026-12-20",
      "titre": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
      "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
+     "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
     }
    ],
    "briefs_compartiments": [
@@ -4473,11 +4242,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Le Congrès américain passe outre le veto présidentiel sur le dossier Epstein",
-     "url": "https://fr.hespress.com/500896-affaire-epstein-le-congres-contourne-le-veto-de-trump.html"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Cuba menace de représailles massives en cas d'invasion américaine",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
@@ -4496,6 +4260,11 @@
      "jour": "2026-12-21",
      "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Shehbaz takes 170 firms to Oman for business forum",
+     "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum"
     }
    ],
    "briefs_compartiments": [
@@ -4559,11 +4328,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
      "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
@@ -4582,6 +4346,11 @@
      "jour": "2026-12-22",
      "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
+     "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
     }
    ],
    "briefs_compartiments": [
@@ -4633,11 +4402,6 @@
    "date_prevision": "2026-11-24",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-19",
-     "titre": "Indonesia’s new vice-president chases trust in Papua after deadly riots",
-     "url": "https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots"
-    },
     {
      "jour": "2026-12-21",
      "titre": "Un litige maritime bloque le sommet énergétique entre le Chili et l'Argentine",
@@ -4773,11 +4537,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "L'Europe pointe un contrôle insuffisant sur la gestation pour autrui en Géorgie",
-     "url": "https://www.occrp.org/en/news/council-of-europe-flags-weak-oversight-in-georgias-surrogacy-boom"
-    },
-    {
      "jour": "2026-12-22",
      "titre": "Les défis de l'Union européenne pour abandonner le gaz russe d'ici 2027",
      "url": "https://www.atlanticcouncil.org/dispatches/europes-phase-out-of-russian-gas-enters-its-final-and-toughest-phase/"
@@ -4869,11 +4628,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Indonesia’s new vice-president chases trust in Papua after deadly riots",
-     "url": "https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Un litige maritime bloque le sommet énergétique entre le Chili et l'Argentine",
      "url": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
@@ -4892,6 +4646,11 @@
      "jour": "2026-12-23",
      "titre": "Arctic Town in Krasnoyarsk Region Declares Emergency Over Heat and Water Outage",
      "url": "https://www.themoscowtimes.com/2026/12/22/arctic-town-in-krasnoyarsk-region-declares-emergency-over-heat-and-water-outage-a812594"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "India’s diplomatic offensive in the West and the EU–India FTA",
+     "url": "https://defence24.com/other/indias-diplomatic-offensive-in-the-west-and-the-eu-india-fta"
     }
    ],
    "briefs_compartiments": [
@@ -4969,29 +4728,29 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
-     "url": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
-     "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "‘World cannot silently accept’ U.S. blockade against Cuba: Cuban envoy",
-     "url": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Ukraine hits Crimea bridge to Russia with fresh strike",
-     "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Des soldats américains et britanniques mènent un exercice de frappe aérienne en Écosse",
      "url": "https://ukdefencejournal.org.uk/american-troops-call-in-air-strike-on-scottish-island/"
+    },
+    {
+     "jour": "2026-12-20",
+     "titre": "Ukrainian forces attack Crimean Bridge again. Train service across it suspended.",
+     "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended"
+    },
+    {
+     "jour": "2026-12-20",
+     "titre": "Man injured by drone in Bryansk Region dies",
+     "url": "https://tass.com/defense/2238345"
+    },
+    {
+     "jour": "2026-12-20",
+     "titre": "Deputy foreign ministers of Russia and Iran discuss countering US blockade",
+     "url": "https://tass.com/politics/2238313"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Incendie mortel dans un hôpital militaire russe à Volgograd",
+     "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575"
     }
    ],
    "briefs_compartiments": [
@@ -5013,11 +4772,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Le Congrès américain passe outre le veto présidentiel sur le dossier Epstein",
-     "url": "https://fr.hespress.com/500896-affaire-epstein-le-congres-contourne-le-veto-de-trump.html"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Révolte républicaine contre Trump sur les affaires Epstein et Nvidia",
      "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
@@ -5036,6 +4790,11 @@
      "jour": "2026-12-20",
      "titre": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
      "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
+     "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
     }
    ],
    "briefs_compartiments": [
@@ -5095,16 +4854,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Le Royaume-Uni accélérerait l’envoi d’un successeur à Zelensky en Ukraine après la démission de l’ambassadeur ukrainien à Londres",
-     "url": "https://tass.com/politics/2238213"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Minister says Islamabad will become an 'independent' administrative unit 'very soon'",
-     "url": "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Heurts meurtriers au Bangladesh sur fond d'un possible retour de Hasina",
      "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
@@ -5118,6 +4867,16 @@
      "jour": "2026-12-21",
      "titre": "Cyberattaque contre les sites gouvernementaux libyens",
      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Kundi says parliament to decide on governor’s rule extension",
+     "url": "https://www.dawn.com/news/2052495/kundi-says-parliament-to-decide-on-governors-rule-extension"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hasina accuses Bangladesh government of ‘massacre’, warns of retaliation",
+     "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece"
     }
    ],
    "briefs_compartiments": [
@@ -5142,11 +4901,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Le Congrès américain passe outre le veto présidentiel sur le dossier Epstein",
-     "url": "https://fr.hespress.com/500896-affaire-epstein-le-congres-contourne-le-veto-de-trump.html"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Cuba menace de représailles massives en cas d'invasion américaine",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
@@ -5165,6 +4919,11 @@
      "jour": "2026-12-21",
      "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Shehbaz takes 170 firms to Oman for business forum",
+     "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum"
     }
    ],
    "briefs_compartiments": [
@@ -5193,6 +4952,11 @@
      "jour": "2026-12-21",
      "titre": "SpaceX postpones Starship launch for one day due to weather, malfunction — Elon Musk",
      "url": "https://tass.com/science/2238559"
+    },
+    {
+     "jour": "2026-12-27",
+     "titre": "Premières images du satellite espion Gen-3 de BlackSky",
+     "url": "https://ukdefencejournal.org.uk/blackskys-latest-spy-satellite-returns-first-images/"
     }
    ],
    "briefs_compartiments": [
@@ -5271,11 +5035,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Échec du compte à rebours de lancement de Starship à cause d'une fuite de carburant",
      "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
@@ -5294,6 +5053,11 @@
      "jour": "2026-12-22",
      "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
      "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "SpaceX postpones Starship launch for one day due to weather, malfunction — Elon Musk",
+     "url": "https://tass.com/science/2238559"
     }
    ],
    "briefs_compartiments": [
@@ -5553,11 +5317,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Le Congrès américain passe outre le veto présidentiel sur le dossier Epstein",
-     "url": "https://fr.hespress.com/500896-affaire-epstein-le-congres-contourne-le-veto-de-trump.html"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Cuba menace de représailles massives en cas d'invasion américaine",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
@@ -5576,6 +5335,11 @@
      "jour": "2026-12-21",
      "titre": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout",
      "url": "https://www.themoscowtimes.com/2026/12/18/wildberries-moves-into-tanzania-hiring-after-ethiopia-rollout-a812570"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
+     "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
     }
    ],
    "briefs_compartiments": [
@@ -5596,11 +5360,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
      "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
@@ -5619,6 +5378,11 @@
      "jour": "2026-12-22",
      "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
+     "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
     }
    ],
    "briefs_compartiments": [
@@ -5702,11 +5466,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
      "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
@@ -5725,6 +5484,11 @@
      "jour": "2026-12-22",
      "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
+     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
@@ -5818,11 +5582,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
      "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
@@ -5841,6 +5600,11 @@
      "jour": "2026-12-22",
      "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
      "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
+     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
     }
    ],
    "briefs_compartiments": [
@@ -6220,11 +5984,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "German politician says Zelensky not inclined to engage in peace talks",
-     "url": "https://tass.com/world/2238205"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
      "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
@@ -6243,6 +6002,11 @@
      "jour": "2026-12-21",
      "titre": "Le Pen says will not provide Kiev with additional financing if elected president",
      "url": "https://tass.com/world/2238547"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Armenia Faces ‘Point of No Return’ After 2027 EU Vote, Kremlin Says",
+     "url": "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598"
     }
    ],
    "briefs_compartiments": [
@@ -6269,29 +6033,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "L’ex-vice-présidente des Philippines Sara Duterte accepte sa destitution et renonce aux protestations",
-     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss"
+     "jour": "2026-12-21",
+     "titre": "Le Sénat américain adopte des contrôles à l'exportation de puces amid scandale Nvidia",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Un député argentin déchire le drapeau britannique au Congrès : réaction du Royaume-Uni",
-     "url": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-21",
+     "titre": "US Senate passes new chip export controls in wake of Nvidia scandal",
+     "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Valerii Zaluzhnyi, Ukraine’s former commander in chief, tenders his resignation as Ukraine’s ambassador to Britain",
-     "url": "https://meduza.io/en/news/2026/12/18/valerii-zaluzhnyi-ukraine-s-former-commander-in-chief-tenders-his-resignation-as-ukraine-s-ambassador-to-britain-according-to-ukrainska-pravda"
+     "jour": "2026-12-21",
+     "titre": "Release of new Epstein files faces long legal battle despite veto override",
+     "url": "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "SC suggests setting up 'forward-thinking' cybercrime courts to ensure timely redress in harassment cases",
-     "url": "https://www.dawn.com/news/2052148/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to-ensure-timely-redress-in-harassment-cases"
+     "jour": "2026-12-21",
+     "titre": "Kundi says parliament to decide on governor’s rule extension",
+     "url": "https://www.dawn.com/news/2052495/kundi-says-parliament-to-decide-on-governors-rule-extension"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Zelensky not yet received Zaluzhny’s resignation letter",
-     "url": "https://tass.com/world/2238199"
+     "jour": "2026-12-23",
+     "titre": "US Congress passes bill to ban prediction market bets on war and death",
+     "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death"
     }
    ],
    "briefs_compartiments": [
@@ -6361,11 +6125,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Échec du compte à rebours de lancement de Starship à cause d'une fuite de carburant",
      "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
@@ -6384,6 +6143,11 @@
      "jour": "2026-12-22",
      "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
      "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "SpaceX postpones Starship launch for one day due to weather, malfunction — Elon Musk",
+     "url": "https://tass.com/science/2238559"
     }
    ],
    "briefs_compartiments": [
@@ -6443,11 +6207,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
      "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
@@ -6466,6 +6225,11 @@
      "jour": "2026-12-22",
      "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
      "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
+     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
     }
    ],
    "briefs_compartiments": [
@@ -6531,11 +6295,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "German politician says Zelensky not inclined to engage in peace talks",
-     "url": "https://tass.com/world/2238205"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
      "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
@@ -6554,6 +6313,11 @@
      "jour": "2026-12-21",
      "titre": "Le Pen says will not provide Kiev with additional financing if elected president",
      "url": "https://tass.com/world/2238547"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Armenia Faces ‘Point of No Return’ After 2027 EU Vote, Kremlin Says",
+     "url": "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598"
     }
    ],
    "briefs_compartiments": [
@@ -6597,29 +6361,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "L’ex-vice-présidente des Philippines Sara Duterte accepte sa destitution et renonce aux protestations",
-     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss"
+     "jour": "2026-12-21",
+     "titre": "Le Sénat américain adopte des contrôles à l'exportation de puces amid scandale Nvidia",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Un député argentin déchire le drapeau britannique au Congrès : réaction du Royaume-Uni",
-     "url": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-21",
+     "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
+     "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
+     "jour": "2026-12-21",
+     "titre": "US Senate passes new chip export controls in wake of Nvidia scandal",
+     "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Valerii Zaluzhnyi, Ukraine’s former commander in chief, tenders his resignation as Ukraine’s ambassador to Britain",
-     "url": "https://meduza.io/en/news/2026/12/18/valerii-zaluzhnyi-ukraine-s-former-commander-in-chief-tenders-his-resignation-as-ukraine-s-ambassador-to-britain-according-to-ukrainska-pravda"
+     "jour": "2026-12-21",
+     "titre": "Release of new Epstein files faces long legal battle despite veto override",
+     "url": "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "SC suggests setting up 'forward-thinking' cybercrime courts to ensure timely redress in harassment cases",
-     "url": "https://www.dawn.com/news/2052148/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to-ensure-timely-redress-in-harassment-cases"
+     "jour": "2026-12-21",
+     "titre": "Kundi says parliament to decide on governor’s rule extension",
+     "url": "https://www.dawn.com/news/2052495/kundi-says-parliament-to-decide-on-governors-rule-extension"
     }
    ],
    "briefs_compartiments": [
@@ -6642,29 +6406,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "L’ex-vice-présidente des Philippines Sara Duterte accepte sa destitution et renonce aux protestations",
-     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss"
+     "jour": "2026-12-20",
+     "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
+     "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Un député argentin déchire le drapeau britannique au Congrès : réaction du Royaume-Uni",
-     "url": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-21",
+     "titre": "Le Sénat américain adopte des contrôles à l'exportation de puces amid scandale Nvidia",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Valerii Zaluzhnyi, Ukraine’s former commander in chief, tenders his resignation as Ukraine’s ambassador to Britain",
-     "url": "https://meduza.io/en/news/2026/12/18/valerii-zaluzhnyi-ukraine-s-former-commander-in-chief-tenders-his-resignation-as-ukraine-s-ambassador-to-britain-according-to-ukrainska-pravda"
+     "jour": "2026-12-21",
+     "titre": "US Senate passes new chip export controls in wake of Nvidia scandal",
+     "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "SC suggests setting up 'forward-thinking' cybercrime courts to ensure timely redress in harassment cases",
-     "url": "https://www.dawn.com/news/2052148/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to-ensure-timely-redress-in-harassment-cases"
+     "jour": "2026-12-21",
+     "titre": "Release of new Epstein files faces long legal battle despite veto override",
+     "url": "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Zelensky not yet received Zaluzhny’s resignation letter",
-     "url": "https://tass.com/world/2238199"
+     "jour": "2026-12-21",
+     "titre": "Kundi says parliament to decide on governor’s rule extension",
+     "url": "https://www.dawn.com/news/2052495/kundi-says-parliament-to-decide-on-governors-rule-extension"
     }
    ],
    "briefs_compartiments": [
@@ -6788,11 +6552,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Échec du compte à rebours de lancement de Starship à cause d'une fuite de carburant",
      "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
@@ -6811,6 +6570,11 @@
      "jour": "2026-12-22",
      "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
+     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
@@ -6871,11 +6635,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
      "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
@@ -6894,6 +6653,11 @@
      "jour": "2026-12-22",
      "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
+     "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
     }
    ],
    "briefs_compartiments": [
@@ -6939,29 +6703,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "L’ex-vice-présidente des Philippines Sara Duterte accepte sa destitution et renonce aux protestations",
-     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss"
+     "jour": "2026-12-20",
+     "titre": "Heurts à Tel-Aviv lors de manifestations encouragées par Benjamin Netanyahou",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Un député argentin déchire le drapeau britannique au Congrès : réaction du Royaume-Uni",
-     "url": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "jour": "2026-12-20",
+     "titre": "Heurts meurtriers au Bangladesh sur fond d'un possible retour de Hasina",
+     "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "France deploys 70,000 police to prevent repeat of October riots",
-     "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots"
+     "jour": "2026-12-20",
+     "titre": "Mobilisation sociale et interpellations en France",
+     "url": "https://fr.hespress.com/501220-france-mobilisation-sociale-73-000-manifestants-662-interpellations.html"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "Valerii Zaluzhnyi, Ukraine’s former commander in chief, tenders his resignation as Ukraine’s ambassador to Britain",
-     "url": "https://meduza.io/en/news/2026/12/18/valerii-zaluzhnyi-ukraine-s-former-commander-in-chief-tenders-his-resignation-as-ukraine-s-ambassador-to-britain-according-to-ukrainska-pravda"
+     "jour": "2026-12-20",
+     "titre": "Manifestations anti-gouvernementales en Israël",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "JUI-F demands leaders’ release in Quetta",
-     "url": "https://www.dawn.com/news/2052284/jui-f-demands-leaders-release-in-quetta"
+     "jour": "2026-12-20",
+     "titre": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police"
     }
    ],
    "briefs_compartiments": [
@@ -6995,16 +6759,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Le Royaume-Uni accélérerait l’envoi d’un successeur à Zelensky en Ukraine après la démission de l’ambassadeur ukrainien à Londres",
-     "url": "https://tass.com/politics/2238213"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Minister says Islamabad will become an 'independent' administrative unit 'very soon'",
-     "url": "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Heurts meurtriers au Bangladesh sur fond d'un possible retour de Hasina",
      "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
@@ -7018,6 +6772,16 @@
      "jour": "2026-12-21",
      "titre": "Cyberattaque contre les sites gouvernementaux libyens",
      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Kundi says parliament to decide on governor’s rule extension",
+     "url": "https://www.dawn.com/news/2052495/kundi-says-parliament-to-decide-on-governors-rule-extension"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hasina accuses Bangladesh government of ‘massacre’, warns of retaliation",
+     "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece"
     }
    ],
    "briefs_compartiments": [
@@ -7038,16 +6802,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Le Royaume-Uni accélérerait l’envoi d’un successeur à Zelensky en Ukraine après la démission de l’ambassadeur ukrainien à Londres",
-     "url": "https://tass.com/politics/2238213"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Minister says Islamabad will become an 'independent' administrative unit 'very soon'",
-     "url": "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Heurts meurtriers au Bangladesh sur fond d'un possible retour de Hasina",
      "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
@@ -7061,6 +6815,16 @@
      "jour": "2026-12-21",
      "titre": "Cyberattaque contre les sites gouvernementaux libyens",
      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Kundi says parliament to decide on governor’s rule extension",
+     "url": "https://www.dawn.com/news/2052495/kundi-says-parliament-to-decide-on-governors-rule-extension"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Hasina accuses Bangladesh government of ‘massacre’, warns of retaliation",
+     "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece"
     }
    ],
    "briefs_compartiments": [
@@ -7080,29 +6844,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Le Congrès américain passe outre le veto présidentiel sur le dossier Epstein",
-     "url": "https://fr.hespress.com/500896-affaire-epstein-le-congres-contourne-le-veto-de-trump.html"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "Two senior officials from Russia’s New People party have left the country and fear prosecution over their ties to jailed political scientist Alexander Kynev",
-     "url": "https://meduza.io/en/news/2026/12/18/two-senior-officials-from-russia-s-new-people-party-have-left-the-country-and-fear-prosecution-over-their-ties-to-jailed-political-scientist-alexander-kynev-novaya-gazeta-europe-reports"
-    },
-    {
-     "jour": "2026-12-19",
-     "titre": "JUI-F demands leaders’ release in Quetta",
-     "url": "https://www.dawn.com/news/2052284/jui-f-demands-leaders-release-in-quetta"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Révolte républicaine contre Trump sur les affaires Epstein et Nvidia",
      "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
     },
     {
-     "jour": "2026-12-19",
-     "titre": "German politician says Zelensky not inclined to engage in peace talks",
-     "url": "https://tass.com/world/2238205"
+     "jour": "2026-12-20",
+     "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
+     "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
+    },
+    {
+     "jour": "2026-12-20",
+     "titre": "JI's Naeem backs calls for new provinces, demands Karachi be recognised as mega-city",
+     "url": "https://www.dawn.com/news/2052346/jis-naeem-backs-calls-for-new-provinces-demands-karachi-be-recognised-as-mega-city"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Le Sénat américain adopte des contrôles à l'exportation de puces amid scandale Nvidia",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Barisan Nasional quitte le gouvernement d'Anwar Ibrahim en Malaisie",
+     "url": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government"
     }
    ],
    "briefs_compartiments": [
@@ -7145,11 +6909,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-19",
-     "titre": "Le Congrès américain passe outre le veto présidentiel sur le dossier Epstein",
-     "url": "https://fr.hespress.com/500896-affaire-epstein-le-congres-contourne-le-veto-de-trump.html"
-    },
-    {
      "jour": "2026-12-20",
      "titre": "Cuba menace de représailles massives en cas d'invasion américaine",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
@@ -7168,6 +6927,11 @@
      "jour": "2026-12-21",
      "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Shehbaz takes 170 firms to Oman for business forum",
+     "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum"
     }
    ],
    "briefs_compartiments": [
@@ -7958,12 +7722,12 @@
  },
  "bancs": {
   "angles_morts": {
-   "genere_le": "2026-12-26",
-   "questions_ouvertes": 125,
+   "genere_le": "2026-12-27",
+   "questions_ouvertes": 101,
    "etats": {
-    "aucune": 104,
+    "aucune": 86,
     "servie": 2,
-    "reconnue depuis la prévision": 17,
+    "reconnue depuis la prévision": 11,
     "reconnue sans servir": 2
    },
    "pannes": [
@@ -8070,61 +7834,13 @@
       "comptage"
      ],
      "prevue_le": "2026-12-14"
-    },
-    {
-     "titre": "How many Sheveluch volcanic ash advisories will Tokyo VAAC itself issue between 00:00 UTC on 24 December and 23:59 UTC on 25 December 2026?",
-     "url": "https://www.metaculus.com/questions/47108",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-12-15"
-    },
-    {
-     "titre": "How many UKMTO 'Attack' alerts will be recorded with incident dates of 24 or 25 December 2026 in the UKMTO Voluntary Reporting Area?",
-     "url": "https://www.metaculus.com/questions/47112",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-12-15"
-    },
-    {
-     "titre": "How many points will LeBron James score in the 76ers at Lakers game on December 25, 2026?",
-     "url": "https://www.metaculus.com/questions/47113",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-12-15"
-    },
-    {
-     "titre": "How many cumulative laboratory-confirmed Nipah cases will Telangana have reported as of December 26, 2026?",
-     "url": "https://www.metaculus.com/questions/47115",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-12-15"
-    },
-    {
-     "titre": "How many combat clashes will the Ukrainian General Staff report on December 25, 2026 — the middle day of the proposed Christmas ceasefire?",
-     "url": "https://www.metaculus.com/questions/47117",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-12-15"
-    },
-    {
-     "titre": "How many distinct organizations will be represented among the top 5 models in OpenRouter's daily token rankings for December 25, 2026?",
-     "url": "https://www.metaculus.com/questions/47121",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-12-15"
     }
    ],
    "non_couvertes": [
     {
      "type": "binaire",
      "forme": "autre",
-     "questions": 15,
+     "questions": 14,
      "exemples": [
       "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
       "Will Senegal's National Assembly be dissolved before January 1, 2027?",
@@ -8162,33 +7878,13 @@
      ]
     },
     {
-     "type": "binaire",
-     "forme": "publication ou annonce",
-     "questions": 8,
-     "exemples": [
-      "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
-      "Will Linux Mint 27 \"Adrien\" be released on or before December 25, 2026?",
-      "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?"
-     ]
-    },
-    {
      "type": "choix_multiple",
      "forme": "autre",
-     "questions": 8,
+     "questions": 6,
      "exemples": [
       "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
       "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
       "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?"
-     ]
-    },
-    {
-     "type": "binaire",
-     "forme": "météo",
-     "questions": 5,
-     "exemples": [
-      "Will Minneapolis–St. Paul International Airport report at least 1 inch of snow depth on December 25, 2026 (a 'white Christmas')?",
-      "Will at least 1 inch of snow be on the ground at Missoula Montana Airport on the morning of December 25, 2026?",
-      "Will any of the five major Prairie airports record at least 2 cm of snowfall on December 25, 2026?"
      ]
     },
     {
@@ -8213,12 +7909,32 @@
     },
     {
      "type": "binaire",
-     "forme": "sport",
+     "forme": "publication ou annonce",
      "questions": 4,
      "exemples": [
-      "Will Giannis Antetokounmpo score 30 or more points in the Heat–Celtics Christmas Day game on December 25, 2026?",
-      "Will the Denver Broncos beat the Buffalo Bills in their Week 16 game on December 25, 2026?",
-      "Will Liverpool be in the top three of the Premier League table at the end of 26 December 2026?"
+      "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
+      "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
+      "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?"
+     ]
+    },
+    {
+     "type": "binaire",
+     "forme": "IA, technologie",
+     "questions": 3,
+     "exemples": [
+      "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in December 2026?",
+      "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?",
+      "Will Anthropic make a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available before January 7, 2027?"
+     ]
+    },
+    {
+     "type": "binaire",
+     "forme": "élection, vote, sondage",
+     "questions": 3,
+     "exemples": [
+      "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
+      "Will the French Parliament pass the 2027 national budget by vote before 2027?",
+      "Will Maariv publish a Lazar Research Knesset seat projection from December 26, 2026 through January 6, 2027?"
      ]
     }
    ]
@@ -8269,7 +7985,7 @@
    "lecture_au_plus_tard": "2027-06-30"
   },
   "dossiers": {
-   "previsions": 103,
+   "previsions": 118,
    "resolutions": 12,
    "palier": "100 à 250 résolutions"
   }
