@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-27T09:28+00:00",
+ "genere_le": "2026-12-27T19:21+00:00",
  "stats": {
   "questions": 276,
   "binaires": 116,
@@ -40,39 +40,43 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-26T10:29Z",
-   "autopsies": 44,
+   "calcule_le": "2026-12-27T10:29Z",
+   "autopsies": 54,
    "causes": {
     "pas_de_mise_a_jour": {
      "n": 6,
      "gain_moyen": 2.8
     },
     "mauvaise_lecture": {
-     "n": 9,
-     "gain_moyen": -10.2
+     "n": 10,
+     "gain_moyen": -9.4
     },
     "bonne_prevision": {
-     "n": 13,
-     "gain_moyen": 24.1
+     "n": 16,
+     "gain_moyen": 28.9
     },
     "decision_programmee_negligee": {
      "n": 3,
      "gain_moyen": 36.2
     },
     "sous_la_reference": {
-     "n": 8,
-     "gain_moyen": -16.2
+     "n": 10,
+     "gain_moyen": -12.9
     },
     "information_manquante": {
-     "n": 5,
-     "gain_moyen": 4.6
+     "n": 8,
+     "gain_moyen": -6.6
+    },
+    "inconnu": {
+     "n": 1,
+     "gain_moyen": 23.1
     }
    },
    "types_de_pistes": {
-    "recherche": 44,
-    "calibration": 44,
+    "recherche": 54,
+    "calibration": 54,
     "autre": 12,
-    "lecture": 27,
+    "lecture": 37,
     "question": 4
    },
    "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
@@ -2686,7 +2690,32 @@
    "issue": "oui",
    "reussite": true,
    "brier": 0.16,
-   "score_reference": 26.3
+   "score_reference": 26.3,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "Le bot a correctement anticipé que le S&P 500 resterait au‑dessus de 7 000, en se basant sur le niveau actuel et la saisonnalité de décembre. La probabilité de 60 % était cohérente avec l’analyse statistique du risque de baisse.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Affiner la modélisation du drift saisonnier en intégrant des données historiques de fin d‑année pour améliorer la précision du paramètre de tendance positive.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Prendre en compte explicitement le risque de volatilité accrue lors de la séance à clôture anticipée, qui pourrait augmenter la probabilité de chute subite.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Examiner davantage les flux de fin d’année (rebalancement de portefeuilles, achats de fin d’année) afin de quantifier leur impact potentiel sur le niveau de l’indice.",
+      "type": "recherche"
+     }
+    ],
+    "reference": 0.153,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 136.6,
+    "autopsie_le": "2026-12-27T10:29Z"
+   }
   },
   {
    "id": "47324",
@@ -2950,7 +2979,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.4356,
-   "score_reference": -55.6
+   "score_reference": -55.6,
+   "autopsie": {
+    "cause": "inconnu",
+    "explication": "Le bot a correctement anticipé la survenue d’un aftershock M≥4 dans la fenêtre, en se basant sur la persistance élevée de la séquence après le séisme de M7.4.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Affiner les paramètres d’Omori (p) et de décroissance du taux d’après‑chocs pour mieux quantifier la probabilité sur de courtes fenêtres.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Intégrer les dernières observations de magnitude 4+ publiées jusqu’à la date de prévision afin de réduire l’incertitude du taux d’après‑chocs.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Consulter les rapports d’USGS sur les séquences d’après‑chocs des grands séismes antérieurs dans la même zone pour calibrer les probabilités.",
+      "type": "recherche"
+     }
+    ],
+    "reference": 0.27,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 23.1,
+    "autopsie_le": "2026-12-27T10:29Z"
+   }
   },
   {
    "id": "47336",
@@ -2971,7 +3025,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0064,
-   "score_reference": 88.0
+   "score_reference": 88.0,
+   "autopsie": {
+    "cause": "sous_la_reference",
+    "explication": "Le bot a correctement prédit le résultat (NON) mais avec une probabilité inférieure au taux de base de 11 %, donc il a sous‑performé la référence. Le raisonnement était correct mais trop conservateur.",
+    "fait_decisif": "Absence de page publique ou d'ID API pour grok‑4.8 avant le 26 /12 2026.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Ajuster la calibration du modèle pour aligner la probabilité avec le taux de base lorsqu'aucune indication forte ne justifie un écart.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Vérifier davantage les sources officielles (pages API, communiqués de presse) afin d'identifier tôt tout indice d'une mise à disposition imminente.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Accorder plus de poids aux signaux historiques de cadence de lancement de Grok pour affiner les estimations de probabilité.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.109,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 3.2,
+    "autopsie_le": "2026-12-27T10:29Z"
+   }
   },
   {
    "id": "47341",
@@ -3005,7 +3084,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.6724,
-   "score_reference": -147.4
+   "score_reference": -147.4,
+   "autopsie": {
+    "cause": "information_manquante",
+    "explication": "Le bot n'a pas intégré les signaux indiquant un rapprochement entre le KMT et le TPP, comme les visites des élus KMT aux indépendants et les discussions de coalition apparues avant le vote. Ces faits auraient permis d'anticiper qu'au moins un élu du TPP soutiendrait le candidat KMT.",
+    "fait_decisif": "Le TPP a prévu de soutenir le candidat KMT lors du vote du 25 décembre.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Surveiller les déclarations publiques et les réunions entre KMT, TPP et indépendants dans la semaine précédant le vote.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Analyser plus en profondeur les articles de presse locale sur les négociations de coalition post‑primaire KMT.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Accorder plus de poids aux signaux de coopération inter‑partis, même s’ils sont encore incertains, lorsqu’ils concernent un seul vote décisif.",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.241,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -29.2,
+    "autopsie_le": "2026-12-27T10:29Z"
+   }
   },
   {
    "id": "47345",
@@ -3077,7 +3181,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.2025,
-   "score_reference": 13.8
+   "score_reference": 13.8,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "Le bot a correctement estimé que l'absence de nouvel événement déclencheur rendait plus probable un régime d'interruption horaire que le régime d'urgence. La probabilité de 45 % pour un oui était donc cohérente avec le résultat réel (non).",
+    "fait_decisif": "Aucune nouvelle attaque ni annonce d'urgence n'a été faite entre le 15 déc. et le 25 déc. 2026, ce qui a empêché le déclenchement d'un régime d'urgence.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Vérifier plus tôt les calendriers publics d'Ukrenergo pour identifier les annonces d'interruption prévues.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Utiliser un modèle de probabilité plus fin, intégrant le poids des prévisions d'interruption horaire déjà publiées.",
+      "type": "calibration"
+     },
+     {
+      "piste": "S'appuyer sur les tendances historiques de la région pour ajuster la probabilité en fonction de la saison et du niveau de tension du réseau.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": 9.5,
+    "autopsie_le": "2026-12-27T10:29Z"
+   }
   },
   {
    "id": "47353",
@@ -3111,7 +3240,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.09,
-   "score_reference": 48.5
+   "score_reference": 48.5,
+   "autopsie": {
+    "cause": "sous_la_reference",
+    "explication": "Le raisonnement a correctement identifié les faibles probabilités historiques de pluie le 24 décembre et l’influence d’un fort El Niño, aboutissant à une prévision basse mais prudente. L’absence de précipitations était conforme à cette évaluation.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Consulter les prévisions numériques à court terme (ex. ECMWF, GFS) dès les 7 jours précédant le 24 décembre pour affiner la probabilité.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Utiliser la distribution précise des précipitations du jour 24 sur plusieurs décennies afin d’ajuster la probabilité au-dessus du simple seuil de 1 mm.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Intégrer plus finement les indices climatiques (ENSO, MJO) et leurs corrélations locales avec les pluies de fin décembre.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.282,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -2.5,
+    "autopsie_le": "2026-12-27T10:29Z"
+   }
   },
   {
    "id": "47357",
@@ -3145,7 +3299,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.49,
-   "score_reference": -73.7
+   "score_reference": -73.7,
+   "autopsie": {
+    "cause": "information_manquante",
+    "explication": "Le bot n’a pas intégré les prévisions météorologiques spécifiques annonçant une tempête de neige prévue entre le 22 et le 24 décembre, alors que les modèles du NWS indiquaient déjà une accumulation possible. Cette information était disponible avant la date de prévision mais absente de la justification.",
+    "fait_decisif": "Les modèles du NWS du 15 décembre 2026 prévoyaient une perturbation neigeuse susceptible de déposer plusieurs pouces à Binghamton d’ici le 24 décembre.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Consulter les prévisions modèle (GFS/ECMWF/NWS) pour la période 19‑24 décembre afin d’intégrer les risques de tempêtes tardives.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Revoir les bulletins de tendances saisonnières du NWS qui signalaient une augmentation de la probabilité de neige malgré le décade chaude.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Ajuster le facteur de pondération des tendances à court terme pour ne pas sous‑estimer les renversements météo rapides en fin de mois.",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.427,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -35.3,
+    "autopsie_le": "2026-12-27T10:29Z"
+   }
   },
   {
    "id": "47360",
@@ -3191,7 +3370,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0361,
-   "score_reference": 69.6
+   "score_reference": 69.6,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "Le bot a correctement estimé qu'il était improbable que la température à 850 hPa soit inférieure à 0 °C, ce qui correspond à l'issue NON observée. Sa justification s’appuie sur la climatologie locale et les prévisions de modèles partagés au moment de la prévision. ",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Améliorer la calibration des probabilités en comparant systématiquement aux taux de base sur des questions analogues pour affiner la distance par rapport à la référence.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Intégrer davantage de données de modèles régionaux haute résolution disponible dix jours avant l'événement pour réduire l’incertitude des scénarios d’advection arctique.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Vérifier explicitement les prévisions de niveau de gel (freezing level) des bulletins officiels afin de corroborer l’évaluation du risque de températures sous‑zéro à 850 hPa.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.214,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 3.0,
+    "autopsie_le": "2026-12-27T10:29Z"
+   }
   },
   {
    "id": "47369",
@@ -3218,6 +3422,31 @@
     "p_bot": 0.72,
     "p_poste": 0.6118310180617489,
     "le": "2026-12-15"
+   },
+   "autopsie": {
+    "cause": "mauvaise_lecture",
+    "explication": "Le bot a surestimé la poursuite du rythme récent de lancements en se basant sur une moyenne sur plusieurs jours, sans accorder assez d'importance au ralentissement observé sur les deux derniers jours. Cette lecture optimiste du trend a conduit à une probabilité trop élevée du dépassement du seuil de 800.",
+    "fait_decisif": "Le ralentissement du nombre de lancements au cours des deux derniers jours avant le 25 décembre était suffisant pour empêcher d'atteindre les 800 missiles et drones.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Accorder plus de poids aux données les plus récentes et aux variations à court terme du rythme de lancements.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Réviser les seuils de probabilité en fonction de la volatilité observée dans les mises à jour précédentes.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Surveiller la présence de signaux diplomatiques ou militaires indiquant un possible ralentissement imminente avant la date butoir.",
+      "type": "recherche"
+     }
+    ],
+    "reference": 0.25,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -2.2,
+    "autopsie_le": "2026-12-27T10:29Z"
    }
   },
   {
@@ -3317,7 +3546,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.4624,
-   "score_reference": -64.4
+   "score_reference": -64.4,
+   "autopsie": {
+    "cause": "information_manquante",
+    "explication": "Le bot n’a pas anticipé la nouvelle attaque signalée le 20 décembre qui a entraîné une chute brutale du trafic, poussant le KPI en dessous de –16 %. Cette information était disponible dans les prévisions d’incidents géopolitiques mais n’a pas été intégrée.",
+    "fait_decisif": "Attaque des Houthis le 20 décembre 2026 entraînant une forte réduction du trafic Bab el‑Mandeb",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Surveiller les communications de groupes armés et les alertes de sécurité maritime pour identifier les menaces imminentes avant la date de clôture.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Intégrer les rapports de tendances d’attaques précédentes pendant la période festive afin de mieux évaluer le risque de nouveaux incidents.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Ajuster les poids attribués aux facteurs de risque géopolitique afin de refléter plus fortement les scénarios de dégradation rapide.",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.357,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -10.9,
+    "autopsie_le": "2026-12-27T10:29Z"
+   }
   },
   {
    "id": "47340",
@@ -7386,14 +7640,14 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-27T08:18Z",
+  "date": "2026-12-27T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
    "retard": 2,
-   "partiel": 14,
+   "partiel": 15,
    "attente": 0,
-   "ok": 80
+   "ok": 79
   },
   "alertes_bot": [],
   "serveur": {
@@ -7428,7 +7682,7 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
   "total": 96,
@@ -7496,7 +7750,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 30.9
+      "age_jours": 31.3
      }
     ]
    },
@@ -7510,12 +7764,12 @@
      {
       "fichier": "registre/congres-nominations.jsonl",
       "etat": "retard",
-      "age_jours": 6.4
+      "age_jours": 6.8
      },
      {
       "fichier": "registre/congres-reunions.jsonl",
       "etat": "retard",
-      "age_jours": 3.4
+      "age_jours": 3.8
      }
     ]
    },
@@ -7529,7 +7783,7 @@
      {
       "fichier": "registre/federal-register.jsonl",
       "etat": "retard",
-      "age_jours": 3.4
+      "age_jours": 3.8
      }
     ]
    },
@@ -7543,12 +7797,12 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 15.8
+      "age_jours": 16.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 15.8
+      "age_jours": 16.2
      }
     ]
    },
@@ -7562,7 +7816,7 @@
      {
       "fichier": "registre/publications-nbs.csv",
       "etat": "retard",
-      "age_jours": 4.4
+      "age_jours": 4.8
      }
     ]
    },
@@ -7576,7 +7830,7 @@
      {
       "fichier": "registre/cyber-kev.csv",
       "etat": "retard",
-      "age_jours": 3.1
+      "age_jours": 3.5
      }
     ]
    },
@@ -7590,12 +7844,26 @@
      {
       "fichier": "registre/edgar-trimestres.csv",
       "etat": "retard",
-      "age_jours": 8.0
+      "age_jours": 8.5
      },
      {
       "fichier": "registre/mise-au-point/resultats-entreprises-v2.json",
       "etat": "retard",
-      "age_jours": 8.0
+      "age_jours": 8.5
+     }
+    ]
+   },
+   {
+    "nom": "collecte_marches_bots",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 1.0,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "registre/bots-taux.csv",
+      "etat": "retard",
+      "age_jours": 3.5
      }
     ]
    },
@@ -7609,7 +7877,7 @@
      {
       "fichier": "registre/justsecurity",
       "etat": "retard",
-      "age_jours": 19.2
+      "age_jours": 19.6
      }
     ]
    },
@@ -7623,7 +7891,7 @@
      {
       "fichier": "registre/portwatch-historique.csv",
       "etat": "retard",
-      "age_jours": 3.1
+      "age_jours": 3.6
      }
     ]
    },
@@ -7637,7 +7905,7 @@
      {
       "fichier": "registre/calendrier-eurostat.csv",
       "etat": "retard",
-      "age_jours": 17.9
+      "age_jours": 18.3
      }
     ]
    },
@@ -7651,7 +7919,7 @@
      {
       "fichier": "registre/sanctions.csv",
       "etat": "retard",
-      "age_jours": 8.4
+      "age_jours": 8.9
      }
     ]
    },
@@ -7665,12 +7933,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 25.4
+      "age_jours": 25.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 25.4
+      "age_jours": 25.8
      }
     ]
    },
@@ -7684,7 +7952,7 @@
      {
       "fichier": "registre/brique-conflit",
       "etat": "retard",
-      "age_jours": 17.9
+      "age_jours": 18.3
      }
     ]
    },
@@ -7698,7 +7966,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 27.3
+      "age_jours": 27.7
      }
     ]
    },
@@ -7717,7 +7985,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 14.1
+      "age_jours": 14.5
      }
     ]
    },
@@ -7731,7 +7999,7 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 42.4
+      "age_jours": 42.9
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -7741,12 +8009,12 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 36.4
+      "age_jours": 36.8
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 32.6
+      "age_jours": 33.0
      }
     ]
    }
@@ -7754,7 +8022,7 @@
   "attente": []
  },
  "suivi": {
-  "date": "2026-12-27T08:19Z",
+  "date": "2026-12-27T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 58,
