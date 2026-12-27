@@ -1,6 +1,6 @@
 {
  "role": "Registre des décisions validées par l'auteur (2026-12-13, après la reprévision sur annonce restée inachevée). Claude le relit au début de chaque séance et le met à jour à chaque construction. État : fait, en_cours, a_faire, attente (données ou rappel daté).",
- "mis_a_jour": "2026-12-24",
+ "mis_a_jour": "2026-12-27",
  "decisions": [
   {
    "date": "2026-12-13",
@@ -513,6 +513,14 @@
    "etat": "en_cours",
    "fait": "veille_articles.py : --arxiv-seul (relevé arXiv seul, articles déjà retenus par la note et pas encore signalés mis dans veille/arxiv-attente.json, relevés et erreurs gardés) et --arxiv-differe (le ticket prend l'attente au lieu d'interroger arXiv ; fichier vidé seulement après l'écriture de la liste et de vus.json) ; tâche serveur veille_arxiv à 10 h 07 UTC, --jours 4 (l'API ne rend un article qu'une fois annoncé) ; veille_articles passe en --arxiv-differe ; workflow GitHub de secours inchangé (interroge arXiv directement) ; tests ; relecture indépendante (vidage tardif, fenêtre élargie, fichier allégé appliqués) ; suite complète.",
    "reste": "Vérifier le premier relevé de 10 h 07 et le ticket qui le prend ; si arXiv refuse aussi à 10 h 07, revoir l'heure ou le volume (sans contourner)."
+  },
+  {
+   "date": "2026-12-27",
+   "sujet": "Essai « classement contre tour de rôle » des briefs : lecture du 27/12",
+   "source": "preenregistrements/briefs-classement.md ; rappel programmé ; briefs/journal.jsonl",
+   "etat": "a_decider",
+   "fait": "Contrôle d'intégrité préalable non passé : aucun brief de la famille « classement » du 13 au 26/12 (0 ligne dans briefs/journal.jsonl, 0 article « classement » dans l'historique de briefs/file-telephone.json). Cause : couches.prefixer_file_telephone fait `routage, brief.P_PAYS = lm.routage()` alors que lecture_mecanique.routage() renvoie trois valeurs depuis le 26/11 ; l'exception (ValueError) était avalée par le try qui protège la couche, chaque nuit. L'essai n'a donc pas eu lieu. Programme de lecture NON lancé (il aurait écrit une part NaN et « le classement ne gagne pas », verdict trompeur) ; registre/briefs-classement.json non écrit.",
+   "reste": "Décision de l'auteur : relancer l'essai 14 nuits après correction (et un test qui appelle la vraie fonction routage), ou l'abandonner (le tour de rôle reste en place, faute d'essai)."
   }
  ]
 }
