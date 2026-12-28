@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-28T10:24+00:00",
+ "genere_le": "2026-12-28T19:21+00:00",
  "stats": {
-  "questions": 299,
-  "binaires": 121,
-  "ouvertes": 122,
+  "questions": 311,
+  "binaires": 125,
+  "ouvertes": 134,
   "a_relever": 16,
   "resolues": 161,
   "resolues_binaires": 67,
@@ -40,32 +40,32 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-27T10:29Z",
-   "autopsies": 54,
+   "calcule_le": "2026-12-28T11:10Z",
+   "autopsies": 64,
    "causes": {
     "pas_de_mise_a_jour": {
      "n": 6,
      "gain_moyen": 2.8
     },
     "mauvaise_lecture": {
-     "n": 10,
-     "gain_moyen": -9.4
+     "n": 11,
+     "gain_moyen": -17.5
     },
     "bonne_prevision": {
-     "n": 16,
-     "gain_moyen": 28.9
+     "n": 19,
+     "gain_moyen": 33.8
     },
     "decision_programmee_negligee": {
      "n": 3,
      "gain_moyen": 36.2
     },
     "sous_la_reference": {
-     "n": 10,
-     "gain_moyen": -12.9
+     "n": 12,
+     "gain_moyen": -9.0
     },
     "information_manquante": {
-     "n": 8,
-     "gain_moyen": -6.6
+     "n": 12,
+     "gain_moyen": -14.9
     },
     "inconnu": {
      "n": 1,
@@ -73,10 +73,10 @@
     }
    },
    "types_de_pistes": {
-    "recherche": 54,
-    "calibration": 54,
-    "autre": 12,
-    "lecture": 37,
+    "recherche": 63,
+    "calibration": 64,
+    "autre": 14,
+    "lecture": 45,
     "question": 4
    },
    "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
@@ -3620,7 +3620,32 @@
    "issue": "oui",
    "reussite": true,
    "brier": 0.16,
-   "score_reference": 26.3
+   "score_reference": 26.3,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "Le bot a correctement anticipé la sortie en se basant sur les intervalles historiques beta→stable et le signal du ciblage de Noël, ce qui a conduit à une probabilité de 60 % en faveur d’une publication avant le 25 décembre. Le résultat réel était effectivement une sortie le 18 décembre, conforme à son raisonnement.",
+    "fait_decisif": "Le cycle beta→stable précédent et le planning annoncé « Noël » indiquaient une sortie avant le 25 décembre.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Vérifier directement le calendrier officiel du projet (blog Linux Mint) pour confirmer la date cible dès le début du beta.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Affiner la distribution des gaps beta→stable avec une pondération plus forte des derniers cycles, qui semblent plus représentatifs.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Inclure explicitement les mentions de « release candidate » ou de « final testing » dans les communications du projet pour réduire l’incertitude liée aux problèmes critiques.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": 18.2,
+    "autopsie_le": "2026-12-28T11:09Z"
+   }
   },
   {
    "id": "47346",
@@ -3641,7 +3666,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.1089,
-   "score_reference": 42.2
+   "score_reference": 42.2,
+   "autopsie": {
+    "cause": "sous_la_reference",
+    "explication": "Le bot a correctement prédit que Giannis ne marquerait pas 30 points, mais il a sous‑estimé excessivement la probabilité de l'événement en partant d'un taux de base de 50 % qui était trop élevé pour ce match spécifique.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Utiliser une distribution de scores jour‑à‑jour de Giannis (moyenne 28.1 PPG, écart‑type ≈8) pour calibrer la probabilité de dépasser 30 points au lieu d’appliquer un facteur de réduction arbitraire.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Considérer les statistiques de performance de Giannis contre la défense du Celtics (ex. % de points contre des équipes avec un rating défensif similaire) afin d’ajuster le taux de base.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Intégrer les informations d’état de santé récentes (ex. gêne du gros orteil) de manière quantitative plutôt que qualitativement.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.5,
+    "reference_origine": "50 %",
+    "gain_sur_reference": 29.3,
+    "autopsie_le": "2026-12-28T11:09Z"
+   }
   },
   {
    "id": "47349",
@@ -3662,7 +3712,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.7225,
-   "score_reference": -173.7
+   "score_reference": -173.7,
+   "autopsie": {
+    "cause": "mauvaise_lecture",
+    "explication": "Le bot a sous‑estimé la probabilité historique d’un Noël blanc à Minneapolis, se basant sur un taux de référence de 40 % alors que la climatologie montre environ 70 % de chances. Cette mauvaise lecture du contexte historique a conduit à une probabilité de 15 % trop basse.",
+    "fait_decisif": "La climatologie historique indiquait une probabilité d’environ 70 % d’au moins 1 pouce de neige le 25 décembre.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "faible",
+    "pistes": [
+     {
+      "piste": "Ajuster le taux de base en se fondant sur les statistiques historiques de Noël blanc à Minneapolis (≈70 %).",
+      "type": "calibration"
+     },
+     {
+      "piste": "Consulter les archives météorologiques locales et les prévisions climatiques saisonnières pour valider le taux de référence avant de fixer la probabilité.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Intégrer les prévisions des modèles numériques à moyen terme (10‑15 jours) pour capter d’éventuels systèmes neigeux tardifs.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.4,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -98.1,
+    "autopsie_le": "2026-12-28T11:09Z"
+   }
   },
   {
    "id": "47352",
@@ -3683,7 +3758,28 @@
    "issue": "oui",
    "reussite": true,
    "brier": 0.1444,
-   "score_reference": 31.0
+   "score_reference": 31.0,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "Le bot a correctement anticipé la continuation du rythme élevé des revendications houthies sur Riyad et a évalué de façon pertinente les facteurs de capacité et de motivation. La probabilité assignée était cohérente avec les informations disponibles à la date de prévision.",
+    "fait_decisif": "Le maintien d'un rythme d'attaques et de revendications ciblant Riyad dans les jours précédant le 24‑25 décembre était prévisible.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Affiner la pondération des facteurs de menace externe (ex. médiation omanaise) pour mieux calibrer la probabilité finale.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Intégrer davantage d'indicateurs de communication officielle des porte‑parole houthies afin de détecter d'éventuels engagements datés.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.309,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 69.6,
+    "autopsie_le": "2026-12-28T11:09Z"
+   }
   },
   {
    "id": "47354",
@@ -3704,7 +3800,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.49,
-   "score_reference": -73.7
+   "score_reference": -73.7,
+   "autopsie": {
+    "cause": "information_manquante",
+    "explication": "Le bot n’a pas intégré les prévisions à court terme (10 jours) qui annonçaient un système neigeux majeur autour du 22‑24 décembre, augmentant considérablement la probabilité d’un Noël blanc. Cette information était disponible avant le 15 décembre mais n’a pas été prise en compte.",
+    "fait_decisif": "Un front hivernal prévu du 22 au 24 décembre apportant >2 pouces de neige à Missoula.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Consulter les modèles de prévision à 10 jours (GFS, ECMWF) pour identifier les systèmes à venir avant la date de prévision.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Intégrer les bulletins du National Weather Service et les discussions de modèles qui signalaient un risque accru de neige tardive.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Ajuster le poids des cartes « periodicity » et « threshold » en fonction des prévisions à très court terme qui ont un impact élevé sur la réalisation.",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.321,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -6.8,
+    "autopsie_le": "2026-12-28T11:09Z"
+   }
   },
   {
    "id": "47356",
@@ -3725,7 +3846,32 @@
    "issue": "non",
    "reussite": false,
    "brier": 0.3844,
-   "score_reference": -39.6
+   "score_reference": -39.6,
+   "autopsie": {
+    "cause": "information_manquante",
+    "explication": "Le bot n’a pas anticipé que les débris d’un missile intercepté pouvaient entraîner des victimes civiles, un facteur décisif présent le jour J. Cette possibilité n’était pas intégrée dans son raisonnement, entraînant une surestimation de la sécurité.",
+    "fait_decisif": "Les débris d’un missile Houthi intercepté ont tué deux femmes le 24-25 décembre 2026 en Arabie saoudite.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Examiner les antécédents de victimes causées par des débris d’interceptions de missiles dans les conflits similaires.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Revoir les rapports de défense saoudienne pour identifier les risques associés aux débris interceptés.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Accorder un poids plus important aux scénarios où les systèmes de défense produisent des dommages collatéraux.",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.297,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -61.5,
+    "autopsie_le": "2026-12-28T11:09Z"
+   }
   },
   {
    "id": "47359",
@@ -3811,7 +3957,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.2025,
-   "score_reference": 13.8
+   "score_reference": 13.8,
+   "autopsie": {
+    "cause": "information_manquante",
+    "explication": "Un joueur clé de Denver (QB Bo Nix) a été blessé et déclaré absent avant le match, ce qui aurait fortement réduit ses chances de victoire. Cette information n’a pas été prise en compte dans la justification.",
+    "fait_decisif": "Bo Nix, le quarterback des Broncos, a été mis sur liste d'incertitude et finalement déclaré hors jeu le 13 décembre 2026.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Vérifier les rapports de blessures et les listes d'incertitude des équipes avant de fixer la probabilité.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Intégrer davantage les cotes de spread et les pronostics de marché pour calibrer la probabilité.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Réduire l'impact de l'avantage domicile lorsqu'une équipe clé est indisponible.",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.343,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -17.8,
+    "autopsie_le": "2026-12-28T11:09Z"
+   }
   },
   {
    "id": "47368",
@@ -3845,7 +4016,32 @@
    "issue": "oui",
    "reussite": true,
    "brier": 0.1444,
-   "score_reference": 31.0
+   "score_reference": 31.0,
+   "autopsie": {
+    "cause": "bonne_prevision",
+    "explication": "Le bot a correctement identifié la tendance haussière des déclarations du gouvernement et a anticipé que le seuil de 60 frappes serait de nouveau atteint dans la fenêtre ciblée. Le raisonnement s'appuie sur des données récentes et pertinentes.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "bonne",
+    "pistes": [
+     {
+      "piste": "Ajuster légèrement le poids accordé à la variabilité quotidienne pour réduire le risque de sur‑confiance dans les tendances très récentes.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Vérifier explicitement les dates exactes de publication des communiqués afin de confirmer que les deux jours de la fenêtre sont couverts.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Consulter rapidement les bulletins de l'Arab News des jours précédents pour confirmer la continuité du format de déclaration avant la prévision.",
+      "type": "recherche"
+     }
+    ],
+    "reference": 0.247,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": 92.0,
+    "autopsie_le": "2026-12-28T11:09Z"
+   }
   },
   {
    "id": "47371",
@@ -3866,7 +4062,32 @@
    "issue": "non",
    "reussite": true,
    "brier": 0.0484,
-   "score_reference": 64.2
+   "score_reference": 64.2,
+   "autopsie": {
+    "cause": "sous_la_reference",
+    "explication": "Le bot a correctement anticipé l'absence de neige mais a surévalué la probabilité d'un événement positif (22 % vs 15 % de référence), ce qui a détérioré le score par rapport au taux de base. Aucun élément décisif n’était manquant ou mal lu.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Réduire légèrement les probabilités d'événement rare lorsque la base climatologique est déjà basse.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Intégrer plus précisément les statistiques de fréquence de chutes ≥2 cm le jour de Noël sur les cinq aéroports.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Examiner les prévisions à moyen terme (10 jours) des modèles de prévision numérique pour identifier tout signe d’un système neigeux imminent.",
+      "type": "recherche"
+     }
+    ],
+    "reference": 0.149,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -8.7,
+    "autopsie_le": "2026-12-28T11:10Z"
+   }
   },
   {
    "id": "47372",
@@ -3900,7 +4121,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.8281,
-   "score_reference": -247.4
+   "score_reference": -247.4,
+   "autopsie": {
+    "cause": "information_manquante",
+    "explication": "Le bot n’a pas intégré les prévisions à très court terme qui, à partir du 15 décembre, indiquaient déjà un potentiel système arctique susceptible d’apporter de la neige entre le 24 et le 25 décembre. Ces informations étaient disponibles dans les modèles 7‑jours, mais n’ont pas été recherchées.",
+    "fait_decisif": "Un modèle à 7 jours publié entre le 15 et le 20 décembre prévoyait une perturbation neigeuse sur la région de Minneapolis.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Consulter systématiquement les prévisions à 7 jours (GFS, ECMWF, modèles régions) dès la première prédiction pour capter les éventuelles perturbations tardives.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Réduire le poids des tendances de chaleur à long terme lorsque la fenêtre d’observation s’approche du jour cible, afin de laisser plus de place aux signaux à court terme.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Intégrer un facteur d’incertitude lié aux changements de régime météorologique rapides (ex. pattern flip) dans le calcul des probabilités.",
+      "type": "autre"
+     }
+    ],
+    "reference": 0.134,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -39.8,
+    "autopsie_le": "2026-12-28T11:10Z"
+   }
   },
   {
    "id": "47374",
@@ -6742,6 +6988,23 @@
    "statut": "ouverte"
   },
   {
+   "id": "47619",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-28",
+     0.42
+    ]
+   ],
+   "titre": "Will TD SYNNEX's fiscal Q4 2026 GAAP gross margin be below 6.50%?",
+   "url": "https://www.metaculus.com/questions/47374",
+   "echeance": "2027-01-07",
+   "prevision": 0.42,
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
    "id": "47206",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -7273,6 +7536,153 @@
    "statut": "ouverte"
   },
   {
+   "id": "47610",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will NVIDIA's (NVDA) closing share price be on January 8, 2027?",
+   "url": "https://www.metaculus.com/questions/47365",
+   "echeance": "2027-01-08",
+   "prevision_texte": "médiane ≈ 150",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47611",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will India's maximum all-India power demand met be on 7 January 2027, in GW?",
+   "url": "https://www.metaculus.com/questions/47366",
+   "echeance": "2027-01-08",
+   "prevision_texte": "médiane ≈ 256",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47612",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-28",
+     0.72
+    ]
+   ],
+   "titre": "Will Los Bronces be under an SMA total-stoppage order authorised by Chile's Second Environmental Tribunal on 8 January 2027?",
+   "url": "https://www.metaculus.com/questions/47367",
+   "echeance": "2027-01-08",
+   "prevision": 0.72,
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47613",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "Which HHS region will report the highest influenza hospital admission rate in the first FluView weekly report published on or after January 7, 2027?",
+   "url": "https://www.metaculus.com/questions/47368",
+   "echeance": "2027-01-08",
+   "prevision_texte": "Region 3 (20%)",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47614",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will TSMC's consolidated net revenue for December 2026 be, in NT$ billions?",
+   "url": "https://www.metaculus.com/questions/47369",
+   "echeance": "2027-01-08",
+   "prevision_texte": "médiane ≈ 572",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47615",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many South Tyrol avalanche micro-regions will be rated danger level 3 or higher for 9 January 2027?",
+   "url": "https://www.metaculus.com/questions/47370",
+   "echeance": "2027-01-08",
+   "prevision_texte": "médiane ≈ 17",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47616",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the status of Ariane 6 flight VA272 (Metop-SGB1) as of 23:59 UTC on 8 January 2027?",
+   "url": "https://www.metaculus.com/questions/47371",
+   "echeance": "2027-01-08",
+   "prevision_texte": "No lift-off, and no specific target launch date announced (30%)",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47617",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will national clinical-laboratory influenza test positivity be for the week ending January 2, 2027 (CDC FluView Week 52)?",
+   "url": "https://www.metaculus.com/questions/47372",
+   "echeance": "2027-01-08",
+   "prevision_texte": "médiane ≈ 16.8",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47618",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-28",
+     0.82
+    ]
+   ],
+   "titre": "Will Judge John L. Kane sentence Mohamed Sabry Soliman to life in prison plus 50 years?",
+   "url": "https://www.metaculus.com/questions/47373",
+   "echeance": "2027-01-08",
+   "prevision": 0.82,
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47621",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-28",
+     0.3449
+    ]
+   ],
+   "titre": "Will Taiwan's December 2026 trade surplus be at least US$16 billion?",
+   "url": "https://www.metaculus.com/questions/47376",
+   "echeance": "2027-01-08",
+   "prevision": 0.3449,
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47620",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many separate Saudi-led coalition interception announcements will Saudi Arabia's SPA publish dated 7 or 8 January 2027?",
+   "url": "https://www.metaculus.com/questions/47375",
+   "echeance": "2027-01-09",
+   "prevision_texte": "médiane ≈ 4",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
    "id": "43332",
    "type": "binaire",
    "mises_a_jour": 3,
@@ -7547,9 +7957,9 @@
   }
  ],
  "cheminement": {
-  "releves": 157,
+  "releves": 166,
   "releves_ecartes": 5,
-  "questions_relevees": 183,
+  "questions_relevees": 195,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -7562,10 +7972,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00031,
+    "cout_par_question": 0.00029,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0046
+    "part": 0.0045
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -7577,10 +7987,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0053,
+    "cout_par_question": 0.00498,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.079
+    "part": 0.0769
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -7593,7 +8003,7 @@
     "cout_par_question": 7e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.001
+    "part": 0.0011
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -7605,10 +8015,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00158,
+    "cout_par_question": 0.00148,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0236
+    "part": 0.0228
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -7620,10 +8030,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00241,
+    "cout_par_question": 0.00226,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0359
+    "part": 0.0349
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -7635,10 +8045,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00995,
+    "cout_par_question": 0.00934,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1484
+    "part": 0.1442
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -7653,10 +8063,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00248,
+    "cout_par_question": 0.00233,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.037
+    "part": 0.036
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -7671,7 +8081,7 @@
     "cout_par_question": 3e-05,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0004
+    "part": 0.0005
    },
    {
     "cle": "bras_m._prevoir_m",
@@ -7683,10 +8093,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00093,
+    "cout_par_question": 0.00088,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0139
+    "part": 0.0136
    },
    {
     "cle": "alphabet_bot._critique",
@@ -7712,10 +8122,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00043,
+    "cout_par_question": 0.0004,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.0064
+    "part": 0.0062
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -7730,10 +8140,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00122,
+    "cout_par_question": 0.00114,
     "appels_par_question": 1.4,
     "prix_inconnu": false,
-    "part": 0.0182
+    "part": 0.0176
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -7745,10 +8155,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00061,
+    "cout_par_question": 0.00057,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0091
+    "part": 0.0088
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -7762,10 +8172,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00069,
+    "cout_par_question": 0.00065,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0103
+    "part": 0.01
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -7775,10 +8185,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03453,
+    "cout_par_question": 0.03425,
     "appels_par_question": 2.4,
     "prix_inconnu": false,
-    "part": 0.515
+    "part": 0.5287
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -7789,10 +8199,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00119,
-    "appels_par_question": 0.2,
+    "cout_par_question": 0.00112,
+    "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0177
+    "part": 0.0173
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -7804,10 +8214,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00269,
+    "cout_par_question": 0.00252,
     "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.0401
+    "part": 0.0389
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -7818,10 +8228,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00064,
-    "appels_par_question": 0.3,
+    "cout_par_question": 0.0006,
+    "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.0095
+    "part": 0.0093
    },
    {
     "cle": "main.run_research",
@@ -7833,10 +8243,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00034,
+    "cout_par_question": 0.00032,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.0051
+    "part": 0.0049
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -7848,10 +8258,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00135,
-    "appels_par_question": 0.7,
+    "cout_par_question": 0.00127,
+    "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0201
+    "part": 0.0196
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -7875,10 +8285,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00027,
+    "cout_par_question": 0.00025,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.004
+    "part": 0.0039
    },
    {
     "cle": "alphabet_bot._lecture_prix",
@@ -7892,7 +8302,7 @@
     "cout_par_question": 1e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0001
+    "part": 0.0002
    },
    {
     "cle": "alphabet_bot._secourir",
@@ -7903,7 +8313,7 @@
      "gpt-oss-120b"
     ],
     "cout_par_question": 0.0,
-    "appels_par_question": 0.2,
+    "appels_par_question": 0.1,
     "prix_inconnu": true,
     "part": 0.0
    },
@@ -7947,34 +8357,34 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.067,
+  "cout_modele_par_question": 0.0648,
   "cout_par_question": {
-   "moyenne": 0.0856,
-   "moyenne_comptee_avant_correction": 0.131,
-   "n": 290,
+   "moyenne": 0.0834,
+   "moyenne_comptee_avant_correction": 0.1269,
+   "n": 302,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 129,
+   "questions": 133,
    "bras_poste": {
     "modèle seul (bras A)": 29,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 98
+    "modèle guidé par l'alphabet (bras M)": 102
    },
-   "avec_brique": 103
+   "avec_brique": 107
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 175,
+    "adresses du texte": 187,
     "keenable": 32
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 214
+    "keenable": 226
    },
    "puits_sources": {
     "wayback": 75,
@@ -7994,14 +8404,14 @@
   }
  },
  "sante_collectes": {
-  "date": "2026-12-28T07:42Z",
+  "date": "2026-12-28T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
    "retard": 2,
-   "partiel": 17,
+   "partiel": 18,
    "attente": 0,
-   "ok": 77
+   "ok": 76
   },
   "alertes_bot": [],
   "serveur": {
@@ -8036,7 +8446,7 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
   "total": 96,
@@ -8104,7 +8514,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 31.8
+      "age_jours": 32.3
      }
     ]
    },
@@ -8118,12 +8528,12 @@
      {
       "fichier": "registre/congres-nominations.jsonl",
       "etat": "retard",
-      "age_jours": 7.4
+      "age_jours": 7.8
      },
      {
       "fichier": "registre/congres-reunions.jsonl",
       "etat": "retard",
-      "age_jours": 4.4
+      "age_jours": 4.8
      }
     ]
    },
@@ -8137,7 +8547,7 @@
      {
       "fichier": "registre/federal-register.jsonl",
       "etat": "retard",
-      "age_jours": 4.4
+      "age_jours": 4.8
      }
     ]
    },
@@ -8151,12 +8561,26 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 16.8
+      "age_jours": 17.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 16.8
+      "age_jours": 17.2
+     }
+    ]
+   },
+   {
+    "nom": "collecte_agro",
+    "lieu": "serveur",
+    "etat": "partiel",
+    "rythme_jours": 1.0,
+    "bot": false,
+    "fichiers": [
+     {
+      "fichier": "registre/secheresse-usdm.csv",
+      "etat": "retard",
+      "age_jours": 3.5
      }
     ]
    },
@@ -8170,7 +8594,7 @@
      {
       "fichier": "registre/publications-nbs.csv",
       "etat": "retard",
-      "age_jours": 5.4
+      "age_jours": 5.8
      }
     ]
    },
@@ -8184,7 +8608,7 @@
      {
       "fichier": "registre/certificats.jsonl",
       "etat": "retard",
-      "age_jours": 3.4
+      "age_jours": 3.8
      }
     ]
    },
@@ -8198,7 +8622,7 @@
      {
       "fichier": "registre/cyber-kev.csv",
       "etat": "retard",
-      "age_jours": 4.1
+      "age_jours": 4.5
      }
     ]
    },
@@ -8212,12 +8636,12 @@
      {
       "fichier": "registre/edgar-trimestres.csv",
       "etat": "retard",
-      "age_jours": 9.0
+      "age_jours": 9.5
      },
      {
       "fichier": "registre/mise-au-point/resultats-entreprises-v2.json",
       "etat": "retard",
-      "age_jours": 9.0
+      "age_jours": 9.5
      }
     ]
    },
@@ -8231,7 +8655,7 @@
      {
       "fichier": "registre/bots-taux.csv",
       "etat": "retard",
-      "age_jours": 4.0
+      "age_jours": 4.5
      }
     ]
    },
@@ -8245,7 +8669,7 @@
      {
       "fichier": "registre/urgences-adsblol.csv",
       "etat": "retard",
-      "age_jours": 3.5
+      "age_jours": 4.0
      }
     ]
    },
@@ -8259,7 +8683,7 @@
      {
       "fichier": "registre/justsecurity",
       "etat": "retard",
-      "age_jours": 20.2
+      "age_jours": 20.6
      }
     ]
    },
@@ -8273,7 +8697,7 @@
      {
       "fichier": "registre/portwatch-historique.csv",
       "etat": "retard",
-      "age_jours": 4.1
+      "age_jours": 4.6
      }
     ]
    },
@@ -8285,9 +8709,14 @@
     "bot": false,
     "fichiers": [
      {
+      "fichier": "registre/calendrier-consilium.csv",
+      "etat": "retard",
+      "age_jours": 10.9
+     },
+     {
       "fichier": "registre/calendrier-eurostat.csv",
       "etat": "retard",
-      "age_jours": 18.9
+      "age_jours": 19.3
      }
     ]
    },
@@ -8301,7 +8730,7 @@
      {
       "fichier": "registre/sanctions.csv",
       "etat": "retard",
-      "age_jours": 9.4
+      "age_jours": 9.9
      }
     ]
    },
@@ -8315,12 +8744,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 26.3
+      "age_jours": 26.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 26.3
+      "age_jours": 26.8
      }
     ]
    },
@@ -8334,7 +8763,7 @@
      {
       "fichier": "registre/brique-conflit",
       "etat": "retard",
-      "age_jours": 18.9
+      "age_jours": 19.3
      }
     ]
    },
@@ -8348,7 +8777,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 28.2
+      "age_jours": 28.7
      }
     ]
    },
@@ -8367,7 +8796,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 15.1
+      "age_jours": 15.5
      }
     ]
    },
@@ -8381,7 +8810,7 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 43.4
+      "age_jours": 43.9
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -8391,12 +8820,12 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 37.4
+      "age_jours": 37.8
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 33.6
+      "age_jours": 34.0
      }
     ]
    }
@@ -8404,7 +8833,7 @@
   "attente": []
  },
  "suivi": {
-  "date": "2026-12-28T07:42Z",
+  "date": "2026-12-28T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 67,
