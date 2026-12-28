@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-28T09:21+00:00",
+ "genere_le": "2026-12-28T10:24+00:00",
  "stats": {
-  "questions": 298,
+  "questions": 299,
   "binaires": 121,
-  "ouvertes": 121,
+  "ouvertes": 122,
   "a_relever": 16,
   "resolues": 161,
   "resolues_binaires": 67,
@@ -6730,6 +6730,18 @@
    "statut": "ouverte"
   },
   {
+   "id": "47609",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will the euro area youth (under-25) seasonally adjusted unemployment rate be in November 2026?",
+   "url": "https://www.metaculus.com/questions/47364",
+   "echeance": "2027-01-07",
+   "prevision_texte": "médiane ≈ 15.8",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
    "id": "47206",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -7535,9 +7547,9 @@
   }
  ],
  "cheminement": {
-  "releves": 156,
+  "releves": 157,
   "releves_ecartes": 5,
-  "questions_relevees": 182,
+  "questions_relevees": 183,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -7565,10 +7577,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00533,
+    "cout_par_question": 0.0053,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0793
+    "part": 0.079
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -7596,7 +7608,7 @@
     "cout_par_question": 0.00158,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0235
+    "part": 0.0236
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -7608,10 +7620,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00242,
+    "cout_par_question": 0.00241,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.036
+    "part": 0.0359
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -7623,10 +7635,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.01,
+    "cout_par_question": 0.00995,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1487
+    "part": 0.1484
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -7641,8 +7653,8 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00249,
-    "appels_par_question": 2.7,
+    "cout_par_question": 0.00248,
+    "appels_par_question": 2.6,
     "prix_inconnu": false,
     "part": 0.037
    },
@@ -7671,10 +7683,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00094,
+    "cout_par_question": 0.00093,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.014
+    "part": 0.0139
    },
    {
     "cle": "alphabet_bot._critique",
@@ -7721,7 +7733,7 @@
     "cout_par_question": 0.00122,
     "appels_par_question": 1.4,
     "prix_inconnu": false,
-    "part": 0.0181
+    "part": 0.0182
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -7750,10 +7762,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.0007,
+    "cout_par_question": 0.00069,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0104
+    "part": 0.0103
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -7763,10 +7775,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03455,
+    "cout_par_question": 0.03453,
     "appels_par_question": 2.4,
     "prix_inconnu": false,
-    "part": 0.5139
+    "part": 0.515
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -7777,10 +7789,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.0012,
+    "cout_par_question": 0.00119,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0178
+    "part": 0.0177
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -7792,10 +7804,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0027,
+    "cout_par_question": 0.00269,
     "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.0402
+    "part": 0.0401
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -7821,10 +7833,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00035,
+    "cout_par_question": 0.00034,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.0052
+    "part": 0.0051
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -7836,10 +7848,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00136,
+    "cout_par_question": 0.00135,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0202
+    "part": 0.0201
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -7935,11 +7947,11 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0672,
+  "cout_modele_par_question": 0.067,
   "cout_par_question": {
-   "moyenne": 0.0858,
-   "moyenne_comptee_avant_correction": 0.1313,
-   "n": 289,
+   "moyenne": 0.0856,
+   "moyenne_comptee_avant_correction": 0.131,
+   "n": 290,
    "lignes_corrigees": 111
   },
   "decision": {
@@ -7955,7 +7967,7 @@
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 174,
+    "adresses du texte": 175,
     "keenable": 32
    },
    "recherches_classe_reference": {
