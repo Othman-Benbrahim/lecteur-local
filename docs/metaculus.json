@@ -1,42 +1,42 @@
 {
- "genere_le": "2026-12-27T19:21+00:00",
+ "genere_le": "2026-12-28T07:20+00:00",
  "stats": {
-  "questions": 276,
-  "binaires": 116,
-  "ouvertes": 101,
-  "a_relever": 30,
-  "resolues": 145,
-  "resolues_binaires": 58,
-  "taux_reussite": 0.621,
-  "brier_moyen": 0.239,
-  "score_reference_moyen": 0.538,
+  "questions": 293,
+  "binaires": 120,
+  "ouvertes": 116,
+  "a_relever": 16,
+  "resolues": 161,
+  "resolues_binaires": 67,
+  "taux_reussite": 0.597,
+  "brier_moyen": 0.261,
+  "score_reference_moyen": -7.412,
   "avec_brique": 7,
   "source_prevision": "valeur réellement postée (valeur_postee.py)",
-  "prochaine_echeance": "2026-12-27",
+  "prochaine_echeance": "2026-12-28",
   "calibration": [
    {
     "tranche": "0-20 %",
-    "n": 13,
-    "prevision_moyenne": 0.127,
-    "part_oui": 0.308
+    "n": 17,
+    "prevision_moyenne": 0.126,
+    "part_oui": 0.412
    },
    {
     "tranche": "20-40 %",
-    "n": 31,
-    "prevision_moyenne": 0.285,
-    "part_oui": 0.419
+    "n": 33,
+    "prevision_moyenne": 0.289,
+    "part_oui": 0.424
    },
    {
     "tranche": "40-60 %",
-    "n": 8,
-    "prevision_moyenne": 0.44,
-    "part_oui": 0.375
+    "n": 9,
+    "prevision_moyenne": 0.441,
+    "part_oui": 0.333
    },
    {
     "tranche": "60-80 %",
-    "n": 6,
-    "prevision_moyenne": 0.662,
-    "part_oui": 0.833
+    "n": 8,
+    "prevision_moyenne": 0.651,
+    "part_oui": 0.75
    }
   ],
   "autopsies": {
@@ -83,9 +83,9 @@
   },
   "par_brique": {
    "sans brique (prévision du bot)": {
-    "n": 54,
-    "taux_reussite": 0.63,
-    "score_reference_moyen": 5.393
+    "n": 63,
+    "taux_reussite": 0.603,
+    "score_reference_moyen": -3.756
    },
    "accords (guerres, rencontres, justice…)": {
     "n": 2,
@@ -2867,7 +2867,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 740",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "527.0"
   },
   {
    "id": "47323",
@@ -3336,7 +3337,8 @@
    "echeance": "2026-12-25",
    "prevision_texte": "médiane ≈ 5.45",
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "5.61"
   },
   {
    "id": "47362",
@@ -3596,7 +3598,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 15",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "1.4"
   },
   {
    "id": "47343",
@@ -3655,7 +3658,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.15,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.7225,
+   "score_reference": -173.7
   },
   {
    "id": "47352",
@@ -3693,7 +3700,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.3,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.49,
+   "score_reference": -73.7
   },
   {
    "id": "47356",
@@ -3710,7 +3721,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.62,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": false,
+   "brier": 0.3844,
+   "score_reference": -39.6
   },
   {
    "id": "47359",
@@ -3722,7 +3737,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 5",
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "5.0"
   },
   {
    "id": "47361",
@@ -3734,7 +3750,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "Dune: Part Three (46%)",
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "Jumanji: Open World"
   },
   {
    "id": "47363",
@@ -3746,7 +3763,8 @@
    "echeance": "2026-12-26",
    "prevision_texte": "médiane ≈ 3",
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "4.0"
   },
   {
    "id": "47364",
@@ -3789,7 +3807,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.45,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.2025,
+   "score_reference": 13.8
   },
   {
    "id": "47368",
@@ -3819,7 +3841,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.62,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": true,
+   "brier": 0.1444,
+   "score_reference": 31.0
   },
   {
    "id": "47371",
@@ -3870,7 +3896,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.09,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.8281,
+   "score_reference": -247.4
   },
   {
    "id": "47374",
@@ -3887,7 +3917,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.38,
    "date_prevision": "2026-12-15",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.1444,
+   "score_reference": 31.0
   },
   {
    "id": "47375",
@@ -3904,7 +3938,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.09,
    "date_prevision": "2026-12-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0081,
+   "score_reference": 86.4
   },
   {
    "id": "47376",
@@ -3921,7 +3959,11 @@
    "echeance": "2026-12-26",
    "prevision": 0.17,
    "date_prevision": "2026-12-16",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.6889,
+   "score_reference": -155.6
   },
   {
    "id": "47013",
@@ -3933,7 +3975,7 @@
    "echeance": "2026-12-27",
    "prevision_texte": "SpaceX (66%)",
    "date_prevision": "2026-11-27",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47014",
@@ -3945,39 +3987,8 @@
    "echeance": "2026-12-27",
    "prevision_texte": "Google (incl. Google DeepMind) (55%)",
    "date_prevision": "2026-11-27",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-21",
-     "titre": "Échec du compte à rebours de lancement de Starship à cause d'une fuite de carburant",
-     "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
-    },
-    {
-     "jour": "2026-12-21",
-     "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
-     "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-21",
-     "titre": "SpaceX postpones Starship launch for one day due to weather, malfunction — Elon Musk",
-     "url": "https://tass.com/science/2238559"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:attentes",
-    "sciences-techniques:ia",
-    "sciences-techniques:recherche"
-   ]
+   "statut": "résolue",
+   "issue": "OpenAI"
   },
   {
    "id": "47198",
@@ -4399,17 +4410,7 @@
    "echeance": "2026-12-31",
    "prevision_texte": "médiane ≈ 73.8",
    "date_prevision": "2026-12-26",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-20",
-     "titre": "Crebri Technologies ERP",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
-    }
-   ],
-   "briefs_compartiments": [
-    "economie-entreprises:industrie_manufacturiere"
-   ]
+   "statut": "ouverte"
   },
   {
    "id": "43322",
@@ -4436,29 +4437,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Révolte républicaine contre Trump sur les affaires Epstein et Nvidia",
-     "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Cuba menace de représailles massives en cas d'invasion américaine",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
-     "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Release of new Epstein files faces long legal battle despite veto override",
+     "url": "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Shehbaz takes 170 firms to Oman for business forum",
+     "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Le Pen says will not provide Kiev with additional financing if elected president",
+     "url": "https://tass.com/world/2238547"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Décès d'un Mexicain en détention ICE aux États-Unis : réaction du président mexicain",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -4496,21 +4497,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Cuba menace de représailles massives en cas d'invasion américaine",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
-     "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
@@ -4519,6 +4505,21 @@
      "jour": "2026-12-21",
      "titre": "Shehbaz takes 170 firms to Oman for business forum",
      "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Le Pen says will not provide Kiev with additional financing if elected president",
+     "url": "https://tass.com/world/2238547"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Décès d'un Mexicain en détention ICE aux États-Unis : réaction du président mexicain",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
     }
    ],
    "briefs_compartiments": [
@@ -4694,11 +4695,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
-     "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Le Sénat américain adopte des contrôles à l'exportation de puces amid scandale Nvidia",
      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
@@ -4717,6 +4713,11 @@
      "jour": "2026-12-21",
      "titre": "Le Pen says will not provide Kiev with additional financing if elected president",
      "url": "https://tass.com/world/2238547"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "US Congress passes bill to ban prediction market bets on war and death",
+     "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death"
     }
    ],
    "briefs_compartiments": [
@@ -4982,29 +4983,29 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Des soldats américains et britanniques mènent un exercice de frappe aérienne en Écosse",
-     "url": "https://ukdefencejournal.org.uk/american-troops-call-in-air-strike-on-scottish-island/"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Ukrainian forces attack Crimean Bridge again. Train service across it suspended.",
-     "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Man injured by drone in Bryansk Region dies",
-     "url": "https://tass.com/defense/2238345"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Deputy foreign ministers of Russia and Iran discuss countering US blockade",
-     "url": "https://tass.com/politics/2238313"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Incendie mortel dans un hôpital militaire russe à Volgograd",
      "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Condamnation en Irak après une frappe de drone meurtrière",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Iraq's Kataib Hezbollah accuses US, Israel of killing four of its members",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Les États-Unis neutralisent un cargo panaméen dans le golfe d'Oman pour violation du blocus naval contre l'Iran",
+     "url": "https://tass.com/world/2239681"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Attaques russes sur Kyiv et Zaporizhzhia avant une trêve de Noël",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -5026,29 +5027,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Révolte républicaine contre Trump sur les affaires Epstein et Nvidia",
-     "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Cuba menace de représailles massives en cas d'invasion américaine",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
-     "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Release of new Epstein files faces long legal battle despite veto override",
+     "url": "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Shehbaz takes 170 firms to Oman for business forum",
+     "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Le Pen says will not provide Kiev with additional financing if elected president",
+     "url": "https://tass.com/world/2238547"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Décès d'un Mexicain en détention ICE aux États-Unis : réaction du président mexicain",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -5108,11 +5109,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Heurts meurtriers au Bangladesh sur fond d'un possible retour de Hasina",
-     "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Les transporteurs routiers polonais ne pourront pas bloquer les négociations UE-Ukraine selon le chef de la RPD",
      "url": "https://tass.com/politics/2238577"
@@ -5131,6 +5127,11 @@
      "jour": "2026-12-21",
      "titre": "Hasina accuses Bangladesh government of ‘massacre’, warns of retaliation",
      "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Govt extends austerity measures until March 2027",
+     "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027"
     }
    ],
    "briefs_compartiments": [
@@ -5155,21 +5156,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Cuba menace de représailles massives en cas d'invasion américaine",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
-     "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
@@ -5178,6 +5164,21 @@
      "jour": "2026-12-21",
      "titre": "Shehbaz takes 170 firms to Oman for business forum",
      "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Le Pen says will not provide Kiev with additional financing if elected president",
+     "url": "https://tass.com/world/2238547"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Décès d'un Mexicain en détention ICE aux États-Unis : réaction du président mexicain",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
     }
    ],
    "briefs_compartiments": [
@@ -5499,11 +5500,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
-     "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Lebanese PM proposes referendum on disarming Hezbollah",
      "url": "https://tass.com/world/2238563"
@@ -5571,21 +5567,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Cuba menace de représailles massives en cas d'invasion américaine",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
-     "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout",
      "url": "https://www.themoscowtimes.com/2026/12/18/wildberries-moves-into-tanzania-hiring-after-ethiopia-rollout-a812570"
@@ -5594,6 +5575,21 @@
      "jour": "2026-12-21",
      "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Shehbaz takes 170 firms to Oman for business forum",
+     "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Le Pen says will not provide Kiev with additional financing if elected president",
+     "url": "https://tass.com/world/2238547"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Décès d'un Mexicain en détention ICE aux États-Unis : réaction du président mexicain",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -5767,17 +5763,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.4,
    "date_prevision": "2026-12-20",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-20",
-     "titre": "Crebri Technologies ERP",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
-    }
-   ],
-   "briefs_compartiments": [
-    "economie-entreprises:industrie_manufacturiere"
-   ]
+   "statut": "ouverte"
   },
   {
    "id": "47298",
@@ -5896,11 +5882,6 @@
    "date_prevision": "2026-12-21",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-20",
-     "titre": "Sanctions européennes contre l'industrie crypto kirghize",
-     "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion"
-    },
     {
      "jour": "2026-12-21",
      "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
@@ -6112,11 +6093,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Fin du programme pakistanais de subventions aux carburants",
-     "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
      "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last"
@@ -6135,8 +6111,7 @@
    "briefs_compartiments": [
     "crises-bancaires:marches",
     "economie-entreprises:finance_entreprise",
-    "energie-mondiale:decisions",
-    "energie-mondiale:prix"
+    "energie-mondiale:decisions"
    ]
   },
   {
@@ -6238,11 +6213,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
-     "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Lebanese PM proposes referendum on disarming Hezbollah",
      "url": "https://tass.com/world/2238563"
@@ -6261,6 +6231,11 @@
      "jour": "2026-12-23",
      "titre": "Armenia Faces ‘Point of No Return’ After 2027 EU Vote, Kremlin Says",
      "url": "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598"
+    },
+    {
+     "jour": "2026-12-26",
+     "titre": "Positionnement de Dejan Soskic sur l'adhésion de la Serbie à l'UE",
+     "url": "https://tass.com/world/2241443"
     }
    ],
    "briefs_compartiments": [
@@ -6549,11 +6524,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
-     "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Lebanese PM proposes referendum on disarming Hezbollah",
      "url": "https://tass.com/world/2238563"
@@ -6572,6 +6542,11 @@
      "jour": "2026-12-23",
      "titre": "Armenia Faces ‘Point of No Return’ After 2027 EU Vote, Kremlin Says",
      "url": "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598"
+    },
+    {
+     "jour": "2026-12-26",
+     "titre": "Positionnement de Dejan Soskic sur l'adhésion de la Serbie à l'UE",
+     "url": "https://tass.com/world/2241443"
     }
    ],
    "briefs_compartiments": [
@@ -6579,6 +6554,168 @@
     "politique-interieure:dirigeants",
     "politique-interieure:elections"
    ]
+  },
+  {
+   "id": "47587",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will the high discount rate be at the January 7, 2027 4-week Treasury bill auction?",
+   "url": "https://www.metaculus.com/questions/47342",
+   "echeance": "2027-01-07",
+   "prevision_texte": "médiane ≈ 4.24",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-21",
+     "titre": "Le Sénat américain adopte des contrôles à l'exportation de puces amid scandale Nvidia",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "US Senate passes new chip export controls in wake of Nvidia scandal",
+     "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Release of new Epstein files faces long legal battle despite veto override",
+     "url": "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Kundi says parliament to decide on governor’s rule extension",
+     "url": "https://www.dawn.com/news/2052495/kundi-says-parliament-to-decide-on-governors-rule-extension"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "US Congress passes bill to ban prediction market bets on war and death",
+     "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death"
+    }
+   ],
+   "briefs_compartiments": [
+    "politique-americaine:congres",
+    "politique-interieure:procedures"
+   ]
+  },
+  {
+   "id": "47589",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will Eurostat's first estimate of euro area annual industrial producer price inflation (domestic market, total industry) for November 2026 be?",
+   "url": "https://www.metaculus.com/questions/47344",
+   "echeance": "2027-01-07",
+   "prevision_texte": "médiane ≈ 13.5",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-26",
+     "titre": "Résilience des monnaies du Golfe face à un choc économique prolongé",
+     "url": "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock/"
+    }
+   ],
+   "briefs_compartiments": [
+    "inflation-mondiale:monnaies"
+   ]
+  },
+  {
+   "id": "47590",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the advance seasonally adjusted initial unemployment claims figure for the week ending January 2, 2027?",
+   "url": "https://www.metaculus.com/questions/47345",
+   "echeance": "2027-01-07",
+   "prevision_texte": "médiane ≈ 187",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-21",
+     "titre": "Russia to Tighten Rules for Online SIM Purchases – Kommersant",
+     "url": "https://www.themoscowtimes.com/2026/12/18/russia-to-tighten-rules-for-online-sim-purchases-kommersant-a812569"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
+     "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years"
+    }
+   ],
+   "briefs_compartiments": [
+    "economie-entreprises:conjoncture"
+   ]
+  },
+  {
+   "id": "47594",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-28",
+     0.38
+    ]
+   ],
+   "titre": "Will Germany's November 2026 real retail turnover be higher than in October 2026 (month-on-month, calendar and seasonally adjusted)?",
+   "url": "https://www.metaculus.com/questions/47349",
+   "echeance": "2027-01-07",
+   "prevision": 0.38,
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47595",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will Japan's November 2026 preliminary real wage growth be, year-on-year?",
+   "url": "https://www.metaculus.com/questions/47350",
+   "echeance": "2027-01-07",
+   "prevision_texte": "médiane ≈ 0.7",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47596",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-28",
+     0.42
+    ]
+   ],
+   "titre": "In November 2026, will Estonia's unemployment rate be higher than France's?",
+   "url": "https://www.metaculus.com/questions/47351",
+   "echeance": "2027-01-07",
+   "prevision": 0.42,
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47597",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What percentage of the UK population aged 16 and over will the ONS estimate identified as lesbian, gay or bisexual in 2025?",
+   "url": "https://www.metaculus.com/questions/47352",
+   "echeance": "2027-01-07",
+   "prevision_texte": "médiane ≈ 3.8",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47601",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will be the year-on-year real change in Japan's household consumption expenditure (two-or-more-person households) in November 2026?",
+   "url": "https://www.metaculus.com/questions/47356",
+   "echeance": "2027-01-07",
+   "prevision_texte": "médiane ≈ -3",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
   },
   {
    "id": "47206",
@@ -6660,11 +6797,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
-     "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Le Sénat américain adopte des contrôles à l'exportation de puces amid scandale Nvidia",
      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
@@ -6683,6 +6815,11 @@
      "jour": "2026-12-21",
      "titre": "Kundi says parliament to decide on governor’s rule extension",
      "url": "https://www.dawn.com/news/2052495/kundi-says-parliament-to-decide-on-governors-rule-extension"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Lebanese PM proposes referendum on disarming Hezbollah",
+     "url": "https://tass.com/world/2238563"
     }
    ],
    "briefs_compartiments": [
@@ -6710,29 +6847,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Un tribunal moscovite annule la condamnation d'une femme russo-israélienne pour 'hooliganisme' commis en détention",
-     "url": "https://meduza.io/en/news/2026/12/18/moscow-court-overturns-jail-sentence-for-russian-israeli-woman-accused-of-hooliganism-while-she-was-already-in-custody"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Exécution prévue de trois condamnés pour une attaque contre une église en Jordanie",
-     "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Russian hacker sentenced to more than eight years in U.S. prison for cyberattacks targeting oil and gas infrastructure",
-     "url": "https://meduza.io/en/news/2026/12/18/russian-hacker-sentenced-to-more-than-eight-years-in-u-s-prison-for-cyberattacks-targeting-oil-and-gas-infrastructure"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Mourners say goodbye to Chinese chef killed in New York subway station",
-     "url": "https://www.thehindu.com/news/international/mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subway-station/article71834423.ece"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Jordan executes nine people convicted in church attack",
      "url": "https://www.thehindu.com/news/international/jordan-executes-nine-people-convicted-in-church-attack/article71837992.ece"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Inculpation en Bulgarie pour incitation au meurtre d'un journaliste",
+     "url": "https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Condamnations à mort pour des meurtres en Thaïlande",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379069/killers-russian-siblings-and-thai-family-sentenced-death-pattaya"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Russian court sentences person to 15 years in prison for treason and terrorism financing over paid Telegram reactions",
+     "url": "https://meduza.io/en/news/2026/12/22/russian-court-sentences-person-to-15-years-in-prison-for-treason-and-terrorism-financing-over-paid-telegram-reactions"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Arrestation d'un journaliste anti-corruption en Iran",
+     "url": "https://www.occrp.org/en/news/iranian-anti-corruption-journalist-arrested-over-espionage-accusations"
     }
    ],
    "briefs_compartiments": [
@@ -6920,6 +7057,145 @@
    ]
   },
   {
+   "id": "47588",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-28",
+     0.62
+    ]
+   ],
+   "titre": "Will NASA hold the Artemis III short-stack tanking test news conference on January 7, 2027, as scheduled?",
+   "url": "https://www.metaculus.com/questions/47343",
+   "echeance": "2027-01-08",
+   "prevision": 0.62,
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-21",
+     "titre": "Échec du compte à rebours de lancement de Starship à cause d'une fuite de carburant",
+     "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "SpaceX postpones Starship launch for one day due to weather, malfunction — Elon Musk",
+     "url": "https://tass.com/science/2238559"
+    },
+    {
+     "jour": "2026-12-27",
+     "titre": "Premières images du satellite espion Gen-3 de BlackSky",
+     "url": "https://ukdefencejournal.org.uk/blackskys-latest-spy-satellite-returns-first-images/"
+    }
+   ],
+   "briefs_compartiments": [
+    "sciences-techniques:recherche",
+    "soleil-espace:satellites"
+   ]
+  },
+  {
+   "id": "47591",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What term of imprisonment will Bay County Circuit Judge Shonna Young Gay impose on Charles Edd Caulk Jr. on January 8, 2027?",
+   "url": "https://www.metaculus.com/questions/47346",
+   "echeance": "2027-01-08",
+   "prevision_texte": "25 years to less than 30 years (25%)",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47592",
+   "type": "choix multiple",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "Wolves v Everton, FA Cup third round (8 January 2027): what will the result be at the end of 90 minutes?",
+   "url": "https://www.metaculus.com/questions/47347",
+   "echeance": "2027-01-08",
+   "prevision_texte": "Wolverhampton Wanderers win in 90 minutes (37%)",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47593",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will Destatis report as the revised October 2026 real retail turnover month-on-month change in its 7 January 2027 release?",
+   "url": "https://www.metaculus.com/questions/47348",
+   "echeance": "2027-01-08",
+   "prevision_texte": "médiane ≈ 0.7",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47598",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What will the December 2026 change in total US nonfarm payrolls be, as first reported by the BLS (scheduled for January 8, 2027)?",
+   "url": "https://www.metaculus.com/questions/47353",
+   "echeance": "2027-01-08",
+   "prevision_texte": "médiane ≈ 80",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47599",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What quarterly cash dividend per share will TD SYNNEX declare in its January 2027 Q4 FY2026 results announcement?",
+   "url": "https://www.metaculus.com/questions/47354",
+   "echeance": "2027-01-08",
+   "prevision_texte": "médiane ≈ 0.52",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47600",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "How many sixes will be hit across the two BBL|16 matches on 7–8 January 2027 (Stars v Sixers at the MCG, Heat v Scorchers at the Gabba)?",
+   "url": "https://www.metaculus.com/questions/47355",
+   "echeance": "2027-01-08",
+   "prevision_texte": "médiane ≈ 23",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47602",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-28",
+     0.42
+    ]
+   ],
+   "titre": "Will total UK retail footfall in December 2026 fall by at least 4.0% year-on-year?",
+   "url": "https://www.metaculus.com/questions/47357",
+   "echeance": "2027-01-08",
+   "prevision": 0.42,
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
+   "id": "47603",
+   "type": "numérique",
+   "mises_a_jour": 1,
+   "historique": [],
+   "titre": "What HPC Hosting revenue will Applied Digital report for fiscal Q2 2027?",
+   "url": "https://www.metaculus.com/questions/47358",
+   "echeance": "2027-01-08",
+   "prevision_texte": "médiane ≈ 190",
+   "date_prevision": "2026-12-28",
+   "statut": "ouverte"
+  },
+  {
    "id": "43332",
    "type": "binaire",
    "mises_a_jour": 3,
@@ -6957,29 +7233,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Heurts à Tel-Aviv lors de manifestations encouragées par Benjamin Netanyahou",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
+     "jour": "2026-12-21",
+     "titre": "Tensions politiques et émeutes à Tel-Aviv selon Hespress",
+     "url": "https://fr.hespress.com/501228-emeutes-en-israel-eisenkot-appelle-lopposition-a-la-responsabilite-netanyahu-accuse-dinciter-a-la-haine.html"
     },
     {
-     "jour": "2026-12-20",
-     "titre": "Heurts meurtriers au Bangladesh sur fond d'un possible retour de Hasina",
-     "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
+     "jour": "2026-12-21",
+     "titre": "Release of new Epstein files faces long legal battle despite veto override",
+     "url": "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-20",
-     "titre": "Mobilisation sociale et interpellations en France",
-     "url": "https://fr.hespress.com/501220-france-mobilisation-sociale-73-000-manifestants-662-interpellations.html"
+     "jour": "2026-12-21",
+     "titre": "Kundi says parliament to decide on governor’s rule extension",
+     "url": "https://www.dawn.com/news/2052495/kundi-says-parliament-to-decide-on-governors-rule-extension"
     },
     {
-     "jour": "2026-12-20",
-     "titre": "Manifestations anti-gouvernementales en Israël",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
+     "jour": "2026-12-21",
+     "titre": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
+     "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece"
     },
     {
-     "jour": "2026-12-20",
-     "titre": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police"
+     "jour": "2026-12-23",
+     "titre": "Protestations contre le gouvernement d'Eisenkot en Israël",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -7013,11 +7289,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Heurts meurtriers au Bangladesh sur fond d'un possible retour de Hasina",
-     "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Les transporteurs routiers polonais ne pourront pas bloquer les négociations UE-Ukraine selon le chef de la RPD",
      "url": "https://tass.com/politics/2238577"
@@ -7036,6 +7307,11 @@
      "jour": "2026-12-21",
      "titre": "Hasina accuses Bangladesh government of ‘massacre’, warns of retaliation",
      "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Baisse des actions russes après un signal de hausse des taux en 2027",
+     "url": "https://www.themoscowtimes.com/2026/12/21/russian-stocks-fall-after-central-bank-signals-possible-rate-hike-a812587"
     }
    ],
    "briefs_compartiments": [
@@ -7056,11 +7332,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Heurts meurtriers au Bangladesh sur fond d'un possible retour de Hasina",
-     "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Les transporteurs routiers polonais ne pourront pas bloquer les négociations UE-Ukraine selon le chef de la RPD",
      "url": "https://tass.com/politics/2238577"
@@ -7079,6 +7350,11 @@
      "jour": "2026-12-21",
      "titre": "Hasina accuses Bangladesh government of ‘massacre’, warns of retaliation",
      "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece"
+    },
+    {
+     "jour": "2026-12-22",
+     "titre": "Govt extends austerity measures until March 2027",
+     "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027"
     }
    ],
    "briefs_compartiments": [
@@ -7098,21 +7374,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Révolte républicaine contre Trump sur les affaires Epstein et Nvidia",
-     "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Bilawal says 'conspiracies' afoot to divide Sindh",
-     "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "JI's Naeem backs calls for new provinces, demands Karachi be recognised as mega-city",
-     "url": "https://www.dawn.com/news/2052346/jis-naeem-backs-calls-for-new-provinces-demands-karachi-be-recognised-as-mega-city"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Le Sénat américain adopte des contrôles à l'exportation de puces amid scandale Nvidia",
      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
@@ -7121,6 +7382,21 @@
      "jour": "2026-12-21",
      "titre": "Barisan Nasional quitte le gouvernement d'Anwar Ibrahim en Malaisie",
      "url": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "US Senate passes new chip export controls in wake of Nvidia scandal",
+     "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Release of new Epstein files faces long legal battle despite veto override",
+     "url": "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
+     "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece"
     }
    ],
    "briefs_compartiments": [
@@ -7163,21 +7439,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-20",
-     "titre": "Cuba menace de représailles massives en cas d'invasion américaine",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting"
-    },
-    {
-     "jour": "2026-12-20",
-     "titre": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
-     "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
-    },
-    {
      "jour": "2026-12-21",
      "titre": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
@@ -7186,6 +7447,21 @@
      "jour": "2026-12-21",
      "titre": "Shehbaz takes 170 firms to Oman for business forum",
      "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum"
+    },
+    {
+     "jour": "2026-12-21",
+     "titre": "Le Pen says will not provide Kiev with additional financing if elected president",
+     "url": "https://tass.com/world/2238547"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Décès d'un Mexicain en détention ICE aux États-Unis : réaction du président mexicain",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
     }
    ],
    "briefs_compartiments": [
@@ -7194,9 +7470,9 @@
   }
  ],
  "cheminement": {
-  "releves": 146,
+  "releves": 153,
   "releves_ecartes": 5,
-  "questions_relevees": 160,
+  "questions_relevees": 177,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -7209,10 +7485,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00035,
+    "cout_par_question": 0.00032,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0048
+    "part": 0.0047
    },
    {
     "cle": "alphabet_pipeline._alphabet",
@@ -7224,10 +7500,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00606,
+    "cout_par_question": 0.00548,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0837
+    "part": 0.0802
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -7237,10 +7513,10 @@
     "modeles": [
      "gpt-5-mini"
     ],
-    "cout_par_question": 8e-05,
+    "cout_par_question": 7e-05,
     "appels_par_question": 0.0,
     "prix_inconnu": false,
-    "part": 0.0011
+    "part": 0.001
    },
    {
     "cle": "alphabet_pipeline.puits",
@@ -7252,10 +7528,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0018,
+    "cout_par_question": 0.00163,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0249
+    "part": 0.0239
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -7267,10 +7543,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00276,
+    "cout_par_question": 0.00249,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0381
+    "part": 0.0364
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -7282,10 +7558,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.01138,
+    "cout_par_question": 0.01029,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1573
+    "part": 0.1506
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -7300,10 +7576,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00284,
-    "appels_par_question": 2.8,
+    "cout_par_question": 0.00257,
+    "appels_par_question": 2.7,
     "prix_inconnu": false,
-    "part": 0.0392
+    "part": 0.0376
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -7330,10 +7606,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00107,
-    "appels_par_question": 0.8,
+    "cout_par_question": 0.00097,
+    "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0148
+    "part": 0.0142
    },
    {
     "cle": "alphabet_bot._critique",
@@ -7359,10 +7635,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00049,
+    "cout_par_question": 0.00044,
     "appels_par_question": 0.4,
     "prix_inconnu": false,
-    "part": 0.0068
+    "part": 0.0064
    },
    {
     "cle": "main._numeric_prompt_to_forecast",
@@ -7377,10 +7653,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00139,
+    "cout_par_question": 0.00126,
     "appels_par_question": 1.3,
     "prix_inconnu": false,
-    "part": 0.0192
+    "part": 0.0184
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -7392,10 +7668,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.0007,
+    "cout_par_question": 0.00063,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0097
+    "part": 0.0092
    },
    {
     "cle": "main._multiple_choice_prompt_to_forecast",
@@ -7409,10 +7685,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00079,
+    "cout_par_question": 0.00072,
     "appels_par_question": 0.5,
     "prix_inconnu": false,
-    "part": 0.0109
+    "part": 0.0105
    },
    {
     "cle": "recherche Exa (prix catalogue) ← alphabet_bot.<module>",
@@ -7422,10 +7698,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03518,
-    "appels_par_question": 2.5,
+    "cout_par_question": 0.03468,
+    "appels_par_question": 2.4,
     "prix_inconnu": false,
-    "part": 0.4862
+    "part": 0.5076
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -7436,10 +7712,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00136,
+    "cout_par_question": 0.00123,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0188
+    "part": 0.018
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -7451,10 +7727,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00307,
-    "appels_par_question": 0.7,
+    "cout_par_question": 0.00278,
+    "appels_par_question": 0.8,
     "prix_inconnu": false,
-    "part": 0.0424
+    "part": 0.0407
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -7465,10 +7741,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00073,
+    "cout_par_question": 0.00066,
     "appels_par_question": 0.3,
     "prix_inconnu": false,
-    "part": 0.0101
+    "part": 0.0097
    },
    {
     "cle": "main.run_research",
@@ -7480,10 +7756,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00039,
+    "cout_par_question": 0.00036,
     "appels_par_question": 1.9,
     "prix_inconnu": false,
-    "part": 0.0054
+    "part": 0.0053
    },
    {
     "cle": "alphabet_bot._chercher_avec",
@@ -7495,10 +7771,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00154,
-    "appels_par_question": 0.8,
+    "cout_par_question": 0.00139,
+    "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0213
+    "part": 0.0203
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -7522,10 +7798,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00031,
+    "cout_par_question": 0.00028,
     "appels_par_question": 0.1,
     "prix_inconnu": false,
-    "part": 0.0043
+    "part": 0.0041
    },
    {
     "cle": "alphabet_bot._lecture_prix",
@@ -7594,37 +7870,37 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0724,
+  "cout_modele_par_question": 0.0683,
   "cout_par_question": {
-   "moyenne": 0.0904,
-   "moyenne_comptee_avant_correction": 0.1396,
-   "n": 267,
+   "moyenne": 0.0868,
+   "moyenne_comptee_avant_correction": 0.1331,
+   "n": 284,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 124,
+   "questions": 128,
    "bras_poste": {
     "modèle seul (bras A)": 29,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 93
+    "modèle guidé par l'alphabet (bras M)": 97
    },
-   "avec_brique": 98
+   "avec_brique": 102
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 152,
+    "adresses du texte": 169,
     "keenable": 32
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 199
+    "keenable": 211
    },
    "puits_sources": {
-    "wayback": 71,
+    "wayback": 75,
     "wikipedia": 21,
     "fred": 5,
     "wikidata_poste": 4,
@@ -7634,9 +7910,10 @@
     "usgs_seismes": 1,
     "gdacs": 1,
     "dbnomics": 1,
-    "epoch_modeles": 1
+    "epoch_modeles": 1,
+    "eurostat": 1
    },
-   "questions_avec_puits": 63
+   "questions_avec_puits": 66
   }
  },
  "sante_collectes": {
@@ -8051,10 +8328,10 @@
  },
  "bancs": {
   "angles_morts": {
-   "genere_le": "2026-12-27",
-   "questions_ouvertes": 101,
+   "genere_le": "2026-12-28",
+   "questions_ouvertes": 104,
    "etats": {
-    "aucune": 86,
+    "aucune": 89,
     "servie": 2,
     "reconnue depuis la prévision": 11,
     "reconnue sans servir": 2
@@ -8169,7 +8446,7 @@
     {
      "type": "binaire",
      "forme": "autre",
-     "questions": 14,
+     "questions": 15,
      "exemples": [
       "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
       "Will Senegal's National Assembly be dissolved before January 1, 2027?",
@@ -8179,7 +8456,7 @@
     {
      "type": "numerique",
      "forme": "prix ou rendement",
-     "questions": 12,
+     "questions": 14,
      "exemples": [
       "What will Moderna's closing stock price be on December 31, 2026?",
       "What will be the Italian 10Y Bond Yield on December 30, 2026?",
@@ -8209,7 +8486,7 @@
     {
      "type": "choix_multiple",
      "forme": "autre",
-     "questions": 6,
+     "questions": 5,
      "exemples": [
       "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
       "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
@@ -8247,6 +8524,16 @@
      ]
     },
     {
+     "type": "numerique",
+     "forme": "économie, indicateur",
+     "questions": 4,
+     "exemples": [
+      "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
+      "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
+      "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?"
+     ]
+    },
+    {
      "type": "binaire",
      "forme": "IA, technologie",
      "questions": 3,
@@ -8254,16 +8541,6 @@
       "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in December 2026?",
       "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?",
       "Will Anthropic make a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available before January 7, 2027?"
-     ]
-    },
-    {
-     "type": "binaire",
-     "forme": "élection, vote, sondage",
-     "questions": 3,
-     "exemples": [
-      "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
-      "Will the French Parliament pass the 2027 national budget by vote before 2027?",
-      "Will Maariv publish a Lazar Research Knesset seat projection from December 26, 2026 through January 6, 2027?"
      ]
     }
    ]
@@ -8303,8 +8580,8 @@
    "lectures": []
   },
   "fait_accompli": {
-   "previsions": 138,
-   "resolutions": 6,
+   "previsions": 151,
+   "resolutions": 9,
    "declenchements_resolus": {
     "fait_accompli": 0,
     "jalons": 0
@@ -8314,8 +8591,8 @@
    "lecture_au_plus_tard": "2027-06-30"
   },
   "dossiers": {
-   "previsions": 118,
-   "resolutions": 12,
+   "previsions": 133,
+   "resolutions": 13,
    "palier": "100 à 250 résolutions"
   }
  }

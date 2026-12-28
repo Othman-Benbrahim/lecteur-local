@@ -1,19 +1,1043 @@
 {
- "genere_le": "2026-12-27T19:21:20+00:00",
+ "genere_le": "2026-12-28T07:20:55+00:00",
  "mois": "2026-12",
  "resume": {
-  "briefs": 724,
-  "jours": 26,
-  "dernier": "2026-12-27",
+  "briefs": 744,
+  "jours": 27,
+  "dernier": "2026-12-28",
   "faits": {
-   "vérifié dans la source": 513,
-   "relayé": 1071,
-   "affirmé par un média d'État": 161,
-   "affirmé par le média": 184,
-   "chiffre non retrouvé dans la source": 44
+   "vérifié dans la source": 521,
+   "relayé": 1097,
+   "affirmé par un média d'État": 167,
+   "affirmé par le média": 190,
+   "chiffre non retrouvé dans la source": 46
   }
  },
  "briefs": [
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-27",
+   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Violences au Bangladesh avant le retour prévu de Sheikh Hasina",
+   "faits": [
+    {
+     "fait": "Un policier a été tué et un autre blessé lors d'affrontements entre partisans de Sheikh Hasina et les forces de sécurité à Jessore.",
+     "chiffre": "",
+     "origine": "Al Jazeera, AFP",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Au moins 26 personnes ont péri depuis mi-novembre dans des violences liées à l'annonce du retour de Sheikh Hasina.",
+     "chiffre": "26",
+     "origine": "police et groupes de droits",
+     "statut": "relayé (attribué à police et groupes de droits)"
+    },
+    {
+     "fait": "Le procureur général du Bangladesh a menacé d'arrêter immédiatement Sheikh Hasina si elle franchissait la frontière.",
+     "chiffre": "",
+     "origine": "procureur général Aminul Islam",
+     "statut": "relayé (attribué à procureur général Aminul Islam)"
+    }
+   ],
+   "ce_que_ca_change": "Le document décrit une escalade de tensions au Bangladesh à l'approche du retour prévu de l'ex-Première ministre Sheikh Hasina. Il souligne les risques juridiques et sécuritaires immédiats pour son retour, ainsi que la polarisation des forces en présence.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le document ne précise pas si Sheikh Hasina a effectivement tenté de revenir le 27 décembre 2026.",
+    "Aucune preuve n'est apportée sur les responsabilités exactes des violences ou leur organisation."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "26",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-28",
+   "url": "https://tass.com/world/2241797",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Trump refuse de signer un projet de loi sur les puces électroniques pour préserver les relations avec la Chine",
+   "faits": [
+    {
+     "fait": "Donald Trump a refusé de signer un texte du Congrès renforçant les restrictions sur les exportations de microprocesseurs vers la Chine.",
+     "chiffre": "",
+     "origine": "Donald Trump (via Truth Social)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Le projet de loi sera adopté automatiquement sans signature présidentielle dix jours après réception, hors dimanches.",
+     "chiffre": "10",
+     "origine": "Média (TASS)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Trump justifie son refus par le risque de détérioration des relations avec la Chine et l’impact sur la sécurité nationale.",
+     "chiffre": "",
+     "origine": "Donald Trump (via Truth Social)",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que l’exécutif américain contourne une décision du Congrès en refusant de signer un texte, ce qui en modifie l’application. Il souligne aussi les tensions entre politique intérieure et relations internationales dans la gestion des exportations technologiques.",
+   "compartiments": [
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "Le document ne précise pas si le Congrès pourrait contester cette absence de signature.",
+    "Aucun détail n’est donné sur les conséquences concrètes de ce projet de loi pour l’industrie des puces électroniques."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://tass.com/world/2241797",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-27",
+        "valeur": 7.875,
+        "age_jours": 1,
+        "variation": -0.875,
+        "z": 0.12,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-27",
+        "valeur": 2.0,
+        "age_jours": 1,
+        "variation": -3.0,
+        "z": -2.02,
+        "anormal": true
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-23",
+        "valeur": 136.0,
+        "age_jours": 5,
+        "variation": -6.0,
+        "z": -0.16,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "10",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-28",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Trump ne signe pas mais laisse entrer en vigueur une loi restreignant les ventes de puces à la Chine",
+   "faits": [
+    {
+     "fait": "Le Congrès américain a adopté à l’unanimité une loi modernisant les contrôles à l’exportation de semi-conducteurs et technologies avancées vers la Chine.",
+     "chiffre": "331-0",
+     "origine": "Congrès des États-Unis",
+     "statut": "relayé (attribué à Congrès des États-Unis)"
+    },
+    {
+     "fait": "La loi impose un mécanisme de sécurité sur les puces exportées et quadruple les amendes pour violations, passant de 300 000 à 1,2 million de dollars.",
+     "chiffre": "300 000 / 1,2 m",
+     "origine": "Export Controls Modernization Act de 2026",
+     "statut": "relayé (attribué à Export Controls Modernization Act de 2026)"
+    },
+    {
+     "fait": "Donald Trump, bien qu’ayant initialement évoqué sa signature, refuse de la valider tout en permettant son entrée en vigueur automatique début janvier.",
+     "chiffre": "",
+     "origine": "Donald Trump",
+     "statut": "relayé (attribué à Donald Trump)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que cette loi renforce les restrictions américaines sur les exportations de technologies sensibles vers la Chine, malgré l’opposition de Trump. Elle impose des obligations de traçabilité et des sanctions accrues, tout en restant soumise à des débats internes sur son application et",
+   "compartiments": [
+    "rivalite-sino-americaine:technologie"
+   ],
+   "limites": [
+    "L’absence de veto présidentiel ne garantit pas l’efficacité réelle de la loi sur le terrain.",
+    "Le document ne précise pas si les mécanismes de contrôle seront opérationnels à temps ou comment la Chine réagira concrètement."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "rivalite-sino-americaine:technologie",
+      "series": [
+       {
+        "adaptateur": "certificats",
+        "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
+        "date": "2026-12-23",
+        "valeur": 1.0,
+        "age_jours": 5,
+        "variation": -2.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "331-0",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "300 000 / 1,2 m",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-28",
+   "url": "https://fr.hespress.com/502041-donald-trump-refuse-de-signer-la-loi-restreignant-les-exportations-de-puces-dia-mais-ne-sy-opposera-pas-a-son-entrer-en-vigueur.html",
+   "media": "hespress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Trump ne bloque pas une loi sur les exportations de puces d'IA malgré son refus de la signer",
+   "faits": [
+    {
+     "fait": "Donald Trump a annoncé ne pas signer une loi bipartite renforçant les restrictions sur les exportations de puces d'IA de pointe.",
+     "chiffre": "",
+     "origine": "hespress.com (citant Donald Trump)",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le projet de loi a été adopté à la quasi-unanimité par les députés américains la semaine précédente.",
+     "chiffre": "",
+     "origine": "hespress.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte entrera en vigueur sans opposition de Trump, malgré son refus de le promulguer. Cela confirme une adoption consensuelle au Congrès, mais laisse planer une ambiguïté sur son engagement futur.",
+   "compartiments": [
+    "politique-americaine:congres"
+   ],
+   "limites": [
+    "Le document ne précise pas les raisons du refus de signature de Trump.",
+    "Il ne détaille pas les modalités exactes des restrictions imposées par la loi."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://fr.hespress.com/502041-donald-trump-refuse-de-signer-la-loi-restreignant-les-exportations-de-puces-dia-mais-ne-sy-opposera-pas-a-son-entrer-en-vigueur.html",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:congres",
+      "series": [
+       {
+        "adaptateur": "congres",
+        "source": "réunions de commission du Congrès par date prévue",
+        "date": "2026-12-23",
+        "valeur": 5.0,
+        "age_jours": 5,
+        "variation": 5.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-27",
+   "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Trump menace d'interdire les transferts d'argent vers la Somalie pour lutter contre des fraudes présumées",
+   "faits": [
+    {
+     "fait": "Donald Trump annonce un décret pour interdire les transferts d'argent de Somaliens américains vers la Somalie, les qualifiant de fraudeurs menaçant la sécurité nationale.",
+     "chiffre": "",
+     "origine": "Al Jazeera (citant un post de Donald Trump sur Truth Social)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "L'administration Trump a révoqué le statut de réfugié de plus de 4 400 Somaliens sans résidence permanente, facilitant leur expulsion.",
+     "chiffre": "4 400",
+     "origine": "Département d'État américain (cité par Al Jazeera)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les transferts d'argent vers la Somalie représentent entre 40 % et 60 % des moyens de subsistance des ménages somaliens.",
+     "chiffre": "40 à 60 %",
+     "origine": "Banque mondiale (cité par Al Jazeera)",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne une politique américaine visant à restreindre les transferts financiers vers la Somalie, présentée comme une mesure de lutte contre la fraude. Il révèle aussi des actions administratives ciblant spécifiquement la communauté somalienne aux États-Unis, avec des conséquences potentielles sur les économies locales",
+   "compartiments": [
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "Aucune preuve publique n'est fournie pour étayer les allégations de liens entre les transferts et le financement du terrorisme.",
+    "Les motivations réelles derrière les mesures (sécurité nationale, économie ou autre) ne sont pas explicitement détaillées dans le document."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-27",
+        "valeur": 7.875,
+        "age_jours": 1,
+        "variation": -0.875,
+        "z": 0.12,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-27",
+        "valeur": 2.0,
+        "age_jours": 1,
+        "variation": -3.0,
+        "z": -2.02,
+        "anormal": true
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-23",
+        "valeur": 136.0,
+        "age_jours": 5,
+        "variation": -6.0,
+        "z": -0.16,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "4 400",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "40 à 60 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-28",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Tensions au Bangladesh face à l'éventualité d'un retour de Sheikh Hasina",
+   "faits": [
+    {
+     "fait": "Le Bangladesh se trouve sous tension dans l'attente d'un éventuel retour de Sheikh Hasina depuis le territoire indien.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, l'éventualité d'un retour de Sheikh Hasina suscite de vives inquiétudes et maintient le pays dans une situation de fébrilité politique.",
+   "compartiments": [
+    "dirigeants-elus:departs",
+    "dirigeants-elus:justice_immunites"
+   ],
+   "limites": [
+    "Le document ne fournit qu'un titre de suivi en direct et n'apporte aucune précision sur les faits ou les déclarations officielles.",
+    "Aucun détail n'est mentionné quant aux conditions ou au calendrier d'un éventuel retour."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:departs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:justice_immunites",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-27",
+   "url": "https://en.mercopress.com/2026/12/27/uk-implements-anti-drone-defense-zones-in-the-south-atlantic-drones-are-part-of-defense?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Royaume-Uni : zones anti-drones renforcées et intégration des drones dans la défense des îles Falkland",
+   "faits": [
+    {
+     "fait": "Le Royaume-Uni instaure 155 zones aériennes restreintes autour de sites militaires pour contrer les drones hostiles, avec des sanctions immédiates en cas d’intrusion.",
+     "chiffre": "155",
+     "origine": "ministère britannique de la Défense (MOD)",
+     "statut": "relayé (attribué à ministère britannique de la Défense (MOD))"
+    },
+    {
+     "fait": "Les îles Falkland intègrent les drones à leur stratégie de défense locale, avec le recrutement de volontaires et l’utilisation de drones de surveillance par la FIDF.",
+     "chiffre": "",
+     "origine": "Forces News/MP",
+     "statut": "relayé (attribué à Forces News/MP)"
+    }
+   ],
+   "ce_que_ca_change": "Le document précise que les mesures anti-drones au Royaume-Uni s’étendent aux territoires d’outre-mer selon les menaces locales. Aux Falkland, les drones deviennent un outil actif de défense plutôt qu’une cible à neutraliser.",
+   "compartiments": [
+    "militaire:technologies"
+   ],
+   "limites": [
+    "Aucun détail sur l’efficacité réelle des nouvelles mesures anti-drones.",
+    "L’article ne précise pas si les zones restreintes incluent les îles Falkland ou d’autres territoires d’outre-mer."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://en.mercopress.com/2026/12/27/uk-implements-anti-drone-defense-zones-in-the-south-atlantic-drones-are-part-of-defense?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "militaire:technologies",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "155",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-27",
+   "url": "https://legrandcontinent.eu/fr/2026/12/27/marco-rubio-fait-savoir-quil-ne-veut-pas-dune-guerre-a-cuba/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Marco Rubio exclut une intervention militaire à Cuba",
+   "faits": [
+    {
+     "fait": "Marco Rubio, secrétaire d’État sous Trump, rejette l’idée d’une guerre contre Cuba malgré son passé de faucon sur ce dossier.",
+     "chiffre": "",
+     "origine": "legrandcontinent.eu",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Ce positionnement modéré de Rubio, figure influente de l’exécutif américain, signale un changement dans le discours traditionnel sur Cuba au sein de l’administration Trump.",
+   "compartiments": [
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "Le document ne précise pas les raisons de ce revirement.",
+    "Aucun détail n’est donné sur les alternatives envisagées par Rubio."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://legrandcontinent.eu/fr/2026/12/27/marco-rubio-fait-savoir-quil-ne-veut-pas-dune-guerre-a-cuba/",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2026-12-27",
+        "valeur": 7.875,
+        "age_jours": 1,
+        "variation": -0.875,
+        "z": 0.12,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-27",
+        "valeur": 2.0,
+        "age_jours": 1,
+        "variation": -3.0,
+        "z": -2.02,
+        "anormal": true
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-23",
+        "valeur": 136.0,
+        "age_jours": 5,
+        "variation": -6.0,
+        "z": -0.16,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-28",
+   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "L'embargo américain sur le carburant aggrave la crise sanitaire à Cuba",
+   "faits": [
+    {
+     "fait": "Les sanctions américaines ont réduit les importations de médicaments et d'équipements médicaux essentiels à Cuba.",
+     "chiffre": "",
+     "origine": "Al Jazeera (analyse) et Bob Schwartz (Global Health Partners)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Plus de 100 000 patients, dont 11 000 enfants, attendent des opérations en raison de coupures d'électricité prolongées.",
+     "chiffre": "100 000",
+     "origine": "Nations Unies (coordinateur résident à Cuba, Pablo Ruiz Hiebra)",
+     "statut": "relayé (attribué à Nations Unies (coordinateur résident à Cuba, Pablo Ruiz Hiebra))"
+    },
+    {
+     "fait": "Le taux de mortalité infantile à Cuba est passé de 4,8 à 14 pour 1 000 naissances vivantes en trois décennies.",
+     "chiffre": "4,8 et 14",
+     "origine": "Bob Schwartz (Global Health Partners)",
+     "statut": "relayé (attribué à Bob Schwartz (Global Health Partners))"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne que l'embargo américain sur le carburant, combiné aux sanctions, limite l'accès aux soins à Cuba. Il détaille les conséquences directes sur les hôpitaux, les opérations chirurgicales et la mortalité infantile, sans évaluer l'impact global des sanctions.",
+   "compartiments": [
+    "monnaie-pouvoir:sanctions_financieres",
+    "politique-americaine:sanctions"
+   ],
+   "limites": [
+    "Le document ne précise pas si les sanctions américaines interdisent explicitement les médicaments ou équipements médicaux.",
+    "Il n'évalue pas l'efficacité des solutions proposées (levée de l'embargo, aide humanitaire) pour résoudre la crise."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "monnaie-pouvoir:sanctions_financieres",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:sanctions",
+      "series": [
+       {
+        "adaptateur": "sanctions:IR",
+        "source": "listes de sanctions (désignations visant l'Iran)",
+        "date": "2026-12-18",
+        "valeur": 32.0,
+        "age_jours": 10,
+        "variation": 7.0,
+        "z": 0.63,
+        "anormal": false
+       },
+       {
+        "adaptateur": "sanctions:RU",
+        "source": "listes de sanctions (désignations visant la Russie)",
+        "date": "2026-12-08",
+        "valeur": 1.0,
+        "age_jours": 20,
+        "variation": -16.0,
+        "z": -0.6,
+        "anormal": false
+       },
+       {
+        "adaptateur": "federal_register:tous:Treasury",
+        "source": "textes du Trésor déposés au Federal Register",
+        "date": "2026-12-23",
+        "valeur": 1.0,
+        "age_jours": 5,
+        "variation": 1.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "100 000",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "4,8 et 14",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-27",
+   "url": "https://ukdefencejournal.org.uk/army-data-network-links-targeting-and-air-picture-in-trial/",
+   "media": "ukdefencejournal.org.uk",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "L'armée teste un réseau de données unifiant ciblage et situation aérienne",
+   "faits": [
+    {
+     "fait": "Un réseau expérimental a réduit à quelques jours le temps d'intégration entre ciblage, situation aérienne et données tactiques lors d'un exercice.",
+     "chiffre": "",
+     "origine": "Roke (entreprise)",
+     "statut": "relayé (attribué à Roke (entreprise))"
+    },
+    {
+     "fait": "L'exercice FUSION STRIKE a servi de cadre à ce test du projet ZODIAC de l'armée britannique.",
+     "chiffre": "",
+     "origine": "Roke (entreprise)",
+     "statut": "relayé (attribué à Roke (entreprise))"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que l'armée teste une intégration accélérée des données opérationnelles, ce qui pourrait modifier ses procédures de coordination en temps réel.",
+   "compartiments": [
+    "militaire:doctrines"
+   ],
+   "limites": [
+    "Aucun détail sur les technologies utilisées ou leur maturité.",
+    "Aucune évaluation des résultats opérationnels ou des gains réels."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://ukdefencejournal.org.uk/army-data-network-links-targeting-and-air-picture-in-trial/",
+    "compartiments": [
+     {
+      "compartiment": "militaire:doctrines",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-27",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+   "media": "eff.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "L'EFF dénonce l'extension de la surveillance de masse et ses outils de résistance en 2026",
+   "faits": [
+    {
+     "fait": "L'EFF a bloqué une reconduction sans changement de l'article 702 du FISA, suspendant temporairement son application sans mandat.",
+     "chiffre": "",
+     "origine": "Electronic Frontier Foundation (EFF)",
+     "statut": "relayé (attribué à Electronic Frontier Foundation (EFF))"
+    },
+    {
+     "fait": "Un tribunal a jugé illégal le partage par l'OPM de données personnelles de millions d'employés fédéraux avec le DOGE sans consentement.",
+     "chiffre": "millions",
+     "origine": "Tribunal (via l'EFF)",
+     "statut": "relayé (attribué à Tribunal (via l'EFF))"
+    },
+    {
+     "fait": "Le nombre de drones policiers déployés aux États-Unis a triplé entre 2024 et 2026, passant de 350 à plus de 3 500.",
+     "chiffre": "3 500",
+     "origine": "EFF (données SFPD)",
+     "statut": "relayé (attribué à EFF (données SFPD))"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que les outils de surveillance (licences automatiques, drones, partage de données) s'étendent rapidement, mais que des résistances juridiques et militantes (EFF) limitent leur impact. Il souligne aussi des victoires ponctuelles contre des pratiques abusives.",
+   "compartiments": [
+    "surveillance-espionnage:renseignement_etats",
+    "societe-droits:libertes_civiques"
+   ],
+   "limites": [
+    "Aucune donnée chiffrée globale sur l'ampleur réelle de la surveillance.",
+    "Les avancées technologiques (IA, drones) ne sont pas détaillées dans leurs impacts concrets."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+    "compartiments": [
+     {
+      "compartiment": "surveillance-espionnage:renseignement_etats",
+      "series": [],
+      "attention": [
+       {
+        "adaptateur": "rss_matiere:interceptions",
+        "source": "articles qui nomment les interceptions légales (FISA, section 702, écoutes, surveillance de masse), par jour ; flux suivis : Citizen Lab, EFF, The Record, Googl",
+        "date": "2026-12-27",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": 1.0
+       }
+      ]
+     },
+     {
+      "compartiment": "societe-droits:libertes_civiques",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "3 500",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-28",
+   "url": "https://www.dawn.com/news/2054299/kabul-hasnt-pulled-out-of-pakistan-peace-talks-says-muttaqi",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "L'Afghanistan reste engagé dans les négociations de paix avec le Pakistan, selon Muttaqi",
+   "faits": [
+    {
+     "fait": "Le ministre afghan des Affaires étrangères affirme que Kaboul n’a pas quitté les pourparlers avec Islamabad malgré l’échec du cessez-le-feu de Doha en 2025.",
+     "chiffre": "",
+     "origine": "Taliban (Amir Khan Muttaqi)",
+     "statut": "relayé (attribué à Taliban (Amir Khan Muttaqi))"
+    },
+    {
+     "fait": "Muttaqi rejette les accusations pakistanaises selon lesquelles l’Afghanistan hébergerait des groupes armés, tout en niant soutenir des attaques transfrontalières.",
+     "chiffre": "",
+     "origine": "Taliban (Amir Khan Muttaqi)",
+     "statut": "relayé (attribué à Taliban (Amir Khan Muttaqi))"
+    },
+    {
+     "fait": "Les tensions récentes ont fait au moins 12 morts côté afghan et 8 civils côté pakistanais, selon les bilans cités par l’ONU.",
+     "chiffre": "12",
+     "origine": "ONU et autorités afghanes",
+     "statut": "relayé (attribué à ONU et autorités afghanes)"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme la poursuite des discussions entre les deux pays malgré les violences persistantes. Il souligne aussi les divergences sur les conditions de paix et les accusations mutuelles de soutien à des groupes armés.",
+   "compartiments": [
+    "asie-du-sud:afghanistan_pakistan"
+   ],
+   "limites": [
+    "Le document ne précise pas les positions exactes du Pakistan dans les négociations.",
+    "Aucune preuve tangible n’est apportée pour étayer les accusations ou dénis des deux parties."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://www.dawn.com/news/2054299/kabul-hasnt-pulled-out-of-pakistan-peace-talks-says-muttaqi",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:afghanistan_pakistan",
+      "series": [
+       {
+        "adaptateur": "acled:Afghanistan+Pakistan:violence",
+        "source": "ACLED (événements de violence politique)",
+        "date": "2026-12-05",
+        "valeur": 72.0,
+        "age_jours": 23,
+        "variation": -20.0,
+        "z": -1.04,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "12",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-28",
+   "url": "https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Exécution de deux condamnés à mort au Japon dont un meurtrier de centre de soins",
+   "faits": [
+    {
+     "fait": "Le Japon a exécuté deux détenus condamnés à mort, dont Satoshi Uematsu, reconnu coupable d'un massacre en 2016.",
+     "chiffre": "19",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Satoshi Uematsu a tué 19 personnes et blessé 26 autres dans un centre résidentiel près de Tokyo.",
+     "chiffre": "26",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte l'exécution de condamnés à mort au Japon, confirmant l'application de la peine capitale dans ce pays. Il rappelle un cas emblématique de violence extrême dans un établissement médical.",
+   "compartiments": [
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Aucun détail sur les motifs de la décision judiciaire finale n'est fourni.",
+    "Le document ne mentionne pas les réactions des familles ou des autorités."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece",
+    "compartiments": [
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "19",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "26",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-28",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379483/japan-executes-killer-behind-2016-care-centre-mass-murder-19",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Exécution au Japon d'un condamné pour un massacre en centre de soins",
+   "faits": [
+    {
+     "fait": "Le Japon a exécuté deux condamnés à mort, dont un responsable d'un meurtre de masse en 2016 dans un centre de soins près de Tokyo.",
+     "chiffre": "19",
+     "origine": "responsables de la justice",
+     "statut": "relayé (attribué à responsables de la justice)"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme l'exécution d'un condamné pour un crime ayant marqué le pays. Il rappelle les circonstances du meurtre de masse et les déclarations du condamné lors de l'enquête.",
+   "compartiments": [
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Aucun détail sur les motifs de l'exécution ou les réactions officielles n'est précisé.",
+    "Les déclarations du condamné ne sont pas contextualisées par d'autres sources."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379483/japan-executes-killer-behind-2016-care-centre-mass-murder-19",
+    "compartiments": [
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "19",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-27",
+   "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
+   "faits": [
+    {
+     "fait": "En mars 2025, 3 519 témoignages de manifestants serbes ont été collectés en 30 heures pour documenter une bousculade lors d'une protestation, grâce à des outils d'IA et de vérification humaine.",
+     "chiffre": "3 519",
+     "origine": "six organisations de la société civile serbe",
+     "statut": "relayé (attribué à six organisations de la société civile serbe)"
+    },
+    {
+     "fait": "Entre 2025 et 2026, les investissements mondiaux dans l'IA ont atteint 725 milliards de dollars, avec une progression de 77 % par rapport à l'année précédente.",
+     "chiffre": "725 milliards de dollars, 77 %",
+     "origine": "les plus grandes entreprises technologiques mondiales",
+     "statut": "relayé (attribué à les plus grandes entreprises technologiques mondiales)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre comment des outils d'IA, initialement développés pour des usages commerciaux, ont été adaptés par la société civile serbe pour documenter des violences étatiques et surveiller des campagnes de désinformation lors d'élections. Ces initiatives ont permis de créer des archives publiques et des",
+   "compartiments": [
+    "information-cyber:recits",
+    "sciences-techniques:ia"
+   ],
+   "limites": [
+    "Le document ne précise pas l'efficacité réelle des outils d'IA dans la détection de la désinformation par rapport à des méthodes traditionnelles.",
+    "Il n'évalue pas l'impact à long terme de ces outils sur les pratiques démocratiques en Serbie."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:recits",
+      "series": [],
+      "attention": [
+       {
+        "adaptateur": "recit_russe:MD",
+        "source": "articles des médias d'État russes sur la Moldavie",
+        "date": "2026-12-27",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       }
+      ]
+     },
+     {
+      "compartiment": "sciences-techniques:ia",
+      "series": [
+       {
+        "adaptateur": "epoch:frontiere",
+        "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+        "date": "2026-11-01",
+        "valeur": 8.0,
+        "age_jours": 57,
+        "variation": -4.0,
+        "z": -2.7,
+        "anormal": true
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "3 519",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "725 milliards de dollars, 77 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-28",
+   "publie": "2026-12-26",
+   "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
+   "media": "themoscowtimes.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Attaque de missiles sur Kiev après une trêve de Noël",
+   "faits": [
+    {
+     "fait": "Une personne est morte lors d'une frappe de missiles sur Kiev, peu après la fin d'une trêve de 48 heures.",
+     "chiffre": "1",
+     "origine": "Kyiv mayor Vitali Klitschko",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "La trêve de 48 heures, première de trois prévues, s'est terminée un peu plus d'une heure avant l'attaque.",
+     "chiffre": "48 heures",
+     "origine": "Le média",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document signale une violation immédiate de la trêve par une attaque, remettant en cause son efficacité. Il souligne aussi la vulnérabilité de Kiev malgré les pauses annoncées.",
+   "compartiments": [
+    "militaire:doctrines"
+   ],
+   "limites": [
+    "Aucune information sur l'origine des missiles ou les responsables de l'attaque.",
+    "Le document ne précise pas si d'autres trêves ont été respectées ou violées."
+   ],
+   "recoupement": {
+    "jour": "2026-12-28",
+    "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
+    "compartiments": [
+     {
+      "compartiment": "militaire:doctrines",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "1",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "48 heures",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
   {
    "jour": "2026-12-27",
    "publie": "2026-12-27",
@@ -61,31 +1085,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-12-25",
-        "valeur": 47.0,
-        "age_jours": 2,
-        "variation": -46.0,
-        "z": -0.7,
+        "date": "2026-12-26",
+        "valeur": 49.0,
+        "age_jours": 1,
+        "variation": 2.0,
+        "z": 0.01,
         "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-12-25",
-        "valeur": 55.0,
-        "age_jours": 2,
-        "variation": -38.0,
-        "z": -1.42,
+        "date": "2026-12-26",
+        "valeur": 60.0,
+        "age_jours": 1,
+        "variation": 5.0,
+        "z": 0.19,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-12-25",
-        "valeur": 84.0,
-        "age_jours": 2,
-        "variation": -31.0,
-        "z": -1.23,
+        "date": "2026-12-26",
+        "valeur": 95.0,
+        "age_jours": 1,
+        "variation": 11.0,
+        "z": 0.48,
         "anormal": false
        }
       ],
@@ -136,21 +1160,21 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 2,
-        "variation": -1.0,
-        "z": -0.67,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        },
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 2,
-        "variation": -2.0,
-        "z": -1.35,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        }
       ],
@@ -227,11 +1251,11 @@
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations par jour en Israël (GDELT)",
-        "date": "2026-12-25",
-        "valeur": 55.0,
-        "age_jours": 2,
-        "variation": -38.0,
-        "z": -1.42,
+        "date": "2026-12-26",
+        "valeur": 60.0,
+        "age_jours": 1,
+        "variation": 5.0,
+        "z": 0.19,
         "anormal": false
        }
       ],
@@ -313,6 +1337,46 @@
   },
   {
    "jour": "2026-12-27",
+   "publie": "2026-12-24",
+   "url": "https://defence24.com/geopolitics/sabotage-for-sale-russian-citizen-sentenced-over-plans-to-blow-up-a-gas-facility",
+   "media": "defence24.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Sabotage for sale: Russian citizen sentenced over plans to blow up a gas facility",
+   "faits": [
+    {
+     "fait": "Un citoyen russe a été condamné à 100 mois de prison pour avoir planifié l'attaque d'une infrastructure gazière.",
+     "chiffre": "100 mois",
+     "origine": "US Department of Justice",
+     "statut": "relayé (attribué à US Department of Justice)"
+    },
+    {
+     "fait": "Le groupe Sector16, soutenu par le gouvernement russe, a ciblé des infrastructures critiques en Europe et en Amérique du Nord.",
+     "chiffre": "",
+     "origine": "US judicial authorities",
+     "statut": "relayé (attribué à US judicial authorities)"
+    },
+    {
+     "fait": "Les cybercriminels ont préparé un projet d'attaque contre le réseau électrique ukrainien, visant à le paralyser pendant trois jours.",
+     "chiffre": "",
+     "origine": "court documents",
+     "statut": "relayé (attribué à court documents)"
+    }
+   ],
+   "ce_que_ca_change": "Ce document montre que des groupes cybercriminels liés à la Russie ont ciblé des infrastructures critiques, ce qui soulève des questions sur la sécurité des systèmes industriels et la coopération internationale.",
+   "compartiments": [
+    "infrastructures-critiques:attaques",
+    "securite-publique:justice"
+   ],
+   "limites": [
+    "Le document ne confirme pas si l'attaque planifiée a eu lieu ou si les pertes ont été réalisées.",
+    "Il ne précise pas si d'autres pays ont été affectés par ces activités."
+   ],
+   "recoupement": null
+  },
+  {
+   "jour": "2026-12-27",
    "publie": "2026-12-26",
    "url": "https://tass.com/defense/2241503",
    "media": "tass.com",
@@ -347,7 +1411,39 @@
    "limites": [
     "Le document ne précise pas les conséquences des attaques ukrainiennes ni les réactions des parties concernées."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://tass.com/defense/2241503",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-12-14",
+        "valeur": 44.0,
+        "age_jours": 13,
+        "variation": -18.0,
+        "z": -0.93,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 8101.0,
+        "age_jours": 26,
+        "variation": -1339.0,
+        "z": -0.23,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-27",
@@ -387,7 +1483,44 @@
     "Le document ne précise pas l'impact exact des frappes russes sur les cibles militaires ukrainiennes.",
     "Il ne mentionne pas les conséquences humanitaires ou politiques immédiates de cette opération militaire."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://tass.com/defense/2241477",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-12-14",
+        "valeur": 44.0,
+        "age_jours": 13,
+        "variation": -18.0,
+        "z": -0.93,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 8101.0,
+        "age_jours": 26,
+        "variation": -1339.0,
+        "z": -0.23,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-27",
@@ -427,7 +1560,41 @@
     "Le document ne précise pas les mesures concrètes prises pour résoudre le problème à long terme.",
     "Il ne mentionne pas les conséquences spécifiques sur les communautés autochtones locales."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.themoscowtimes.com/2026/12/25/putin-slams-regional-officials-over-heat-water-outage-in-freezing-arctic-town-a812616",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "infrastructures-critiques:attaques",
+      "series": [
+       {
+        "adaptateur": "urgences:7500",
+        "source": "aéronefs affichant le code 7500 (intervention illicite), moyenne par jour (adsb.fi)",
+        "date": "2026-12-27",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "19 000",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "-25",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-27",
@@ -467,7 +1634,23 @@
     "Le document ne précise pas les conséquences économiques ou sociales de ces lois.",
     "Il ne mentionne pas les réactions des partis politiques ou de la population."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.dawn.com/news/2053923/president-signs-4-bills-into-law-including-one-creating-authority-to-develop-federal-properties",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-27",
@@ -510,9 +1693,9 @@
        {
         "adaptateur": "tfr:SPACE OPERATIONS",
         "source": "interdictions de survol pour opérations spatiales (FAA)",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0
        }
       ],
@@ -570,6 +1753,45 @@
      }
     ]
    }
+  },
+  {
+   "jour": "2026-12-27",
+   "publie": "2026-12-24",
+   "url": "https://defence24.com/geopolitics/polands-new-diplomatic-front-from-a-1b-jordan-deal-to-returning-to-syria",
+   "media": "defence24.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Poland’s new diplomatic front. From a $1B Jordan deal to returning to Syria",
+   "faits": [
+    {
+     "fait": "Le ministre polonais des Affaires étrangères a réactivé l'ambassade de Pologne à Damas après 14 ans d'interruption.",
+     "chiffre": "14",
+     "origine": "Ministère des Affaires étrangères de Pologne",
+     "statut": "relayé (attribué à Ministère des Affaires étrangères de Pologne)"
+    },
+    {
+     "fait": "Un projet d'investissement de plus d'un milliard de dollars a été mentionné dans le cadre d'une collaboration entre la Pologne et le Jordanien Hynfra.",
+     "chiffre": "1",
+     "origine": "Agence de presse Petra",
+     "statut": "relayé (attribué à Agence de presse Petra)"
+    },
+    {
+     "fait": "La Pologne a signé un mémorandum de coopération politique et de sécurité avec la Syrie.",
+     "chiffre": "",
+     "origine": "Agence de presse SANA",
+     "statut": "relayé (attribué à Agence de presse SANA)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre une volonté de renforcer les relations diplomatiques et économiques de la Pologne avec la Jordanie et la Syrie, tout en soulignant l'importance de la sécurité régionale et de la coopération internationale.",
+   "compartiments": [
+    "dirigeants-elus:executifs"
+   ],
+   "limites": [
+    "Le document ne précise pas les termes exacts du mémorandum signé avec la Syrie.",
+    "Il ne mentionne pas les conséquences potentielles de la coopération militaire avec la Jordanie."
+   ],
+   "recoupement": null
   },
   {
    "jour": "2026-12-27",
@@ -738,6 +1960,65 @@
     "Le document ne fournit pas de preuves concrètes de l'implication de l'Inde dans le terrorisme.",
     "Il ne précise pas les mesures concrètes que le gouvernement pakistanais pourrait prendre contre les groupes terroristes."
    ],
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.dawn.com/news/2053937/pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-on-govt-to-bring-terror-groups-to-justice",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "croyances-religions:extremes_islam",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "20",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-27",
+   "publie": "2026-12-26",
+   "url": "https://tass.com/emergencies/2241453",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "Over 60 Brazilian cities hit by floods, two killed",
+   "faits": [
+    {
+     "fait": "Au moins deux personnes ont été tuées par des inondations dans l'État de Mato Grosso do Sul au Brésil.",
+     "chiffre": "2",
+     "origine": "Agencia Brasil",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Plus de 63 municipalités sur 79 de l'État de Mato Grosso do Sul ont été touchées par les inondations.",
+     "chiffre": "63",
+     "origine": "Agencia Brasil",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Plus de 30 sections de routes ont été bloquées dans plusieurs autoroutes régionales.",
+     "chiffre": "30",
+     "origine": "Agencia Brasil",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l'impact des inondations sur des zones importantes du Brésil, avec des conséquences sur les déplacements et l'assistance aux populations touchées.",
+   "compartiments": [
+    "securite-publique:alertes"
+   ],
+   "limites": [
+    "Le document ne précise pas les mesures de prévention ou de réponse à long terme aux inondations."
+   ],
    "recoupement": null
   },
   {
@@ -778,7 +2059,28 @@
     "Le document ne précise pas le sort des suspects après leur arrestation.",
     "Il ne mentionne pas la durée de l'enquête ou les mesures de prévention futures."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.dawn.com/news/2054047/nccia-arrests-40-in-raid-on-illegal-call-centre-in-lahore",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:justice_immunites",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "securite-publique:justice",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "40",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-27",
@@ -828,31 +2130,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-12-25",
-        "valeur": 47.0,
-        "age_jours": 2,
-        "variation": -46.0,
-        "z": -0.7,
+        "date": "2026-12-26",
+        "valeur": 49.0,
+        "age_jours": 1,
+        "variation": 2.0,
+        "z": 0.01,
         "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-12-25",
-        "valeur": 55.0,
-        "age_jours": 2,
-        "variation": -38.0,
-        "z": -1.42,
+        "date": "2026-12-26",
+        "valeur": 60.0,
+        "age_jours": 1,
+        "variation": 5.0,
+        "z": 0.19,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-12-25",
-        "valeur": 84.0,
-        "age_jours": 2,
-        "variation": -31.0,
-        "z": -1.23,
+        "date": "2026-12-26",
+        "valeur": 95.0,
+        "age_jours": 1,
+        "variation": 11.0,
+        "z": 0.48,
         "anormal": false
        }
       ],
@@ -909,7 +2211,49 @@
    "limites": [
     "Le document ne précise pas les conséquences des attaques ukrainiennes ni les réactions des parties concernées en dehors des déclarations du ministère russe de la Défense."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://tass.com/defense/2241523",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-12-14",
+        "valeur": 44.0,
+        "age_jours": 13,
+        "variation": -18.0,
+        "z": -0.93,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 8101.0,
+        "age_jours": 26,
+        "variation": -1339.0,
+        "z": -0.23,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "320 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-27",
@@ -958,21 +2302,21 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 2,
-        "variation": -1.0,
-        "z": -0.67,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        },
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 2,
-        "variation": -2.0,
-        "z": -1.35,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        }
       ],
@@ -1023,21 +2367,21 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 2,
-        "variation": -1.0,
-        "z": -0.67,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        },
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 2,
-        "variation": -2.0,
-        "z": -1.35,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        }
       ],
@@ -1095,21 +2439,21 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 2,
-        "variation": -1.0,
-        "z": -0.67,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        },
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 2,
-        "variation": -2.0,
-        "z": -1.35,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        }
       ],
@@ -1178,7 +2522,59 @@
    "limites": [
     "Le document ne précise pas les conséquences à long terme de ces manifestations ni les réactions du gouvernement."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "humain:passage_acte",
+      "series": [
+       {
+        "adaptateur": "manifestations:US",
+        "source": "manifestations aux États-Unis (GDELT)",
+        "date": "2026-12-26",
+        "valeur": 49.0,
+        "age_jours": 1,
+        "variation": 2.0,
+        "z": 0.01,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations en Israël (GDELT)",
+        "date": "2026-12-26",
+        "valeur": 60.0,
+        "age_jours": 1,
+        "variation": 5.0,
+        "z": 0.19,
+        "anormal": false
+       },
+       {
+        "adaptateur": "hostilites:UA",
+        "source": "hostilités en Ukraine (GDELT)",
+        "date": "2026-12-26",
+        "valeur": 95.0,
+        "age_jours": 1,
+        "variation": 11.0,
+        "z": 0.48,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-27",
@@ -1218,7 +2614,63 @@
     "Le document ne précise pas le nombre exact de manifestants ni le bilan des blessés.",
     "Il ne fournit pas de détails sur les mesures prises par le gouvernement pour répondre aux menaces."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+    "compartiments": [
+     {
+      "compartiment": "humain:passage_acte",
+      "series": [
+       {
+        "adaptateur": "manifestations:US",
+        "source": "manifestations aux États-Unis (GDELT)",
+        "date": "2026-12-26",
+        "valeur": 49.0,
+        "age_jours": 1,
+        "variation": 2.0,
+        "z": 0.01,
+        "anormal": false
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations en Israël (GDELT)",
+        "date": "2026-12-26",
+        "valeur": 60.0,
+        "age_jours": 1,
+        "variation": 5.0,
+        "z": 0.19,
+        "anormal": false
+       },
+       {
+        "adaptateur": "hostilites:UA",
+        "source": "hostilités en Ukraine (GDELT)",
+        "date": "2026-12-26",
+        "valeur": 95.0,
+        "age_jours": 1,
+        "variation": 11.0,
+        "z": 0.48,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:regime",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2 000",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "1/5",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-27",
@@ -1256,6 +2708,62 @@
    "limites": [
     "Le document ne précise pas si la délégation a réussi à obtenir des résultats concrets lors de sa visite.",
     "Il ne mentionne pas les réactions officielles de l'Iran à cette visite."
+   ],
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.thehindu.com/news/international/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/article71858951.ece",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "10",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2026-12-27",
+   "publie": "2026-12-24",
+   "url": "https://defence24.com/industry/iceye-aims-for-launch-autonomy-with-eur2bn-avio-deal",
+   "media": "defence24.com",
+   "classe": "autre",
+   "modele": "telephone/Qwen3-14B-Q4_0",
+   "page_lue": true,
+   "titre": "ICEYE aims for launch autonomy with €2bn Avio deal",
+   "faits": [
+    {
+     "fait": "ICEYE a annoncé son intention d'acquérir Avio, une entreprise italienne spécialisée dans les fusées, pour un montant de 2 milliards d'euros.",
+     "chiffre": "2 000",
+     "origine": "defence24.com",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "L'acquisition permettrait à ICEYE d'accéder aux capacités de lancement orbital européennes et d'élargir ses compétences en technologies de fusées.",
+     "chiffre": "",
+     "origine": "defence24.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "ICEYE souhaite industrialiser ses opérations en synchronisant la production de satellites et les lancements orbitaux.",
+     "chiffre": "",
+     "origine": "defence24.com",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne l'importance stratégique pour ICEYE d'acquérir des capacités de lancement indépendantes et de renforcer sa position dans le secteur spatial. Il met en avant les implications pour la coopération européenne et la défense.",
+   "compartiments": [
+    "sciences-techniques:recherche",
+    "soleil-espace:satellites"
+   ],
+   "limites": [
+    "Le document ne précise pas les délais précis de l'acquisition ni les conditions de l'approbation italienne.",
+    "Il ne mentionne pas les conséquences économiques ou politiques potentielles de l'acquisition pour l'Italie ou l'Europe."
    ],
    "recoupement": null
   },
@@ -1296,7 +2804,44 @@
    "limites": [
     "Le document ne précise pas le nombre exact de manifestants ni la durée exacte de la suspension des manifestations."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:liban",
+      "series": [
+       {
+        "adaptateur": "feux:LB",
+        "source": "feux actifs au Liban (FIRMS)",
+        "date": "2026-12-26",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire:IL:LB:force",
+        "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+        "date": "2026-12-26",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-27",
@@ -1335,7 +2880,44 @@
    "limites": [
     "Le document ne précise pas la durée exacte du sit-in ni le nombre de voyageurs affectés."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:liban",
+      "series": [
+       {
+        "adaptateur": "feux:LB",
+        "source": "feux actifs au Liban (FIRMS)",
+        "date": "2026-12-26",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire:IL:LB:force",
+        "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+        "date": "2026-12-26",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0,
+        "z": 0.0,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
   },
   {
    "jour": "2026-12-27",
@@ -1375,7 +2957,36 @@
     "Le document ne fournit pas de données sur les impacts à long terme sur l'environnement ou les mesures de prévention prises par le gouvernement.",
     "Il ne mentionne pas les causes climatiques sous-jacentes de ces phénomènes extrêmes."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.dawn.com/news/2054080/heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes",
+    "compartiments": [
+     {
+      "compartiment": "climat-extremes:oceans",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "climat-extremes:atmosphere",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "-20°C",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "-11°C, -6°C",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "9",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-27",
@@ -1415,7 +3026,28 @@
     "Le document ne précise pas les réactions du gouvernement de Gadi Eisenkot à l'appel de Netanyahu.",
     "Il ne mentionne pas les conséquences potentielles de la nouvelle manifestation appelée par Netanyahu."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "45",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-27",
@@ -1519,31 +3151,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-12-25",
-        "valeur": 47.0,
-        "age_jours": 2,
-        "variation": -46.0,
-        "z": -0.7,
+        "date": "2026-12-26",
+        "valeur": 49.0,
+        "age_jours": 1,
+        "variation": 2.0,
+        "z": 0.01,
         "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-12-25",
-        "valeur": 55.0,
-        "age_jours": 2,
-        "variation": -38.0,
-        "z": -1.42,
+        "date": "2026-12-26",
+        "valeur": 60.0,
+        "age_jours": 1,
+        "variation": 5.0,
+        "z": 0.19,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-12-25",
-        "valeur": 84.0,
-        "age_jours": 2,
-        "variation": -31.0,
-        "z": -1.23,
+        "date": "2026-12-26",
+        "valeur": 95.0,
+        "age_jours": 1,
+        "variation": 11.0,
+        "z": 0.48,
         "anormal": false
        }
       ],
@@ -1704,7 +3336,27 @@
     "Le document ne précise pas les mesures prises pour éviter de tels incidents à l'avenir.",
     "Il ne mentionne pas les causes exactes des éboulements ni les responsabilités."
    ],
-   "recoupement": null
+   "recoupement": {
+    "jour": "2026-12-27",
+    "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+    "compartiments": [
+     {
+      "compartiment": "securite-publique:alertes",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "20",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "19",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
   },
   {
    "jour": "2026-12-26",
@@ -2026,10 +3678,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 25,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -2115,10 +3767,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 25,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -2518,21 +4170,21 @@
        {
         "adaptateur": "ooni:IR",
         "source": "mesures OONI de censure en Iran",
-        "date": "2026-12-25",
-        "valeur": 0.07823960880195599,
-        "age_jours": 1,
-        "variation": -0.11844285565302032,
-        "z": -4.43,
+        "date": "2026-12-26",
+        "valeur": 0.16716417910447762,
+        "age_jours": 0,
+        "variation": 0.08892457030252163,
+        "z": 3.34,
         "anormal": true
        },
        {
         "adaptateur": "ooni:RU",
         "source": "mesures OONI de censure en Russie",
-        "date": "2026-12-25",
-        "valeur": 0.3646903434106252,
-        "age_jours": 1,
-        "variation": 0.08918730176345624,
-        "z": 16.73,
+        "date": "2026-12-26",
+        "valeur": 0.3445957898460994,
+        "age_jours": 0,
+        "variation": -0.020094553564525774,
+        "z": -3.77,
         "anormal": true
        }
       ],
@@ -2717,21 +4369,21 @@
        {
         "adaptateur": "feux:LB",
         "source": "feux actifs au Liban (FIRMS)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 1,
-        "variation": -1.0,
-        "z": -0.67,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        },
        {
         "adaptateur": "paire:IL:LB:force",
         "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 1,
-        "variation": -2.0,
-        "z": -1.35,
+        "age_jours": 0,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        }
       ],
@@ -2911,19 +4563,19 @@
        {
         "adaptateur": "ooni:IR",
         "source": "coupures et censure d'internet en Iran (OONI)",
-        "date": "2026-12-25",
-        "valeur": 0.07823960880195599,
-        "age_jours": 1,
-        "variation": -0.11844285565302032,
-        "z": -4.43,
+        "date": "2026-12-26",
+        "valeur": 0.16716417910447762,
+        "age_jours": 0,
+        "variation": 0.08892457030252163,
+        "z": 3.34,
         "anormal": true
        },
        {
         "adaptateur": "paire:IL:IR:force",
         "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0
        }
       ],
@@ -2985,10 +4637,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 25,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -3186,10 +4838,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 25,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -3424,10 +5076,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 25,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -3506,10 +5158,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 25,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -3582,10 +5234,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 25,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -4148,10 +5800,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 24,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -4408,10 +6060,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 24,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -4479,10 +6131,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 24,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -4555,10 +6207,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 24,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -4859,10 +6511,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 24,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -5550,10 +7202,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 24,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -6257,10 +7909,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 23,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -6339,10 +7991,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4793.0,
+        "valeur": 4843.0,
         "age_jours": 23,
-        "variation": 700.0,
-        "z": 0.6,
+        "variation": 750.0,
+        "z": 0.64,
         "anormal": false
        }
       ],
@@ -6621,10 +8273,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 23,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -6701,10 +8353,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 23,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -6785,10 +8437,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 23,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -8058,10 +9710,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 23,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -8440,10 +10092,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 23,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -8768,10 +10420,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 23,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -16981,10 +18633,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 19,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -17392,10 +19044,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 18,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -20314,10 +21966,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 17,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -20720,10 +22372,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 17,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -21373,10 +23025,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4793.0,
+        "valeur": 4843.0,
         "age_jours": 16,
-        "variation": 700.0,
-        "z": 0.6,
+        "variation": 750.0,
+        "z": 0.64,
         "anormal": false
        }
       ],
@@ -21821,10 +23473,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 16,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -21903,10 +23555,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 16,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -22979,10 +24631,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 16,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -23795,10 +25447,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 15,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -24414,10 +26066,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 15,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -24969,10 +26621,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 15,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -25046,10 +26698,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 15,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -25958,10 +27610,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 15,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -26018,7 +27670,11 @@
     "chiffres": [
      {
       "chiffre": "8 100",
-      "verdict": "non recoupable"
+      "verdict": "cohérent avec la série",
+      "adaptateur": "paire_mois:RU:UA:conflit",
+      "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+      "date": "2026-12-01",
+      "valeur": 8101.0
      }
     ]
    }
@@ -26350,10 +28006,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 14,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -26562,10 +28218,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 14,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -26688,10 +28344,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4793.0,
+        "valeur": 4843.0,
         "age_jours": 14,
-        "variation": 700.0,
-        "z": 0.6,
+        "variation": 750.0,
+        "z": 0.64,
         "anormal": false
        }
       ],
@@ -26885,10 +28541,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 14,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -27036,10 +28692,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 14,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -29652,10 +31308,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4793.0,
+        "valeur": 4843.0,
         "age_jours": 12,
-        "variation": 700.0,
-        "z": 0.6,
+        "variation": 750.0,
+        "z": 0.64,
         "anormal": false
        }
       ],
@@ -29733,10 +31389,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4793.0,
+        "valeur": 4843.0,
         "age_jours": 12,
-        "variation": 700.0,
-        "z": 0.6,
+        "variation": 750.0,
+        "z": 0.64,
         "anormal": false
        }
       ],
@@ -29810,10 +31466,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 12,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -31159,10 +32815,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 12,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -31855,10 +33511,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 12,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -32404,10 +34060,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 11,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -32481,10 +34137,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 11,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -33548,10 +35204,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 11,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -33995,10 +35651,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 11,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -34108,10 +35764,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 11,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -34221,10 +35877,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4793.0,
+        "valeur": 4843.0,
         "age_jours": 10,
-        "variation": 700.0,
-        "z": 0.6,
+        "variation": 750.0,
+        "z": 0.64,
         "anormal": false
        }
       ],
@@ -34677,10 +36333,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 4793.0,
+        "valeur": 4843.0,
         "age_jours": 10,
-        "variation": 700.0,
-        "z": 0.6,
+        "variation": 750.0,
+        "z": 0.64,
         "anormal": false
        }
       ],
@@ -34998,10 +36654,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 10,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -35075,10 +36731,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 10,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -36853,10 +38509,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 9,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -36924,10 +38580,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 9,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -37550,10 +39206,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 9,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -40840,10 +42496,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 6,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
@@ -47114,10 +48770,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 7554.0,
+        "valeur": 8101.0,
         "age_jours": 0,
-        "variation": -1886.0,
-        "z": -0.37,
+        "variation": -1339.0,
+        "z": -0.23,
         "anormal": false
        }
       ],
