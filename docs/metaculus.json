@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-30T09:21+00:00",
+ "genere_le": "2026-12-30T09:58+00:00",
  "stats": {
-  "questions": 331,
-  "binaires": 131,
-  "ouvertes": 144,
+  "questions": 332,
+  "binaires": 132,
+  "ouvertes": 145,
   "a_relever": 16,
   "resolues": 171,
   "resolues_binaires": 73,
@@ -7120,6 +7120,23 @@
    ]
   },
   {
+   "id": "47507",
+   "type": "binaire",
+   "mises_a_jour": 1,
+   "historique": [
+    [
+     "2026-12-30",
+     0.46
+    ]
+   ],
+   "titre": "Will the Ram brand outsell the Jeep brand in the US in Q4 2026 (October–December), according to Stellantis?",
+   "url": "https://www.metaculus.com/questions/47261",
+   "echeance": "2027-01-08",
+   "prevision": 0.46,
+   "date_prevision": "2026-12-30",
+   "statut": "ouverte"
+  },
+  {
    "id": "47588",
    "type": "binaire",
    "mises_a_jour": 1,
@@ -8135,9 +8152,9 @@
   }
  ],
  "cheminement": {
-  "releves": 182,
+  "releves": 183,
   "releves_ecartes": 5,
-  "questions_relevees": 215,
+  "questions_relevees": 216,
   "depuis": "2026-12-02 09:12",
   "etapes": [
    {
@@ -8165,10 +8182,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00451,
+    "cout_par_question": 0.00449,
     "appels_par_question": 1.2,
     "prix_inconnu": false,
-    "part": 0.0726
+    "part": 0.0725
    },
    {
     "cle": "alphabet_pipeline.json_avec_reprise",
@@ -8193,10 +8210,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00134,
+    "cout_par_question": 0.00133,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.0216
+    "part": 0.0215
    },
    {
     "cle": "alphabet_pipeline.definir_classe",
@@ -8208,10 +8225,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00205,
+    "cout_par_question": 0.00204,
     "appels_par_question": 1.0,
     "prix_inconnu": false,
-    "part": 0.033
+    "part": 0.0329
    },
    {
     "cle": "alphabet_pipeline.vues_exterieures",
@@ -8223,10 +8240,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00847,
+    "cout_par_question": 0.00843,
     "appels_par_question": 2.9,
     "prix_inconnu": false,
-    "part": 0.1364
+    "part": 0.1361
    },
    {
     "cle": "main._binary_prompt_to_forecast",
@@ -8241,10 +8258,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00211,
+    "cout_par_question": 0.0021,
     "appels_par_question": 2.6,
     "prix_inconnu": false,
-    "part": 0.034
+    "part": 0.0339
    },
    {
     "cle": "alphabet_bot._run_forecast_on_binary",
@@ -8274,7 +8291,7 @@
     "cout_par_question": 0.00079,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0127
+    "part": 0.0128
    },
    {
     "cle": "alphabet_bot._critique",
@@ -8318,10 +8335,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00104,
+    "cout_par_question": 0.00103,
     "appels_par_question": 1.4,
     "prix_inconnu": false,
-    "part": 0.0167
+    "part": 0.0166
    },
    {
     "cle": "alphabet_pipeline.relire_fidelite",
@@ -8363,10 +8380,10 @@
     "modeles": [
      "exa"
     ],
-    "cout_par_question": 0.03441,
+    "cout_par_question": 0.03439,
     "appels_par_question": 2.4,
     "prix_inconnu": false,
-    "part": 0.5542
+    "part": 0.5553
    },
    {
     "cle": "alphabet_pipeline.tester_invariance",
@@ -8377,10 +8394,10 @@
      "deepseek-v4-pro:cloud",
      "gpt-5-mini"
     ],
-    "cout_par_question": 0.00102,
+    "cout_par_question": 0.00101,
     "appels_par_question": 0.2,
     "prix_inconnu": false,
-    "part": 0.0164
+    "part": 0.0163
    },
    {
     "cle": "alphabet_pipeline._lecture",
@@ -8392,10 +8409,10 @@
      "gpt-5-mini",
      "gpt-oss-120b"
     ],
-    "cout_par_question": 0.00229,
+    "cout_par_question": 0.00227,
     "appels_par_question": 0.7,
     "prix_inconnu": false,
-    "part": 0.0369
+    "part": 0.0367
    },
    {
     "cle": "alphabet_pipeline.traduire",
@@ -8436,10 +8453,10 @@
      "mistral-small3.2:24b",
      "mistral-small:latest"
     ],
-    "cout_par_question": 0.00115,
+    "cout_par_question": 0.00114,
     "appels_par_question": 0.6,
     "prix_inconnu": false,
-    "part": 0.0185
+    "part": 0.0184
    },
    {
     "cle": "alphabet_bot._accords_guerre",
@@ -8537,34 +8554,34 @@
     "part": 0.0
    }
   ],
-  "cout_modele_par_question": 0.0621,
+  "cout_modele_par_question": 0.0619,
   "cout_par_question": {
-   "moyenne": 0.0801,
-   "moyenne_comptee_avant_correction": 0.1209,
-   "n": 322,
+   "moyenne": 0.08,
+   "moyenne_comptee_avant_correction": 0.1206,
+   "n": 323,
    "lignes_corrigees": 111
   },
   "decision": {
-   "questions": 139,
+   "questions": 140,
    "bras_poste": {
     "modèle seul (bras A)": 29,
     "classe de référence (calcul)": 2,
-    "modèle guidé par l'alphabet (bras M)": 108
+    "modèle guidé par l'alphabet (bras M)": 109
    },
-   "avec_brique": 113
+   "avec_brique": 114
   },
   "recherche": {
    "recherche_generale": {
     "aucun": 60,
     "tavily": 87,
-    "adresses du texte": 205,
+    "adresses du texte": 206,
     "keenable": 49
    },
    "recherches_classe_reference": {
     "non précisé": 19,
     "exa2": 56,
     "tavily": 56,
-    "keenable": 240
+    "keenable": 243
    },
    "puits_sources": {
     "wayback": 75,
