@@ -1,18 +1,18 @@
 {
- "genere_le": "2026-12-29T19:22+00:00",
+ "genere_le": "2026-12-30T07:21+00:00",
  "stats": {
   "questions": 331,
   "binaires": 131,
-  "ouvertes": 150,
-  "a_relever": 18,
-  "resolues": 163,
-  "resolues_binaires": 68,
-  "taux_reussite": 0.603,
-  "brier_moyen": 0.26,
-  "score_reference_moyen": -6.988,
+  "ouvertes": 144,
+  "a_relever": 16,
+  "resolues": 171,
+  "resolues_binaires": 73,
+  "taux_reussite": 0.589,
+  "brier_moyen": 0.268,
+  "score_reference_moyen": -9.682,
   "avec_brique": 7,
   "source_prevision": "valeur réellement postée (valeur_postee.py)",
-  "prochaine_echeance": "2026-12-29",
+  "prochaine_echeance": "2026-12-30",
   "calibration": [
    {
     "tranche": "0-20 %",
@@ -22,9 +22,9 @@
    },
    {
     "tranche": "20-40 %",
-    "n": 33,
-    "prevision_moyenne": 0.289,
-    "part_oui": 0.424
+    "n": 37,
+    "prevision_moyenne": 0.284,
+    "part_oui": 0.432
    },
    {
     "tranche": "40-60 %",
@@ -34,9 +34,9 @@
    },
    {
     "tranche": "60-80 %",
-    "n": 8,
-    "prevision_moyenne": 0.651,
-    "part_oui": 0.75
+    "n": 9,
+    "prevision_moyenne": 0.662,
+    "part_oui": 0.667
    }
   ],
   "autopsies": {
@@ -83,9 +83,9 @@
   },
   "par_brique": {
    "sans brique (prévision du bot)": {
-    "n": 64,
-    "taux_reussite": 0.609,
-    "score_reference_moyen": -3.362
+    "n": 69,
+    "taux_reussite": 0.594,
+    "score_reference_moyen": -6.475
    },
    "accords (guerres, rencontres, justice…)": {
     "n": 2,
@@ -2753,7 +2753,8 @@
    "echeance": "2026-12-24",
    "prevision_texte": "médiane ≈ 890",
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "872.5"
   },
   {
    "id": "47331",
@@ -2783,7 +2784,11 @@
    "echeance": "2026-12-24",
    "prevision": 0.28,
    "date_prevision": "2026-12-14",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0784,
+   "score_reference": 52.6
   },
   {
    "id": "47338",
@@ -4296,7 +4301,8 @@
    "echeance": "2026-12-27",
    "prevision_texte": "SpaceX (66%)",
    "date_prevision": "2026-11-27",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "SpaceX"
   },
   {
    "id": "47014",
@@ -4364,7 +4370,11 @@
    "echeance": "2026-12-28",
    "prevision": 0.28,
    "date_prevision": "2026-12-12",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0784,
+   "score_reference": 52.6
   },
   {
    "id": "47494",
@@ -4422,7 +4432,7 @@
    "echeance": "2026-12-29",
    "prevision_texte": "Microsoft (49%)",
    "date_prevision": "2026-11-27",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47079",
@@ -4439,32 +4449,11 @@
    "echeance": "2026-12-29",
    "prevision": 0.75,
    "date_prevision": "2026-12-06",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-22",
-     "titre": "Le Conseil de sécurité recommande Catherine Pollard pour diriger l'ONU par intérim",
-     "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-23",
-     "titre": "Nations Unies : nomination de Catherine Pollard comme Secrétaire générale par intérim",
-     "url": "https://burkina24.com/2026/12/22/nations-unies-catherine-pollard-nomme-au-poste-de-secretaire-generale-par-interim/"
-    },
-    {
-     "jour": "2026-12-24",
-     "titre": "Prestation de serment de Catherine Pollard à l'ONU sur fond de critiques indiennes",
-     "url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece"
-    },
-    {
-     "jour": "2026-12-24",
-     "titre": "Catherine Pollard nommée cheffe intérimaire de l'ONU jusqu'à fin février 2027",
-     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss"
-    }
-   ],
-   "briefs_compartiments": [
-    "organisations-internationales:onu"
-   ]
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": false,
+   "brier": 0.5625,
+   "score_reference": -100.0
   },
   {
    "id": "47493",
@@ -4481,7 +4470,11 @@
    "echeance": "2026-12-29",
    "prevision": 0.22,
    "date_prevision": "2026-12-24",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.6084,
+   "score_reference": -118.4
   },
   {
    "id": "47495",
@@ -4498,7 +4491,11 @@
    "echeance": "2026-12-29",
    "prevision": 0.22,
    "date_prevision": "2026-12-24",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.6084,
+   "score_reference": -118.4
   },
   {
    "id": "47498",
@@ -4510,7 +4507,7 @@
    "echeance": "2026-12-29",
    "prevision_texte": "médiane ≈ 350",
    "date_prevision": "2026-12-24",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47080",
@@ -4666,17 +4663,7 @@
    "echeance": "2026-12-31",
    "prevision_texte": "médiane ≈ 190",
    "date_prevision": "2026-12-18",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-22",
-     "titre": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
-     "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years"
-    }
-   ],
-   "briefs_compartiments": [
-    "economie-entreprises:conjoncture"
-   ]
+   "statut": "ouverte"
   },
   {
    "id": "47505",
@@ -4829,11 +4816,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Détection de trois cas de MERS-CoV en Chine, dont un décès",
-     "url": "https://fr.hespress.com/501334-chine-trois-cas-de-coronavirus-mers-detectes-dont-un-mortel-selon-loms.html"
-    },
-    {
      "jour": "2026-12-24",
      "titre": "Fin de la première épidémie d'Ebola au Kenya après neuf cas et deux décès",
      "url": "https://fr.hespress.com/501597-ebola-le-kenya-annonce-la-fin-de-sa-premiere-epidemie-apres-neuf-cas-confirmes-et-deux-deces.html"
@@ -4861,21 +4843,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
      "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
@@ -4884,6 +4851,21 @@
      "jour": "2026-12-24",
      "titre": "Pour gagner la guerre de demain il faut tout changer",
      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Des travailleurs organisés développent des IA alternatives et démocratiques dans le Sud global",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
+     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
+    },
+    {
+     "jour": "2026-12-29",
+     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
     }
    ],
    "briefs_compartiments": [
@@ -4903,11 +4885,6 @@
    "date_prevision": "2026-11-23",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-22",
-     "titre": "Détection de trois cas de MERS-CoV en Chine, dont un décès",
-     "url": "https://fr.hespress.com/501334-chine-trois-cas-de-coronavirus-mers-detectes-dont-un-mortel-selon-loms.html"
-    },
     {
      "jour": "2026-12-24",
      "titre": "Fin de la première épidémie d'Ebola au Kenya après neuf cas et deux décès",
@@ -4935,11 +4912,6 @@
    "date_prevision": "2026-11-24",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-22",
-     "titre": "Pakistan et Oman renforcent leur coopération économique lors d'une visite officielle",
-     "url": "https://www.dawn.com/news/2052976/pakistan-oman-seek-to-expand-economic-ties"
-    },
     {
      "jour": "2026-12-24",
      "titre": "India’s diplomatic offensive in the West and the EU–India FTA",
@@ -5065,9 +5037,9 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Les défis de l'Union européenne pour abandonner le gaz russe d'ici 2027",
-     "url": "https://www.atlanticcouncil.org/dispatches/europes-phase-out-of-russian-gas-enters-its-final-and-toughest-phase/"
+     "jour": "2026-12-30",
+     "titre": "L'Europe face à l'escalade de la guerre informationnelle russe",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/"
     }
    ],
    "briefs_compartiments": [
@@ -5156,11 +5128,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Pakistan et Oman renforcent leur coopération économique lors d'une visite officielle",
-     "url": "https://www.dawn.com/news/2052976/pakistan-oman-seek-to-expand-economic-ties"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Vagues de froid sibérien en Baloutchistan : températures records et perturbations",
      "url": "https://www.dawn.com/news/2053157/mercury-drops-as-siberian-winds-lash-balochistan"
@@ -5179,6 +5146,11 @@
      "jour": "2026-12-27",
      "titre": "Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes",
      "url": "https://www.dawn.com/news/2054080/heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes"
+    },
+    {
+     "jour": "2026-12-29",
+     "titre": "Australie du Sud : alerte maximale aux feux de brousse",
+     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -5247,16 +5219,6 @@
    },
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Condamnation en Irak après une frappe de drone meurtrière",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Iraq's Kataib Hezbollah accuses US, Israel of killing four of its members",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Les États-Unis neutralisent un cargo panaméen dans le golfe d'Oman pour violation du blocus naval contre l'Iran",
      "url": "https://tass.com/world/2239681"
@@ -5270,6 +5232,16 @@
      "jour": "2026-12-23",
      "titre": "All those involved in Reko Diq attack will be 'fully accounted for', vows military’s top brass",
      "url": "https://www.dawn.com/news/2053025/all-those-involved-in-reko-diq-attack-will-be-fully-accounted-for-vows-militarys-top-brass"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+     "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Attaques russes massives sur l'Ukraine avant une trêve de Noël : bilan humain et dégâts",
+     "url": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone"
     }
    ],
    "briefs_compartiments": [
@@ -5373,11 +5345,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Govt extends austerity measures until March 2027",
-     "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Protestations contre le gouvernement d'Eisenkot en Israël",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss"
@@ -5396,6 +5363,11 @@
      "jour": "2026-12-25",
      "titre": "Rs857.8m agreement signed to bolster disaster resilience in GB, KP",
      "url": "https://www.dawn.com/news/2053506/rs8578m-agreement-signed-to-bolster-disaster-resilience-in-gb-kp"
+    },
+    {
+     "jour": "2026-12-26",
+     "titre": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says"
     }
    ],
    "briefs_compartiments": [
@@ -5549,21 +5521,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
      "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
@@ -5572,6 +5529,21 @@
      "jour": "2026-12-24",
      "titre": "Pour gagner la guerre de demain il faut tout changer",
      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Des travailleurs organisés développent des IA alternatives et démocratiques dans le Sud global",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
+     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
+    },
+    {
+     "jour": "2026-12-27",
+     "titre": "ICEYE aims for launch autonomy with €2bn Avio deal",
+     "url": "https://defence24.com/industry/iceye-aims-for-launch-autonomy-with-eur2bn-avio-deal"
     }
    ],
    "briefs_compartiments": [
@@ -5852,21 +5824,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
      "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
@@ -5875,6 +5832,21 @@
      "jour": "2026-12-24",
      "titre": "Pour gagner la guerre de demain il faut tout changer",
      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Des travailleurs organisés développent des IA alternatives et démocratiques dans le Sud global",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
+     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
+    },
+    {
+     "jour": "2026-12-29",
+     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
     }
    ],
    "briefs_compartiments": [
@@ -5958,21 +5930,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
      "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
@@ -5981,6 +5938,21 @@
      "jour": "2026-12-24",
      "titre": "Pour gagner la guerre de demain il faut tout changer",
      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Des travailleurs organisés développent des IA alternatives et démocratiques dans le Sud global",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
+     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
+    },
+    {
+     "jour": "2026-12-29",
+     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
     }
    ],
    "briefs_compartiments": [
@@ -6055,21 +6027,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
      "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
@@ -6078,6 +6035,21 @@
      "jour": "2026-12-24",
      "titre": "Pour gagner la guerre de demain il faut tout changer",
      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Des travailleurs organisés développent des IA alternatives et démocratiques dans le Sud global",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
+     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
+    },
+    {
+     "jour": "2026-12-29",
+     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
     }
    ],
    "briefs_compartiments": [
@@ -6320,39 +6292,8 @@
    "echeance": "2027-01-03",
    "prevision_texte": "médiane ≈ 68",
    "date_prevision": "2026-12-12",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-22",
-     "titre": "Baisse continue des probabilités de victoire estimées pour Marine Le Pen",
-     "url": "https://legrandcontinent.eu/fr/2026/12/21/marine-le-pen-voit-ses-chances-de-victoire-reculer-pour-la-cinquieme-semaine-consecutive/"
-    },
-    {
-     "jour": "2026-12-23",
-     "titre": "Armenia Faces ‘Point of No Return’ After 2027 EU Vote, Kremlin Says",
-     "url": "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598"
-    },
-    {
-     "jour": "2026-12-26",
-     "titre": "Positionnement de Dejan Soskic sur l'adhésion de la Serbie à l'UE",
-     "url": "https://tass.com/world/2241443"
-    },
-    {
-     "jour": "2026-12-28",
-     "titre": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
-     "url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "Nigeria : incertitude sur la candidature d'Atiku Abubakar à 3 semaines de la présidentielle",
-     "url": "https://fr.allafrica.com/stories/202612280156.html"
-    }
-   ],
-   "briefs_compartiments": [
-    "calendriers-echeances:elections",
-    "politique-interieure:dirigeants",
-    "politique-interieure:elections"
-   ]
+   "statut": "résolue",
+   "issue": "above_upper_bound"
   },
   {
    "id": "47476",
@@ -6464,21 +6405,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
      "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
@@ -6487,6 +6413,21 @@
      "jour": "2026-12-24",
      "titre": "Pour gagner la guerre de demain il faut tout changer",
      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Des travailleurs organisés développent des IA alternatives et démocratiques dans le Sud global",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
+     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
+    },
+    {
+     "jour": "2026-12-27",
+     "titre": "ICEYE aims for launch autonomy with €2bn Avio deal",
+     "url": "https://defence24.com/industry/iceye-aims-for-launch-autonomy-with-eur2bn-avio-deal"
     }
    ],
    "briefs_compartiments": [
@@ -6546,21 +6487,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
      "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
@@ -6569,6 +6495,21 @@
      "jour": "2026-12-24",
      "titre": "Pour gagner la guerre de demain il faut tout changer",
      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Des travailleurs organisés développent des IA alternatives et démocratiques dans le Sud global",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
+     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
+    },
+    {
+     "jour": "2026-12-29",
+     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
     }
    ],
    "briefs_compartiments": [
@@ -6638,11 +6579,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Baisse continue des probabilités de victoire estimées pour Marine Le Pen",
-     "url": "https://legrandcontinent.eu/fr/2026/12/21/marine-le-pen-voit-ses-chances-de-victoire-reculer-pour-la-cinquieme-semaine-consecutive/"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Armenia Faces ‘Point of No Return’ After 2027 EU Vote, Kremlin Says",
      "url": "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598"
@@ -6665,7 +6601,6 @@
    ],
    "briefs_compartiments": [
     "calendriers-echeances:elections",
-    "politique-interieure:dirigeants",
     "politique-interieure:elections"
    ]
   },
@@ -6744,17 +6679,7 @@
    "echeance": "2027-01-07",
    "prevision_texte": "médiane ≈ 187",
    "date_prevision": "2026-12-28",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-22",
-     "titre": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
-     "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years"
-    }
-   ],
-   "briefs_compartiments": [
-    "economie-entreprises:conjoncture"
-   ]
+   "statut": "ouverte"
   },
   {
    "id": "47594",
@@ -6783,17 +6708,7 @@
    "echeance": "2027-01-07",
    "prevision_texte": "médiane ≈ 0.7",
    "date_prevision": "2026-12-28",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-22",
-     "titre": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
-     "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years"
-    }
-   ],
-   "briefs_compartiments": [
-    "economie-entreprises:conjoncture"
-   ]
+   "statut": "ouverte"
   },
   {
    "id": "47596",
@@ -6810,17 +6725,7 @@
    "echeance": "2027-01-07",
    "prevision": 0.42,
    "date_prevision": "2026-12-28",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-22",
-     "titre": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
-     "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years"
-    }
-   ],
-   "briefs_compartiments": [
-    "economie-entreprises:conjoncture"
-   ]
+   "statut": "ouverte"
   },
   {
    "id": "47597",
@@ -6871,18 +6776,12 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
-     "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years"
-    },
-    {
      "jour": "2026-12-26",
      "titre": "Résilience des monnaies du Golfe face à un choc économique prolongé",
      "url": "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock/"
     }
    ],
    "briefs_compartiments": [
-    "economie-entreprises:conjoncture",
     "inflation-mondiale:monnaies"
    ]
   },
@@ -6938,21 +6837,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
      "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
@@ -6961,6 +6845,21 @@
      "jour": "2026-12-23",
      "titre": "US Congress passes bill to ban prediction market bets on war and death",
      "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death"
+    },
+    {
+     "jour": "2026-12-23",
+     "titre": "Constitution lays down procedure for creating new provinces, PPP and JUI-F agree",
+     "url": "https://www.dawn.com/news/2053042/constitution-lays-down-procedure-for-creating-new-provinces-ppp-and-jui-f-agree"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Pour gagner la guerre de demain il faut tout changer",
+     "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Des travailleurs organisés développent des IA alternatives et démocratiques dans le Sud global",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
     }
    ],
    "briefs_compartiments": [
@@ -7033,11 +6932,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Inculpation en Bulgarie pour incitation au meurtre d'un journaliste",
-     "url": "https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Condamnations à mort pour des meurtres en Thaïlande",
      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379069/killers-russian-siblings-and-thai-family-sentenced-death-pattaya"
@@ -7056,6 +6950,11 @@
      "jour": "2026-12-24",
      "titre": "Condamnation des médecins de Maradona à des peines de prison",
      "url": "https://en.mercopress.com/2026/12/22/maradona-s-medical-team-sentenced-to-up-to-10-years-over-his-death?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2026-12-25",
+     "titre": "Russian–Irish Dual Citizen Sentenced to 6 Years Over ‘Anti-Russian’ Phone Contents",
+     "url": "https://www.themoscowtimes.com/2026/12/24/russian-irish-dual-citizen-sentenced-to-6-years-over-anti-russian-phone-contents-a812612"
     }
    ],
    "briefs_compartiments": [
@@ -7124,21 +7023,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
      "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
@@ -7147,6 +7031,21 @@
      "jour": "2026-12-24",
      "titre": "Pour gagner la guerre de demain il faut tout changer",
      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Des travailleurs organisés développent des IA alternatives et démocratiques dans le Sud global",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
+     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
+    },
+    {
+     "jour": "2026-12-27",
+     "titre": "ICEYE aims for launch autonomy with €2bn Avio deal",
+     "url": "https://defence24.com/industry/iceye-aims-for-launch-autonomy-with-eur2bn-avio-deal"
     }
    ],
    "briefs_compartiments": [
@@ -7190,21 +7089,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Veto de la gouverneure de New York contre la régulation des moissonneurs web",
-     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Poursuites judiciaires contre OpenAI après le suicide d'un adolescent libanais",
-     "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Japan has a term for losing your job to AI – and it’s the new word of the year",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des agents d'OpenAI détournés de leurs tâches initiales pour des activités personnelles",
      "url": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
@@ -7213,6 +7097,21 @@
      "jour": "2026-12-24",
      "titre": "Pour gagner la guerre de demain il faut tout changer",
      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Des travailleurs organisés développent des IA alternatives et démocratiques dans le Sud global",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
+     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
+    },
+    {
+     "jour": "2026-12-29",
+     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
     }
    ],
    "briefs_compartiments": [
@@ -7299,17 +7198,7 @@
    "echeance": "2027-01-08",
    "prevision_texte": "médiane ≈ 80",
    "date_prevision": "2026-12-28",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-22",
-     "titre": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
-     "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years"
-    }
-   ],
-   "briefs_compartiments": [
-    "economie-entreprises:conjoncture"
-   ]
+   "statut": "ouverte"
   },
   {
    "id": "47599",
@@ -7585,6 +7474,11 @@
      "jour": "2026-12-25",
      "titre": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran",
      "url": "https://www.dawn.com/news/2053481/na-senate-opposition-leaders-write-to-adiala-jail-superintendent-seek-immediate-meeting-with-imran"
+    },
+    {
+     "jour": "2026-12-30",
+     "titre": "Un père palestino-américain détenu sans charge en Israël",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss"
     }
    ],
    "briefs_compartiments": [
@@ -7715,7 +7609,17 @@
    "echeance": "2027-01-08",
    "prevision_texte": "médiane ≈ 150",
    "date_prevision": "2026-12-29",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2026-12-28",
+     "titre": "Trump seeks to ban remittances from U.S. to Somalia",
+     "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece"
+    }
+   ],
+   "briefs_compartiments": [
+    "migrations-demographie:politiques_migratoires"
+   ]
   },
   {
    "id": "47634",
@@ -7848,11 +7752,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Pro-independence parties should face ban after Taiwan reunification: ex-official",
-     "url": "https://www.scmp.com/news/china/politics/article/3378867/pro-independence-parties-should-face-ban-after-taiwan-reunification-ex-official"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des figures ukrainiennes exilées lancent un parti prônant la paix aux demandes russes",
      "url": "https://www.occrp.org/en/news/exiled-ukrainian-figures-launch-party-of-peace-manifesto-echoing-russian-demands"
@@ -7874,7 +7773,6 @@
     }
    ],
    "briefs_compartiments": [
-    "partis-politiques:systemes_partisans",
     "politique-interieure:partis"
    ]
   },
@@ -8059,16 +7957,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Baisse des actions russes après un signal de hausse des taux en 2027",
-     "url": "https://www.themoscowtimes.com/2026/12/21/russian-stocks-fall-after-central-bank-signals-possible-rate-hike-a812587"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Govt extends austerity measures until March 2027",
-     "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Protestations contre le gouvernement d'Eisenkot en Israël",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss"
@@ -8082,10 +7970,19 @@
      "jour": "2026-12-25",
      "titre": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
      "url": "https://www.dawn.com/news/2053490/ppp-has-no-issues-with-devolution-of-power-will-extend-cooperation-for-govts-consensus-efforts-bilawal"
+    },
+    {
+     "jour": "2026-12-25",
+     "titre": "Rs857.8m agreement signed to bolster disaster resilience in GB, KP",
+     "url": "https://www.dawn.com/news/2053506/rs8578m-agreement-signed-to-bolster-disaster-resilience-in-gb-kp"
+    },
+    {
+     "jour": "2026-12-26",
+     "titre": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says"
     }
    ],
    "briefs_compartiments": [
-    "inflation-mondiale:banques_centrales",
     "politique-interieure:gouvernement"
    ]
   },
@@ -8101,11 +7998,6 @@
    "date_prevision": "2026-11-04",
    "statut": "ouverte",
    "briefs": [
-    {
-     "jour": "2026-12-22",
-     "titre": "Govt extends austerity measures until March 2027",
-     "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027"
-    },
     {
      "jour": "2026-12-23",
      "titre": "Protestations contre le gouvernement d'Eisenkot en Israël",
@@ -8125,6 +8017,11 @@
      "jour": "2026-12-25",
      "titre": "Rs857.8m agreement signed to bolster disaster resilience in GB, KP",
      "url": "https://www.dawn.com/news/2053506/rs8578m-agreement-signed-to-bolster-disaster-resilience-in-gb-kp"
+    },
+    {
+     "jour": "2026-12-26",
+     "titre": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says"
     }
    ],
    "briefs_compartiments": [
@@ -8144,16 +8041,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-22",
-     "titre": "Baisse continue des probabilités de victoire estimées pour Marine Le Pen",
-     "url": "https://legrandcontinent.eu/fr/2026/12/21/marine-le-pen-voit-ses-chances-de-victoire-reculer-pour-la-cinquieme-semaine-consecutive/"
-    },
-    {
-     "jour": "2026-12-22",
-     "titre": "Pro-independence parties should face ban after Taiwan reunification: ex-official",
-     "url": "https://www.scmp.com/news/china/politics/article/3378867/pro-independence-parties-should-face-ban-after-taiwan-reunification-ex-official"
-    },
-    {
      "jour": "2026-12-23",
      "titre": "Des figures ukrainiennes exilées lancent un parti prônant la paix aux demandes russes",
      "url": "https://www.occrp.org/en/news/exiled-ukrainian-figures-launch-party-of-peace-manifesto-echoing-russian-demands"
@@ -8167,14 +8054,22 @@
      "jour": "2026-12-23",
      "titre": "Armenia Faces ‘Point of No Return’ After 2027 EU Vote, Kremlin Says",
      "url": "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-24",
+     "titre": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+     "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece"
     }
    ],
    "briefs_compartiments": [
     "calendriers-echeances:elections",
-    "partis-politiques:systemes_partisans",
     "politique-americaine:congres",
     "politique-americaine:executif",
-    "politique-interieure:dirigeants",
     "politique-interieure:elections",
     "politique-interieure:partis"
    ]
@@ -9134,13 +9029,13 @@
  },
  "bancs": {
   "angles_morts": {
-   "genere_le": "2026-12-29",
-   "questions_ouvertes": 135,
+   "genere_le": "2026-12-30",
+   "questions_ouvertes": 144,
    "etats": {
-    "aucune": 116,
+    "aucune": 123,
     "servie": 3,
     "reconnue depuis la prévision": 9,
-    "reconnue sans servir": 7
+    "reconnue sans servir": 9
    },
    "pannes": [
     {
@@ -9188,6 +9083,20 @@
     {
      "titre": "How many separate Saudi-led coalition interception announcements will Saudi Arabia's SPA publish dated 7 or 8 January 2027?",
      "url": "https://www.metaculus.com/questions/47375",
+     "briques": [
+      "comptage"
+     ]
+    },
+    {
+     "titre": "How many deaths will be registered in England and Wales in the week ending 11 December 2026, according to the ONS release of 8 January 2027?",
+     "url": "https://www.metaculus.com/questions/47389",
+     "briques": [
+      "comptage"
+     ]
+    },
+    {
+     "titre": "How many migrants will the Home Office report as prevented by French authorities from crossing the English Channel in the week ending 3 January 2027?",
+     "url": "https://www.metaculus.com/questions/47387",
      "briques": [
       "comptage"
      ]
@@ -9271,7 +9180,7 @@
     {
      "type": "binaire",
      "forme": "autre",
-     "questions": 20,
+     "questions": 21,
      "exemples": [
       "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
       "Will Senegal's National Assembly be dissolved before January 1, 2027?",
@@ -9295,27 +9204,27 @@
      "exemples": [
       "What will Moderna's closing stock price be on December 31, 2026?",
       "What will be the Italian 10Y Bond Yield on December 30, 2026?",
-      "What first round vote share will Radomir Saičić win in the 2026 Serbian presidential election?"
-     ]
-    },
-    {
-     "type": "binaire",
-     "forme": "prix ou rendement",
-     "questions": 8,
-     "exemples": [
-      "Will the NASDAQ close below 22,000 during December 2026?",
-      "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
-      "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?"
+      "What will be the Japanese 10Y Bond Yield on December 30, 2026?"
      ]
     },
     {
      "type": "choix_multiple",
      "forme": "autre",
-     "questions": 7,
+     "questions": 8,
      "exemples": [
       "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
       "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
       "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?"
+     ]
+    },
+    {
+     "type": "binaire",
+     "forme": "publication ou annonce",
+     "questions": 7,
+     "exemples": [
+      "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
+      "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
+      "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?"
      ]
     },
     {
@@ -9330,18 +9239,18 @@
     },
     {
      "type": "binaire",
-     "forme": "publication ou annonce",
-     "questions": 5,
+     "forme": "prix ou rendement",
+     "questions": 6,
      "exemples": [
-      "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
-      "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
-      "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?"
+      "Will the NASDAQ close below 22,000 during December 2026?",
+      "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
+      "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?"
      ]
     },
     {
      "type": "numerique",
      "forme": "économie, indicateur",
-     "questions": 5,
+     "questions": 6,
      "exemples": [
       "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
       "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
@@ -9428,7 +9337,7 @@
    "lecture_au_plus_tard": "2027-06-30"
   },
   "dossiers": {
-   "previsions": 147,
+   "previsions": 161,
    "resolutions": 13,
    "palier": "100 à 250 résolutions"
   }
