@@ -1,5 +1,5 @@
 {
- "genere_le": "2027-01-01T10:15+00:00",
+ "genere_le": "2027-01-01T19:20+00:00",
  "stats": {
   "questions": 332,
   "binaires": 132,
@@ -40,47 +40,47 @@
    }
   ],
   "autopsies": {
-   "calcule_le": "2026-12-31T10:29Z",
-   "autopsies": 73,
+   "calcule_le": "2027-01-01T10:29Z",
+   "autopsies": 77,
    "causes": {
     "pas_de_mise_a_jour": {
      "n": 6,
      "gain_moyen": 2.8
     },
     "mauvaise_lecture": {
-     "n": 11,
-     "gain_moyen": -17.5
+     "n": 12,
+     "gain_moyen": -18.6
     },
     "bonne_prevision": {
      "n": 19,
      "gain_moyen": 33.8
     },
     "decision_programmee_negligee": {
-     "n": 3,
-     "gain_moyen": 36.2
+     "n": 4,
+     "gain_moyen": 25.9
     },
     "sous_la_reference": {
      "n": 16,
      "gain_moyen": -12.1
     },
     "information_manquante": {
-     "n": 16,
-     "gain_moyen": -10.5
+     "n": 17,
+     "gain_moyen": -12.4
     },
     "inconnu": {
      "n": 1,
      "gain_moyen": 23.1
     },
     "malchance": {
-     "n": 1,
-     "gain_moyen": 102.4
+     "n": 2,
+     "gain_moyen": 3.8
     }
    },
    "types_de_pistes": {
-    "recherche": 72,
-    "calibration": 73,
+    "recherche": 75,
+    "calibration": 77,
     "autre": 14,
-    "lecture": 54,
+    "lecture": 57,
     "question": 4
    },
    "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
@@ -4658,7 +4658,24 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.9025,
-   "score_reference": -332.2
+   "score_reference": -332.2,
+   "autopsie": {
+    "cause": "malchance",
+    "explication": "Le bot a raisonnablement estimé une très faible probabilité compte tenu des données disponibles, mais un changement soudain et improbable a tout de même eu lieu. Aucun facteur prévisible n’a été négligé.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Ajuster la calibration des très faibles probabilités pour mieux refléter l’incertitude dans les scénarios à forte variation soudaine.",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.129,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -94.8,
+    "autopsie_le": "2027-01-01T10:29Z"
+   }
   },
   {
    "id": "47200",
@@ -5465,7 +5482,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.6724,
-   "score_reference": -147.4
+   "score_reference": -147.4,
+   "autopsie": {
+    "cause": "information_manquante",
+    "explication": "Des accords décisifs (ex. soutien explicite d'une partie clé ou abstention des partis arabes) étaient déjà publiés avant le 4 décembre 2026 mais n’ont pas été intégrés dans la justification. La prédiction a donc sous‑estimé la probabilité de formation de gouvernement.",
+    "fait_decisif": "Annonce publique du soutien de l'Ultra‑orthodoxe ou d'une abstention des partis arabes garantissant la majorité de 61 voix.",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Effectuer une veille plus exhaustive des communiqués de presse et déclarations des partis clés dès l'obtention du mandat.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Accorder plus de poids aux accords récents et aux engagements publics lorsqu'ils sont clairement exprimés.",
+      "type": "lecture"
+     },
+     {
+      "piste": "Ajuster la probabilité de formation de coalition en fonction de la proximité du nombre de sièges obtenus au seuil de 61.",
+      "type": "calibration"
+     }
+    ],
+    "reference": 0.277,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -43.1,
+    "autopsie_le": "2027-01-01T10:29Z"
+   }
   },
   {
    "id": "47082",
@@ -6024,7 +6066,32 @@
    "issue": "oui",
    "reussite": false,
    "brier": 0.36,
-   "score_reference": -32.2
+   "score_reference": -32.2,
+   "autopsie": {
+    "cause": "decision_programmee_negligee",
+    "explication": "La prévision était raisonnable compte tenu des indicateurs faibles et de la saisonnalité historique, mais l'événement était improbable. Le résultat positif s'est produit malgré une probabilité estimée basse.",
+    "fait_decisif": "",
+    "fait_dans_la_justification": "non",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Ajuster les probabilités aux seuils critiques en considérant que de petites variations peuvent changer la résolution.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Surveiller les annonces de politiques de soutien de fin d'année susceptibles d'impulser le PMI juste au-dessus du seuil.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Revoir l'interprétation des tendances marginales (ex. +0,1 en novembre) pour mieux saisir leur potentiel de continuation.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.42,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -4.9,
+    "autopsie_le": "2027-01-01T10:29Z"
+   }
   },
   {
    "id": "47298",
@@ -6304,7 +6371,32 @@
    "issue": "non",
    "reussite": false,
    "brier": 0.5184,
-   "score_reference": -83.7
+   "score_reference": -83.7,
+   "autopsie": {
+    "cause": "mauvaise_lecture",
+    "explication": "Le bot a reconnu les filibusters du PPP mais les a sous‑pesés, surestimant la capacité du gouvernement à faire passer 20 lois en une séance. Cette surestimation a conduit à une probabilité trop élevée.",
+    "fait_decisif": "Le PPP a intensifié son boycott et n'a autorisé le passage que de cinq projets de loi.",
+    "fait_dans_la_justification": "oui",
+    "qualite_raisonnement": "moyenne",
+    "pistes": [
+     {
+      "piste": "Ajuster le poids des obstacles (filibusters, boycott) pour éviter l'optimisme excessif.",
+      "type": "calibration"
+     },
+     {
+      "piste": "Examiner les précédents récents de blocage parlementaire en fin d'année pour mieux estimer la probabilité d'une session productive.",
+      "type": "recherche"
+     },
+     {
+      "piste": "Revoir la façon dont les cartes \"CONSTRAINT\" et \"PERIODICITY\" sont combinées afin de refléter correctement la difficulté de passer 20 lois en six jours.",
+      "type": "lecture"
+     }
+    ],
+    "reference": 0.62,
+    "reference_origine": "taux de base annoncé",
+    "gain_sur_reference": -30.5,
+    "autopsie_le": "2027-01-01T10:29Z"
+   }
   },
   {
    "id": "47029",
@@ -8623,7 +8715,7 @@
   }
  },
  "sante_collectes": {
-  "date": "2027-01-01T07:30Z",
+  "date": "2027-01-01T18:47Z",
   "compte": {
    "absent": 0,
    "vide": 0,
@@ -8665,7 +8757,7 @@
      "veille"
     ]
    },
-   "sauvegarde_age_jours": 0.1,
+   "sauvegarde_age_jours": 0.6,
    "alerte": false
   },
   "total": 96,
@@ -8733,7 +8825,7 @@
      {
       "fichier": "registre/tennis-wiki",
       "etat": "retard",
-      "age_jours": 35.8
+      "age_jours": 36.3
      }
     ]
    },
@@ -8747,12 +8839,12 @@
      {
       "fichier": "registre/apprentissage/previsions-retro.jsonl.gz",
       "etat": "retard",
-      "age_jours": 20.8
+      "age_jours": 21.2
      },
      {
       "fichier": "registre/apprentissage/reglages.json",
       "etat": "retard",
-      "age_jours": 20.8
+      "age_jours": 21.2
      }
     ]
    },
@@ -8766,7 +8858,7 @@
      {
       "fichier": "registre/certificats.jsonl",
       "etat": "retard",
-      "age_jours": 7.4
+      "age_jours": 7.8
      }
     ]
    },
@@ -8780,7 +8872,7 @@
      {
       "fichier": "registre/ccc-manifestations.csv",
       "etat": "retard",
-      "age_jours": 20.0
+      "age_jours": 20.5
      }
     ]
    },
@@ -8794,7 +8886,7 @@
      {
       "fichier": "registre/justsecurity",
       "etat": "retard",
-      "age_jours": 24.2
+      "age_jours": 24.6
      }
     ]
    },
@@ -8808,12 +8900,12 @@
      {
       "fichier": "registre/calendrier-consilium.csv",
       "etat": "retard",
-      "age_jours": 14.4
+      "age_jours": 14.9
      },
      {
       "fichier": "registre/calendrier-eurostat.csv",
       "etat": "retard",
-      "age_jours": 22.8
+      "age_jours": 23.3
      }
     ]
    },
@@ -8827,12 +8919,12 @@
      {
       "fichier": "registre/telegram-chaines.csv",
       "etat": "retard",
-      "age_jours": 30.3
+      "age_jours": 30.8
      },
      {
       "fichier": "registre/telegram-liste-journal.csv",
       "etat": "retard",
-      "age_jours": 30.3
+      "age_jours": 30.8
      }
     ]
    },
@@ -8846,7 +8938,7 @@
      {
       "fichier": "registre/brique-conflit",
       "etat": "retard",
-      "age_jours": 22.9
+      "age_jours": 23.3
      }
     ]
    },
@@ -8860,7 +8952,7 @@
      {
       "fichier": "registre/mecanique-poids.json",
       "etat": "retard",
-      "age_jours": 32.2
+      "age_jours": 32.7
      }
     ]
    },
@@ -8879,7 +8971,7 @@
      {
       "fichier": "registre/reprevision-vus.json",
       "etat": "retard",
-      "age_jours": 19.1
+      "age_jours": 19.5
      }
     ]
    },
@@ -8893,7 +8985,7 @@
      {
       "fichier": "registre/correction-retro.json",
       "etat": "retard",
-      "age_jours": 47.4
+      "age_jours": 47.9
      },
      {
       "fichier": "registre/lambda-appris-*.json",
@@ -8903,12 +8995,12 @@
      {
       "fichier": "registre/sonde-cotes.json",
       "etat": "retard",
-      "age_jours": 41.4
+      "age_jours": 41.8
      },
      {
       "fichier": "registre/verification-relations.json",
       "etat": "retard",
-      "age_jours": 37.6
+      "age_jours": 38.0
      }
     ]
    }
@@ -8916,7 +9008,7 @@
   "attente": []
  },
  "suivi": {
-  "date": "2027-01-01T07:31Z",
+  "date": "2027-01-01T18:47Z",
   "alpha": 0.05,
   "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
   "questions": 77,
