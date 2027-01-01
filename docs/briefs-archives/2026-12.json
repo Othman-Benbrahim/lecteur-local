@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-31T19:21:17+00:00",
+ "genere_le": "2027-01-01T07:21:06+00:00",
  "mois": "2026-12",
  "resume": {
   "briefs": 801,
@@ -168,10 +168,10 @@
        {
         "adaptateur": "seismes:m6",
         "source": "séismes de magnitude 6 et plus, par jour (catalogue USGS)",
-        "date": "2026-12-29",
-        "valeur": 0.0,
-        "age_jours": 2,
-        "variation": 0.0
+        "date": "2026-12-30",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": 1.0
        }
       ],
       "attention": []
@@ -253,10 +253,10 @@
         "adaptateur": "avions:AE",
         "source": "avions militaires visibles au-dessus des Émirats (adsb.fi)",
         "date": "2026-12-31",
-        "valeur": 1.0,
+        "valeur": 0.625,
         "age_jours": 0,
-        "variation": 0.5,
-        "z": 0.34,
+        "variation": 0.125,
+        "z": 0.0,
         "anormal": false
        }
       ],
@@ -464,10 +464,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 30,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -529,9 +529,9 @@
        {
         "adaptateur": "tfr:SPACE OPERATIONS",
         "source": "interdictions de survol pour opérations spatiales (FAA)",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "valeur": 0.0,
-        "age_jours": 1,
+        "age_jours": 0,
         "variation": 0.0
        }
       ],
@@ -589,30 +589,30 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2026-12-31",
-        "valeur": 36.0,
+        "valeur": 15.25,
         "age_jours": 0,
-        "variation": -9.375,
-        "z": -0.23,
+        "variation": -30.125,
+        "z": -0.87,
         "anormal": false
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-30",
-        "valeur": 2.0,
-        "age_jours": 1,
-        "variation": 0.0,
-        "z": 0.0,
-        "anormal": false
+        "date": "2026-12-31",
+        "valeur": 6.0,
+        "age_jours": 0,
+        "variation": 4.0,
+        "z": 2.7,
+        "anormal": true
        },
        {
         "adaptateur": "federal_register",
         "source": "textes déposés en inspection publique au Federal Register par jour",
-        "date": "2026-12-30",
-        "valeur": 74.0,
-        "age_jours": 1,
-        "variation": -13.0,
-        "z": -0.4,
+        "date": "2026-12-31",
+        "valeur": 44.0,
+        "age_jours": 0,
+        "variation": -30.0,
+        "z": -0.94,
         "anormal": false
        }
       ],
@@ -803,22 +803,22 @@
        {
         "adaptateur": "ooni:IR",
         "source": "mesures OONI de censure en Iran",
-        "date": "2026-12-29",
-        "valeur": 0.1950207468879668,
-        "age_jours": 2,
-        "variation": -0.027540228721789295,
-        "z": -1.02,
-        "anormal": false
+        "date": "2026-12-30",
+        "valeur": 0.11139896373056994,
+        "age_jours": 1,
+        "variation": -0.08362178315739686,
+        "z": -3.12,
+        "anormal": true
        },
        {
         "adaptateur": "ooni:RU",
         "source": "mesures OONI de censure en Russie",
-        "date": "2026-12-29",
-        "valeur": 0.35089167767503304,
-        "age_jours": 2,
-        "variation": -0.014648366410198399,
-        "z": -2.75,
-        "anormal": true
+        "date": "2026-12-30",
+        "valeur": 0.3606245756958588,
+        "age_jours": 1,
+        "variation": 0.009790829616941887,
+        "z": 1.83,
+        "anormal": false
        }
       ],
       "attention": []
@@ -1109,10 +1109,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 29,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -1436,22 +1436,22 @@
        {
         "adaptateur": "ooni:IR",
         "source": "mesures OONI de censure en Iran",
-        "date": "2026-12-29",
-        "valeur": 0.1950207468879668,
-        "age_jours": 1,
-        "variation": -0.027540228721789295,
-        "z": -1.02,
-        "anormal": false
+        "date": "2026-12-30",
+        "valeur": 0.11139896373056994,
+        "age_jours": 0,
+        "variation": -0.08362178315739686,
+        "z": -3.12,
+        "anormal": true
        },
        {
         "adaptateur": "ooni:RU",
         "source": "mesures OONI de censure en Russie",
-        "date": "2026-12-29",
-        "valeur": 0.35089167767503304,
-        "age_jours": 1,
-        "variation": -0.014648366410198399,
-        "z": -2.75,
-        "anormal": true
+        "date": "2026-12-30",
+        "valeur": 0.3606245756958588,
+        "age_jours": 0,
+        "variation": 0.009790829616941887,
+        "z": 1.83,
+        "anormal": false
        }
       ],
       "attention": []
@@ -1823,10 +1823,10 @@
         "adaptateur": "violations:Yemen",
         "source": "incidents recensés au Yémen (ViolationsWatch)",
         "date": "2026-12-30",
-        "valeur": 3.0,
+        "valeur": 5.0,
         "age_jours": 0,
-        "variation": -2.0,
-        "z": -1.35,
+        "variation": 0.0,
+        "z": 0.0,
         "anormal": false
        }
       ],
@@ -2032,10 +2032,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 29,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -3107,11 +3107,11 @@
        {
         "adaptateur": "climat:delhi",
         "source": "dérive annuelle de la température à Delhi (ERA5-Land, anomalie glissante sur 365 jours)",
-        "date": "2026-12-24",
-        "valeur": -0.131,
-        "age_jours": 5,
-        "variation": 0.007000000000000006,
-        "z": 0.79,
+        "date": "2026-12-25",
+        "valeur": -0.117,
+        "age_jours": 4,
+        "variation": 0.013999999999999999,
+        "z": 1.57,
         "anormal": false
        }
       ],
@@ -5194,10 +5194,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 26,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -5266,10 +5266,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 26,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -6038,10 +6038,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 26,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -7506,10 +7506,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 25,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -7595,10 +7595,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 25,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -8465,10 +8465,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 25,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -8666,10 +8666,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 25,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -8904,10 +8904,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 25,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -8986,10 +8986,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 25,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -9062,10 +9062,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 25,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -9628,10 +9628,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 24,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -9888,10 +9888,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 24,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -9959,10 +9959,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 24,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -10035,10 +10035,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 24,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -10339,10 +10339,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 24,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -11030,10 +11030,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 24,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -11737,10 +11737,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 23,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -11819,10 +11819,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 5305.0,
+        "valeur": 5471.0,
         "age_jours": 23,
-        "variation": 1212.0,
-        "z": 1.1,
+        "variation": 1378.0,
+        "z": 1.26,
         "anormal": false
        }
       ],
@@ -12101,10 +12101,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 23,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -12181,10 +12181,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 23,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -12265,10 +12265,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 23,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -13107,7 +13107,11 @@
      },
      {
       "chiffre": "22 000",
-      "verdict": "non recoupable"
+      "verdict": "cohérent avec la série",
+      "adaptateur": "cyber_nvd",
+      "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+      "date": "2026-12-01",
+      "valeur": 21322.0
      }
     ]
    }
@@ -13538,10 +13542,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 23,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -13920,10 +13924,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 23,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -14248,10 +14252,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 23,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -22457,10 +22461,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 19,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -22868,10 +22872,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 18,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -25790,10 +25794,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 17,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -26196,10 +26200,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 17,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -26558,10 +26562,10 @@
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 47,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 17,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -26849,10 +26853,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 5305.0,
+        "valeur": 5471.0,
         "age_jours": 16,
-        "variation": 1212.0,
-        "z": 1.1,
+        "variation": 1378.0,
+        "z": 1.26,
         "anormal": false
        }
       ],
@@ -27297,10 +27301,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 16,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -27379,10 +27383,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 16,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -28303,10 +28307,10 @@
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 46,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 16,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -28455,10 +28459,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 16,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -29012,10 +29016,10 @@
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 46,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 16,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -29271,10 +29275,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 15,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -29890,10 +29894,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 15,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -30445,10 +30449,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 15,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -30522,10 +30526,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 15,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -31434,10 +31438,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 15,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -31826,10 +31830,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 14,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -32038,10 +32042,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 14,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -32164,10 +32168,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 5305.0,
+        "valeur": 5471.0,
         "age_jours": 14,
-        "variation": 1212.0,
-        "z": 1.1,
+        "variation": 1378.0,
+        "z": 1.26,
         "anormal": false
        }
       ],
@@ -32361,10 +32365,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 14,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -32512,10 +32516,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 14,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -35128,10 +35132,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 5305.0,
+        "valeur": 5471.0,
         "age_jours": 12,
-        "variation": 1212.0,
-        "z": 1.1,
+        "variation": 1378.0,
+        "z": 1.26,
         "anormal": false
        }
       ],
@@ -35209,10 +35213,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 5305.0,
+        "valeur": 5471.0,
         "age_jours": 12,
-        "variation": 1212.0,
-        "z": 1.1,
+        "variation": 1378.0,
+        "z": 1.26,
         "anormal": false
        }
       ],
@@ -35286,10 +35290,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 12,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -36635,10 +36639,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 12,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -37331,10 +37335,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 12,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -37880,10 +37884,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 11,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -37957,10 +37961,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 11,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -39024,10 +39028,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 11,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -39120,10 +39124,10 @@
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 41,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 11,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -39471,10 +39475,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 11,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -39584,10 +39588,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 11,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -39697,10 +39701,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 5305.0,
+        "valeur": 5471.0,
         "age_jours": 10,
-        "variation": 1212.0,
-        "z": 1.1,
+        "variation": 1378.0,
+        "z": 1.26,
         "anormal": false
        }
       ],
@@ -40153,10 +40157,10 @@
         "adaptateur": "paire_mois:CN:US:conflit",
         "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 5305.0,
+        "valeur": 5471.0,
         "age_jours": 10,
-        "variation": 1212.0,
-        "z": 1.1,
+        "variation": 1378.0,
+        "z": 1.26,
         "anormal": false
        }
       ],
@@ -40474,10 +40478,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 10,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -40551,10 +40555,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 10,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -41266,10 +41270,10 @@
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 40,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 10,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -42329,10 +42333,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 9,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -42400,10 +42404,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 9,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -43026,10 +43030,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 9,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -44406,10 +44410,10 @@
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 38,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 8,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -45094,10 +45098,10 @@
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 38,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 8,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -45749,15 +45753,15 @@
         "date": "2026-12-08",
         "valeur": 0.0,
         "age_jours": 0,
-        "variation": -11.0
+        "variation": -12.0
        },
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 37,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 7,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -46316,10 +46320,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 6,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -47630,10 +47634,10 @@
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 35,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 5,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -48506,12 +48510,12 @@
        {
         "adaptateur": "cyber_nvd",
         "source": "failles publiées par mois (NVD du NIST, API 2.0)",
-        "date": "2026-11-01",
-        "valeur": 17750.0,
-        "age_jours": 34,
-        "variation": 269.0,
-        "z": 0.42,
-        "anormal": false
+        "date": "2026-12-01",
+        "valeur": 21322.0,
+        "age_jours": 4,
+        "variation": 3572.0,
+        "z": 7.58,
+        "anormal": true
        }
       ],
       "attention": []
@@ -48787,12 +48791,12 @@
        {
         "adaptateur": "cyber_nvd",
         "source": "failles publiées par mois (NVD du NIST, API 2.0)",
-        "date": "2026-11-01",
-        "valeur": 17750.0,
-        "age_jours": 34,
-        "variation": 269.0,
-        "z": 0.42,
-        "anormal": false
+        "date": "2026-12-01",
+        "valeur": 21322.0,
+        "age_jours": 4,
+        "variation": 3572.0,
+        "z": 7.58,
+        "anormal": true
        }
       ],
       "attention": []
@@ -49291,12 +49295,12 @@
        {
         "adaptateur": "cyber_nvd",
         "source": "failles publiées par mois (NVD du NIST, API 2.0)",
-        "date": "2026-11-01",
-        "valeur": 17750.0,
-        "age_jours": 33,
-        "variation": 269.0,
-        "z": 0.42,
-        "anormal": false
+        "date": "2026-12-01",
+        "valeur": 21322.0,
+        "age_jours": 3,
+        "variation": 3572.0,
+        "z": 7.58,
+        "anormal": true
        }
       ],
       "attention": []
@@ -49721,12 +49725,12 @@
        {
         "adaptateur": "cyber_nvd",
         "source": "failles publiées par mois (NVD du NIST, API 2.0)",
-        "date": "2026-11-01",
-        "valeur": 17750.0,
-        "age_jours": 33,
-        "variation": 269.0,
-        "z": 0.42,
-        "anormal": false
+        "date": "2026-12-01",
+        "valeur": 21322.0,
+        "age_jours": 3,
+        "variation": 3572.0,
+        "z": 7.58,
+        "anormal": true
        }
       ],
       "attention": []
@@ -50327,12 +50331,12 @@
        {
         "adaptateur": "cyber_nvd",
         "source": "failles publiées par mois (NVD du NIST, API 2.0)",
-        "date": "2026-11-01",
-        "valeur": 17750.0,
-        "age_jours": 33,
-        "variation": 269.0,
-        "z": 0.42,
-        "anormal": false
+        "date": "2026-12-01",
+        "valeur": 21322.0,
+        "age_jours": 3,
+        "variation": 3572.0,
+        "z": 7.58,
+        "anormal": true
        }
       ],
       "attention": []
@@ -50360,8 +50364,8 @@
       "verdict": "cohérent avec la série",
       "adaptateur": "cyber_nvd:critiques",
       "source": "failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)",
-      "date": "2026-10-01",
-      "valeur": 98.0
+      "date": "2026-12-01",
+      "valeur": 102.0
      }
     ]
    }
@@ -50960,12 +50964,12 @@
        {
         "adaptateur": "cyber_nvd",
         "source": "failles publiées par mois (NVD du NIST, API 2.0)",
-        "date": "2026-11-01",
-        "valeur": 17750.0,
-        "age_jours": 31,
-        "variation": 269.0,
-        "z": 0.42,
-        "anormal": false
+        "date": "2026-12-01",
+        "valeur": 21322.0,
+        "age_jours": 1,
+        "variation": 3572.0,
+        "z": 7.58,
+        "anormal": true
        }
       ],
       "attention": []
@@ -51068,7 +51072,7 @@
         "date": "2026-12-02",
         "valeur": 9.0,
         "age_jours": 0,
-        "variation": -1.0
+        "variation": -2.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -51081,10 +51085,10 @@
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 31,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -51351,12 +51355,12 @@
        {
         "adaptateur": "cyber_nvd",
         "source": "failles publiées par mois (NVD du NIST, API 2.0)",
-        "date": "2026-11-01",
-        "valeur": 17750.0,
-        "age_jours": 31,
-        "variation": 269.0,
-        "z": 0.42,
-        "anormal": false
+        "date": "2026-12-01",
+        "valeur": 21322.0,
+        "age_jours": 1,
+        "variation": 3572.0,
+        "z": 7.58,
+        "anormal": true
        }
       ],
       "attention": []
@@ -51849,7 +51853,7 @@
         "date": "2026-12-02",
         "valeur": 9.0,
         "age_jours": 0,
-        "variation": -1.0
+        "variation": -2.0
        },
        {
         "adaptateur": "tribunaux:cadc",
@@ -51862,10 +51866,10 @@
        {
         "adaptateur": "proces",
         "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
-        "date": "2026-11-01",
-        "valeur": 7.0,
-        "age_jours": 31,
-        "variation": -17.0
+        "date": "2026-12-01",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": -7.0
        }
       ],
       "attention": []
@@ -52590,10 +52594,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9292.0,
+        "valeur": 9767.0,
         "age_jours": 0,
-        "variation": -148.0,
-        "z": 0.1,
+        "variation": 327.0,
+        "z": 0.23,
         "anormal": false
        }
       ],
@@ -52746,12 +52750,12 @@
        {
         "adaptateur": "cyber_nvd",
         "source": "failles publiées par mois (NVD du NIST, API 2.0)",
-        "date": "2026-11-01",
-        "valeur": 17750.0,
-        "age_jours": 30,
-        "variation": 269.0,
-        "z": 0.42,
-        "anormal": false
+        "date": "2026-12-01",
+        "valeur": 21322.0,
+        "age_jours": 0,
+        "variation": 3572.0,
+        "z": 7.58,
+        "anormal": true
        }
       ],
       "attention": []

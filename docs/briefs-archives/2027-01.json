@@ -1,0 +1,961 @@
+{
+ "genere_le": "2027-01-01T07:21:06+00:00",
+ "mois": "2027-01",
+ "resume": {
+  "briefs": 16,
+  "jours": 1,
+  "dernier": "2027-01-01",
+  "faits": {
+   "chiffre non retrouvé dans la source": 4,
+   "affirmé par le média": 9,
+   "relayé": 21,
+   "vérifié dans la source": 5,
+   "affirmé par un média d'État": 3
+  }
+ },
+ "briefs": [
+  {
+   "jour": "2027-01-01",
+   "publie": "2026-12-31",
+   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Pakistan : bilan d'affrontements armés dans deux provinces",
+   "faits": [
+    {
+     "fait": "Vingt-trois soldats pakistanais et quarante-cinq combattants ont été tués lors d'affrontements dans les provinces de Balochistan et Khyber Pakhtunkhwa.",
+     "chiffre": "23, 45",
+     "origine": "militaire pakistanais",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Dix-huit soldats sont morts dans une attaque menée par des combattants utilisant des quadricoptères armés contre un poste de sécurité dans le nord de Noshki, Balochistan.",
+     "chiffre": "18",
+     "origine": "militaire pakistanais",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Cinq soldats ont été tués dans le district de South Waziristan, Khyber Pakhtunkhwa, tandis que vingt-deux combattants du TTP ont été abattus en soixante-douze heures.",
+     "chiffre": "5, 22",
+     "origine": "militaire pakistanais",
+     "statut": "chiffre non retrouvé dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document confirme une intensification des violences armées au Pakistan, avec un bilan humain élevé et l'utilisation de technologies comme les drones armés. Il souligne aussi les tensions frontalières et les accusations mutuelles entre Islamabad, Kaboul et New Delhi.",
+   "compartiments": [
+    "militaire:forces"
+   ],
+   "limites": [
+    "Aucun détail sur les méthodes d'identification des combattants tués.",
+    "Les causes profondes des affrontements ne sont pas expliquées."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "militaire:forces",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "23, 45",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "18",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "5, 22",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2026-12-31",
+   "url": "https://ukdefencejournal.org.uk/american-aircraft-disables-tanker-running-iran-blockade/",
+   "media": "ukdefencejournal.org.uk",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Neutralisation d'un pétrolier par un aéronef militaire américain",
+   "faits": [
+    {
+     "fait": "Un aéronef militaire des États-Unis a mis hors d'état un pétrolier battant pavillon de l'Angola dans le golfe d'Oman.",
+     "chiffre": "",
+     "origine": "UK Defence Journal",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le navire visé avait ignoré de multiples avertissements tout en essayant de contourner un blocus maritime contre l'Iran.",
+     "chiffre": "",
+     "origine": "UK Defence Journal",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte l'interception armée par les forces américaines d'un navire de commerce refusant d'obtempérer dans le cadre d'un blocus naval iranien.",
+   "compartiments": [
+    "militaire:bases_projection"
+   ],
+   "limites": [
+    "L'état précis du navire et le sort de son équipage ne sont pas précisés.",
+    "Le type d'aéronef et les circonstances exactes entourant ce blocus ne sont pas détaillés."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://ukdefencejournal.org.uk/american-aircraft-disables-tanker-running-iran-blockade/",
+    "compartiments": [
+     {
+      "compartiment": "militaire:bases_projection",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2027-01-01",
+   "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Mise en place de droits de douane américains sur le cuivre raffiné",
+   "faits": [
+    {
+     "fait": "Donald Trump a instauré une taxe à l'importation de 15 pour cent sur le cuivre raffiné, vouée à doubler en 2028.",
+     "chiffre": "15 percent",
+     "origine": "La Maison-Blanche",
+     "statut": "relayé (attribué à La Maison-Blanche)"
+    },
+    {
+     "fait": "Le secteur de la construction constituait le principal débouché du cuivre aux États-Unis durant l'année 2025.",
+     "chiffre": "42 percent",
+     "origine": "US Geological Survey",
+     "statut": "relayé (attribué à US Geological Survey)"
+    },
+    {
+     "fait": "Les cours du métal aux États-Unis ont enregistré une progression immédiate atteignant jusqu'à 19 pour cent après cette décision.",
+     "chiffre": "19 percent",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que cette taxe cherche à relancer le raffinage national mais risque d'accroître les dépenses des industriels américains et de restreindre l'approvisionnement mondial.",
+   "compartiments": [
+    "politique-americaine:commerce",
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "Le document n'évalue pas la capacité réelle des raffineries américaines à combler la demande intérieure.",
+    "L'ampleur du surcoût final pour les consommateurs et le secteur immobilier n'est pas quantifiée."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:commerce",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2027-01-01",
+        "valeur": 6.0,
+        "age_jours": 0,
+        "variation": -9.25,
+        "z": -0.21,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2026-12-31",
+        "valeur": 6.0,
+        "age_jours": 1,
+        "variation": 4.0,
+        "z": 2.7,
+        "anormal": true
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-31",
+        "valeur": 44.0,
+        "age_jours": 1,
+        "variation": -30.0,
+        "z": -0.94,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "15 percent",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "avions:US",
+      "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+      "date": "2026-12-31",
+      "valeur": 15.25
+     },
+     {
+      "chiffre": "42 percent",
+      "verdict": "cohérent avec la série",
+      "adaptateur": "federal_register",
+      "source": "textes déposés en inspection publique au Federal Register par jour",
+      "date": "2026-12-31",
+      "valeur": 44.0
+     },
+     {
+      "chiffre": "19 percent",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2027-01-01",
+   "url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Marche anti-indienne stoppée par les forces de l'ordre à Dacca",
+   "faits": [
+    {
+     "fait": "La police de Dacca a bloqué un cortège islamiste qui marchait en direction de la représentation diplomatique indienne.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Des partisans d'Islami Andolan Bangladesh ont manifesté pour dénoncer une supposée ingérence de l'Inde dans les affaires internes bangladaises.",
+     "chiffre": "",
+     "origine": "thehindu.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Les participants au rassemblement ont accusé New Delhi de donner refuge à Sheikh Hasina.",
+     "chiffre": "",
+     "origine": "les manifestants",
+     "statut": "relayé (attribué à les manifestants)"
+    }
+   ],
+   "ce_que_ca_change": "Le texte met en lumière des tensions publiques au Bangladesh face au rôle supposé de l'Inde et à la protection accordée à Sheikh Hasina.",
+   "compartiments": [
+    "humain:passage_acte",
+    "asie-du-sud:bangladesh"
+   ],
+   "limites": [
+    "Le document ne fournit aucun chiffre sur le nombre de manifestants ni d'informations sur d'éventuels heurts.",
+    "La réponse des autorités indiennes ou bangladaises n'est pas précisée."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+    "compartiments": [
+     {
+      "compartiment": "humain:passage_acte",
+      "series": [
+       {
+        "adaptateur": "manifestations:US",
+        "source": "manifestations aux États-Unis (GDELT)",
+        "date": "2026-12-30",
+        "valeur": 268.0,
+        "age_jours": 2,
+        "variation": -161.0,
+        "z": -2.38,
+        "anormal": true
+       },
+       {
+        "adaptateur": "manifestations:IL",
+        "source": "manifestations en Israël (GDELT)",
+        "date": "2026-12-30",
+        "valeur": 53.0,
+        "age_jours": 2,
+        "variation": 2.0,
+        "z": 0.07,
+        "anormal": false
+       },
+       {
+        "adaptateur": "hostilites:UA",
+        "source": "hostilités en Ukraine (GDELT)",
+        "date": "2026-12-30",
+        "valeur": 84.0,
+        "age_jours": 2,
+        "variation": 34.0,
+        "z": 1.39,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "asie-du-sud:bangladesh",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2026-12-31",
+   "url": "https://www.occrp.org/en/news/iraq-announces-arrests-warrants-after-771m-was-allegedly-wasted-and-stolen-in-oil-field-rehabilitation-project",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "Mandats d'arrêt contre des dirigeants pétroliers irakiens après un audit révélant 771 millions de dollars perdus",
+   "faits": [
+    {
+     "fait": "Les autorités irakiennes ont émis des mandats d'arrêt contre des dirigeants d'une compagnie pétrolière nationale et d'une entreprise étrangère.",
+     "chiffre": "",
+     "origine": "ocrcp.org",
+     "statut": "relayé (attribué à ocrcp.org)"
+    },
+    {
+     "fait": "Un audit révèle que 771 millions de dollars alloués à la réhabilitation d'un champ pétrolier auraient été perdus en raison de corruption et de gaspillage.",
+     "chiffre": "771 millions",
+     "origine": "ocrcp.org",
+     "statut": "relayé (attribué à ocrcp.org)"
+    }
+   ],
+   "ce_que_ca_change": "Le document affirme que des responsables sont suspectés d'avoir détourné des fonds publics destinés à un projet pétrolier. Cela pourrait entraîner des poursuites judiciaires et une remise en question des pratiques de gestion dans le secteur.",
+   "compartiments": [
+    "corruption:grande_corruption"
+   ],
+   "limites": [
+    "Aucun détail sur les mécanismes précis de corruption ou de gaspillage n'est fourni.",
+    "L'origine des fonds ou les responsabilités individuelles ne sont pas précisées."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://www.occrp.org/en/news/iraq-announces-arrests-warrants-after-771m-was-allegedly-wasted-and-stolen-in-oil-field-rehabilitation-project",
+    "compartiments": [
+     {
+      "compartiment": "corruption:grande_corruption",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "771 millions",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2027-01-01",
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Les États-Unis augmentent les droits de douane sur les voitures canadiennes",
+   "faits": [
+    {
+     "fait": "Les États-Unis ont relevé les droits de douane sur les véhicules et pièces automobiles canadiens de 25 % à 35 %.",
+     "chiffre": "35 %",
+     "origine": "Média (Al Jazeera)",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le Premier ministre canadien menace de représailles après cette décision, évoquant 1,125 million d’emplois dans l’industrie automobile nord-américaine.",
+     "chiffre": "1 125 000",
+     "origine": "Premier ministre canadien Mark Carney",
+     "statut": "chiffre non retrouvé dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Ce document annonce une hausse des tarifs douaniers qui pourrait perturber les échanges commerciaux entre les États-Unis et le Canada. Il souligne aussi les tensions persistantes entre les deux pays sur les questions commerciales et économiques.",
+   "compartiments": [
+    "politique-americaine:commerce"
+   ],
+   "limites": [
+    "Le document ne précise pas les conséquences économiques réelles de cette mesure.",
+    "Il ne détaille pas les éventuelles exemptions ou modalités d'application des tarifs."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:commerce",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "35 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "1 125 000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2026-12-31",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Les technologies liées à la Russie constituent une menace hybride pour l'Occident",
+   "faits": [
+    {
+     "fait": "Environ 46 000 sociétés bénéficiant de capitaux russes sont actuellement enregistrées et en activité légale au sein de l'Union européenne.",
+     "chiffre": "46,000",
+     "origine": "Atlantic Council",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "La justice américaine a poursuivi un dirigeant d'entreprise accusé d'avoir dissimulé le contrôle russe de son logiciel aux autorités fédérales.",
+     "chiffre": "",
+     "origine": "Département de la Justice des États-Unis",
+     "statut": "relayé (attribué à Département de la Justice des États-Unis)"
+    },
+    {
+     "fait": "Un réseau de compagnies commerciales privées approvisionnerait Moscou en technologies facilitant la surveillance d'État et les actions hybrides.",
+     "chiffre": "",
+     "origine": "Conseil de sécurité économique d'Ukraine (ESCU)",
+     "statut": "relayé (attribué à Conseil de sécurité économique d'Ukraine (ESCU))"
+    }
+   ],
+   "ce_que_ca_change": "Selon l'autrice, les entreprises occidentales doivent réévaluer elles-mêmes la sécurité de leurs chaînes d'approvisionnement logicielles au lieu de se reposer uniquement sur les listes de sanctions étatiques.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne détaille pas la méthode d'évaluation du nombre d'entreprises concernées ni l'impact concret des logiciels visés."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "46,000",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2026-12-31",
+   "url": "https://therecord.media/france-cyberattacks-website-offline",
+   "media": "therecord.media",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": false,
+   "titre": "La France coupe des sites publics après des cyberattaques",
+   "faits": [
+    {
+     "fait": "Le gouvernement français a temporairement fermé son site fiscal et suspendu les demandes de permis de conduire à cause d'une intrusion informatique.",
+     "chiffre": "",
+     "origine": "therecord.media",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le Premier ministre Sébastien Lecornu évoque une vague de cyberattaques sans précédent perturbant les services publics.",
+     "chiffre": "",
+     "origine": "Sébastien Lecornu",
+     "statut": "relayé (attribué à Sébastien Lecornu)"
+    }
+   ],
+   "ce_que_ca_change": "Le document indique que des services administratifs en ligne sont interrompus pour des raisons de sécurité, sans préciser la durée ou l'étendue des perturbations.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne détaille pas la nature exacte des attaques ou les données compromises.",
+    "Il ne mentionne pas d'autres services publics affectés ou des mesures de protection mises en place."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://therecord.media/france-cyberattacks-website-offline",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2027-01-01",
+   "url": "https://tass.com/economy/2243501",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Entrée en vigueur de l'interdiction du GNL russe sous contrat long terme dans l'UE",
+   "faits": [
+    {
+     "fait": "L'Union européenne applique désormais l'interdiction d'importer du gaz naturel liquéfié russe négocié dans le cadre de contrats à long terme.",
+     "chiffre": "",
+     "origine": "TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Cette mesure prive les acheteurs européens d'un approvisionnement évalué à environ 14 à 15 millions de tonnes métriques de gaz liquéfié.",
+     "chiffre": "14–15 mln metric tons",
+     "origine": "TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Sur les onze premiers mois de l'année 2026, les expéditions de GNL russe vers l'Union européenne avaient enregistré une hausse de 6,6 %.",
+     "chiffre": "6.6%",
+     "origine": "TASS",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "D'après le document, l'Europe devra compenser ces volumes manquants par des achats accrus auprès des États-Unis, tandis que la Russie entend rediriger une partie de ses cargaisons vers l'Asie.",
+   "compartiments": [
+    "energie-mondiale:prix"
+   ],
+   "limites": [
+    "L'impact chiffré de cette réorganisation sur les prix du gaz n'est pas détaillé.",
+    "La faisabilité technique et logistique de la réorientation complète des flux russes vers la Chine n'est pas démontrée."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://tass.com/economy/2243501",
+    "compartiments": [
+     {
+      "compartiment": "energie-mondiale:prix",
+      "series": [
+       {
+        "adaptateur": "fred:DCOILBRENTEU",
+        "source": "prix quotidien du Brent (FRED)",
+        "date": "2026-12-29",
+        "valeur": 88.09,
+        "age_jours": 3,
+        "variation": -2.019999999999996,
+        "z": -1.6,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "14–15 mln metric tons",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "6.6%",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2027-01-01",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3378887/2007-hong-kong-bans-indoor-smoking-restaurants-and-workplaces-scmp-archive",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Entrée en vigueur de l'interdiction de fumer à Hong Kong en 2007",
+   "faits": [
+    {
+     "fait": "L'interdiction de fumer dans les restaurants et les espaces de travail s'applique depuis minuit le 1er janvier 2007.",
+     "chiffre": "January 1, 2007",
+     "origine": "scmp.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Les responsables de restaurants et de bars ont largement accueilli la mesure sans craindre de baisse de leur activité.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Des affiches publiques contre le tabagisme ont été disposées autour et à l'intérieur d'établissements à Central et Causeway Bay.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document décrit l'application d'une interdiction de fumer dans les espaces fermés à Hong Kong et rapporte l'accueil positif des commerçants locaux.",
+   "compartiments": [
+    "politique-interieure:gouvernement"
+   ],
+   "limites": [
+    "L'extrait est tronqué et n'expose pas l'intégralité des témoignages ni les effets réels sur la fréquentation.",
+    "Le document ne présente pas de données chiffrées sur le respect effectif de la réglementation."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3378887/2007-hong-kong-bans-indoor-smoking-restaurants-and-workplaces-scmp-archive",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "January 1, 2007",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2026-12-31",
+   "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Entrée en vigueur d'une trêve du Nouvel An entre Moscou et Kyiv après une frappe meurtrière à Lgov",
+   "faits": [
+    {
+     "fait": "Une trêve bilatérale de deux jours pour le Nouvel An est entrée en vigueur, sous l'observation du commandement européen américain.",
+     "chiffre": "two",
+     "origine": "Meduza",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Une attaque sur la localité russe de Lgov a provoqué la mort de vingt-trois personnes et fait trente-neuf blessés.",
+     "chiffre": "23",
+     "origine": "Alexander Khinshtein, gouverneur de la région de Koursk",
+     "statut": "relayé (attribué à Alexander Khinshtein, gouverneur de la région de Koursk)"
+    },
+    {
+     "fait": "Moscou et Kyiv ont achevé un échange de prisonniers en libérant chacun sept cents militaires en deux jours.",
+     "chiffre": "700",
+     "origine": "Meduza",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte des pauses temporaires dans les combats et des échanges de prisonniers négociés avec Washington, malgré la persistance de frappes et d'accusations mutuelles de violations sur la ligne de front.",
+   "compartiments": [
+    "russie-ukraine:negociations"
+   ],
+   "limites": [
+    "Kyiv n'a fait aucun commentaire officiel sur la frappe ayant touché Lgov.",
+    "Le document souligne qu'il n'existe pas de confirmation indépendante concernant les circonstances précises du crash à Lgov."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city",
+    "compartiments": [
+     {
+      "compartiment": "russie-ukraine:negociations",
+      "series": [
+       {
+        "adaptateur": "gestes:RUS:UKR",
+        "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+        "date": "2026-12-21",
+        "valeur": 71.0,
+        "age_jours": 11,
+        "variation": 26.0,
+        "z": 1.35,
+        "anormal": false
+       },
+       {
+        "adaptateur": "paire_mois:RU:UA:conflit",
+        "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+        "date": "2026-12-01",
+        "valeur": 9767.0,
+        "age_jours": 31,
+        "variation": 327.0,
+        "z": 0.23,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "23",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "700",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2026-12-30",
+   "url": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Débat houleux à l'ONU après une frappe américaine à Cuba",
+   "faits": [
+    {
+     "fait": "Washington a défendu sa frappe aérienne sur La Havane au Conseil de sécurité, invoquant le développement de drones d'attaque à proximité de la Floride.",
+     "chiffre": "90",
+     "origine": "Mike Waltz",
+     "statut": "relayé (attribué à Mike Waltz)"
+    },
+    {
+     "fait": "La Russie, la Chine et le Secrétaire général de l'ONU ont condamné cette intervention armée, la qualifiant d'illégale et contraire au droit international.",
+     "chiffre": "",
+     "origine": "António Guterres, Vassily Nebenzia et Fu Cong",
+     "statut": "relayé (attribué à António Guterres, Vassily Nebenzia et Fu Cong)"
+    },
+    {
+     "fait": "Plusieurs alliés européens traditionnels, dont le Royaume-Uni, la France et l'Allemagne, ont pris leurs distances avec l'action militaire américaine par manque de preuves justificatives.",
+     "chiffre": "",
+     "origine": "Andy Burnham et Emmanuel Macron",
+     "statut": "relayé (attribué à Andy Burnham et Emmanuel Macron)"
+    }
+   ],
+   "ce_que_ca_change": "Le document illustre l'isolement diplomatique de Washington sur cette opération, critiquée à la fois par ses opposants géopolitiques et par plusieurs de ses alliés habituels au sein des Nations unies.",
+   "compartiments": [
+    "organisations-internationales:conseil_securite"
+   ],
+   "limites": [
+    "Le texte ne précise pas l'ampleur des dégâts ni les éventuelles victimes causées par le bombardement américain.",
+    "Aucune preuve concrète de la menace militaire cubaine invoquée par Washington n'est présentée."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "organisations-internationales:conseil_securite",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "90",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2027-01-01",
+   "url": "https://www.dawn.com/news/2055142/tribunal-upholds-ex-eobi-chairmans-dismissal-in-graft-case",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Confirmation judiciaire du renvoi de l'ex-président du fonds de pension pakistanais",
+   "faits": [
+    {
+     "fait": "Le tribunal fédéral des services a confirmé la légalité de la révocation de l'ancien dirigeant de l'EOBI pour mauvaise conduite et corruption.",
+     "chiffre": "",
+     "origine": "Le tribunal fédéral des services",
+     "statut": "relayé (attribué à Le tribunal fédéral des services)"
+    },
+    {
+     "fait": "La justice a retenu l'acquisition non autorisée de biens immobiliers ainsi que des recrutements et régularisations illégaux.",
+     "chiffre": "18",
+     "origine": "Le tribunal fédéral des services",
+     "statut": "relayé (attribué à Le tribunal fédéral des services)"
+    },
+    {
+     "fait": "Nommé en décembre 2009, l'ancien responsable avait été suspendu en juin 2013 avant d'être congédié le 24 août 2017.",
+     "chiffre": "2009",
+     "origine": "Le tribunal fédéral des services",
+     "statut": "relayé (attribué à Le tribunal fédéral des services)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, cette décision judiciaire prive définitivement l'ancien haut fonctionnaire de sa réintégration et de ses indemnités de départ à la retraite, validant les sanctions pour manquement aux règles de gestion des fonds de retraite.",
+   "compartiments": [
+    "asie-du-sud:pakistan_interieur",
+    "corruption:grande_corruption"
+   ],
+   "limites": [
+    "Le texte ne précise pas le montant financier total des transactions immobilières reprochées.",
+    "L'article n'indique pas si d'éventuelles poursuites pénales distinctes sont encore en cours contre l'intéressé."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://www.dawn.com/news/2055142/tribunal-upholds-ex-eobi-chairmans-dismissal-in-graft-case",
+    "compartiments": [
+     {
+      "compartiment": "asie-du-sud:pakistan_interieur",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "corruption:grande_corruption",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "18",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "2009",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2026-12-31",
+   "url": "https://globalvoices.org/2026/12/31/an-uneasy-calm-inside-the-cuban-city-of-matanzas-after-us-attack/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Calme précaire à Matanzas au lendemain d'une attaque américaine selon Global Voices",
+   "faits": [
+    {
+     "fait": "Des frappes américaines auraient touché le port de La Havane, entraînant l'organisation d'un rassemblement étatique de protestation dans la ville de Matanzas.",
+     "chiffre": "28",
+     "origine": "Periodismo de Barrio",
+     "statut": "relayé (attribué à Periodismo de Barrio)"
+    },
+    {
+     "fait": "Des patrouilles de police et des agents en civil surveillent attentivement les abords des institutions gouvernementales et du Parti communiste local.",
+     "chiffre": "",
+     "origine": "Periodismo de Barrio",
+     "statut": "relayé (attribué à Periodismo de Barrio)"
+    },
+    {
+     "fait": "La population locale fait preuve de retenue face aux slogans officiels, oscillant entre la crainte d'une intervention étrangère et l'incrédulité.",
+     "chiffre": "",
+     "origine": "Periodismo de Barrio",
+     "statut": "relayé (attribué à Periodismo de Barrio)"
+    }
+   ],
+   "ce_que_ca_change": "Le document décrit le climat d'incertitude et la réserve des habitants de Matanzas face aux mobilisations patriotiques ordonnées après les frappes rapportées.",
+   "compartiments": [],
+   "limites": [
+    "L'article ne fournit aucun bilan matériel ou humain des bombardements sur La Havane.",
+    "Aucune confirmation ou revendication officielle émanant des autorités américaines n'est mentionnée."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://globalvoices.org/2026/12/31/an-uneasy-calm-inside-the-cuban-city-of-matanzas-after-us-attack/",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "28",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2026-12-31",
+   "url": "https://fr.allafrica.com/stories/202612310250.html",
+   "media": "allafrica.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Bénin : seize interpellations après la tentative de coup d'État de 2025",
+   "faits": [
+    {
+     "fait": "Douze militaires et quatre civils ont été arrêtés pour leur implication présumée dans la tentative de putsch contre Patrice Talon.",
+     "chiffre": "seize",
+     "origine": "le procureur spécial de la Criet",
+     "statut": "relayé (attribué à le procureur spécial de la Criet)"
+    },
+    {
+     "fait": "Le lieutenant-colonel Pascal Tigri, considéré comme le dirigeant de l'opération manquée, demeure en fuite malgré sa localisation annoncée.",
+     "chiffre": "",
+     "origine": "le procureur spécial de la Criet",
+     "statut": "relayé (attribué à le procureur spécial de la Criet)"
+    },
+    {
+     "fait": "Les autorités judiciaires ont appréhendé près de cent personnes au total dans le cadre de cette instruction.",
+     "chiffre": "centaine",
+     "origine": "Radio France Internationale",
+     "statut": "relayé (attribué à Radio France Internationale)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, l'enquête judiciaire béninoise progresse grâce à un appui international, permettant d'appréhender plusieurs participants clés alors que le principal instigateur reste pour le moment introuvable.",
+   "compartiments": [
+    "politique-interieure:coups_transitions"
+   ],
+   "limites": [
+    "Les pays partenaires ayant participé à la coopération internationale ne sont pas précisés.",
+    "La date et le lieu précis des interpellations ne sont pas mentionnés."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://fr.allafrica.com/stories/202612310250.html",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:coups_transitions",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2027-01-01",
+   "publie": "2026-12-31",
+   "url": "https://legrandcontinent.eu/fr/2026/12/31/les-trois-mots-de-lannee-2026-selon-le-grand-continent/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Bilan thématique de l'année 2026 selon Le Grand Continent",
+   "faits": [
+    {
+     "fait": "La publication associe 2026 au déclin planétaire, à l'emprise de l'intelligence artificielle sur l'humain et à une détérioration conservatrice du réel.",
+     "chiffre": "2026",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document présente trois axes conceptuels pour résumer les dynamiques intellectuelles et culturelles attribuées à l'année 2026.",
+   "compartiments": [],
+   "limites": [
+    "Les trois termes précis ne sont pas explicitement définis dans l'extrait.",
+    "Le document ne fournit aucun élément d'analyse ou argumentaire détaillé."
+   ],
+   "recoupement": {
+    "jour": "2027-01-01",
+    "url": "https://legrandcontinent.eu/fr/2026/12/31/les-trois-mots-de-lannee-2026-selon-le-grand-continent/",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "2026",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  }
+ ]
+}
