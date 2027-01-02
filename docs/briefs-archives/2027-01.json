@@ -1,19 +1,1065 @@
 {
- "genere_le": "2027-01-01T19:20:53+00:00",
+ "genere_le": "2027-01-02T07:20:54+00:00",
  "mois": "2027-01",
  "resume": {
-  "briefs": 16,
-  "jours": 1,
-  "dernier": "2027-01-01",
+  "briefs": 32,
+  "jours": 2,
+  "dernier": "2027-01-02",
   "faits": {
-   "chiffre non retrouvé dans la source": 4,
-   "affirmé par le média": 9,
-   "relayé": 21,
-   "vérifié dans la source": 5,
-   "affirmé par un média d'État": 3
+   "relayé": 42,
+   "chiffre non retrouvé dans la source": 5,
+   "vérifié dans la source": 13,
+   "affirmé par le média": 16,
+   "affirmé par un média d'État": 6
   }
  },
  "briefs": [
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-02",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-50-50-maybe-70-30-chance-irans-supreme-leader-and-irgc-chief",
+   "media": "middleeasteye.net",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Trump évoque une probabilité de 50 à 70 % de la mort du guide suprême iranien et du chef du CGRI",
+   "faits": [
+    {
+     "fait": "Donald Trump estime à 50-70 % les chances que le guide suprême iranien et le chef du CGRI aient été tués lors des frappes américaines.",
+     "chiffre": "50-70 %",
+     "origine": "Donald Trump (interview au New York Times)",
+     "statut": "relayé (attribué à Donald Trump (interview au New York Times))"
+    },
+    {
+     "fait": "Les États-Unis affirment avoir visé une réunion supposée rassembler ces deux figures iraniennes.",
+     "chiffre": "",
+     "origine": "Donald Trump (interview au New York Times)",
+     "statut": "relayé (attribué à Donald Trump (interview au New York Times))"
+    },
+    {
+     "fait": "Trump déclare ne plus vouloir engager de nouvelles négociations avec l'Iran.",
+     "chiffre": "",
+     "origine": "Donald Trump (interview au New York Times)",
+     "statut": "relayé (attribué à Donald Trump (interview au New York Times))"
+    }
+   ],
+   "ce_que_ca_change": "Le document révèle les déclarations de Trump sur une possible élimination de hauts responsables iraniens et son rejet de toute nouvelle négociation. Il souligne une escalade dans la rhétorique et les actions américaines envers l'Iran.",
+   "compartiments": [
+    "politique-americaine:executif",
+    "guerre-levant:iran"
+   ],
+   "limites": [
+    "Aucune confirmation indépendante de la mort des cibles.",
+    "La définition de 'victoire' évoquée par Trump n'est pas précisée."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-50-50-maybe-70-30-chance-irans-supreme-leader-and-irgc-chief",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2027-01-02",
+        "valeur": 7.0,
+        "age_jours": 0,
+        "variation": 0.75,
+        "z": 0.11,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2027-01-01",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": -5.0,
+        "z": -3.37,
+        "anormal": true
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-31",
+        "valeur": 44.0,
+        "age_jours": 2,
+        "variation": -30.0,
+        "z": -0.94,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "guerre-levant:iran",
+      "series": [
+       {
+        "adaptateur": "gestes:IRN:ISR",
+        "source": "nombre de gestes de l'Iran envers Israël (GDELT)",
+        "date": "2026-12-21",
+        "valeur": 11.0,
+        "age_jours": 12,
+        "variation": 9.0,
+        "z": 3.04,
+        "anormal": true
+       },
+       {
+        "adaptateur": "ooni:IR",
+        "source": "coupures et censure d'internet en Iran (OONI)",
+        "date": "2026-12-31",
+        "valeur": 0.2799227799227799,
+        "age_jours": 2,
+        "variation": 0.16966636966636967,
+        "z": 6.36,
+        "anormal": true
+       },
+       {
+        "adaptateur": "paire:IL:IR:force",
+        "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
+        "date": "2026-12-31",
+        "valeur": 4.0,
+        "age_jours": 2,
+        "variation": 4.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "50-70 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-02",
+   "url": "https://www.atlanticcouncil.org/dispatches/venezuela-is-freer-a-year-after-maduro-but-it-isnt-free-yet/",
+   "media": "atlanticcouncil.org",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Transition politique au Venezuela un an après la capture de Maduro",
+   "faits": [
+    {
+     "fait": "Le nombre de détenus politiques recensés a baissé à au moins 92 personnes après la grâce présidentielle accordée à 1 007 individus.",
+     "chiffre": "1 007",
+     "origine": "l'ONG Foro Penal et le gouvernement vénézuélien",
+     "statut": "relayé (attribué à l'ONG Foro Penal et le gouvernement vénézuélien)"
+    },
+    {
+     "fait": "Les négociations politiques prévoient le remplacement intégral des 32 magistrats composant le Tribunal suprême de justice avant de pouvoir renouveler l'organe électoral.",
+     "chiffre": "32",
+     "origine": "les délégations de négociation de Dinorah Figuera et Jorge Rodríguez",
+     "statut": "chiffre non retrouvé dans la source"
+    },
+    {
+     "fait": "Une très large majorité de 83 % de Vénézuéliens souhaite que l'élection présidentielle soit organisée avant les autres scrutins locaux.",
+     "chiffre": "83 %",
+     "origine": "un sondage cité par l'Atlantic Council",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, la normalisation économique avance plus vite que les réformes démocratiques, le gouvernement intérimaire risquant de repousser la présidentielle en privilégiant des scrutins régionaux.",
+   "compartiments": [
+    "calendriers-echeances:elections",
+    "politique-interieure:elections"
+   ],
+   "limites": [
+    "Aucune date précise n'est arrêtée pour l'élection présidentielle.",
+    "Le document ne garantit pas que le pouvoir intérimaire déclarera la vacance du poste présidentiel."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://www.atlanticcouncil.org/dispatches/venezuela-is-freer-a-year-after-maduro-but-it-isnt-free-yet/",
+    "compartiments": [
+     {
+      "compartiment": "calendriers-echeances:elections",
+      "series": [
+       {
+        "adaptateur": "elections:US",
+        "source": "jours avant la prochaine élection connue aux États-Unis (Wikidata)",
+        "date": "2027-01-02",
+        "valeur": 304.0,
+        "age_jours": 0,
+        "variation": 304.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:elections",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "1 007",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "32",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "83 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2026-12-30",
+   "url": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "media": "mercopress.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Soutien de Javier Milei à l'opération aérienne américaine contre Cuba",
+   "faits": [
+    {
+     "fait": "Lors d'une réception en Floride, Javier Milei a formellement apporté son plein soutien à la frappe aérienne américaine menée contre La Havane.",
+     "chiffre": "",
+     "origine": "MercoPress",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Le président argentin a justifié cette action en affirmant que Cuba constitue une source de déstabilisation et de terreur dans la région.",
+     "chiffre": "",
+     "origine": "Javier Milei",
+     "statut": "relayé (attribué à Javier Milei)"
+    },
+    {
+     "fait": "L'Amérique latine est divisée : le Brésil et le Mexique condamnent l'attaque, tandis que la Colombie et le Salvador s'y rallient.",
+     "chiffre": "",
+     "origine": "MercoPress",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, cette prise de position illustre la politique d'alignement de l'Argentine sur Washington et met en évidence la fracture diplomatique régionale suscitée par l'action militaire américaine.",
+   "compartiments": [
+    "dirigeants-elus:executifs",
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "Le document ne fournit aucune précision sur les cibles exactes ou le bilan matériel et humain de l'attaque.",
+    "L'impact réel de cet alignement sur la revendication argentine concernant les Malouines n'est pas démontré."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "compartiments": [
+     {
+      "compartiment": "dirigeants-elus:executifs",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2027-01-02",
+        "valeur": 7.0,
+        "age_jours": 0,
+        "variation": 0.75,
+        "z": 0.11,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2027-01-01",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": -5.0,
+        "z": -3.37,
+        "anormal": true
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-31",
+        "valeur": 44.0,
+        "age_jours": 2,
+        "variation": -30.0,
+        "z": -0.94,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2026-12-31",
+   "url": "https://www.occrp.org/en/news/head-of-lithuanias-public-broadcaster-ousted-in-questionable-vote",
+   "media": "occrp.org",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Révocation contestée à la tête de la télévision publique lituanienne",
+   "faits": [
+    {
+     "fait": "Le directeur général de LRT, diffuseur public en Lituanie, a été démis de ses fonctions lors d'un vote controversé.",
+     "chiffre": "",
+     "origine": "occrp.org",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Des détracteurs estiment que ce renvoi expose l'indépendance du média à un risque.",
+     "chiffre": "",
+     "origine": "des critiques",
+     "statut": "relayé (attribué à des critiques)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, cette éviction soulève des inquiétudes quant à la préservation de l'indépendance de la radio-télévision publique lituanienne après un vote remis en cause.",
+   "compartiments": [
+    "politique-interieure:procedures",
+    "humain:hierarchie"
+   ],
+   "limites": [
+    "Le texte ne donne aucun détail sur le résultat du vote, ses irrégularités présumées ou l'identité des critiques."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://www.occrp.org/en/news/head-of-lithuanias-public-broadcaster-ousted-in-questionable-vote",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:procedures",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "humain:hierarchie",
+      "series": [
+       {
+        "adaptateur": "elections:US:proche30",
+        "source": "fenêtre de 30 jours avant une élection américaine (le rang est remis en jeu ; Sapolsky : une hiérarchie contestée stresse le haut)",
+        "date": "2027-01-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": -1.0
+       },
+       {
+        "adaptateur": "elections:US",
+        "source": "proximité d'une élection américaine (compte à rebours brut, pour l'état du jour)",
+        "date": "2027-01-02",
+        "valeur": 304.0,
+        "age_jours": 0,
+        "variation": 304.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2026-12-31",
+   "url": "https://therecord.media/spain-football-rfef-cyberattack",
+   "media": "therecord.media",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Piratage informatique de la fédération espagnole de football avant le mercato d'hiver",
+   "faits": [
+    {
+     "fait": "La fédération nationale espagnole de football a rendu publique une cyberattaque ayant visé ses systèmes.",
+     "chiffre": "",
+     "origine": "La fédération nationale espagnole de football",
+     "statut": "relayé (attribué à La fédération nationale espagnole de football)"
+    },
+    {
+     "fait": "L'incident a touché la plateforme informatique servant à enregistrer les joueurs et à délivrer les licences sportives.",
+     "chiffre": "",
+     "origine": "La fédération nationale espagnole de football",
+     "statut": "relayé (attribué à La fédération nationale espagnole de football)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, l'attaque affecte les outils numériques de gestion des joueurs espagnols à l'approche de la période des transferts hivernaux.",
+   "compartiments": [
+    "information-cyber:cyber"
+   ],
+   "limites": [
+    "L'identité des auteurs et la nature exacte de l'attaque ne sont pas précisées.",
+    "Le document n'indique pas si des données ont été volées ou détruites."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://therecord.media/spain-football-rfef-cyberattack",
+    "compartiments": [
+     {
+      "compartiment": "information-cyber:cyber",
+      "series": [
+       {
+        "adaptateur": "webamon:scans",
+        "source": "analyses d'URL suspectes soumises par jour (Webamon, offre gratuite ; comptes seulement)",
+        "date": "2027-01-01",
+        "valeur": 692372.0,
+        "age_jours": 1,
+        "variation": -53436.0,
+        "z": -0.1,
+        "anormal": false
+       },
+       {
+        "adaptateur": "webamon:new_domains",
+        "source": "nouveaux domaines enregistrés par jour (Webamon ; matière première de l'hameçonnage)",
+        "date": "2027-01-01",
+        "valeur": 403079.0,
+        "age_jours": 1,
+        "variation": -95144.0,
+        "z": -0.43,
+        "anormal": false
+       },
+       {
+        "adaptateur": "cyber_kev",
+        "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+        "date": "2027-01-02",
+        "valeur": 0.0,
+        "age_jours": 0,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-02",
+   "url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+   "media": "thehindu.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Opération conjointe des États-Unis et d'Israël contre l'Iran",
+   "faits": [
+    {
+     "fait": "Les États-Unis et Israël ont entamé une action militaire commune ciblant l'Iran, marquant une intensification des hostilités.",
+     "chiffre": "",
+     "origine": "The Hindu",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Les objectifs visés ainsi que la portée exacte de ces frappes restent pour le moment inconnus.",
+     "chiffre": "",
+     "origine": "The Hindu",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document rapporte une nouvelle phase d'actions offensives conjointes contre l'Iran, bien que les détails opérationnels demeurent à clarifier.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne fournit aucun détail sur la nature des cibles ou les moyens engagés.",
+    "Aucun bilan sur les conséquences ou les dégâts de ces frappes n'est disponible."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-01",
+   "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Opposition vénézuélienne exige des élections via des manifestations",
+   "faits": [
+    {
+     "fait": "Maria Corina Machado appelle à des protestations le 23 janvier pour réclamer la tenue d’élections présidentielles en 2027.",
+     "chiffre": "23",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "L’interim présidentiel de Delcy Rodriguez n’a toujours pas fixé de calendrier électoral malgré les promesses.",
+     "chiffre": "",
+     "origine": "Al Jazeera",
+     "statut": "vérifié dans la source"
+    }
+   ],
+   "ce_que_ca_change": "Le document souligne une mobilisation de l’opposition pour exiger des élections, alors que le gouvernement intérimaire reste silencieux sur un calendrier. Il mentionne aussi des tensions persistantes entre exigences internes et pressions internationales.",
+   "compartiments": [
+    "politique-interieure:contestation",
+    "politique-interieure:elections"
+   ],
+   "limites": [
+    "Aucune preuve que les manifestations obtiendront gain de cause.",
+    "Le document ne détaille pas les positions des autres acteurs politiques ou internationaux."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:contestation",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:elections",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "23",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-01",
+   "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
+   "media": "globalvoices.org",
+   "classe": "autre",
+   "modele": "mistral/mistral-small-latest",
+   "page_lue": true,
+   "titre": "Le harcèlement en ligne pousse les journalistes femmes à l'autocensure",
+   "faits": [
+    {
+     "fait": "Près d’une femme journaliste sur cinq a reçu des menaces de violence sexuelle selon une enquête de 2020.",
+     "chiffre": "un sur cinq",
+     "origine": "UNESCO et International Center for Journalists (ICFJ)",
+     "statut": "relayé (attribué à UNESCO et International Center for Journalists (ICFJ))"
+    },
+    {
+     "fait": "En 2026, 45 % des femmes journalistes interrogées ont déclaré s’autocensurer sur les réseaux sociaux à cause des violences en ligne.",
+     "chiffre": "45 %",
+     "origine": "rapport UN Women, UNESCO et ICFJ",
+     "statut": "relayé (attribué à rapport UN Women, UNESCO et ICFJ)"
+    },
+    {
+     "fait": "Plus d’une femme journaliste sur cinq a évité certains sujets de reportage pour limiter les risques de harcèlement.",
+     "chiffre": "plus d’une sur cinq",
+     "origine": "étude ICFJ 2024",
+     "statut": "relayé (attribué à étude ICFJ 2024)"
+    }
+   ],
+   "ce_que_ca_change": "Le document montre que le harcèlement en ligne influence le choix des sujets couverts par les journalistes femmes et réduit leur engagement public. Il souligne aussi l’impact sur l’accès à l’information pour le public.",
+   "compartiments": [],
+   "limites": [
+    "Aucune donnée chiffrée sur le harcèlement des journalistes hommes n’est comparée directement.",
+    "Le document ne précise pas si les menaces ont conduit à des abandons de carrière."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "45 %",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-02",
+   "url": "https://www.dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
+   "media": "dawn.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Intempéries et routes bloquées dans le nord du Pakistan",
+   "faits": [
+    {
+     "fait": "Des avalanches et des éboulements bloquent de nouveau l'autoroute du Karakoram, immobilisant de nombreux voyageurs par des températures glaciales.",
+     "chiffre": "",
+     "origine": "Police de Gilgit-Baltistan",
+     "statut": "relayé (attribué à Police de Gilgit-Baltistan)"
+    },
+    {
+     "fait": "Le district d'Astore est particulièrement touché avec dix pieds de neige par endroits et au moins dix villages totalement isolés.",
+     "chiffre": "10",
+     "origine": "dawn.com",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "Les prévisions météorologiques annoncent de fortes rafales et des précipitations neigeuses continues entre le 2 et le 6 janvier.",
+     "chiffre": "",
+     "origine": "Département météorologique",
+     "statut": "relayé (attribué à Département météorologique)"
+    }
+   ],
+   "ce_que_ca_change": "D'après le document, la persistance du mauvais temps aggrave les pénuries de vivres et d'électricité dans les zones reculées, contraignant les autorités à restreindre les déplacements et à organiser des secours d'urgence par hélicoptère.",
+   "compartiments": [],
+   "limites": [
+    "Le document ne fournit pas de bilan chiffré des personnes bloquées.",
+    "Aucune date précise n'est avancée quant au rétablissement complet des axes routiers et des liaisons aériennes."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://www.dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "10",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-01",
+   "url": "https://ukdefencejournal.org.uk/us-and-israel-launch-fresh-strikes-across-iran/",
+   "media": "ukdefencejournal.org.uk",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Frappes conjointes signalées des États-Unis et d'Israël en Iran",
+   "faits": [
+    {
+     "fait": "Des déflagrations sont survenues à Téhéran et dans au moins sept autres agglomérations iraniennes le soir du Nouvel An.",
+     "chiffre": "seven",
+     "origine": "ukdefencejournal.org.uk",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Des représentants des États-Unis et d'Israël ont indiqué à des médias que leurs deux pays avaient exécuté ces attaques.",
+     "chiffre": "",
+     "origine": "Des responsables américains et israéliens",
+     "statut": "relayé (attribué à Des responsables américains et israéliens)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, Washington et Tel-Aviv ont mené une opération militaire coordonnée visant simultanément plusieurs villes sur le sol iranien.",
+   "compartiments": [],
+   "limites": [
+    "La nature précise des cibles, les armements utilisés et l'évaluation des dégâts ou des victimes ne sont pas précisés."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://ukdefencejournal.org.uk/us-and-israel-launch-fresh-strikes-across-iran/",
+    "compartiments": [],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-01",
+   "url": "https://meduza.io/en/slides/russia-rang-in-2027-with-higher-taxes-costlier-iphones-a-ban-on-telegram-ads-and-a-central-bank-that-reports-suspicious-transfers-to-the-tax-authorities",
+   "media": "meduza.io",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Entrée en vigueur de hausses fiscales et de nouvelles restrictions en Russie",
+   "faits": [
+    {
+     "fait": "Les commandes passées par des particuliers sur des sites marchands situés hors de l'Union économique eurasiatique subissent désormais une TVA.",
+     "chiffre": "22 %",
+     "origine": "Meduza",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "La banque centrale transmet à l'administration fiscale les données de comptes présentant des indices d'activités commerciales non déclarées.",
+     "chiffre": "",
+     "origine": "Meduza",
+     "statut": "vérifié dans la source"
+    },
+    {
+     "fait": "La diffusion de publicités sur Telegram et YouTube devient interdite, sous peine d'amendes pouvant atteindre un montant substantiel pour les entreprises.",
+     "chiffre": "500 000 roubles",
+     "origine": "Service fédéral antimonopole",
+     "statut": "relayé (attribué à Service fédéral antimonopole)"
+    }
+   ],
+   "ce_que_ca_change": "Selon Meduza, ces réformes alourdissent la pression financière sur les ménages, renforcent la surveillance des transactions financières privées et menacent la pérennité du secteur publicitaire sur les réseaux sociaux.",
+   "compartiments": [
+    "politique-interieure:gouvernement",
+    "inflation-mondiale:prix_conso"
+   ],
+   "limites": [
+    "Le document ne précise pas l'impact économique réel de l'interdiction publicitaire sur Telegram.",
+    "L'article est daté du 1er janvier 2027 et anticipe des mesures sans fournir de bilan effectif d'application."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://meduza.io/en/slides/russia-rang-in-2027-with-higher-taxes-costlier-iphones-a-ban-on-telegram-ads-and-a-central-bank-that-reports-suspicious-transfers-to-the-tax-authorities",
+    "compartiments": [
+     {
+      "compartiment": "politique-interieure:gouvernement",
+      "series": [],
+      "attention": []
+     },
+     {
+      "compartiment": "inflation-mondiale:prix_conso",
+      "series": [
+       {
+        "adaptateur": "fred:CPIAUCSL:var12",
+        "source": "indice des prix américain (FRED)",
+        "date": "2026-11-01",
+        "valeur": 3.7325,
+        "age_jours": 62,
+        "variation": -0.34809999999999963,
+        "z": -1.17,
+        "anormal": false
+       },
+       {
+        "adaptateur": "nowcast:variation_mensuelle:CPI",
+        "source": "prévision immédiate de l'inflation (Réserve fédérale de Cleveland)",
+        "date": "2027-01-01",
+        "valeur": 0.0,
+        "age_jours": 1,
+        "variation": 0.0
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "22 %",
+      "verdict": "non recoupable"
+     },
+     {
+      "chiffre": "500 000 roubles",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-02",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3380102/cyclist-fatally-struck-crane-truck-tsing-yi-industrial-area",
+   "media": "scmp.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Décès d'un cycliste percuté par un camion-grue à Tsing Yi",
+   "faits": [
+    {
+     "fait": "Un cycliste a perdu la vie après avoir été heurté puis écrasé par un camion-grue lourd à Hong Kong.",
+     "chiffre": "",
+     "origine": "scmp.com",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Les services de police ont reçu le signalement de cet accident de la route samedi aux alentours de 8 h 15.",
+     "chiffre": "8.15am",
+     "origine": "la police",
+     "statut": "relayé (attribué à la police)"
+    },
+    {
+     "fait": "Le drame est survenu sur Sai Tso Wan Road, une zone industrielle regroupant notamment des entrepôts logistiques et un dépôt pétrolier.",
+     "chiffre": "",
+     "origine": "la police",
+     "statut": "relayé (attribué à la police)"
+    }
+   ],
+   "ce_que_ca_change": "Le document fait état d'un accident mortel de la circulation impliquant un poids lourd et un cycliste dans une zone industrielle hongkongaise.",
+   "compartiments": [],
+   "limites": [
+    "Le texte est incomplet et s'interrompt avant de préciser l'état final mentionné pour la victime.",
+    "Les causes précises de l'accident et les éventuelles suites judiciaires ne sont pas indiquées."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3380102/cyclist-fatally-struck-crane-truck-tsing-yi-industrial-area",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "8.15am",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-02",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "media": "aljazeera.com",
+   "classe": "primaire",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Déclaration de Donald Trump sur le sort du guide suprême iranien",
+   "faits": [
+    {
+     "fait": "Selon Donald Trump, le guide suprême iranien pourrait avoir perdu la vie à la suite d'une frappe militaire américaine.",
+     "chiffre": "",
+     "origine": "Donald Trump",
+     "statut": "relayé (attribué à Donald Trump)"
+    }
+   ],
+   "ce_que_ca_change": "Le document fait état d'une hypothèse formulée par Donald Trump quant à la mort éventuelle du dirigeant iranien après une opération américaine.",
+   "compartiments": [
+    "guerre-levant:iran",
+    "politique-americaine:executif"
+   ],
+   "limites": [
+    "Le document ne fournit aucune confirmation matérielle ni preuve du décès annoncé.",
+    "Aucun détail n'est précisé concernant la nature, la date ou le lieu de la frappe évoquée."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+    "compartiments": [
+     {
+      "compartiment": "guerre-levant:iran",
+      "series": [
+       {
+        "adaptateur": "gestes:IRN:ISR",
+        "source": "nombre de gestes de l'Iran envers Israël (GDELT)",
+        "date": "2026-12-21",
+        "valeur": 11.0,
+        "age_jours": 12,
+        "variation": 9.0,
+        "z": 3.04,
+        "anormal": true
+       },
+       {
+        "adaptateur": "ooni:IR",
+        "source": "coupures et censure d'internet en Iran (OONI)",
+        "date": "2026-12-31",
+        "valeur": 0.2799227799227799,
+        "age_jours": 2,
+        "variation": 0.16966636966636967,
+        "z": 6.36,
+        "anormal": true
+       },
+       {
+        "adaptateur": "paire:IL:IR:force",
+        "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
+        "date": "2026-12-31",
+        "valeur": 4.0,
+        "age_jours": 2,
+        "variation": 4.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-americaine:executif",
+      "series": [
+       {
+        "adaptateur": "avions:US",
+        "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+        "date": "2027-01-02",
+        "valeur": 7.0,
+        "age_jours": 0,
+        "variation": 0.75,
+        "z": 0.11,
+        "anormal": false
+       },
+       {
+        "adaptateur": "tfr:SECURITY",
+        "source": "interdictions de survol de sécurité créées par jour (FAA)",
+        "date": "2027-01-01",
+        "valeur": 1.0,
+        "age_jours": 1,
+        "variation": -5.0,
+        "z": -3.37,
+        "anormal": true
+       },
+       {
+        "adaptateur": "federal_register",
+        "source": "textes déposés en inspection publique au Federal Register par jour",
+        "date": "2026-12-31",
+        "valeur": 44.0,
+        "age_jours": 2,
+        "variation": -30.0,
+        "z": -0.94,
+        "anormal": false
+       }
+      ],
+      "attention": []
+     }
+    ],
+    "chiffres": []
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-02",
+   "url": "https://tass.com/world/2244193",
+   "media": "tass.com",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Des élus démocrates préparent la destitution de Donald Trump après des frappes en Iran",
+   "faits": [
+    {
+     "fait": "L'élu Ro Khanna rédige des chefs d'accusation pour engager une procédure de destitution contre le président américain Donald Trump.",
+     "chiffre": "",
+     "origine": "Ro Khanna",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "La représentante élue Angela Gonzalez-Torres doit soumettre formellement cette proposition de destitution le 3 janvier.",
+     "chiffre": "3",
+     "origine": "Ro Khanna",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    },
+    {
+     "fait": "Les parlementaires demandent également la suppression intégrale des budgets destinés à déclencher de nouveaux conflits armés.",
+     "chiffre": "",
+     "origine": "Ro Khanna",
+     "statut": "affirmé par un média d'État (TASS, agence d'État russe)"
+    }
+   ],
+   "ce_que_ca_change": "Selon le document, des membres démocrates du Congrès tentent d'activer le mécanisme constitutionnel de destitution pour contester la politique militaire de Donald Trump.",
+   "compartiments": [
+    "politique-americaine:congres",
+    "politique-interieure:procedures"
+   ],
+   "limites": [
+    "Le document ne mentionne pas le niveau de soutien réel de cette initiative parmi les autres parlementaires.",
+    "Le texte précis des articles d'accusation n'est pas détaillé."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://tass.com/world/2244193",
+    "compartiments": [
+     {
+      "compartiment": "politique-americaine:congres",
+      "series": [
+       {
+        "adaptateur": "congres",
+        "source": "réunions de commission du Congrès par date prévue",
+        "date": "2026-12-23",
+        "valeur": 5.0,
+        "age_jours": 10,
+        "variation": 5.0
+       }
+      ],
+      "attention": []
+     },
+     {
+      "compartiment": "politique-interieure:procedures",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "3",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": null,
+   "url": "https://lefaso.net/Cuba-Apres-une-frappe-americaine-La-Havane-menace-de-riposter-a-toute-nouvelle",
+   "media": "lefaso.net",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": true,
+   "titre": "Cuba : La Havane accuse les États-Unis d'une frappe aérienne et menace de riposter",
+   "faits": [
+    {
+     "fait": "Cuba affirme qu'un raid aérien américain a touché une installation militaire sur son sol, provoquant des dégâts et un blessé.",
+     "chiffre": "1",
+     "origine": "Le gouvernement cubain",
+     "statut": "relayé (attribué à Le gouvernement cubain)"
+    },
+    {
+     "fait": "Les forces armées cubaines ont été placées en alerte opérationnelle et promettent une réplique armée à toute nouvelle agression.",
+     "chiffre": "",
+     "origine": "Le gouvernement cubain",
+     "statut": "relayé (attribué à Le gouvernement cubain)"
+    },
+    {
+     "fait": "Les autorités de La Havane réfutent concevoir ou posséder des armements offensifs destinés à viser le territoire américain.",
+     "chiffre": "",
+     "origine": "Le gouvernement cubain",
+     "statut": "relayé (attribué à Le gouvernement cubain)"
+    }
+   ],
+   "ce_que_ca_change": "Le document fait état d'une vive détérioration des relations entre Cuba et les États-Unis, La Havane préparant ses troupes à une riposte tout en interpellant les Nations unies.",
+   "compartiments": [],
+   "limites": [
+    "La réaction ou la confirmation officielle de l'armée et du gouvernement américains n'est pas mentionnée.",
+    "L'ampleur précise des dégâts matériels occasionnés sur le site n'est pas détaillée."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://lefaso.net/Cuba-Apres-une-frappe-americaine-La-Havane-menace-de-riposter-a-toute-nouvelle",
+    "compartiments": [],
+    "chiffres": [
+     {
+      "chiffre": "1",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "publie": "2027-01-01",
+   "url": "https://legrandcontinent.eu/fr/2027/01/01/lindispensable-calendrier-geopolitique-2027/",
+   "media": "legrandcontinent.eu",
+   "classe": "autre",
+   "modele": "gemini/gemini-flash-latest",
+   "page_lue": false,
+   "titre": "Calendrier des événements géopolitiques annoncés pour 2027",
+   "faits": [
+    {
+     "fait": "La COP32 est programmée à Addis-Abeba au cours de l'année 2027.",
+     "chiffre": "2027",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    },
+    {
+     "fait": "Le Parti communiste chinois prévoit la tenue de son vingt-et-unième congrès cette même année.",
+     "chiffre": "XXIe",
+     "origine": "Le Grand Continent",
+     "statut": "affirmé par le média (résumé du flux)"
+    }
+   ],
+   "ce_que_ca_change": "Le document recense ces échéances pour offrir une visibilité sur les reconfigurations internationales prévues pour 2027.",
+   "compartiments": [
+    "partis-politiques:partis_uniques"
+   ],
+   "limites": [
+    "Les dates précises de ces sommets ne sont pas spécifiées.",
+    "Le contenu des autres échéances mentionnées n'est pas détaillé dans l'extrait."
+   ],
+   "recoupement": {
+    "jour": "2027-01-02",
+    "url": "https://legrandcontinent.eu/fr/2027/01/01/lindispensable-calendrier-geopolitique-2027/",
+    "compartiments": [
+     {
+      "compartiment": "partis-politiques:partis_uniques",
+      "series": [],
+      "attention": []
+     }
+    ],
+    "chiffres": [
+     {
+      "chiffre": "2027",
+      "verdict": "non recoupable"
+     }
+    ]
+   }
+  },
   {
    "jour": "2027-01-01",
    "publie": "2026-12-31",
@@ -175,20 +1221,20 @@
         "adaptateur": "avions:US",
         "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
         "date": "2027-01-01",
-        "valeur": 6.0,
+        "valeur": 6.25,
         "age_jours": 0,
-        "variation": -9.25,
+        "variation": -9.0,
         "z": -0.21,
         "anormal": false
        },
        {
         "adaptateur": "tfr:SECURITY",
         "source": "interdictions de survol de sécurité créées par jour (FAA)",
-        "date": "2026-12-31",
-        "valeur": 6.0,
-        "age_jours": 1,
-        "variation": 4.0,
-        "z": 2.7,
+        "date": "2027-01-01",
+        "valeur": 1.0,
+        "age_jours": 0,
+        "variation": -5.0,
+        "z": -3.37,
         "anormal": true
        },
        {
@@ -277,31 +1323,31 @@
        {
         "adaptateur": "manifestations:US",
         "source": "manifestations aux États-Unis (GDELT)",
-        "date": "2026-12-30",
-        "valeur": 268.0,
-        "age_jours": 2,
-        "variation": -161.0,
-        "z": -2.38,
-        "anormal": true
+        "date": "2026-12-31",
+        "valeur": 212.0,
+        "age_jours": 1,
+        "variation": -56.0,
+        "z": -0.84,
+        "anormal": false
        },
        {
         "adaptateur": "manifestations:IL",
         "source": "manifestations en Israël (GDELT)",
-        "date": "2026-12-30",
-        "valeur": 53.0,
-        "age_jours": 2,
-        "variation": 2.0,
-        "z": 0.07,
+        "date": "2026-12-31",
+        "valeur": 51.0,
+        "age_jours": 1,
+        "variation": -2.0,
+        "z": -0.07,
         "anormal": false
        },
        {
         "adaptateur": "hostilites:UA",
         "source": "hostilités en Ukraine (GDELT)",
-        "date": "2026-12-30",
-        "valeur": 84.0,
-        "age_jours": 2,
-        "variation": 34.0,
-        "z": 1.39,
+        "date": "2026-12-31",
+        "valeur": 82.0,
+        "age_jours": 1,
+        "variation": -2.0,
+        "z": -0.04,
         "anormal": false
        }
       ],
@@ -683,10 +1729,10 @@
         "adaptateur": "paire_mois:RU:UA:conflit",
         "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
         "date": "2026-12-01",
-        "valeur": 9767.0,
+        "valeur": 10102.0,
         "age_jours": 31,
-        "variation": 327.0,
-        "z": 0.23,
+        "variation": 662.0,
+        "z": 0.32,
         "anormal": false
        }
       ],

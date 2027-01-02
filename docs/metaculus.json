@@ -1,36 +1,36 @@
 {
- "genere_le": "2027-01-01T19:20+00:00",
+ "genere_le": "2027-01-02T07:20+00:00",
  "stats": {
   "questions": 332,
   "binaires": 132,
-  "ouvertes": 131,
-  "a_relever": 17,
-  "resolues": 184,
-  "resolues_binaires": 77,
-  "taux_reussite": 0.558,
-  "brier_moyen": 0.286,
-  "score_reference_moyen": -16.913,
+  "ouvertes": 82,
+  "a_relever": 55,
+  "resolues": 195,
+  "resolues_binaires": 82,
+  "taux_reussite": 0.573,
+  "brier_moyen": 0.275,
+  "score_reference_moyen": -12.837,
   "avec_brique": 7,
   "source_prevision": "valeur réellement postée (valeur_postee.py)",
-  "prochaine_echeance": "2027-01-01",
+  "prochaine_echeance": "2027-01-03",
   "calibration": [
    {
     "tranche": "0-20 %",
-    "n": 19,
-    "prevision_moyenne": 0.125,
-    "part_oui": 0.474
+    "n": 22,
+    "prevision_moyenne": 0.124,
+    "part_oui": 0.409
    },
    {
     "tranche": "20-40 %",
-    "n": 37,
-    "prevision_moyenne": 0.284,
-    "part_oui": 0.432
+    "n": 38,
+    "prevision_moyenne": 0.287,
+    "part_oui": 0.421
    },
    {
     "tranche": "40-60 %",
-    "n": 11,
-    "prevision_moyenne": 0.435,
-    "part_oui": 0.364
+    "n": 12,
+    "prevision_moyenne": 0.434,
+    "part_oui": 0.417
    },
    {
     "tranche": "60-80 %",
@@ -87,14 +87,14 @@
   },
   "par_brique": {
    "sans brique (prévision du bot)": {
-    "n": 73,
-    "taux_reussite": 0.562,
-    "score_reference_moyen": -14.278
+    "n": 77,
+    "taux_reussite": 0.571,
+    "score_reference_moyen": -11.292
    },
    "accords (guerres, rencontres, justice…)": {
-    "n": 2,
-    "taux_reussite": 0.5,
-    "score_reference_moyen": -133.95
+    "n": 3,
+    "taux_reussite": 0.667,
+    "score_reference_moyen": -63.667
    },
    "escalade": {
     "n": 2,
@@ -4746,7 +4746,8 @@
    "echeance": "2026-12-31",
    "prevision_texte": "médiane ≈ 2.8",
    "date_prevision": "2026-11-28",
-   "statut": "échéance passée, issue à relever"
+   "statut": "résolue",
+   "issue": "above_upper_bound"
   },
   {
    "id": "47081",
@@ -4822,7 +4823,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 3",
    "date_prevision": "2026-11-04",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "43325",
@@ -4834,38 +4835,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ -21.7",
    "date_prevision": "2026-11-04",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-25",
-     "titre": "Le président iranien rejette les accusations de cyberattaques françaises lors d'un appel avec Macron",
-     "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Cessez-le-feu de Noël en Ukraine : trêve fragile maintenue malgré des accusations mutuelles",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Trump espère le respect d’un cessez-le-feu entre la Russie et l’Ukraine",
-     "url": "https://tass.com/world/2240935"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Le Pentagone fait appel au secteur privé pour renforcer ses capacités cyber offensives",
-     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
-    }
-   ],
-   "briefs_compartiments": [
-    "dirigeants-elus:executifs",
-    "politique-americaine:executif"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "43329",
@@ -4894,37 +4864,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.03,
    "date_prevision": "2026-11-04",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-25",
-     "titre": "Le président iranien rejette les accusations de cyberattaques françaises lors d'un appel avec Macron",
-     "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Cessez-le-feu de Noël en Ukraine : trêve fragile maintenue malgré des accusations mutuelles",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Trump espère le respect d’un cessez-le-feu entre la Russie et l’Ukraine",
-     "url": "https://tass.com/world/2240935"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Putin says Christmas ceasefire with Ukraine is 'generally' holding and denies receiving proposal to combine three short holiday truces into one",
-     "url": "https://meduza.io/en/news/2026/12/24/putin-says-christmas-ceasefire-with-ukraine-is-generally-holding-and-denies-receiving-proposal-to-combine-three-short-holiday-truces-into-one"
-    }
-   ],
-   "briefs_compartiments": [
-    "dirigeants-elus:executifs"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46505",
@@ -4936,7 +4876,8 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 4",
    "date_prevision": "2026-12-02",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "0.0"
   },
   {
    "id": "46887",
@@ -4948,7 +4889,8 @@
    "echeance": "2027-01-01",
    "prevision_texte": "Medium (55%)",
    "date_prevision": "2026-11-21",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "Medium"
   },
   {
    "id": "46889",
@@ -4965,38 +4907,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.1,
    "date_prevision": "2026-11-23",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-28",
-     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
-     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
-     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "La Cour suprême pakistanaise encadre la preuve numérique face à l'IA",
-     "url": "https://www.dawn.com/news/2054506/supreme-court-ruling-sets-safeguards-under-silent-witness-doctrine"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "L’EFF plaide pour une IA encadrée par le public et les droits fondamentaux",
-     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "Ruée d'entreprises non technologiques chinoises vers les centres de données d'IA",
-     "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:attentes",
-    "sciences-techniques:ia"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46890",
@@ -5008,7 +4919,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "246-295 (54%)",
    "date_prevision": "2026-11-23",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46891",
@@ -5025,7 +4936,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.28,
    "date_prevision": "2026-11-24",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46892",
@@ -5042,40 +4953,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.09,
    "date_prevision": "2026-11-24",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-25",
-     "titre": "Kicillof et Milei à égalité statistique pour 2027 selon un sondage Zentrix",
-     "url": "https://en.mercopress.com/2026/12/24/kicillof-and-milei-in-statistical-tie-ahead-of-2027-zentrix-poll-finds?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    },
-    {
-     "jour": "2026-12-26",
-     "titre": "Positionnement de Dejan Soskic sur l'adhésion de la Serbie à l'UE",
-     "url": "https://tass.com/world/2241443"
-    },
-    {
-     "jour": "2026-12-28",
-     "titre": "Trump ne bloque pas une loi sur les exportations de puces d'IA malgré son refus de la signer",
-     "url": "https://fr.hespress.com/502041-donald-trump-refuse-de-signer-la-loi-restreignant-les-exportations-de-puces-dia-mais-ne-sy-opposera-pas-a-son-entrer-en-vigueur.html"
-    },
-    {
-     "jour": "2026-12-28",
-     "titre": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
-     "url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "Nigeria : incertitude sur la candidature d'Atiku Abubakar à 3 semaines de la présidentielle",
-     "url": "https://fr.allafrica.com/stories/202612280156.html"
-    }
-   ],
-   "briefs_compartiments": [
-    "calendriers-echeances:elections",
-    "elections-amerique-latine:scrutins",
-    "politique-americaine:congres",
-    "politique-interieure:elections"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46893",
@@ -5092,7 +4970,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.13,
    "date_prevision": "2026-11-24",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46894",
@@ -5104,7 +4982,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 4 190",
    "date_prevision": "2026-11-24",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46895",
@@ -5116,7 +4994,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 7.6",
    "date_prevision": "2026-11-24",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "46896",
@@ -5133,23 +5011,17 @@
    "echeance": "2027-01-01",
    "prevision": 0.1479,
    "date_prevision": "2026-11-25",
-   "statut": "ouverte",
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0219,
+   "score_reference": 76.9,
    "brique": {
     "brique": "accords (guerres, rencontres, justice…)",
     "p_bot": 0.28,
     "p_poste": 0.24119518403167584,
     "le": "2026-11-25"
-   },
-   "briefs": [
-    {
-     "jour": "2026-12-30",
-     "titre": "L'Europe face à l'escalade de la guerre informationnelle russe",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/"
-    }
-   ],
-   "briefs_compartiments": [
-    "union-europeenne:institutions"
-   ]
+   }
   },
   {
    "id": "47008",
@@ -5218,7 +5090,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.55,
    "date_prevision": "2026-11-29",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47018",
@@ -5230,23 +5102,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ -53",
    "date_prevision": "2026-11-29",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-27",
-     "titre": "Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes",
-     "url": "https://www.dawn.com/news/2054080/heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "Australie du Sud : alerte maximale aux feux de brousse",
-     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss"
-    }
-   ],
-   "briefs_compartiments": [
-    "climat-extremes:atmosphere",
-    "climat-extremes:tendance"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47019",
@@ -5258,7 +5114,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "Lucas Pinheiro Braathen (49%)",
    "date_prevision": "2026-11-29",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47020",
@@ -5270,7 +5126,8 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 15",
    "date_prevision": "2026-11-29",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "4.0"
   },
   {
    "id": "47021",
@@ -5282,7 +5139,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "Zero (68%)",
    "date_prevision": "2026-11-30",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47022",
@@ -5299,45 +5156,13 @@
    "echeance": "2027-01-01",
    "prevision": 0.18,
    "date_prevision": "2026-11-30",
-   "statut": "ouverte",
+   "statut": "échéance passée, issue à relever",
    "brique": {
     "brique": "escalade",
     "p_bot": 0.18,
     "p_poste": 0.19931335060437913,
     "le": "2026-11-30"
-   },
-   "briefs": [
-    {
-     "jour": "2026-12-25",
-     "titre": "Commandement militaire en Libye orientale transféré au fils de Khalifa Haftar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Report says strikes target Kataeb Hezbollah stronghold in Iraq",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/sources-close-kataeb-hezbollah-report-drone-strikes-inside-iraqi"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Russia’s 2026 in Photos",
-     "url": "https://www.themoscowtimes.com/2026/12/24/russias-2026-in-photos-a812388"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Two attacks by Ukrainian army recorded in DPR during Christmas truce",
-     "url": "https://tass.com/emergencies/2240927"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "At least three people killed in airstrike on central Iraq — news outlet",
-     "url": "https://tass.com/emergencies/2240911"
-    }
-   ],
-   "briefs_compartiments": [
-    "militaire:doctrines",
-    "militaire:forces",
-    "militaire:technologies"
-   ]
+   }
   },
   {
    "id": "47023",
@@ -5349,38 +5174,8 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ -21",
    "date_prevision": "2026-12-01",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-25",
-     "titre": "Le président iranien rejette les accusations de cyberattaques françaises lors d'un appel avec Macron",
-     "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Cessez-le-feu de Noël en Ukraine : trêve fragile maintenue malgré des accusations mutuelles",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Trump espère le respect d’un cessez-le-feu entre la Russie et l’Ukraine",
-     "url": "https://tass.com/world/2240935"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Le Pentagone fait appel au secteur privé pour renforcer ses capacités cyber offensives",
-     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
-    }
-   ],
-   "briefs_compartiments": [
-    "dirigeants-elus:executifs",
-    "politique-americaine:executif"
-   ]
+   "statut": "résolue",
+   "issue": "-29.3"
   },
   {
    "id": "47024",
@@ -5397,7 +5192,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.35,
    "date_prevision": "2026-12-01",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47025",
@@ -5414,7 +5209,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.27,
    "date_prevision": "2026-12-02",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47028",
@@ -5431,37 +5226,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.15,
    "date_prevision": "2026-11-29",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-25",
-     "titre": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
-     "url": "https://www.dawn.com/news/2053490/ppp-has-no-issues-with-devolution-of-power-will-extend-cooperation-for-govts-consensus-efforts-bilawal"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Rs857.8m agreement signed to bolster disaster resilience in GB, KP",
-     "url": "https://www.dawn.com/news/2053506/rs8578m-agreement-signed-to-bolster-disaster-resilience-in-gb-kp"
-    },
-    {
-     "jour": "2026-12-26",
-     "titre": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says"
-    },
-    {
-     "jour": "2026-12-27",
-     "titre": "President signs 4 bills into law, including one creating authority to develop federal properties",
-     "url": "https://www.dawn.com/news/2053923/president-signs-4-bills-into-law-including-one-creating-authority-to-develop-federal-properties"
-    },
-    {
-     "jour": "2026-12-27",
-     "titre": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
-     "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece"
-    }
-   ],
-   "briefs_compartiments": [
-    "politique-interieure:gouvernement"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47063",
@@ -5519,28 +5284,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "Three or Four (55%)",
    "date_prevision": "2026-12-07",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-27",
-     "titre": "Premières images du satellite espion Gen-3 de BlackSky",
-     "url": "https://ukdefencejournal.org.uk/blackskys-latest-spy-satellite-returns-first-images/"
-    },
-    {
-     "jour": "2026-12-27",
-     "titre": "ICEYE aims for launch autonomy with €2bn Avio deal",
-     "url": "https://defence24.com/industry/iceye-aims-for-launch-autonomy-with-eur2bn-avio-deal"
-    },
-    {
-     "jour": "2026-12-31",
-     "titre": "Nouvelle stratégie spatiale américaine : ambitions et incertitudes budgétaires",
-     "url": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:recherche",
-    "soleil-espace:satellites"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47083",
@@ -5598,7 +5342,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 1 042",
    "date_prevision": "2026-12-08",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47085",
@@ -5610,39 +5354,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "Anthropic (45%)",
    "date_prevision": "2026-12-08",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-28",
-     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
-     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
-    },
-    {
-     "jour": "2026-12-27",
-     "titre": "ICEYE aims for launch autonomy with €2bn Avio deal",
-     "url": "https://defence24.com/industry/iceye-aims-for-launch-autonomy-with-eur2bn-avio-deal"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
-     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "La Cour suprême pakistanaise encadre la preuve numérique face à l'IA",
-     "url": "https://www.dawn.com/news/2054506/supreme-court-ruling-sets-safeguards-under-silent-witness-doctrine"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "L’EFF plaide pour une IA encadrée par le public et les droits fondamentaux",
-     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:attentes",
-    "sciences-techniques:ia",
-    "sciences-techniques:recherche"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47086",
@@ -5659,7 +5371,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.1,
    "date_prevision": "2026-12-09",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47087",
@@ -5689,7 +5401,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.1863,
    "date_prevision": "2026-12-09",
-   "statut": "ouverte",
+   "statut": "échéance passée, issue à relever",
    "brique": {
     "brique": "accords (guerres, rencontres, justice…)",
     "p_bot": 0.15,
@@ -5804,28 +5516,11 @@
    "echeance": "2027-01-01",
    "prevision": 0.39,
    "date_prevision": "2026-12-10",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-26",
-     "titre": "Positionnement de Dejan Soskic sur l'adhésion de la Serbie à l'UE",
-     "url": "https://tass.com/world/2241443"
-    },
-    {
-     "jour": "2026-12-28",
-     "titre": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
-     "url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "Nigeria : incertitude sur la candidature d'Atiku Abubakar à 3 semaines de la présidentielle",
-     "url": "https://fr.allafrica.com/stories/202612280156.html"
-    }
-   ],
-   "briefs_compartiments": [
-    "calendriers-echeances:elections",
-    "politique-interieure:elections"
-   ]
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.1521,
+   "score_reference": 28.7
   },
   {
    "id": "47194",
@@ -5837,7 +5532,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "Lana Nusseibeh (41%)",
    "date_prevision": "2026-12-10",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47202",
@@ -5849,7 +5544,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 2.5",
    "date_prevision": "2026-12-14",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47203",
@@ -5866,37 +5561,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.47,
    "date_prevision": "2026-12-15",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-25",
-     "titre": "Le président iranien rejette les accusations de cyberattaques françaises lors d'un appel avec Macron",
-     "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Cessez-le-feu de Noël en Ukraine : trêve fragile maintenue malgré des accusations mutuelles",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Trump espère le respect d’un cessez-le-feu entre la Russie et l’Ukraine",
-     "url": "https://tass.com/world/2240935"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Putin says Christmas ceasefire with Ukraine is 'generally' holding and denies receiving proposal to combine three short holiday truces into one",
-     "url": "https://meduza.io/en/news/2026/12/24/putin-says-christmas-ceasefire-with-ukraine-is-generally-holding-and-denies-receiving-proposal-to-combine-three-short-holiday-truces-into-one"
-    }
-   ],
-   "briefs_compartiments": [
-    "dirigeants-elus:executifs"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47204",
@@ -5908,38 +5573,8 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 13.5",
    "date_prevision": "2026-12-15",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-28",
-     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
-     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
-     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "La Cour suprême pakistanaise encadre la preuve numérique face à l'IA",
-     "url": "https://www.dawn.com/news/2054506/supreme-court-ruling-sets-safeguards-under-silent-witness-doctrine"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "L’EFF plaide pour une IA encadrée par le public et les droits fondamentaux",
-     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "Ruée d'entreprises non technologiques chinoises vers les centres de données d'IA",
-     "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:attentes",
-    "sciences-techniques:ia"
-   ]
+   "statut": "résolue",
+   "issue": "15.8"
   },
   {
    "id": "47220",
@@ -6002,7 +5637,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.36,
    "date_prevision": "2026-12-19",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47296",
@@ -6014,38 +5649,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 116",
    "date_prevision": "2026-12-19",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-28",
-     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
-     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
-     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "La Cour suprême pakistanaise encadre la preuve numérique face à l'IA",
-     "url": "https://www.dawn.com/news/2054506/supreme-court-ruling-sets-safeguards-under-silent-witness-doctrine"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "L’EFF plaide pour une IA encadrée par le public et les droits fondamentaux",
-     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "Ruée d'entreprises non technologiques chinoises vers les centres de données d'IA",
-     "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:attentes",
-    "sciences-techniques:ia"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47297",
@@ -6108,17 +5712,11 @@
    "echeance": "2027-01-01",
    "prevision": 0.14,
    "date_prevision": "2026-12-20",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-29",
-     "titre": "Ruée d'entreprises non technologiques chinoises vers les centres de données d'IA",
-     "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:calcul"
-   ]
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0196,
+   "score_reference": 78.2
   },
   {
    "id": "47299",
@@ -6135,38 +5733,7 @@
    "echeance": "2027-01-01",
    "prevision": 0.22,
    "date_prevision": "2026-12-20",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-28",
-     "titre": "En Serbie, l'IA au service de la contestation démocratique face à la désinformation",
-     "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "L'accélération de l'autonomie chinoise dans les semi-conducteurs en 2026",
-     "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "La Cour suprême pakistanaise encadre la preuve numérique face à l'IA",
-     "url": "https://www.dawn.com/news/2054506/supreme-court-ruling-sets-safeguards-under-silent-witness-doctrine"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "L’EFF plaide pour une IA encadrée par le public et les droits fondamentaux",
-     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us"
-    },
-    {
-     "jour": "2026-12-29",
-     "titre": "Ruée d'entreprises non technologiques chinoises vers les centres de données d'IA",
-     "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:attentes",
-    "sciences-techniques:ia"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47300",
@@ -6183,7 +5750,11 @@
    "echeance": "2027-01-01",
    "prevision": 0.06,
    "date_prevision": "2026-12-21",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "non",
+   "reussite": true,
+   "brier": 0.0036,
+   "score_reference": 91.1
   },
   {
    "id": "47301",
@@ -6195,7 +5766,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 282",
    "date_prevision": "2026-12-21",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47302",
@@ -6207,7 +5778,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "1 (56%)",
    "date_prevision": "2026-12-22",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47418",
@@ -6219,7 +5790,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 0.5",
    "date_prevision": "2026-12-15",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47419",
@@ -6231,7 +5802,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 3.7",
    "date_prevision": "2026-12-18",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47420",
@@ -6243,7 +5814,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 0.9",
    "date_prevision": "2026-12-18",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47421",
@@ -6255,17 +5826,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 6.5",
    "date_prevision": "2026-12-18",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-29",
-     "titre": "Ruée d'entreprises non technologiques chinoises vers les centres de données d'IA",
-     "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:calcul"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47422",
@@ -6277,7 +5838,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 27.8",
    "date_prevision": "2026-12-18",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47423",
@@ -6289,17 +5850,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ -3",
    "date_prevision": "2026-12-18",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2026-12-29",
-     "titre": "Ruée d'entreprises non technologiques chinoises vers les centres de données d'IA",
-     "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-    }
-   ],
-   "briefs_compartiments": [
-    "sciences-techniques:calcul"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47424",
@@ -6311,17 +5862,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ -3",
    "date_prevision": "2026-12-18",
-   "statut": "ouverte",
-   "briefs": [
-    {
-     "jour": "2027-01-01",
-     "titre": "Entrée en vigueur de l'interdiction du GNL russe sous contrat long terme dans l'UE",
-     "url": "https://tass.com/economy/2243501"
-    }
-   ],
-   "briefs_compartiments": [
-    "energie-mondiale:prix"
-   ]
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47425",
@@ -6333,7 +5874,7 @@
    "echeance": "2027-01-01",
    "prevision_texte": "médiane ≈ 4.95",
    "date_prevision": "2026-12-18",
-   "statut": "ouverte"
+   "statut": "échéance passée, issue à relever"
   },
   {
    "id": "47497",
@@ -6350,7 +5891,11 @@
    "echeance": "2027-01-01",
    "prevision": 0.42,
    "date_prevision": "2026-12-24",
-   "statut": "ouverte"
+   "statut": "résolue",
+   "issue": "oui",
+   "reussite": false,
+   "brier": 0.3364,
+   "score_reference": -25.2
   },
   {
    "id": "47504",
@@ -6473,6 +6018,11 @@
      "jour": "2026-12-29",
      "titre": "Réactions latino-américaines divisées après le bombardement américain de La Havane",
      "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2027-01-02",
+     "titre": "Des élus démocrates préparent la destitution de Donald Trump après des frappes en Iran",
+     "url": "https://tass.com/world/2244193"
     }
    ],
    "briefs_compartiments": [
@@ -6490,7 +6040,17 @@
    "echeance": "2027-01-04",
    "prevision_texte": "médiane ≈ 28.1",
    "date_prevision": "2026-12-25",
-   "statut": "ouverte"
+   "statut": "ouverte",
+   "briefs": [
+    {
+     "jour": "2027-01-02",
+     "titre": "Entrée en vigueur de hausses fiscales et de nouvelles restrictions en Russie",
+     "url": "https://meduza.io/en/slides/russia-rang-in-2027-with-higher-taxes-costlier-iphones-a-ban-on-telegram-ads-and-a-central-bank-that-reports-suspicious-transfers-to-the-tax-authorities"
+    }
+   ],
+   "briefs_compartiments": [
+    "inflation-mondiale:prix_conso"
+   ]
   },
   {
    "id": "46897",
@@ -6742,6 +6302,11 @@
      "jour": "2026-12-29",
      "titre": "Réactions latino-américaines divisées après le bombardement américain de La Havane",
      "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "jour": "2027-01-02",
+     "titre": "Des élus démocrates préparent la destitution de Donald Trump après des frappes en Iran",
+     "url": "https://tass.com/world/2244193"
     }
    ],
    "briefs_compartiments": [
@@ -6765,10 +6330,16 @@
      "jour": "2026-12-26",
      "titre": "Résilience des monnaies du Golfe face à un choc économique prolongé",
      "url": "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock/"
+    },
+    {
+     "jour": "2027-01-02",
+     "titre": "Entrée en vigueur de hausses fiscales et de nouvelles restrictions en Russie",
+     "url": "https://meduza.io/en/slides/russia-rang-in-2027-with-higher-taxes-costlier-iphones-a-ban-on-telegram-ads-and-a-central-bank-that-reports-suspicious-transfers-to-the-tax-authorities"
     }
    ],
    "briefs_compartiments": [
-    "inflation-mondiale:monnaies"
+    "inflation-mondiale:monnaies",
+    "inflation-mondiale:prix_conso"
    ]
   },
   {
@@ -7034,11 +6605,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-25",
-     "titre": "Russian–Irish Dual Citizen Sentenced to 6 Years Over ‘Anti-Russian’ Phone Contents",
-     "url": "https://www.themoscowtimes.com/2026/12/24/russian-irish-dual-citizen-sentenced-to-6-years-over-anti-russian-phone-contents-a812612"
-    },
-    {
      "jour": "2026-12-26",
      "titre": "Brésil : démantèlement d'un complot inspiré des protestations népalaises avant l'investiture de Lula",
      "url": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece"
@@ -7057,6 +6623,11 @@
      "jour": "2026-12-26",
      "titre": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
      "url": "https://www.dawn.com/news/2053707/12-suspects-arrested-case-registered-in-connection-with-suicide-attack-in-khyber"
+    },
+    {
+     "jour": "2026-12-27",
+     "titre": "NCCIA arrests 40 in raid on illegal call centre in Lahore",
+     "url": "https://www.dawn.com/news/2054047/nccia-arrests-40-in-raid-on-illegal-call-centre-in-lahore"
     }
    ],
    "briefs_compartiments": [
@@ -7575,11 +7146,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-25",
-     "titre": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran",
-     "url": "https://www.dawn.com/news/2053481/na-senate-opposition-leaders-write-to-adiala-jail-superintendent-seek-immediate-meeting-with-imran"
-    },
-    {
      "jour": "2026-12-30",
      "titre": "Un père palestino-américain détenu sans charge en Israël",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss"
@@ -7653,29 +7219,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-25",
-     "titre": "Le président iranien rejette les accusations de cyberattaques françaises lors d'un appel avec Macron",
-     "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+     "jour": "2026-12-26",
+     "titre": "Milei reconnaît la récession et adoucit son discours avant 2027",
+     "url": "https://en.mercopress.com/2026/12/26/milei-acknowledges-recession-and-softens-tone-ahead-of-2027-campaign?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-25",
-     "titre": "Cessez-le-feu de Noël en Ukraine : trêve fragile maintenue malgré des accusations mutuelles",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins"
+     "jour": "2026-12-26",
+     "titre": "Chine : appel à Washington pour cesser menaces militaires et sanctions contre Cuba",
+     "url": "https://fr.hespress.com/501823-cuba-la-chine-exhorte-les-etats-unis-a-renoncer-aux-menaces-dintervention-militaire.html"
     },
     {
-     "jour": "2026-12-25",
-     "titre": "Trump espère le respect d’un cessez-le-feu entre la Russie et l’Ukraine",
-     "url": "https://tass.com/world/2240935"
+     "jour": "2026-12-26",
+     "titre": "Positionnement de Dejan Soskic sur l'adhésion de la Serbie à l'UE",
+     "url": "https://tass.com/world/2241443"
     },
     {
-     "jour": "2026-12-25",
-     "titre": "Le Pentagone fait appel au secteur privé pour renforcer ses capacités cyber offensives",
-     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+     "jour": "2026-12-26",
+     "titre": "Les Ukrainiens privilégient l'Europe pour négocier avec Poutine plutôt que Trump",
+     "url": "https://legrandcontinent.eu/fr/2026/12/24/pour-negocier-avec-poutine-les-ukrainiens-font-confiance-a-leurope-pas-a-trump/"
     },
     {
-     "jour": "2026-12-25",
-     "titre": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
+     "jour": "2026-12-26",
+     "titre": "Brazil sends humanitarian mission to Paraguay as floods kill more than 25",
+     "url": "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ],
    "briefs_compartiments": [
@@ -7876,11 +7442,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-25",
-     "titre": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
-     "url": "https://www.dawn.com/news/2053490/ppp-has-no-issues-with-devolution-of-power-will-extend-cooperation-for-govts-consensus-efforts-bilawal"
-    },
-    {
      "jour": "2026-12-26",
      "titre": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
      "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life"
@@ -8030,11 +7591,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-25",
-     "titre": "Lebanon on the brink: On the protests by Hezbollah",
-     "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece"
-    },
-    {
      "jour": "2026-12-26",
      "titre": "Brésil : démantèlement d'un complot inspiré des protestations népalaises avant l'investiture de Lula",
      "url": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece"
@@ -8053,6 +7609,11 @@
      "jour": "2026-12-27",
      "titre": "Singapour en 2026 : remaniements politiques, débat sur les dialectes et retour de la pollution transfrontalière",
      "url": "https://www.scmp.com/week-asia/politics/article/3379333/singapore-2026-political-shake-ups-dialect-debate-and-worst-haze-11-years"
+    },
+    {
+     "jour": "2026-12-27",
+     "titre": "Paysans pakistanais menacent de protester et de faire la grève de la faim",
+     "url": "https://www.dawn.com/news/2054048/farmers-threaten-nationwide-protests-hunger-strikes"
     }
    ],
    "briefs_compartiments": [
@@ -8087,16 +7648,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-25",
-     "titre": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
-     "url": "https://www.dawn.com/news/2053490/ppp-has-no-issues-with-devolution-of-power-will-extend-cooperation-for-govts-consensus-efforts-bilawal"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Rs857.8m agreement signed to bolster disaster resilience in GB, KP",
-     "url": "https://www.dawn.com/news/2053506/rs8578m-agreement-signed-to-bolster-disaster-resilience-in-gb-kp"
-    },
-    {
      "jour": "2026-12-26",
      "titre": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
      "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says"
@@ -8110,6 +7661,16 @@
      "jour": "2026-12-27",
      "titre": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
      "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "Violences au Bangladesh avant le retour prévu de Sheikh Hasina",
+     "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "Traders urge govt to refine, renegotiate several free-trade agreements",
+     "url": "https://www.dawn.com/news/2054290/traders-urge-govt-to-refine-renegotiate-several-free-trade-agreements"
     }
    ],
    "briefs_compartiments": [
@@ -8129,16 +7690,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-25",
-     "titre": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
-     "url": "https://www.dawn.com/news/2053490/ppp-has-no-issues-with-devolution-of-power-will-extend-cooperation-for-govts-consensus-efforts-bilawal"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Rs857.8m agreement signed to bolster disaster resilience in GB, KP",
-     "url": "https://www.dawn.com/news/2053506/rs8578m-agreement-signed-to-bolster-disaster-resilience-in-gb-kp"
-    },
-    {
      "jour": "2026-12-26",
      "titre": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
      "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says"
@@ -8152,6 +7703,16 @@
      "jour": "2026-12-27",
      "titre": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
      "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "Violences au Bangladesh avant le retour prévu de Sheikh Hasina",
+     "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "Traders urge govt to refine, renegotiate several free-trade agreements",
+     "url": "https://www.dawn.com/news/2054290/traders-urge-govt-to-refine-renegotiate-several-free-trade-agreements"
     }
    ],
    "briefs_compartiments": [
@@ -8171,21 +7732,6 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-25",
-     "titre": "Le Pentagone fait appel au secteur privé pour renforcer ses capacités cyber offensives",
-     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
-    },
-    {
-     "jour": "2026-12-25",
-     "titre": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
-     "url": "https://www.dawn.com/news/2053490/ppp-has-no-issues-with-devolution-of-power-will-extend-cooperation-for-govts-consensus-efforts-bilawal"
-    },
-    {
      "jour": "2026-12-26",
      "titre": "Chine : appel à Washington pour cesser menaces militaires et sanctions contre Cuba",
      "url": "https://fr.hespress.com/501823-cuba-la-chine-exhorte-les-etats-unis-a-renoncer-aux-menaces-dintervention-militaire.html"
@@ -8194,6 +7740,21 @@
      "jour": "2026-12-26",
      "titre": "Positionnement de Dejan Soskic sur l'adhésion de la Serbie à l'UE",
      "url": "https://tass.com/world/2241443"
+    },
+    {
+     "jour": "2026-12-26",
+     "titre": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "Trump ne bloque pas une loi sur les exportations de puces d'IA malgré son refus de la signer",
+     "url": "https://fr.hespress.com/502041-donald-trump-refuse-de-signer-la-loi-restreignant-les-exportations-de-puces-dia-mais-ne-sy-opposera-pas-a-son-entrer-en-vigueur.html"
+    },
+    {
+     "jour": "2026-12-28",
+     "titre": "Trump refuse de signer un projet de loi sur les puces électroniques pour préserver les relations avec la Chine",
+     "url": "https://tass.com/world/2241797"
     }
    ],
    "briefs_compartiments": [
@@ -8234,29 +7795,29 @@
    "statut": "ouverte",
    "briefs": [
     {
-     "jour": "2026-12-25",
-     "titre": "Le président iranien rejette les accusations de cyberattaques françaises lors d'un appel avec Macron",
-     "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+     "jour": "2026-12-26",
+     "titre": "Milei reconnaît la récession et adoucit son discours avant 2027",
+     "url": "https://en.mercopress.com/2026/12/26/milei-acknowledges-recession-and-softens-tone-ahead-of-2027-campaign?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-25",
-     "titre": "Cessez-le-feu de Noël en Ukraine : trêve fragile maintenue malgré des accusations mutuelles",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins"
+     "jour": "2026-12-26",
+     "titre": "Chine : appel à Washington pour cesser menaces militaires et sanctions contre Cuba",
+     "url": "https://fr.hespress.com/501823-cuba-la-chine-exhorte-les-etats-unis-a-renoncer-aux-menaces-dintervention-militaire.html"
     },
     {
-     "jour": "2026-12-25",
-     "titre": "Trump espère le respect d’un cessez-le-feu entre la Russie et l’Ukraine",
-     "url": "https://tass.com/world/2240935"
+     "jour": "2026-12-26",
+     "titre": "Brazil sends humanitarian mission to Paraguay as floods kill more than 25",
+     "url": "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     },
     {
-     "jour": "2026-12-25",
-     "titre": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
+     "jour": "2026-12-27",
+     "titre": "Putin Slams Regional Officials Over Heat, Water Outage in Freezing Arctic Town",
+     "url": "https://www.themoscowtimes.com/2026/12/25/putin-slams-regional-officials-over-heat-water-outage-in-freezing-arctic-town-a812616"
     },
     {
-     "jour": "2026-12-25",
-     "titre": "Putin says Christmas ceasefire with Ukraine is 'generally' holding and denies receiving proposal to combine three short holiday truces into one",
-     "url": "https://meduza.io/en/news/2026/12/24/putin-says-christmas-ceasefire-with-ukraine-is-generally-holding-and-denies-receiving-proposal-to-combine-three-short-holiday-truces-into-one"
+     "jour": "2026-12-27",
+     "titre": "President signs 4 bills into law, including one creating authority to develop federal properties",
+     "url": "https://www.dawn.com/news/2053923/president-signs-4-bills-into-law-including-one-creating-authority-to-develop-federal-properties"
     }
    ],
    "briefs_compartiments": [
@@ -9037,22 +8598,14 @@
  },
  "bancs": {
   "angles_morts": {
-   "genere_le": "2027-01-01",
-   "questions_ouvertes": 131,
+   "genere_le": "2027-01-02",
+   "questions_ouvertes": 82,
    "etats": {
-    "aucune": 111,
-    "servie": 3,
-    "reconnue depuis la prévision": 9,
-    "reconnue sans servir": 8
+    "aucune": 73,
+    "servie": 2,
+    "reconnue sans servir": 7
    },
    "pannes": [
-    {
-     "titre": "How many additional US states will enter litigation against Kalshi or Polymarket during December 2026?",
-     "url": "https://www.metaculus.com/questions/47051",
-     "briques": [
-      "comptage"
-     ]
-    },
     {
      "titre": "How many sixes will be hit across the two BBL|16 matches on 7–8 January 2027 (Stars v Sixers at the MCG, Heat v Scorchers at the Gabba)?",
      "url": "https://www.metaculus.com/questions/47355",
@@ -9103,149 +8656,56 @@
      ]
     }
    ],
-   "depuis_la_prevision": [
-    {
-     "titre": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
-     "url": "https://www.metaculus.com/questions/46765",
-     "briques": [
-      "escalade"
-     ],
-     "prevue_le": "2026-11-30"
-    },
-    {
-     "titre": "How many of these 15 top US executive branch officials will be out before 2027?",
-     "url": "https://www.metaculus.com/questions/43321",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-11-04"
-    },
-    {
-     "titre": "How many Clade I Mpox cases will have been reported in the US before 2027?",
-     "url": "https://www.metaculus.com/questions/46630",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-11-23"
-    },
-    {
-     "titre": "What will be the water level of the Great Salt Lake on December 31, 2026?",
-     "url": "https://www.metaculus.com/questions/46634",
-     "briques": [
-      "série à une date"
-     ],
-     "prevue_le": "2026-11-24"
-    },
-    {
-     "titre": "How many Swiss regions will be classified as \"Very Dry\" or \"Extremely Dry\" according to the Swiss drought platform on January 1, 2027?",
-     "url": "https://www.metaculus.com/questions/46763",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-11-29"
-    },
-    {
-     "titre": "How many US banks will fail in December 2026?",
-     "url": "https://www.metaculus.com/questions/46764",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-11-30"
-    },
-    {
-     "titre": "How many inches of snow will fall in Central Park in December 2026?",
-     "url": "https://www.metaculus.com/questions/46275",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-12-02"
-    },
-    {
-     "titre": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
-     "url": "https://www.metaculus.com/questions/46824",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-12-07"
-    },
-    {
-     "titre": "How many days will Colorado City experience rain during the last 10 days of 2026?",
-     "url": "https://www.metaculus.com/questions/46948",
-     "briques": [
-      "comptage"
-     ],
-     "prevue_le": "2026-12-14"
-    }
-   ],
+   "depuis_la_prevision": [],
    "non_couvertes": [
     {
      "type": "binaire",
      "forme": "autre",
-     "questions": 20,
-     "exemples": [
-      "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
-      "Will Senegal's National Assembly be dissolved before January 1, 2027?",
-      "Will VVD withdraw from the Dutch government before January 1, 2027?"
-     ]
-    },
-    {
-     "type": "numerique",
-     "forme": "autre",
-     "questions": 14,
-     "exemples": [
-      "What will net outlays by the US government be in millions of dollars in FY 2028?",
-      "What will be Donald Trump's net approval on December 31, 2026?",
-      "What will the average new forecasters per day be on this question before this question closes?"
-     ]
-    },
-    {
-     "type": "numerique",
-     "forme": "prix ou rendement",
      "questions": 13,
      "exemples": [
-      "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 18 - Jan 1)",
-      "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 21 - Jan 1 (wider range))",
-      "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)"
+      "Will any Democrat file with the Kentucky Secretary of State to run for Attorney General before the January 8, 2027 filing deadline?",
+      "Will North Korea's Supreme People's Assembly elect a Chairman of its Standing Committee between December 24, 2026 and January 7, 2027?",
+      "Will Levent Alpöge's \"anonymous-for-now\" collaborator on the December 2026 abc conjecture proofs be publicly named between December 24, 2026 and January 7, 2027?"
      ]
     },
     {
-     "type": "choix_multiple",
+     "type": "numerique",
      "forme": "autre",
-     "questions": 8,
+     "questions": 9,
      "exemples": [
-      "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
-      "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
-      "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?"
+      "What will net outlays by the US government be in millions of dollars in FY 2028?",
+      "What will the average new forecasters per day be on this question before this question closes?",
+      "What will Japan's November 2026 preliminary real wage growth be, year-on-year?"
      ]
     },
     {
      "type": "binaire",
      "forme": "publication ou annonce",
-     "questions": 7,
+     "questions": 6,
      "exemples": [
-      "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
       "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
-      "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?"
+      "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?",
+      "Will the Lean FRO and/or the Mathlib Initiative publish a statement confirming OpenAI's Lean proof of the extended Riemann hypothesis between December 24, 2026 and January 7, 2027?"
      ]
     },
     {
-     "type": "binaire",
-     "forme": "prix ou rendement",
+     "type": "choix_multiple",
+     "forme": "autre",
      "questions": 6,
      "exemples": [
-      "Will the NASDAQ close below 22,000 during December 2026?",
-      "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
-      "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?"
+      "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
+      "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?",
+      "What will Mohamed Sabry Soliman say on his own behalf at his January 7, 2027 federal sentencing hearing?"
      ]
     },
     {
      "type": "numerique",
-     "forme": "économie, indicateur",
-     "questions": 5,
+     "forme": "prix ou rendement",
+     "questions": 6,
      "exemples": [
-      "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
-      "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
-      "What will be the advance seasonally adjusted initial unemployment claims figure for the week ending January 2, 2027?"
+      "What will the high discount rate be at the January 7, 2027 4-week Treasury bill auction?",
+      "What will Eurostat's first estimate of euro area annual industrial producer price inflation (domestic market, total industry) for November 2026 be?",
+      "What quarterly cash dividend per share will TD SYNNEX declare in its January 2027 Q4 FY2026 results announcement?"
      ]
     },
     {
@@ -9259,23 +8719,41 @@
      ]
     },
     {
-     "type": "binaire",
-     "forme": "loi, justice, régulation",
+     "type": "numerique",
+     "forme": "économie, indicateur",
      "questions": 4,
      "exemples": [
-      "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
-      "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?",
-      "Will the Ninth Circuit issue its decision in xAI's appeal challenging California's AB 2013 (generative-AI training-data transparency law) before January 8, 2027?"
+      "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
+      "What will be the advance seasonally adjusted initial unemployment claims figure for the week ending January 2, 2027?",
+      "What will the euro area youth (under-25) seasonally adjusted unemployment rate be in November 2026?"
      ]
     },
     {
      "type": "binaire",
-     "forme": "dirigeant, mandat",
+     "forme": "loi, justice, régulation",
      "questions": 3,
      "exemples": [
-      "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2025-2026)",
-      "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2027-2028)",
-      "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?"
+      "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?",
+      "Will the Ninth Circuit issue its decision in xAI's appeal challenging California's AB 2013 (generative-AI training-data transparency law) before January 8, 2027?",
+      "Will Judge John L. Kane sentence Mohamed Sabry Soliman to life in prison plus 50 years?"
+     ]
+    },
+    {
+     "type": "binaire",
+     "forme": "sport",
+     "questions": 2,
+     "exemples": [
+      "Will the highest score in the Fall 2026 FutureEval Bot Tournament be higher than in the previous tournament?",
+      "Sunderland v Middlesbrough, FA Cup third round (9 Jan 2027): will Sunderland advance to the fourth round?"
+     ]
+    },
+    {
+     "type": "binaire",
+     "forme": "IA, technologie",
+     "questions": 2,
+     "exemples": [
+      "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?",
+      "Will Anthropic make a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available before January 7, 2027?"
      ]
     }
    ]
@@ -9329,8 +8807,8 @@
    "lectures": []
   },
   "fait_accompli": {
-   "previsions": 208,
-   "resolutions": 18,
+   "previsions": 222,
+   "resolutions": 25,
    "declenchements_resolus": {
     "fait_accompli": 0,
     "jalons": 0
@@ -9340,8 +8818,8 @@
    "lecture_au_plus_tard": "2027-06-30"
   },
   "dossiers": {
-   "previsions": 191,
-   "resolutions": 21,
+   "previsions": 206,
+   "resolutions": 26,
    "palier": "100 à 250 résolutions"
   }
  }
